@@ -1,0 +1,14 @@
+{
+ "title": "HIGH HOPES",
+ "subtitle": "Kodaline  ·  Guitar Cover  ·  Tabs + Chords  ·  GuitarZero2HeroExpress",
+ "out": "out_gz/Kodaline-High-Hopes.png",
+ "panels": [
+  {"label": "CHORD PATTERN & STRUMMING  ·  INTRO", "t": 20, "bbox": [1160, 140, 690, 402], "png": "frames/b23c_FSm62X5wLIQ/p_intro.png"},
+  {"label": "CHORD PATTERN & STRUMMING  ·  VERSE", "t": 40, "bbox": [1160, 140, 690, 402], "png": "frames/b23c_FSm62X5wLIQ/p_verse1.png"},
+  {"label": "CHORD PATTERN & STRUMMING  ·  CHORUS 1", "t": 64, "bbox": [1160, 140, 690, 402], "png": "frames/b23c_FSm62X5wLIQ/p_chorus1.png"},
+  {"label": "CHORD PATTERN & STRUMMING  ·  CHORUS 2", "t": 132, "bbox": [1160, 140, 690, 402], "png": "frames/b23c_FSm62X5wLIQ/p_chorus2.png"},
+  {"label": "CHORD PATTERN & STRUMMING  ·  OUTRO", "t": 224, "bbox": [1160, 140, 690, 402], "png": "frames/b23c_FSm62X5wLIQ/p_outro.png"}
+ ],
+ "note": "Chords: Intro C G/B Am, F C E7 Am G, F G | Verse C G/B Am Am, F C E7 Am G, F F G G | Chorus F C G Am G, F C E7 Am G, F F G | Outro C G/B Am Am, F F G, C   Strumming: D-D-D-DU on the verse, chorus 1 and outro, D-DU on chorus 2; the intro shows no strumming pattern",
+ "diagram": "LETTERS"
+}

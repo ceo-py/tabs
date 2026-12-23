@@ -1,0 +1,38 @@
+[
+ {
+  "id": "ZyWnEL-26VY",
+  "artist": "Justin Timberlake Anna Kendrick",
+  "song": "True Colors",
+  "tag": "Tabs + Chords",
+  "rock": false,
+  "out": "out_gz/Justin-Timberlake-Anna-Kendrick-True-Colors.png",
+  "url": "https://www.youtube.com/watch?v=ZyWnEL-26VY"
+ },
+ {
+  "id": "TT9CQUz5qWw",
+  "artist": "Justin Timberlake Chris Stapleton",
+  "song": "Say Something",
+  "tag": "Tabs + Chords",
+  "rock": false,
+  "out": "out_gz/Justin-Timberlake-Chris-Stapleton-Say-Something.png",
+  "url": "https://www.youtube.com/watch?v=TT9CQUz5qWw"
+ },
+ {
+  "id": "a9fgAzcVyuY",
+  "artist": "Kansas",
+  "song": "Dust In The Wind",
+  "tag": "Tabs + Chords",
+  "rock": true,
+  "out": "out_gz/Kansas-Dust-In-The-Wind.png",
+  "url": "https://www.youtube.com/watch?v=a9fgAzcVyuY"
+ },
+ {
+  "id": "MxQL8qDETlY",
+  "artist": "Laufey",
+  "song": "From The Start",
+  "tag": "Tabs + Chords",
+  "rock": false,
+  "out": "out_gz/Laufey-From-The-Start.png",
+  "url": "https://www.youtube.com/watch?v=MxQL8qDETlY"
+ }
+]

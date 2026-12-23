@@ -93,8 +93,8 @@
 | 85 | [A Million Dreams (The Greatest Showman) - Fingerstyle Guitar Lesson](https://www.youtube.com/watch?v=V9vb7BTUV7E) | COVER | — |
 | 86 | [Maroon 5 - She Will Be Loved (Fingerstyle Solo Guitar)](https://www.youtube.com/watch?v=BgBRn4c7TUE) |  | — |
 | 87 | [10 Christmas Songs on Guitar In Less Than 10 mins!](https://www.youtube.com/watch?v=5dehCEmNLdo) |  | — |
-| 88 | [Somewhere Only We Know / Keane (Fingerstyle Guitar)](https://www.youtube.com/watch?v=-vM6XLes4Dk) | ALT | — |
-| 89 | [Before You Go (Lewis Capaldi) - Fingerstyle Guitar Lesson](https://www.youtube.com/watch?v=tpYwlQJMzOg) | COVER | — |
+| 88 | [Somewhere Only We Know / Keane (Fingerstyle Guitar)](https://www.youtube.com/watch?v=-vM6XLes4Dk) | ALT | ✅ Keane — Somewhere Only We Know |
+| 89 | [Before You Go (Lewis Capaldi) - Fingerstyle Guitar Lesson](https://www.youtube.com/watch?v=tpYwlQJMzOg) | COVER | ✅ Lewis Capaldi — Before You Go |
 | 90 | [Yesterday (The Beatles) - Fingerstyle Guitar Lesson](https://www.youtube.com/watch?v=CDDcVYlZmt8) | COVER | — |
 | 91 | [The Scientist - Solo Fingerstyle Guitar Version](https://www.youtube.com/watch?v=4ldOdtfcQMs) |  | — |
 | 92 | [7 Years - Lukas Graham / Solo Fingerstyle Guitar Lesson](https://www.youtube.com/watch?v=BMsTbvVpv24) | COVER | — |
@@ -105,7 +105,7 @@
 | 97 | [The Man Who Can't Be Moved - But Played on a Guitar!](https://www.youtube.com/watch?v=l1Ow2FdR1LE) |  | — |
 | 98 | [This Channel Might Be Deleted - Help!](https://www.youtube.com/watch?v=kF84ujnVqT4) |  | — |
 | 99 | [A Million Dreams - The Greatest Showman (Fingerstyle Guitar Cover)](https://www.youtube.com/watch?v=dPqMQz6J8XU) | COVER | — |
-| 100 | [Before You Go (Lewis Capaldi) - Fingerstyle Guitar Cover](https://www.youtube.com/watch?v=M8gRa_3Dkqc) | COVER | — |
+| 100 | [Before You Go (Lewis Capaldi) - Fingerstyle Guitar Cover](https://www.youtube.com/watch?v=M8gRa_3Dkqc) | COVER | ✅ Lewis Capaldi — Before You Go |
 | 101 | [Goliath Guitar Channel Update - Please Watch!](https://www.youtube.com/watch?v=mZZ3kNLAGDM) |  | — |
 | 102 | [Demons (Imagine Dragons) - Fingerstyle Guitar Cover](https://www.youtube.com/watch?v=2Y8CpWTA4Qk) | COVER | — |
 | 103 | [Counting Stars (OneRepublic) - Fingerstyle Guitar Cover](https://www.youtube.com/watch?v=M5Nry56RDSU) | COVER | — |
@@ -114,7 +114,7 @@
 | 106 | [Bad Liar (Imagine Dragons) - Played Fingerstyle by Gareth Evans](https://www.youtube.com/watch?v=3vkLudAQPGk) |  | — |
 | 107 | [Old Town Road - Lil Nas X \| Solo Fingerstyle Guitar](https://www.youtube.com/watch?v=FH09GM_a4-0) |  | — |
 | 108 | [Without Me - Halsey \| Solo Fingerstyle Guitar](https://www.youtube.com/watch?v=_OivHeiXO8I) |  | — |
-| 109 | [Someone You Loved - Lewis Capaldi \| Solo Fingerstyle Guitar](https://www.youtube.com/watch?v=gKLsH4X7c5Q) |  | — |
+| 109 | [Someone You Loved - Lewis Capaldi \| Solo Fingerstyle Guitar](https://www.youtube.com/watch?v=gKLsH4X7c5Q) |  | ✅ Lewis Capaldi — Someone You Loved |
 | 110 | [Say You Won't Let Go \| Guitar Lesson & Tabs](https://www.youtube.com/watch?v=LsWV45fqZLU) | TAB COVER | — |
 | 111 | [Say You Won't Let Go - James Arthur \| Solo Fingerstyle Guitar Version](https://www.youtube.com/watch?v=AwhqwzlZodk) |  | — |
 | 112 | [You Raise Me Up \| Guitar Lesson & Tabs](https://www.youtube.com/watch?v=Qlkb9OmKOkw) | TAB COVER | — |
@@ -173,8 +173,8 @@
 | 165 | [Channel Update - 50 million views, Guitar Giveaways and Requests](https://www.youtube.com/watch?v=p9-YOquTld0) |  | — |
 | 166 | [Stitches \| Shawn Mendes \| Guitar Lesson & Tabs](https://www.youtube.com/watch?v=IP4IfHbM-hs) | TAB COVER | — |
 | 167 | [Stitches - Shawn Mendes (Fingerstyle Guitar)](https://www.youtube.com/watch?v=uzHe3lEchEI) |  | — |
-| 168 | [Love Yourself \| Justin Bieber \| Guitar Lesson & Tabs](https://www.youtube.com/watch?v=6JmwlSACLIg) | TAB COVER | — |
-| 169 | [Love Yourself - Justin Bieber (Fingerstyle Guitar)](https://www.youtube.com/watch?v=g1dXIaw5shs) |  | — |
+| 168 | [Love Yourself \| Justin Bieber \| Guitar Lesson & Tabs](https://www.youtube.com/watch?v=6JmwlSACLIg) | TAB COVER | ✅ Justin Bieber — Love Yourself |
+| 169 | [Love Yourself - Justin Bieber (Fingerstyle Guitar)](https://www.youtube.com/watch?v=g1dXIaw5shs) |  | ✅ Justin Bieber — Love Yourself |
 | 170 | [Angels \| Robbie Williams \| Guitar Lesson & Tabs](https://www.youtube.com/watch?v=vmb1xv8OXMY) | TAB COVER | — |
 | 171 | [Angels - Robbie Williams (Fingerstyle Guitar Version)](https://www.youtube.com/watch?v=iVzr9wozXw4) |  | — |
 | 172 | [Riu Touareg - Cape Verde \| Holiday Vlog](https://www.youtube.com/watch?v=y-AVNfBetmg) |  | — |

@@ -1,0 +1,15 @@
+{
+  "title": "GHOST",
+  "subtitle": "Justin Bieber  ·  Guitar Cover  ·  Tabs + Chords  ·  GuitarZero2HeroExpress",
+  "out": "out_gz/Justin-Bieber-Ghost.png",
+  "panels": [
+    {"label": "TAB  ·  INTRO", "t": 8, "bbox": [248, 560, 1672, 516], "png": "frames/b23b_dEkHtkkBL-w/p_intro.png"},
+    {"label": "CHORD PATTERN & STRUMMING  ·  VERSE", "t": 24, "bbox": [248, 560, 1672, 516], "png": "frames/b23b_dEkHtkkBL-w/p_verse.png"},
+    {"label": "CHORD PATTERN & STRUMMING  ·  PRECHORUS", "t": 36, "bbox": [248, 560, 1672, 516], "png": "frames/b23b_dEkHtkkBL-w/p_prechorus.png"},
+    {"label": "CHORD PATTERN & STRUMMING  ·  CHORUS", "t": 56, "bbox": [248, 560, 1672, 516], "png": "frames/b23b_dEkHtkkBL-w/p_chorus.png"},
+    {"label": "TAB  ·  BRIDGE", "t": 120, "bbox": [248, 560, 1672, 516], "png": "frames/b23b_dEkHtkkBL-w/p_bridge.png"},
+    {"label": "CHORD PATTERN & STRUMMING  ·  CHORUS", "t": 296, "bbox": [248, 560, 1672, 516], "png": "frames/b23b_dEkHtkkBL-w/p_chorus2.png"}
+  ],
+  "note": "Chords: Intro Bm G D A   Verse Bm G D A   Prechorus Em7 D/F# G G Bm7 A   Chorus Bm G D A   2nd half chorus Am F C G   Bridge Bm G D A   Strumming: D--UDUD--UDUD-DU (verse, chorus, bridge), D-DU-UD (prechorus)",
+  "diagram": "LETTERS"
+}

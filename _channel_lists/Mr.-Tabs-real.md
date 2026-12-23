@@ -228,7 +228,7 @@
 | 220 | [Green Day - When I Come Around - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=82yLzB0Jv5k) | TAB PUNK COVER | ✅ Green Day — When I Come Around |
 | 221 | [Deep Purple - Highway Star - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=s-ZiIxG9PrY) | TAB CLASSIC COVER | — |
 | 222 | [Metallica - Sad But True - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=kcmmCJSTMoY) | TAB METAL COVER | — |
-| 223 | [Kansas - Dust in the Wind - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=clboXFHGBD0) | TAB CLASSIC COVER | — |
+| 223 | [Kansas - Dust in the Wind - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=clboXFHGBD0) | TAB CLASSIC COVER | ✅ Kansas — Dust In The Wind |
 | 224 | [Michael Jackson - Beat It (Eddie Van Halen) - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=_MEq8JzK0qM) | TAB METAL CLASSIC POP COVER | — |
 | 225 | [AC/DC - Hells Bells - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=GHN0wn7ofMA) | TAB CLASSIC COVER | — |
 | 226 | [Eric Clapton - Crossroads Cream - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=aBcIN4Ouj9s) | TAB COVER | — |
@@ -319,7 +319,7 @@
 | 311 | [Guns N' Roses - Nightrain - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=xUQV6x0Hm2o) | TAB COVER | — |
 | 312 | [Led Zeppelin - Heartbreaker / Living Loving Maid - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=veDX-H3VZ9c) | TAB METAL COVER | — |
 | 313 | [AC/DC - Highway to Hell - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=-ocEF19Awe8) | TAB CLASSIC COVER | — |
-| 314 | [Guns N' Roses - Don’t Cry - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=eaLPAkNgpJE) | TAB COVER | — |
+| 314 | [Guns N' Roses - Don’t Cry - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=eaLPAkNgpJE) | TAB COVER | ✅ Guns N' Roses — Don't Cry |
 | 315 | [Metallica - Master of Puppets - Guitar Tab \| Lesson \| Cover \| Tutorial \| Stranger Things](https://www.youtube.com/watch?v=S6jkEOIHJFg) | TAB METAL COVER | — |
 | 316 | [The Outfield - Your Love - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=1HaGV1sN6Xo) | TAB COVER | — |
 | 317 | [Guns N' Roses - November Rain - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=fRIQEDrzSHI) | TAB COVER | — |

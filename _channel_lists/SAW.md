@@ -190,7 +190,7 @@
 | 182 | [(Melody) Endless Love - Diana Ross & Lionel Richie \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=8LsVagBKwxs) | TAB COVER | — |
 | 183 | [Endless Love - Diana Ross & Lionel Richie \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=4ZsLT_dRldY) | TAB COVER | — |
 | 184 | [Slow Tempo ‼️ Wheel In The Sky ~ Journey (Easy Fingerstyle Guitar TAB)](https://www.youtube.com/watch?v=AKuf0403jrA) | TAB CLASSIC | — |
-| 185 | [Slow Tempo ‼️ Use Somebody ~ Kings Of Leon (Easy Fingerstyle Guitar TAB)](https://www.youtube.com/watch?v=x1yEFzM9KoM) | TAB | — |
+| 185 | [Slow Tempo ‼️ Use Somebody ~ Kings Of Leon (Easy Fingerstyle Guitar TAB)](https://www.youtube.com/watch?v=x1yEFzM9KoM) | TAB | ✅ Kings Of Leon — Use Somebody |
 | 186 | [Slow Tempo ‼️ I'd Love To Change the World – Ten Years After \| Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=iMd5DZISXsE) | TAB | — |
 | 187 | [( Backing Track ) Better Together - Jack Johnson \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=TAW_9L1ksMk) | TAB COVER | ✅ Jack Johnson — Better Together |
 | 188 | [(Melody) Better Together - Jack Johnson \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=6WodCUSdroA) | TAB COVER | ✅ Jack Johnson — Better Together |
@@ -619,7 +619,7 @@
 | 611 | [(Melody) I'd Love To Change the World – Ten Years After \| Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=hmictJe4kMA) | TAB | — |
 | 612 | [I'd Love To Change the World – Ten Years After \| Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=KIKD95cXYoU) | TAB | — |
 | 613 | [When I Need You" - Leo Slayer’s Emotional Anthem \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=Cm9_liEEI0w) | TAB METAL COVER | — |
-| 614 | [(Slow Tempo) Someone You Loved - Lewis Capaldi (Emotional Ballad Cover) \| Easy Fingerstyle Guitar](https://www.youtube.com/watch?v=Ltl4a-VYQd4) | COVER | — |
+| 614 | [(Slow Tempo) Someone You Loved - Lewis Capaldi (Emotional Ballad Cover) \| Easy Fingerstyle Guitar](https://www.youtube.com/watch?v=Ltl4a-VYQd4) | COVER | ✅ Lewis Capaldi — Someone You Loved |
 | 615 | [When The Smoke Is Going Down ~ Scorpions ~ Super Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=vJvDto71hqI) | TAB METAL | — |
 | 616 | [( Slow Tempo ) Let It Be Me ~ Everly Brothers ~ Super Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=rTZza6jLaJs) | TAB | — |
 | 617 | [( Slow Tempo ) Leaving On Jet Plane - John Denver \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=GTaq8uqGVso) | TAB COVER | — |
@@ -737,9 +737,9 @@
 | 729 | [Backing Track ~ Fearless ~ Taylor Swift (Easy Fingerstyle Guitar TAB)](https://www.youtube.com/watch?v=BfsMhoZs1zA) | TAB POP | — |
 | 730 | [Melody ~ Fearless ~ Taylor Swift (Easy Fingerstyle Guitar TAB)](https://www.youtube.com/watch?v=4eEukltk5NE) | TAB POP | — |
 | 731 | [Fearless ~ Taylor Swift (Easy Fingerstyle Guitar TAB)](https://www.youtube.com/watch?v=dt4JIQUKydE) | TAB POP | — |
-| 732 | [Backing Track ~ Use Somebody ~ Kings Of Leon (Easy Fingerstyle Guitar TAB)](https://www.youtube.com/watch?v=3KapZiGuN9Q) | TAB | — |
-| 733 | [Melody ~ Use Somebody ~ Kings Of Leon (Easy Fingerstyle Guitar TAB)](https://www.youtube.com/watch?v=QM7QSVrHo6Q) | TAB | — |
-| 734 | [Use Somebody ~ Kings Of Leon (Easy Fingerstyle Guitar TAB)](https://www.youtube.com/watch?v=h0cBmoYznV4) | TAB | — |
+| 732 | [Backing Track ~ Use Somebody ~ Kings Of Leon (Easy Fingerstyle Guitar TAB)](https://www.youtube.com/watch?v=3KapZiGuN9Q) | TAB | ✅ Kings Of Leon — Use Somebody |
+| 733 | [Melody ~ Use Somebody ~ Kings Of Leon (Easy Fingerstyle Guitar TAB)](https://www.youtube.com/watch?v=QM7QSVrHo6Q) | TAB | ✅ Kings Of Leon — Use Somebody |
+| 734 | [Use Somebody ~ Kings Of Leon (Easy Fingerstyle Guitar TAB)](https://www.youtube.com/watch?v=h0cBmoYznV4) | TAB | ✅ Kings Of Leon — Use Somebody |
 | 735 | [Backing Track ~ Wheel In The Sky ~ Journey (Easy Fingerstyle Guitar TAB)](https://www.youtube.com/watch?v=8FUUrjxi3e8) | TAB CLASSIC | — |
 | 736 | [Melody ~ Wheel In The Sky ~ Journey (Easy Fingerstyle Guitar TAB)](https://www.youtube.com/watch?v=WV_Q1hnrAmA) | TAB CLASSIC | — |
 | 737 | [Wheel In The Sky ~ Journey (Easy Fingerstyle Guitar TAB)](https://www.youtube.com/watch?v=28YXl0-pStM) | TAB CLASSIC | — |
@@ -1129,9 +1129,9 @@
 | 1121 | [(Melody) Starlight - Muse - Super Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=lUlMZU3s34I) | TAB ALT | — |
 | 1122 | [(Backing Track) Starlight - Muse - Super Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=XuXXNkIOMX8) | TAB ALT | — |
 | 1123 | [Starlight - Muse - Super Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=RVaKbZq9eQw) | TAB ALT | — |
-| 1124 | [(Melody) Don't Cry - Guns N' Roses - Super Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=7m1SfR6137c) | TAB | — |
-| 1125 | [(Backing Track) Don't Cry - Guns N' Roses - Super Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=1a_oZhWW0HM) | TAB | — |
-| 1126 | [Don't Cry - Guns N' Roses - Super Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=vqEagexWIC4) | TAB | — |
+| 1124 | [(Melody) Don't Cry - Guns N' Roses - Super Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=7m1SfR6137c) | TAB | ✅ Guns N' Roses — Don't Cry |
+| 1125 | [(Backing Track) Don't Cry - Guns N' Roses - Super Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=1a_oZhWW0HM) | TAB | ✅ Guns N' Roses — Don't Cry |
+| 1126 | [Don't Cry - Guns N' Roses - Super Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=vqEagexWIC4) | TAB | ✅ Guns N' Roses — Don't Cry |
 | 1127 | [(Melody) Through The Years - Kenny Rogers - Super Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=Ky6rNiKwbkg) | TAB | — |
 | 1128 | [(Backing Track) Through The Years - Kenny Rogers - Super Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=bSAxC7lsLZw) | TAB | — |
 | 1129 | [Through The Years - Kenny Rogers - Super Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=c1FDm8cjUa8) | TAB | — |
@@ -1587,8 +1587,8 @@
 | 1579 | [All For Love - Bryan Adams, Rod Stewart, Sting \| Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=5I8FdDhpvBU) | TAB | — |
 | 1580 | [Guitar Backing track - Play Date - Melanie Martinez \| Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=W91Ydz3yfyY) | TAB | — |
 | 1581 | [Play Date - Melanie Martinez \| Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=pgDdNtiA4RY) | TAB | — |
-| 1582 | [Guitar Backing track - Someone You Loved - Lewis Capaldi \| Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=soCtXgjv67E) | TAB | — |
-| 1583 | [Someone You Loved - Lewis Capaldi \| Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=4UzSec2S7n0) | TAB | — |
+| 1582 | [Guitar Backing track - Someone You Loved - Lewis Capaldi \| Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=soCtXgjv67E) | TAB | ✅ Lewis Capaldi — Someone You Loved |
+| 1583 | [Someone You Loved - Lewis Capaldi \| Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=4UzSec2S7n0) | TAB | ✅ Lewis Capaldi — Someone You Loved |
 | 1584 | [Guitar Backing track - Corinna, Corinna - Ray Peterson \| Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=Dz3iMIoYy18) | TAB | — |
 | 1585 | [Corinna, Corinna - Ray Peterson \| Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=Xu6ooC68MEA) | TAB | — |
 | 1586 | [I Don't Want to Miss a Thing - Aerosmith \| Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=LDS8Ae_POck) | TAB METAL CLASSIC | ✅ Aerosmith — I Don't Want To Miss A Thing |

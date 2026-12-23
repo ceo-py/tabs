@@ -1,0 +1,64 @@
+{
+ "title": "SOMEWHERE ONLY WE KNOW",
+ "subtitle": "Keane  ·  Guitar Cover  ·  Tabs + Chords  ·  GuitarZero2HeroExpress",
+ "out": "out_gz/Keane-Somewhere-Only-We-Know.png",
+ "panels": [
+  {
+   "label": "CHORD PATTERN & STRUMMING  ·  VERSE",
+   "t": 20,
+   "bbox": [
+    248,
+    560,
+    1672,
+    516
+   ],
+   "png": "frames/b23b_RqsAimZAaVs/p_verse.png"
+  },
+  {
+   "label": "CHORD PATTERN & STRUMMING  ·  PRECHORUS",
+   "t": 60,
+   "bbox": [
+    248,
+    560,
+    1672,
+    516
+   ],
+   "png": "frames/b23b_RqsAimZAaVs/p_prechorus.png"
+  },
+  {
+   "label": "CHORD PATTERN & STRUMMING  ·  CHORUS 1",
+   "t": 130,
+   "bbox": [
+    248,
+    560,
+    1672,
+    516
+   ],
+   "png": "frames/b23b_RqsAimZAaVs/p_chorus1.png"
+  },
+  {
+   "label": "CHORD PATTERN & STRUMMING  ·  CHORUS 2",
+   "t": 180,
+   "bbox": [
+    248,
+    560,
+    1672,
+    516
+   ],
+   "png": "frames/b23b_RqsAimZAaVs/p_chorus2.png"
+  },
+  {
+   "label": "CHORD PATTERN & STRUMMING  ·  CHORUS 3",
+   "t": 210,
+   "bbox": [
+    248,
+    560,
+    1672,
+    516
+   ],
+   "png": "frames/b23b_RqsAimZAaVs/p_chorus3.png"
+  }
+ ],
+ "note": "Chords: Verse A Am7 Asus4 A / Bm Esus4 E   Prechorus F#m C#m D D E   Chorus 1 Bm A/C# E x3 / D E A D E / D E   Chorus 2 Bm A/C# E x3 / D D E   Chorus 3 Bm A/C# E x3 / D E A D E / D E D A   Strumming: D-D-D-D-D-D-D-D-DU (all sections)",
+ "diagram": "LETTERS"
+}

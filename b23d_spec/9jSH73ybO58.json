@@ -1,0 +1,75 @@
+{
+ "title": "BOYFRIEND",
+ "subtitle": "Justin Bieber  ·  Guitar Cover  ·  Tabs + Chords  ·  GuitarZero2HeroExpress",
+ "out": "out_gz/Justin-Bieber-Boyfriend.png",
+ "panels": [
+  {
+   "label": "TAB  ·  VERSE 1",
+   "t": 20,
+   "bbox": [
+    1126,
+    124,
+    702,
+    246
+   ],
+   "png": "frames/b23d_9jSH73ybO58/p_verse1.png"
+  },
+  {
+   "label": "TAB  ·  PRECHORUS",
+   "t": 92,
+   "bbox": [
+    1134,
+    122,
+    692,
+    452
+   ],
+   "png": "frames/b23d_9jSH73ybO58/p_prechorus.png"
+  },
+  {
+   "label": "TAB  ·  CHORUS VERSE 2",
+   "t": 110,
+   "bbox": [
+    1126,
+    122,
+    702,
+    234
+   ],
+   "png": "frames/b23d_9jSH73ybO58/p_chorusv2.png"
+  },
+  {
+   "label": "CHORD PATTERN & STRUMMING  ·  BRIDGE",
+   "t": 132,
+   "bbox": [
+    1140,
+    104,
+    690,
+    440
+   ],
+   "png": "frames/b23d_9jSH73ybO58/p_bridge.png"
+  },
+  {
+   "label": "CHORD PATTERN & STRUMMING  ·  NANANA SECTION",
+   "t": 170,
+   "bbox": [
+    1190,
+    104,
+    600,
+    504
+   ],
+   "png": "frames/b23d_9jSH73ybO58/p_nanana.png"
+  },
+  {
+   "label": "TAB  ·  OUTRO",
+   "t": 180,
+   "bbox": [
+    1126,
+    122,
+    702,
+    234
+   ],
+   "png": "frames/b23d_9jSH73ybO58/p_outro.png"
+  }
+ ],
+ "note": "Chords: BRIDGE Am Dm Em G E/G# (x2); NANANA SECTION A5 D5 G5 C5   Strumming: BRIDGE D-D-D-D-D-D-D-DU (chord change on the 4th downstroke); NANANA SECTION D-D-DUDU with the last 4 strums muted",
+ "diagram": "LETTERS"
+}

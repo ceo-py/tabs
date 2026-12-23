@@ -1,0 +1,57 @@
+{
+  "title": "DON'T CRY",
+  "subtitle": "Guns N' Roses  ·  Guitar Cover  ·  Tabs + Chords  ·  SAW",
+  "out": "out_gz/Guns-N-Roses-Dont-Cry.png",
+  "panels": [
+    {
+      "label": "TAB  ·  INTRO  ·  TEMPO 62",
+      "t": 2,
+      "bbox": [0, 528, 1920, 360],
+      "png": "frames/b22a_vqEagexWIC4/p0.png"
+    },
+    {
+      "label": "CHORDS  ·  Am  Dm  G",
+      "t": 30,
+      "bbox": [0, 528, 1920, 360],
+      "png": "frames/b22a_vqEagexWIC4/p1.png"
+    },
+    {
+      "label": "CHORDS  ·  Dm  G  C  G/B",
+      "t": 90,
+      "bbox": [0, 528, 1920, 360],
+      "png": "frames/b22a_vqEagexWIC4/p2.png"
+    },
+    {
+      "label": "CHORDS  ·  F  G  C  G/B  Am",
+      "t": 70,
+      "bbox": [0, 528, 1920, 360],
+      "png": "frames/b22a_vqEagexWIC4/p3.png"
+    },
+    {
+      "label": "CHORDS  ·  Am  Dm  G  F",
+      "t": 110,
+      "bbox": [0, 528, 1920, 360],
+      "png": "frames/b22a_vqEagexWIC4/p4.png"
+    },
+    {
+      "label": "CHORDS  ·  F  G  Am",
+      "t": 190,
+      "bbox": [0, 528, 1920, 360],
+      "png": "frames/b22a_vqEagexWIC4/p5.png"
+    },
+    {
+      "label": "CHORDS  ·  F  G  E",
+      "t": 210,
+      "bbox": [0, 528, 1920, 360],
+      "png": "frames/b22a_vqEagexWIC4/p6.png"
+    },
+    {
+      "label": "CHORDS  ·  C",
+      "t": 230,
+      "bbox": [0, 528, 1920, 360],
+      "png": "frames/b22a_vqEagexWIC4/p7.png"
+    }
+  ],
+  "note": "Chords: Am  Dm  G  C  G/B  F  E   Strumming: not shown in the video - the video shows chord names above a TAB staff (no strumming pattern)   On screen: TAB clef with 4/4 time signature, tempo quarter note = 62, pull-offs marked 'P' and hammer-ons marked 'H'   Layout: a scrolling score page - the chord names run above the tab staff while the page pans sideways",
+  "diagram": "LETTERS"
+}

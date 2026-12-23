@@ -1,0 +1,14 @@
+{
+  "title": "TRUE COLORS",
+  "subtitle": "Justin Timberlake Anna Kendrick  ·  Guitar Cover  ·  Tabs + Chords  ·  GuitarZero2HeroExpress",
+  "out": "out_gz/Justin-Timberlake-Anna-Kendrick-True-Colors.png",
+  "panels": [
+    {"label": "TAB  ·  INTRO", "t": 4, "bbox": [248, 560, 1672, 516], "png": "frames/b23b_ZyWnEL-26VY/p_intro.png"},
+    {"label": "TAB  ·  VERSE 1", "t": 36, "bbox": [248, 560, 1672, 516], "png": "frames/b23b_ZyWnEL-26VY/p_verse1.png"},
+    {"label": "TAB  ·  CHORUS 1", "t": 84, "bbox": [248, 560, 1672, 516], "png": "frames/b23b_ZyWnEL-26VY/p_chorus1.png"},
+    {"label": "TAB  ·  VERSE 2", "t": 170, "bbox": [248, 560, 1672, 516], "png": "frames/b23b_ZyWnEL-26VY/p_verse2.png"},
+    {"label": "TAB  ·  OUTRO", "t": 238, "bbox": [248, 560, 1672, 516], "png": "frames/b23b_ZyWnEL-26VY/p_outro.png"}
+  ],
+  "note": "Chords: Am  G/B  C  F  G  E  Am7   Strumming: not shown in the video - the channel prints chord names above the TAB staff only (no strumming pattern)",
+  "diagram": "LETTERS"
+}

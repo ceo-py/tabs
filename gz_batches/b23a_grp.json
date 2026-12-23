@@ -1,0 +1,56 @@
+[
+ {
+  "id": "iHtNIMJmDiQ",
+  "artist": "JP Saxe Julia Michaels",
+  "song": "If The World Was Ending",
+  "tag": "Tabs + Chords",
+  "rock": false,
+  "out": "out_gz/JP-Saxe-Julia-Michaels-If-The-World-Was-Ending.png",
+  "url": "https://www.youtube.com/watch?v=iHtNIMJmDiQ"
+ },
+ {
+  "id": "Hfwi-fAsT9I",
+  "artist": "Justin Bieber",
+  "song": "DAISIES",
+  "tag": "Tabs + Chords",
+  "rock": false,
+  "out": "out_gz/Justin-Bieber-DAISIES.png",
+  "url": "https://www.youtube.com/watch?v=Hfwi-fAsT9I"
+ },
+ {
+  "id": "i8J7nFjz_gM",
+  "artist": "Justin Bieber",
+  "song": "Off My Face",
+  "tag": "Tabs + Chords",
+  "rock": false,
+  "out": "out_gz/Justin-Bieber-Off-My-Face.png",
+  "url": "https://www.youtube.com/watch?v=i8J7nFjz_gM"
+ },
+ {
+  "id": "i43b_HbgepE",
+  "artist": "Kodaline",
+  "song": "All I Want",
+  "tag": "Tabs + Chords",
+  "rock": false,
+  "out": "out_gz/Kodaline-All-I-Want.png",
+  "url": "https://www.youtube.com/watch?v=i43b_HbgepE"
+ },
+ {
+  "id": "P7se9cj39Kw",
+  "artist": "Leonard Cohen",
+  "song": "Hallelujah",
+  "tag": "Tabs + Chords",
+  "rock": true,
+  "out": "out_gz/Leonard-Cohen-Hallelujah.png",
+  "url": "https://www.youtube.com/watch?v=P7se9cj39Kw"
+ },
+ {
+  "id": "f8RdxRNM6nQ",
+  "artist": "Lewis Capaldi",
+  "song": "Someone You Loved",
+  "tag": "Tabs + Chords",
+  "rock": false,
+  "out": "out_gz/Lewis-Capaldi-Someone-You-Loved.png",
+  "url": "https://www.youtube.com/watch?v=f8RdxRNM6nQ"
+ }
+]

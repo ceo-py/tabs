@@ -1,0 +1,31 @@
+{
+ "title": "EXPECTATIONS",
+ "subtitle": "Lauren Jauregui  ·  Guitar Cover  ·  Solo + Tabs + Chords  ·  GuitarZero2HeroExpress",
+ "out": "out_gz/Lauren-Jauregui-Expectations.png",
+ "panels": [
+  {
+   "label": "TAB  ·  RIFF",
+   "t": 28,
+   "bbox": [
+    1062,
+    126,
+    790,
+    176
+   ],
+   "png": "frames/b23d_bGx6fTiOLo4/p_riff.png"
+  },
+  {
+   "label": "TAB  ·  SOLO",
+   "t": 168,
+   "bbox": [
+    672,
+    0,
+    848,
+    250
+   ],
+   "png": "frames/b23d_bGx6fTiOLo4/p_solo.png"
+  }
+ ],
+ "note": "Chords: RIFF Am Em B7 Em7   Strumming: not shown in the video",
+ "diagram": "LETTERS"
+}

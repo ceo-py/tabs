@@ -285,7 +285,7 @@
 | 279 | HALL OF MOUNTAIN KING | 1 | — |
 | 280 | DIAMONDS \| RIHANNA \| | 1 | — |
 | 281 | HM \| THOMAS FRIEDT | 1 | — |
-| 282 | HALLELUJAH \| LEONARD COHEN | 1 | — |
+| 282 | HALLELUJAH \| LEONARD COHEN | 1 | ✅ 1 |
 | 283 | IN AIR TONIGHT \| | 1 | — |
 | 284 | JUST TWO OF US | 1 | — |
 | 285 | WAYFARING STRANGER \| , | 1 | — |

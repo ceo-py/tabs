@@ -1,0 +1,13 @@
+{
+ "title": "BLUE AIN'T YOUR COLOR",
+ "subtitle": "Keith Urban  ·  Guitar Cover  ·  Tabs + Chords  ·  GuitarZero2HeroExpress",
+ "out": "out_gz/Keith-Urban-Blue-Aint-Your-Color.png",
+ "panels": [
+  {"label": "CHORD PATTERN & STRUMMING  ·  VERSE", "t": 20, "bbox": [250, 560, 1670, 516], "png": "frames/b23c_IfLcj0S_-IM/p_verse1.png"},
+  {"label": "CHORD PATTERN & STRUMMING  ·  CHORUS", "t": 50, "bbox": [250, 560, 1670, 516], "png": "frames/b23c_IfLcj0S_-IM/p_chorus1.png"},
+  {"label": "TAB  ·  SOLO", "t": 155, "bbox": [250, 560, 1670, 516], "png": "frames/b23c_IfLcj0S_-IM/p_solo.png"},
+  {"label": "CHORD PATTERN & STRUMMING  ·  OUTRO", "t": 210, "bbox": [250, 560, 1670, 516], "png": "frames/b23c_IfLcj0S_-IM/p_outro.png"}
+ ],
+ "note": "Chords: Verse G G Am Am, C D G G | Chorus G G Am Am, C D G G, G G Am Am, C D C C/B Am | Outro C C/B Am G, G G G G | Solo tab in 6/8: Em Am Em C   Strumming: D D D D D D (six downstrokes, one of them highlighted as the accent)",
+ "diagram": "LETTERS"
+}

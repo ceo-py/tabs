@@ -1,0 +1,13 @@
+{
+ "title": "FORGET ME",
+ "subtitle": "Lewis Capaldi  ·  Guitar Cover  ·  Tabs + Chords  ·  GuitarZero2HeroExpress",
+ "out": "out_gz/Lewis-Capaldi-Forget-Me.png",
+ "panels": [
+  {"label": "CHORD PATTERN & STRUMMING  ·  Verse", "t": 10, "bbox": [250, 560, 1670, 516], "png": "frames/b23c_XLpnKdqSkj8/p_verse1.png"},
+  {"label": "CHORD PATTERN & STRUMMING  ·  Prechorus", "t": 30, "bbox": [250, 560, 1670, 516], "png": "frames/b23c_XLpnKdqSkj8/p_prechorus1.png"},
+  {"label": "CHORD PATTERN & STRUMMING  ·  Chorus", "t": 50, "bbox": [250, 560, 1670, 516], "png": "frames/b23c_XLpnKdqSkj8/p_chorus1.png"},
+  {"label": "CHORD PATTERN & STRUMMING  ·  Bridge", "t": 155, "bbox": [250, 560, 1670, 516], "png": "frames/b23c_XLpnKdqSkj8/p_bridge.png"}
+ ],
+ "note": "Chords: Verse, Chorus and Bridge Asus2 G#m Bsus4 Bsus4 | Prechorus F#m G#m Bsus4 Bsus4   Strumming: D-D-D-D-D-D-D-DU on every section (eight downstrokes, the last one followed by an upstroke; one strum is highlighted as the accent)",
+ "diagram": "LETTERS"
+}

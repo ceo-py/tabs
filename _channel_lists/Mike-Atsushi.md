@@ -155,7 +155,7 @@
 | 147 | [In Your Eyes (Outro) \| with TABS \|【Guitar Cover】\|©The Weeknd](https://www.youtube.com/watch?v=cthQw8vX8wI) | TAB COVER | — |
 | 148 | [What if I miss you for the rest of my life \| with TABS \|【Guitar Cover】\|©Janine Berdin](https://www.youtube.com/watch?v=ZHuvrviHr6c) | TAB COVER | — |
 | 149 | [Lil Kasalanan Shortie \| with TABS \|【Guitar Cover】\|©Hev Abi](https://www.youtube.com/watch?v=MeU3uCO-yC0) | TAB COVER | — |
-| 150 | [Love Yourself \| with TABS \|【Guitar Cover】\|©Justin Bieber](https://www.youtube.com/watch?v=Npkok52CQ00) | TAB COVER | — |
+| 150 | [Love Yourself \| with TABS \|【Guitar Cover】\|©Justin Bieber](https://www.youtube.com/watch?v=Npkok52CQ00) | TAB COVER | ✅ Justin Bieber — Love Yourself |
 | 151 | [Magnolia \| with TABS \|【Guitar Cover】\|©Magnolia Celebration](https://www.youtube.com/watch?v=0Tqt-BBaOZc) | TAB COVER | — |
 | 152 | [Halik Sobrang Diin Pt.2 \| with TABS \|【Guitar Cover】\|©Gat Putch](https://www.youtube.com/watch?v=dOQnegnx_6o) | TAB COVER | — |
 | 153 | [Oops!... I Did It Again \| with TABS \|【Guitar Cover】\|©Britney Spears](https://www.youtube.com/watch?v=JoGbjQ_8HDc) | TAB COVER | — |
@@ -168,7 +168,7 @@
 | 160 | [The Visitor \| with TABS \|【Guitar Cover】\|©SIENNA SPIRO](https://www.youtube.com/watch?v=uEjGWFcMKZA) | TAB COVER | — |
 | 161 | [Ruin The Friendship \| with TABS \|【Guitar Cover】\|©Taylor Swift](https://www.youtube.com/watch?v=qkoLSgVrvdU) | TAB POP COVER | — |
 | 162 | [Made In Japan \| with TABS \|【Guitar Cover】\|©Buck Owens](https://www.youtube.com/watch?v=j8DdevKfWes) | TAB COVER | — |
-| 163 | [One Less Lonely Girl \| with TABS \|【Guitar Cover】\|©Justin Bieber](https://www.youtube.com/watch?v=HcbuUsrRSCc) | TAB COVER | — |
+| 163 | [One Less Lonely Girl \| with TABS \|【Guitar Cover】\|©Justin Bieber](https://www.youtube.com/watch?v=HcbuUsrRSCc) | TAB COVER | ✅ Justin Bieber — Lonely |
 | 164 | [Torete \| with TABS \|【Guitar Solo Cover】\|©Moonstar88 (Cozy Cove)](https://www.youtube.com/watch?v=KfxLB_Bc5UU) | TAB COVER | — |
 | 165 | [If I could be a constellation \|©kessoku band (Bocchi the Rock!) \|【Short Cover by banda ni mike】](https://www.youtube.com/watch?v=IUfP4mTZUCs) | POP COVER | — |
 | 166 | [Human Nature \| with TABS \|【Guitar Cover】\|©Michael Jackson](https://www.youtube.com/watch?v=x23M-9Q5aTo) | TAB POP COVER | — |
@@ -179,7 +179,7 @@
 | 171 | [New Thang \| with TABS \|【Guitar Cover】\|©Redfoo](https://www.youtube.com/watch?v=xocR8_9kHKI) | TAB COVER | — |
 | 172 | [My Sacrifice \| with TABS \|【Guitar Cover】\|©Creed](https://www.youtube.com/watch?v=1jcK9qExMuc) | TAB CLASSIC COVER | — |
 | 173 | [Levitating \| with TABS \|【Guitar Cover】\|©Dua Lipa](https://www.youtube.com/watch?v=NC91sNNt1wI) | TAB POP COVER | — |
-| 174 | [From The Start \| with TABS \|【Guitar Solo Cover】\|©Laufey](https://www.youtube.com/watch?v=WjtsW2c-iOA) | TAB COVER | — |
+| 174 | [From The Start \| with TABS \|【Guitar Solo Cover】\|©Laufey](https://www.youtube.com/watch?v=WjtsW2c-iOA) | TAB COVER | ✅ Laufey — From The Start |
 | 175 | [Saranggola \| with TABS \|【Guitar Cover】\|©Ben&Ben](https://www.youtube.com/watch?v=r3Pm8Awo3w4) | TAB COVER | — |
 | 176 | [Babydoll \| with TABS \|【Guitar Cover】\|©Dominic Fike](https://www.youtube.com/watch?v=L5PojV1V4Ek) | TAB COVER | — |
 | 177 | [Prom Queen \| with TABS \|【Guitar Cover】\|©Beach Bunny](https://www.youtube.com/watch?v=AT7P4H85MvA) | TAB CLASSIC COVER | — |
@@ -365,7 +365,7 @@
 | 357 | [Sunflower \|©Rex Orange County \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=5j53-eVyqFg) | TAB COVER | — |
 | 358 | [Beautiful \|©Bazzi feat. Camila \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=rElEqF5umaQ) | TAB COVER | — |
 | 359 | [Hayaan \|©Cup of Joe \|【Guitar Solo Cover】with TABS](https://www.youtube.com/watch?v=caGk_ou1XE0) | TAB COVER | — |
-| 360 | [DAISIES \|©Justin Bieber \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=9iWGcVoutSU) | TAB COVER | — |
+| 360 | [DAISIES \|©Justin Bieber \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=9iWGcVoutSU) | TAB COVER | ✅ Justin Bieber — DAISIES |
 | 361 | [Lia \|©Zild \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=ltRwcDcPPEc) | TAB COVER | — |
 | 362 | [FORBIDDEN FRUIT \|©Tommee Profitt x Sam Tinnesz x brooke \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=yF5BLpeJBeM) | TAB COVER | — |
 | 363 | [Let Down \|©Radiohead \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=MXSRuQDwFfc) | TAB ALT COVER | — |
@@ -759,7 +759,7 @@
 | 751 | [intro(end of the world) \|©Ariana Grande \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=z8kdYQweaHk) | TAB COVER | — |
 | 752 | [Fly Me To The Moon \|©Frank Sinatra \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=cVzyUPg-ndQ) | TAB COVER | ✅ Frank Sinatra — Fly Me To The Moon |
 | 753 | [Saturn \|©SZA \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=ExsAsPvSjkE) | TAB COVER | — |
-| 754 | [From The Start \|©Laufey \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=wvWNXoFw83k) | TAB COVER | — |
+| 754 | [From The Start \|©Laufey \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=wvWNXoFw83k) | TAB COVER | ✅ Laufey — From The Start |
 | 755 | [Binibini \|©Brownman Revival \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=amLYzPPSYPU) | TAB COVER | — |
 | 756 | [14 \|©Silent Sanctuary \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=mClhY3L-tuU) | TAB COVER | — |
 | 757 | [Unti unti \|©Up Dharma Down \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=ql80c8IvEu4) | TAB COVER | — |
@@ -972,7 +972,7 @@
 | 964 | [Karma \|©Taylor Swift \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=XZdHRlSTpdQ) | TAB POP COVER | — |
 | 965 | [Always \|©Daniel Caesar \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=1sIhfeaBKjM) | TAB COVER | — |
 | 966 | [NIGHT DANCER \|©imase \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=7vqBOdrrY5I) | TAB COVER | — |
-| 967 | [Ghost \|©Justin Bieber \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=jP9XdMFAESw) | TAB METAL COVER | — |
+| 967 | [Ghost \|©Justin Bieber \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=jP9XdMFAESw) | TAB METAL COVER | ✅ Justin Bieber — Ghost |
 | 968 | [Daylight \|©Taylor Swift \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=QZQw1e-Ekm0) | TAB POP COVER | — |
 | 969 | [HEAVEN AND BACK \|©Chase Atlantic \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=uVUrPPFYulQ) | TAB COVER | — |
 | 970 | [Dangerously \|©Charlie Puth \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=_ROhZ3ZD0as) | TAB COVER | — |
@@ -1130,7 +1130,7 @@
 | 1122 | [Ligaya \| ©mrld \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=pBAF07xvT20) | TAB COVER | — |
 | 1123 | [The Man Who Can't Be Moved \| ©The Script \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=F5ZHd3Cele0) | TAB COVER | — |
 | 1124 | [Breakeven \| ©The Script \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=evlW80KRId8) | TAB COVER | — |
-| 1125 | [Somewhere Only We Know \| ©Keane \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=SK3a1YSWWEI) | TAB ALT COVER | — |
+| 1125 | [Somewhere Only We Know \| ©Keane \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=SK3a1YSWWEI) | TAB ALT COVER | ✅ Keane — Somewhere Only We Know |
 | 1126 | [The Day You Said Goodnight \| ©Hale \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=dN-InKrJpiQ) | TAB COVER | — |
 | 1127 | [Stay \| ©Cueshé \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=PaQRFMHbdWc) | TAB COVER | — |
 | 1128 | [IKAW LANG \| ©NOBITA \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=GJ55DoFv__g) | TAB COVER | — |

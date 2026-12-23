@@ -1,0 +1,53 @@
+{
+ "title": "HALLELUJAH",
+ "subtitle": "Leonard Cohen  ·  Guitar Cover  ·  Tabs + Chords  ·  GuitarZero2HeroExpress",
+ "out": "out_gz/Leonard-Cohen-Hallelujah.png",
+ "panels": [
+  {
+   "label": "TAB  ·  INTRO",
+   "t": 2,
+   "bbox": [
+    1158,
+    172,
+    762,
+    216
+   ],
+   "png": "frames/b23a_P7se9cj39Kw/p_intro.png"
+  },
+  {
+   "label": "TAB  ·  VERSE PICKED",
+   "t": 20,
+   "bbox": [
+    0,
+    172,
+    1920,
+    386
+   ],
+   "png": "frames/b23a_P7se9cj39Kw/p_20.png"
+  },
+  {
+   "label": "TAB  ·  CHORUS PICKED",
+   "t": 44,
+   "bbox": [
+    922,
+    172,
+    998,
+    386
+   ],
+   "png": "frames/b23a_P7se9cj39Kw/p_chorus.png"
+  },
+  {
+   "label": "TAB  ·  POST CHORUS",
+   "t": 64,
+   "bbox": [
+    1158,
+    172,
+    762,
+    216
+   ],
+   "png": "frames/b23a_P7se9cj39Kw/p_postchorus.png"
+  }
+ ],
+ "note": "Chords: Intro and post chorus C G   ·   Verse picked C Am C Am F G C G C F G Am F G E Am Am   ·   Chorus picked F F Am Am F F C G   ·   Strumming: not shown in the video",
+ "diagram": "LETTERS"
+}

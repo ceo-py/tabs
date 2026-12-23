@@ -64,7 +64,7 @@
 | 56 | [In The End Guitar Tutorial Linkin Park \|Acoustic Chords + TAB\|](https://www.youtube.com/watch?v=1DuigQpm73Y) | TAB ALT COVER | ✅ Linkin Park — In The End |
 | 57 | [Enter Sandman Guitar Tutorial Metallica Lesson \|Rhythm + Lead + TAB\|](https://www.youtube.com/watch?v=OHtMQzq_oP4) | TAB METAL COVER | ✅ Metallica — Enter Sandman |
 | 58 | [My Girl Guitar Tutorial The Temptations Guitar Chords Acoustic Fingerpicking + Strumming + TAB](https://www.youtube.com/watch?v=LjxVPmUgWjw) | TAB COVER | — |
-| 59 | [DAISIES Guitar Tutorial Justin Bieber Easy Acoustic Guitar Chords](https://www.youtube.com/watch?v=h189XiOaSJM) | COVER | — |
+| 59 | [DAISIES Guitar Tutorial Justin Bieber Easy Acoustic Guitar Chords](https://www.youtube.com/watch?v=h189XiOaSJM) | COVER | ✅ Justin Bieber — DAISIES |
 | 60 | [(I Can't Get No) Satisfaction Guitar Tutorial The Rolling Stones \| Rhythm + Lead Parts + TAB](https://www.youtube.com/watch?v=RUTwtOyEDdI) | TAB COVER | ✅ The Rolling Stones — (I Can't Get No) Satisfaction |
 | 61 | [3AM Guitar Tutorial Matchbox Twenty Guitar Lesson \|Chords + Picking + TAB\|](https://www.youtube.com/watch?v=6cfRss4Jjoo) | TAB COVER | — |
 | 62 | [Who Says Guitar Tutorial John Mayer Guitar Lesson \|Chords + Fingerpicking + TAB\|](https://www.youtube.com/watch?v=I08zh8fbVBg) | TAB COVER | ✅ John Mayer — Who Says |
@@ -165,7 +165,7 @@
 | 157 | [Now And Then Guitar Tutorial The Beatles Guitar \|Chords + Slide Solo + TAB\|](https://www.youtube.com/watch?v=oI1D6454Otw) | TAB COVER | — |
 | 158 | [Stick Season Guitar Tutorial Noah Kahan Guitar Chords \|Fingerpicking + Strumming\|](https://www.youtube.com/watch?v=kIKZshqtCus) | COVER | — |
 | 159 | [Are Cheap Guitars Worth It? Durability Test 3 Years On! Orangewood Oliver vs. Oliver Jr.](https://www.youtube.com/watch?v=1sDOziGeb7g) |  | — |
-| 160 | [From The Start Guitar Tutorial Laufey Guitar Chords \|Fingerpicking + Strumming\|](https://www.youtube.com/watch?v=CEp6_n2SbaQ) | COVER | — |
+| 160 | [From The Start Guitar Tutorial Laufey Guitar Chords \|Fingerpicking + Strumming\|](https://www.youtube.com/watch?v=CEp6_n2SbaQ) | COVER | ✅ Laufey — From The Start |
 | 161 | [Through Glass Guitar Tutorial Stone Sour Guitar Lesson \|Chords + Strumming + TAB\|](https://www.youtube.com/watch?v=KaOu21GVqC0) | TAB COVER | ✅ Stone Sour — Through Glass |
 | 162 | [I Played LAVA's Cheapest Guitar... Here's my Verdict](https://www.youtube.com/watch?v=qiPsAXAlvOo) |  | — |
 | 163 | [Could These Guitars Be Too Innovative for Their Own Good? LAVA ME 4](https://www.youtube.com/watch?v=xgQx5T6mPjY) |  | — |
@@ -224,7 +224,7 @@
 | 216 | [Shimmer Guitar Tutorial Fuel Guitar Lesson \|Chords & Strumming\|](https://www.youtube.com/watch?v=beLpUcP818o) | COVER | ✅ Fuel — Shimmer |
 | 217 | [It's Alright Guitar Tutorial - Cecilia Castleman \| Learn To Play This Hidden Gem](https://www.youtube.com/watch?v=ioNzPLRyJBQ) | COVER | — |
 | 218 | [Never Going Back Again Guitar Tutorial Fleetwood Mac Guitar Lesson \|Fingerpicking + TAB\|](https://www.youtube.com/watch?v=h5R-cg1M_Oc) | TAB COVER | ✅ Fleetwood Mac — Never Going Back Again |
-| 219 | [Pointless Guitar Tutorial - Lewis Capaldi Guitar Lesson Acoustic & Studio Version Chords](https://www.youtube.com/watch?v=UYC5fHkEH5k) | COVER | — |
+| 219 | [Pointless Guitar Tutorial - Lewis Capaldi Guitar Lesson Acoustic & Studio Version Chords](https://www.youtube.com/watch?v=UYC5fHkEH5k) | COVER | ✅ Lewis Capaldi — Pointless |
 | 220 | [Feliz Navidad Guitar Tutorial - José Feliciano Guitar Lesson \|Easy Chords + Lead Guitar\|](https://www.youtube.com/watch?v=XzcOx1yTDNw) | COVER | ✅ José Feliciano — Feliz Navidad |
 | 221 | [10 GUITAR GIFT IDEAS 🎁 HOLIDAY GIFTS FOR GUITARISTS](https://www.youtube.com/watch?v=J6xRzG1Ud18) |  | — |
 | 222 | [Something In The Orange Guitar Tutorial Zach Bryan Guitar Lesson \|Easy Chords + Strumming\|](https://www.youtube.com/watch?v=Rp5pdmBnUls) | COVER | — |
@@ -242,7 +242,7 @@
 | 234 | [Celestial Guitar Tutorial Ed Sheeran Guitar Lesson \|No Capo + Easy Chords\|](https://www.youtube.com/watch?v=_jzq8QAyCCE) | POP COVER | — |
 | 235 | [Last Resort Guitar Tutorial Papa Roach Guitar Lesson \|All Guitar Parts + TABs\|](https://www.youtube.com/watch?v=MAv9Tx-9mW8) | TAB COVER | — |
 | 236 | [Ho Hey Guitar Tutorial The Lumineers Guitar Lesson \|Easy Chords + Strumming\|](https://www.youtube.com/watch?v=SPU73ZMhaio) | COVER | — |
-| 237 | [Forget Me Guitar Tutorial Lewis Capaldi Guitar Lesson \|Easy Chords + Strumming\|](https://www.youtube.com/watch?v=YwikTiQO3Do) | COVER | — |
+| 237 | [Forget Me Guitar Tutorial Lewis Capaldi Guitar Lesson \|Easy Chords + Strumming\|](https://www.youtube.com/watch?v=YwikTiQO3Do) | COVER | ✅ Lewis Capaldi — Forget Me |
 | 238 | [Angie Guitar Tutorial The Rolling Stones Guitar Lesson \|Easy Chords + Picking + Solo + TABs\|](https://www.youtube.com/watch?v=S00vCSkWaBI) | TAB COVER | ✅ The Rolling Stones — Angie |
 | 239 | [The Perfect Fingerpicking Guitar - Taylor AD22e Unboxing & Guitar Review](https://www.youtube.com/watch?v=_1Ih-Pz3hiY) |  | — |
 | 240 | [I Don't Want To Miss A Thing Guitar Tutorial Aerosmith Guitar Lesson \|Strumming + Chords\|](https://www.youtube.com/watch?v=Xfvq6B7BBO4) | METAL CLASSIC COVER | ✅ Aerosmith — I Don't Want To Miss A Thing |
@@ -292,7 +292,7 @@
 | 284 | [Black Summer Guitar Tutorial Red Hot Chili Peppers Guitar Lesson \|Chords + Lead + Solo + Tone Tips\|](https://www.youtube.com/watch?v=P1Oi-TEmGxE) | ALT COVER | ✅ Red Hot Chili Peppers — Black Summer |
 | 285 | [Amazing Grace Fingerstyle Guitar Tutorial](https://www.youtube.com/watch?v=DbnlUJ1nBO8) | COVER | — |
 | 286 | [A.M. Radio Guitar Tutorial - The Lumineers Guitar Lesson \|Chords + Strumming + Fingerpicking\|](https://www.youtube.com/watch?v=PrB4PwjcTTU) | COVER | — |
-| 287 | [Ghost Guitar Tutorial - Justin Bieber Guitar Lesson \|Chords + Strumming + Lead\|](https://www.youtube.com/watch?v=m8ige3ySvYA) | METAL COVER | — |
+| 287 | [Ghost Guitar Tutorial - Justin Bieber Guitar Lesson \|Chords + Strumming + Lead\|](https://www.youtube.com/watch?v=m8ige3ySvYA) | METAL COVER | ✅ Justin Bieber — Ghost |
 | 288 | [Don't Panic Guitar Tutorial Coldplay Guitar Lesson \|Chords + Strumming + Lead\|](https://www.youtube.com/watch?v=N5cw2WURib4) | ALT COVER | ✅ Coldplay — Don't Panic |
 | 289 | [Across The Universe Guitar Tutorial The Beatles Guitar Lesson \|Chords & Strumming\|](https://www.youtube.com/watch?v=aJicFE15j2c) | COVER | — |
 | 290 | [Fake Plastic Trees Guitar Tutorial - Radiohead Guitar Lesson \|Chords & Strumming\|](https://www.youtube.com/watch?v=nAWt2pKH-rw) | ALT COVER | ✅ Radiohead — Fake Plastic Trees |
@@ -323,7 +323,7 @@
 | 315 | [My Universe Guitar Tutorial Coldplay BTS Guitar Lesson \|Easy Chords + No Capo\|](https://www.youtube.com/watch?v=q276GvkH3Dc) | ALT POP COVER | ✅ BTS — My Universe |
 | 316 | [DiE4U Guitar Tutorial Bring Me The Horizon Guitar Lesson \|Chords + Solo\|](https://www.youtube.com/watch?v=0nMbaNOT6dQ) | COVER | ✅ Bring Me The Horizon — DiE4U |
 | 317 | [STAY Fingerstyle Guitar Tutorial The Kid LAROI Justin Bieber Guitar Lesson \|Easy Fingerstyle\|](https://www.youtube.com/watch?v=_HF5jDEmBjk) | COVER | — |
-| 318 | [Love Yourself Guitar Tutorial Justin Bieber Guitar Lesson \|Fingerpicking + Easy Chords\|](https://www.youtube.com/watch?v=5RUn_jQE6dU) | COVER | — |
+| 318 | [Love Yourself Guitar Tutorial Justin Bieber Guitar Lesson \|Fingerpicking + Easy Chords\|](https://www.youtube.com/watch?v=5RUn_jQE6dU) | COVER | ✅ Justin Bieber — Love Yourself |
 | 319 | [Why You No Love Me Guitar Tutorial John Mayer Guitar Lesson \|Rhythm + Solo\|](https://www.youtube.com/watch?v=5c3oEKZgkQ4) | COVER | ✅ John Mayer — Why You No Love Me |
 | 320 | [Boss RC-5 Looper Review & My Favourite Looping Exercise 🎸](https://www.youtube.com/watch?v=_o6rRSCQOzU) |  | — |
 | 321 | [Shivers Guitar Tutorial Ed Sheeran Guitar Lesson \|No Capo + Easy Chords\|](https://www.youtube.com/watch?v=fxP2CM4QoiU) | POP COVER | ✅ Ed Sheeran — Shivers |
@@ -370,11 +370,11 @@
 | 362 | [Your Power Guitar Tutorial Billie Eilish Guitar Lesson \|Easy Chords\|](https://www.youtube.com/watch?v=sjJK4aSmMok) | COVER | ✅ Billie Eilish — Your Power |
 | 363 | [Edge Of Desire Acoustic Guitar Tutorial John Mayer Guitar Lesson \|Easy Chords\|](https://www.youtube.com/watch?v=kPB0reMaQSU) | COVER | ✅ John Mayer — Edge Of Desire |
 | 364 | [Edge Of Desire Guitar Tutorial John Mayer Guitar Lesson \|All Guitar Parts + Solo\|](https://www.youtube.com/watch?v=8rgwH0V-XRE) | COVER | ✅ John Mayer — Edge Of Desire |
-| 365 | [Say Something Guitar Tutorial Justin Timberlake Chris Stapleton Guitar Lesson \|Easy Chords\|](https://www.youtube.com/watch?v=Uwmv_QuW94A) | COVER | — |
+| 365 | [Say Something Guitar Tutorial Justin Timberlake Chris Stapleton Guitar Lesson \|Easy Chords\|](https://www.youtube.com/watch?v=Uwmv_QuW94A) | COVER | ✅ Justin Timberlake Chris Stapleton — Say Something |
 | 366 | [Someone Like You Guitar Tutorial Adele Guitar Lesson \|Easy Chords + Intro Picking\|](https://www.youtube.com/watch?v=3cBneJP3s_4) | POP COVER | ✅ Adele — Someone Like You |
 | 367 | [Peaches Guitar Tutorial Justin Bieber Guitar Lesson \|No Capo + Easy Chords\|](https://www.youtube.com/watch?v=i8NzNrmQ5UA) | COVER | — |
 | 368 | [Torn Guitar Tutorial Natalie Imbruglia Guitar Lesson \|Easy Chords\|](https://www.youtube.com/watch?v=ZfHDcEcBC60) | COVER | — |
-| 369 | [Off My Face Guitar Tutorial Justin Bieber Guitar Lesson \|No Capo + Fingerpicking + Easy Chords\|](https://www.youtube.com/watch?v=i3iCatZ8X1M) | COVER | — |
+| 369 | [Off My Face Guitar Tutorial Justin Bieber Guitar Lesson \|No Capo + Fingerpicking + Easy Chords\|](https://www.youtube.com/watch?v=i3iCatZ8X1M) | COVER | ✅ Justin Bieber — Off My Face |
 | 370 | [Landslide Guitar Tutorial Fleetwood Mac Guitar Lesson \|Fingerpicking + Electric Solo\|](https://www.youtube.com/watch?v=mLHQUDjQ23g) | COVER | ✅ Fleetwood Mac — Landslide |
 | 371 | [Can This Guitar Do It All? - Sterling By Musicman Cutlass CT50 HSS Review](https://www.youtube.com/watch?v=dflRbVunp2c) |  | — |
 | 372 | [Visiting Hours Guitar Tutorial Ed Sheeran Guitar Lesson \|Chords + Strumming\|](https://www.youtube.com/watch?v=MnUPLwkzHV0) | POP COVER | ✅ Ed Sheeran — Visiting Hours |
@@ -440,7 +440,7 @@
 | 432 | [The Ghost Of You Guitar Tutorial My Chemical Romance Guitar Lesson \|All Guitar Parts\|](https://www.youtube.com/watch?v=AKueksTj1zM) | METAL COVER | — |
 | 433 | [Jamstik Studio Midi Guitar Review - Live Demo & Walkthrough](https://www.youtube.com/watch?v=1VmcNiBTXVw) | COVER | — |
 | 434 | [Norwegian Wood Guitar Tutorial The Beatles Guitar Lesson + Chords](https://www.youtube.com/watch?v=XWSEBYGP9Yw) | COVER | — |
-| 435 | [Lonely Guitar Tutorial - Justin Bieber Guitar Lesson](https://www.youtube.com/watch?v=SBsjx6k6nbQ) | COVER | — |
+| 435 | [Lonely Guitar Tutorial - Justin Bieber Guitar Lesson](https://www.youtube.com/watch?v=SBsjx6k6nbQ) | COVER | ✅ Justin Bieber — Lonely |
 | 436 | [Time After Time Guitar Tutorial Eva Cassidy Guitar Lesson \|Fingerpicking\|](https://www.youtube.com/watch?v=Hzsj60THn40) | COVER | ✅ Eva Cassidy — Time After Time |
 | 437 | [Watermelon Sugar Guitar Tutorial 🍉 Harry Styles Guitar Lesson \|Easy Chords + No Capo\|](https://www.youtube.com/watch?v=l9gEAU3Mzp8) | COVER | — |
 | 438 | [Mood Guitar Tutorial 24kGoldn Guitar Lesson \|Main Riff\|](https://www.youtube.com/watch?v=FRXdXLeW1Wg) | COVER | — |
@@ -452,12 +452,12 @@
 | 444 | [How To Record Electric Guitar At Home - 3 Easy Methods](https://www.youtube.com/watch?v=5LGfxDgHl4I) |  | — |
 | 445 | [Lips Of An Angel Guitar Tutorial Hinder Guitar Lesson \|Standard Tuning & Studio Tuning + Solo\|](https://www.youtube.com/watch?v=_-TB23Bwr_Q) | COVER | ✅ Hinder — Lips Of An Angel |
 | 446 | [Best Acoustic Guitars Under $200 - Great Guitars For Beginners (2020)](https://www.youtube.com/watch?v=ZF9WpOONVIc) |  | — |
-| 447 | [Somewhere Only We Know Guitar Tutorial Keane Guitar Lesson \|Acoustic Chords\|](https://www.youtube.com/watch?v=e047zSoJfU8) | ALT COVER | — |
+| 447 | [Somewhere Only We Know Guitar Tutorial Keane Guitar Lesson \|Acoustic Chords\|](https://www.youtube.com/watch?v=e047zSoJfU8) | ALT COVER | ✅ Keane — Somewhere Only We Know |
 | 448 | [UNBOXING 4 GUITARS](https://www.youtube.com/watch?v=SKDgtJZrffc) |  | — |
 | 449 | [The Reason Acoustic Guitar Tutorial Hoobastank Guitar Lesson \|Lead + Chords + TABs\|](https://www.youtube.com/watch?v=Qfh4GTmmo-I) | TAB COVER | ✅ Hoobastank — The Reason |
 | 450 | [Times Like These Acoustic Guitar Tutorial - Foo Fighters Guitar Lesson \|Easy Chords\|](https://www.youtube.com/watch?v=S5Phsj30g68) | ALT COVER | ✅ Foo Fighters — Times Like These |
 | 451 | [Broken Guitar Tutorial Seether & Amy Lee Guitar Lesson \|Standard Tuning + Fingerpicking + TAB\|](https://www.youtube.com/watch?v=S0gVeTWShW8) | TAB COVER | — |
-| 452 | [Blue Ain't Your Color Guitar Tutorial Keith Urban Guitar Lesson \|Chords + Solo\|](https://www.youtube.com/watch?v=j5CzzKQ1-qU) | COVER | — |
+| 452 | [Blue Ain't Your Color Guitar Tutorial Keith Urban Guitar Lesson \|Chords + Solo\|](https://www.youtube.com/watch?v=j5CzzKQ1-qU) | COVER | ✅ Keith Urban — Blue Ain't Your Color |
 | 453 | [Say Guitar Tutorial John Mayer Guitar Lesson \|Fingerpicking + Easy Chords + TABs\|](https://www.youtube.com/watch?v=_xUE9ALNoTE) | TAB COVER | ✅ John Mayer — Say |
 | 454 | [Best Part Guitar Tutorial Daniel Caesar Feat H.E.R Guitar Lesson \|Easy Fingerpicking + TAB\|](https://www.youtube.com/watch?v=S938aguZWz0) | TAB COVER | ✅ Daniel Caesar Feat H.E.R — Best Part |
 | 455 | [Heather Guitar Tutorial Conan Gray Guitar Lesson \|Easy Chords + Strumming\|](https://www.youtube.com/watch?v=Ei8AWWpPOco) | COVER | ✅ Conan Gray — Heather |
@@ -472,7 +472,7 @@
 | 464 | [Cardigan Guitar Tutorial Taylor Swift Guitar Lesson \|Easy Chords\|](https://www.youtube.com/watch?v=7sc0oB46uc4) | POP COVER | — |
 | 465 | [Simple Man Guitar Tutorial Lynyrd Skynyrd Guitar Lesson \|Standard Tuning + Solo + TAB\|](https://www.youtube.com/watch?v=XTV6_A14Ox8) | TAB CLASSIC COVER | — |
 | 466 | [What A Wonderful World Guitar Tutorial Louis Armstrong Guitar Lesson \|Fingerpicking + TABs\|](https://www.youtube.com/watch?v=TkAy4UrkJW4) | TAB COVER | — |
-| 467 | [True Colors Guitar Tutorial - Justin Timberlake Anna Kendrick Guitar Lesson \|Fingerpicking + TABs\|](https://www.youtube.com/watch?v=IQTGdfhFAI8) | TAB COVER | — |
+| 467 | [True Colors Guitar Tutorial - Justin Timberlake Anna Kendrick Guitar Lesson \|Fingerpicking + TABs\|](https://www.youtube.com/watch?v=IQTGdfhFAI8) | TAB COVER | ✅ Justin Timberlake Anna Kendrick — True Colors |
 | 468 | [Future Days Guitar Tutorial 🎸 Joel The Last Of Us Part 2 Lesson \|Fingerpicking + TABs\|](https://www.youtube.com/watch?v=2SqENt4gMuI) | TAB COVER | ✅ Joel The Last Of Us Part 2 — Future Days |
 | 469 | [Vidami Youtube Looper Pedal Review - How To Practice Guitar Faster](https://www.youtube.com/watch?v=YUh3aLkcR5E) |  | — |
 | 470 | [Take On Me Guitar Tutorial 🎸 Ellie The Last Of Us Part II Guitar Lesson \|Fingerpicking + TAB\|](https://www.youtube.com/watch?v=VGmxaxOyHbo) | TAB COVER | ✅ Ellie The Last Of Us Part II — Take On Me |
@@ -510,7 +510,7 @@
 | 502 | [Jesus Christ 2005 God Bless America Guitar Tutorial 🎸 The 1975 Guitar Lesson \|Chords + TAB\|](https://www.youtube.com/watch?v=EsvGHyBiid0) | TAB COVER | — |
 | 503 | [#1 Barre Chord Tip For Beginners](https://www.youtube.com/watch?v=bi5jPHT0xYQ) |  | — |
 | 504 | [Lay Your Head On Me Guitar Tutorial 🎸 Marcus Mumford Major Lazer Guitar Lesson \|Chords + TAB\|](https://www.youtube.com/watch?v=t1o_WkhRCC0) | TAB COVER | — |
-| 505 | [Dust In The Wind Guitar Tutorial 🎸Kansas Guitar Lesson \|Fingerpicking + TAB](https://www.youtube.com/watch?v=OxmWRVZ3vo0) | TAB CLASSIC COVER | — |
+| 505 | [Dust In The Wind Guitar Tutorial 🎸Kansas Guitar Lesson \|Fingerpicking + TAB](https://www.youtube.com/watch?v=OxmWRVZ3vo0) | TAB CLASSIC COVER | ✅ Kansas — Dust In The Wind |
 | 506 | [Black & White Guitar Tutorial 🎸 Niall Horan Guitar Lesson Riff + Chords + TAB](https://www.youtube.com/watch?v=nkQLYFTeQeA) | TAB COVER | — |
 | 507 | [No Judgement Guitar Tutorial 🎸 Niall Horan Guitar Lesson \|Riff + Chords + TAB\|](https://www.youtube.com/watch?v=h1yR29VC1GU) | TAB COVER | — |
 | 508 | [Better Days Guitar Tutorial 🎸 OneRepublic Guitar Lesson \|Riff + Chords + TAB\|](https://www.youtube.com/watch?v=TyjCAB-Y0Ys) | TAB COVER | — |
@@ -526,7 +526,7 @@
 | 518 | [Slide Goo Goo Dolls Guitar Tutorial 🎸Guitar Lesson \|Easy Chords + TAB\|](https://www.youtube.com/watch?v=efNKeMQnnMU) | TAB COVER | ✅ Goo Goo Dolls — Slide |
 | 519 | [One Life Guitar Tutorial 🎸Ed Sheeran Guitar Lesson \|Fingerpicking + Chords\|](https://www.youtube.com/watch?v=MNldW6Hka-4) | POP COVER | ✅ Ed Sheeran — One |
 | 520 | [Sweet Creature Guitar Tutorial 🎸 Harry Styles Guitar Lesson \|Fingerpicking + TAB\|](https://www.youtube.com/watch?v=nohE5OlfWG8) | TAB COVER | ✅ Harry Styles — Sweet Creature |
-| 521 | [If The World Was Ending Guitar Tutorial 🎸 JP Saxe Julia Michaels Guitar Lesson \|Easy Chords\|](https://www.youtube.com/watch?v=XLGDHurQNzY) | COVER | — |
+| 521 | [If The World Was Ending Guitar Tutorial 🎸 JP Saxe Julia Michaels Guitar Lesson \|Easy Chords\|](https://www.youtube.com/watch?v=XLGDHurQNzY) | COVER | ✅ JP Saxe Julia Michaels — If The World Was Ending |
 | 522 | [Black Hole Sun Acoustic Guitar Tutorial 🎸 Soundgarden Chris Cornell Guitar Lesson + TAB](https://www.youtube.com/watch?v=Zc047e84ho8) | TAB GRUNGE ALT COVER | — |
 | 523 | [No Time to Die Guitar Tutorial 🎸 Billie Eilish Guitar Lesson \|Fingerpicking + Easy Chords\|](https://www.youtube.com/watch?v=j2usScoyhfQ) | COVER | ✅ Billie Eilish — No Time to Die |
 | 524 | [What If I Told You That I Love You Guitar Tutorial 🎸Ali Gatie Guitar Lesson \|Fingerpicking + Chords\|](https://www.youtube.com/watch?v=59QklBWyf1o) | COVER | — |
@@ -552,7 +552,7 @@
 | 544 | [Johnny B Goode Guitar Lesson 🎸 Chuck Berry Blues Guitar Tutorial \|Solo + TAB\|](https://www.youtube.com/watch?v=Fpd_tz9bPHw) | TAB COVER | ✅ Chuck Berry — Johnny B. Goode |
 | 545 | [Beautiful Soul Guitar Tutorial 🎸 Jesse McCartney Guitar Lesson \|No Capo + Easy Chord\|](https://www.youtube.com/watch?v=kWInEqQSAjg) | COVER | ✅ Jesse McCartney — Beautiful Soul |
 | 546 | [Tongue Tied Guitar Tutorial 🎸 Marshmello YUNGBLUD Guitar Lesson \|Easy Chords + TAB\|](https://www.youtube.com/watch?v=S3XTrRnV28w) | TAB COVER | — |
-| 547 | [Before You Go Guitar Tutorial 🎸 Lewis Capaldi Guitar Lesson \|Fingerpicking + TAB\|](https://www.youtube.com/watch?v=xynOZh5dLEg) | TAB COVER | — |
+| 547 | [Before You Go Guitar Tutorial 🎸 Lewis Capaldi Guitar Lesson \|Fingerpicking + TAB\|](https://www.youtube.com/watch?v=xynOZh5dLEg) | TAB COVER | ✅ Lewis Capaldi — Before You Go |
 | 548 | [Eraser Guitar Tutorial How To Loop Like Ed Sheeran Guitar Lesson 🎸\|Chords + TAB\|](https://www.youtube.com/watch?v=hJI8cJ7zPRw) | TAB POP COVER | — |
 | 549 | [Everything I Wanted Guitar Tutorial 🎸 Billie Eilish Guitar Lesson \|Easy Chords + TAB\|](https://www.youtube.com/watch?v=K4Vt_gLWMY8) | TAB COVER | ✅ Billie Eilish — Everything I Wanted |
 | 550 | [I Want It That Way Guitar Tutorial 🎸 Backstreet Boys Guitar Lesson \|Chords + TAB\|](https://www.youtube.com/watch?v=YjzIrPmTht0) | TAB COVER | — |
@@ -619,7 +619,7 @@
 | 611 | [Waves Guitar Tutorial - Dean Lewis Guitar Lesson 🎸 \|Fingerpicking + Easy Chords + TAB\|](https://www.youtube.com/watch?v=KdDnyx-twXo) | TAB COVER | — |
 | 612 | [In Your Atmosphere Guitar Tutorial - John Mayer Guitar Lesson 🎸 \|Chords + Riffs + TAB\|](https://www.youtube.com/watch?v=DGqPAXqIrGg) | TAB COVER | ✅ John Mayer — In Your Atmosphere |
 | 613 | [I Love You Guitar Tutorial - Billie Eilish Guitar Lesson 🎸\|Chords + Fingerpicking + TAB \|](https://www.youtube.com/watch?v=B5ze_XUqBts) | TAB COVER | ✅ Billie Eilish — I Love You |
-| 614 | [Someone You Loved Guitar Tutorial Lewis Capaldi Guitar Lesson 🎸\|Fingerpicking + Easy Chords + TAB\|](https://www.youtube.com/watch?v=Z0OcYM5tixs) | TAB COVER | — |
+| 614 | [Someone You Loved Guitar Tutorial Lewis Capaldi Guitar Lesson 🎸\|Fingerpicking + Easy Chords + TAB\|](https://www.youtube.com/watch?v=Z0OcYM5tixs) | TAB COVER | ✅ Lewis Capaldi — Someone You Loved |
 | 615 | [Outta My Head Guitar Tutorial - Khalid & John Mayer Guitar Lesson 🎸 \|Solo + Chords + TAB\|](https://www.youtube.com/watch?v=DIyxSctNMvk) | TAB COVER | — |
 | 616 | [Game Of Thrones Theme Fingerstyle Cover 🎸🐺🔥❄](https://www.youtube.com/watch?v=-WTLLr27F-I) | COVER | ✅ Fingerstyle — Game Of Thrones |
 | 617 | [Stay Awake Guitar Tutorial - Dean Lewis Guitar Lesson 🎸 \|Fingerpicking + TAB\|](https://www.youtube.com/watch?v=4dLDZF9qeUU) | TAB COVER | ✅ Dean Lewis — Stay Awake |
@@ -658,7 +658,7 @@
 | 650 | [Empty Space Guitar Tutorial - James Arthur Guitar Lesson 🎸\|Easy Chords + Guitar Cover\|](https://www.youtube.com/watch?v=xunYvrLpXC0) | COVER | ✅ James Arthur — Empty Space |
 | 651 | [Never Tear Us Apart Guitar Tutorial - INXS Guitar Lesson 🎸 \|No Capo + Solo + Guitar Cover\|](https://www.youtube.com/watch?v=mkh3c9E2U64) | COVER | ✅ INXS — Never Tear Us Apart |
 | 652 | [INSTAGRAM FILTERS PLAYED ON GUITAR 📸🎸 + TABS](https://www.youtube.com/watch?v=ObI8T3rv02w) | TAB | — |
-| 653 | [Expectations Guitar Tutorial - Lauren Jauregui Guitar Lesson 🎸 \|Easy Chords + Solo + Guitar Cover\|](https://www.youtube.com/watch?v=IPBX7tP1yUU) | COVER | — |
+| 653 | [Expectations Guitar Tutorial - Lauren Jauregui Guitar Lesson 🎸 \|Easy Chords + Solo + Guitar Cover\|](https://www.youtube.com/watch?v=IPBX7tP1yUU) | COVER | ✅ Lauren Jauregui — Expectations |
 | 654 | [I'll Never Love Again Guitar Tutorial - Lady Gaga Guitar Lesson 🎸\|No Capo + Chords + Guitar Cover\|](https://www.youtube.com/watch?v=djMovbsExGs) | COVER | ✅ Lady Gaga — I'll Never Love Again |
 | 655 | [More Than Words Guitar Tutorial - Extreme Guitar Lesson 🎸 \|TABS + Fingerpicking + Guitar Cover\|](https://www.youtube.com/watch?v=y5Wk_uOUPGw) | TAB COVER | ✅ Extreme — More Than Words |
 | 656 | [Always Remember Us This Way Guitar Tutorial - Lady Gaga Guitar Lesson 🎸\|No Capo + Easy Chords\|](https://www.youtube.com/watch?v=Vy_x5NEPRRM) | COVER | ✅ Lady Gaga — Always Remember Us This Way |
@@ -710,7 +710,7 @@
 | 702 | [Stay Guitar Tutorial - Post Malone Guitar Lesson 🎸\|Solo + Chords + No Capo + Guitar Cover\|](https://www.youtube.com/watch?v=Ib4mVNV15B8) | COVER | — |
 | 703 | [Ferrari Guitar Tutorial - Bebe Rexha Guitar Lesson 🎸 \|Tabs + Chords + Guitar Cover\|](https://www.youtube.com/watch?v=AHv_OPgQY1w) | TAB COVER | — |
 | 704 | [2002 Guitar Tutorial - Anne-Marie Guitar Lesson 🎸 \|No Capo + Tabs + Chords + Guitar Cover\|](https://www.youtube.com/watch?v=G_MwFm2VuWk) | TAB COVER | ✅ Anne-Marie — 2002 |
-| 705 | [Use Somebody Guitar Tutorial - Kings Of Leon Guitar Lesson 🎸 \|Tabs + Solo + Guitar Cover\|](https://www.youtube.com/watch?v=51kbvSP_4UA) | TAB COVER | — |
+| 705 | [Use Somebody Guitar Tutorial - Kings Of Leon Guitar Lesson 🎸 \|Tabs + Solo + Guitar Cover\|](https://www.youtube.com/watch?v=51kbvSP_4UA) | TAB COVER | ✅ Kings Of Leon — Use Somebody |
 | 706 | [Klos Guitar Unboxing & Review 2018 🎸 Carbon Fiber Travel Acoustic Guitar](https://www.youtube.com/watch?v=S5vK1HGphv8) |  | — |
 | 707 | [Far Away Guitar Tutorial - Nickelback Guitar Lesson 🎸 \|Tabs + Chords + Guitar Cover\|](https://www.youtube.com/watch?v=KtVKzBhVB0Y) | TAB COVER | — |
 | 708 | [Hard 2 Face Reality Guitar Tutorial - Poo Bear Justin Bieber Guitar Lesson \|Fingerpicking + Chords\|](https://www.youtube.com/watch?v=t286x0OWcVo) | COVER | — |
@@ -757,7 +757,7 @@
 | 749 | [Gorgeous Guitar Tutorial - Taylor Swift Guitar Lesson 🎸 \|No Capo + Chords + Guitar Cover\|](https://www.youtube.com/watch?v=Hy2g0fnA6yY) | POP COVER | — |
 | 750 | [Free Fallin' Guitar Tutorial - John Mayer Guitar Lesson Tom Petty 🎸 \|Tabs + Chords + Guitar Cover\|](https://www.youtube.com/watch?v=dNlZSQCO92Q) | TAB COVER | ✅ John Mayer — Free Fallin |
 | 751 | [Too Good At Goodbye Guitar Tutorial - Sam Smith Guitar Lesson 🎸 \|No Capo + Chords + Guitar Cover\|](https://www.youtube.com/watch?v=atef6KzBt-s) | COVER | — |
-| 752 | [Boyfriend Guitar Tutorial - Justin Bieber Acoustic Guitar Lesson 🎸 \|Tabs + Chords + Guitar Cover\|](https://www.youtube.com/watch?v=MSFJO7jbiyY) | TAB COVER | — |
+| 752 | [Boyfriend Guitar Tutorial - Justin Bieber Acoustic Guitar Lesson 🎸 \|Tabs + Chords + Guitar Cover\|](https://www.youtube.com/watch?v=MSFJO7jbiyY) | TAB COVER | ✅ Justin Bieber — Boyfriend |
 | 753 | [Too Much To Ask Guitar Tutorial - Niall Horan Guitar Lesson 🎸 \|Solo + Chords + Guitar Cover\|](https://www.youtube.com/watch?v=SJvEmvPZN84) | COVER | — |
 | 754 | [Give Me Love Guitar Tutorial - Ed Sheeran Guitar Lesson 🎸 \|Tabs + Chords + Guitar Cover\|](https://www.youtube.com/watch?v=fvxLy2xZcnw) | TAB POP COVER | — |
 | 755 | [1-800-273-8255 Guitar Tutorial - Logic Feat. Alessia Cara Guitar Lesson \|Easy Chords + Guitar Cover\|](https://www.youtube.com/watch?v=ZKAjq8rcHuI) | COVER | — |
@@ -770,14 +770,14 @@
 | 762 | [Teenage Dirtbag Guitar Tutorial - Wheatus Guitar Lesson 🎸 \|Chords + Tab + Guitar Cover\|](https://www.youtube.com/watch?v=C6Ivl2Di-98) | TAB COVER | ✅ Wheatus — Teenage Dirtbag |
 | 763 | [Look What You Made Me Do Guitar Tutorial - Taylor Swift Guitar Lesson 🎸 \|Chords + Guitar Cover\|](https://www.youtube.com/watch?v=xSroWUE3lA0) | POP COVER | — |
 | 764 | [Polly Guitar Tutorial - Nirvana Guitar Lesson 🎸 \|Easy Chords + Guitar Cover\|](https://www.youtube.com/watch?v=nQLoVY9ptc0) | GRUNGE ALT COVER | ✅ Nirvana — Polly |
-| 765 | [Issues Guitar Tutorial - Julia Michaels Guitar Lesson 🎸 \|Easy Chords + Guitar Cover\|](https://www.youtube.com/watch?v=N7oQcdtc8jY) | COVER | — |
+| 765 | [Issues Guitar Tutorial - Julia Michaels Guitar Lesson 🎸 \|Easy Chords + Guitar Cover\|](https://www.youtube.com/watch?v=N7oQcdtc8jY) | COVER | ✅ Julia Michaels — Issues |
 | 766 | [Snuff Guitar Tutorial - Slipknot Guitar Lesson 🎸 \|Easy Chords + Tab + Guitar Cover\|](https://www.youtube.com/watch?v=3LwnO7LvOcY) | TAB METAL COVER | ✅ Slipknot — Snuff |
 | 767 | [Hearts Don't Break Around Here Live Guitar Tutorial - Ed Sheeran Guitar Lesson 🎸 \|Chords + Tabs\|](https://www.youtube.com/watch?v=CPulh4HHcCs) | TAB POP COVER | ✅ Ed Sheeran — Hearts Don't Break Around Here |
-| 768 | [As Long As You Love Me Acoustic Guitar Tutorial - Justin Bieber Guitar Lesson 🎸 \|Chords + Tabs\|](https://www.youtube.com/watch?v=irsiUww12tA) | TAB COVER | — |
+| 768 | [As Long As You Love Me Acoustic Guitar Tutorial - Justin Bieber Guitar Lesson 🎸 \|Chords + Tabs\|](https://www.youtube.com/watch?v=irsiUww12tA) | TAB COVER | ✅ Justin Bieber — As Long As You Love Me |
 | 769 | [Thunder Guitar Tutorial - Imagine Dragons Guitar Lesson 🎸 \|Chords + Tabs + Cover\|](https://www.youtube.com/watch?v=0AzS6I05qDk) | TAB COVER | ✅ Imagine Dragons — Thunder |
 | 770 | [One More Light Guitar Tutorial - Linkin Park Guitar Lesson 🎸 \|Chords + Tabs + Cover\|](https://www.youtube.com/watch?v=IYFoQFG_lwE) | TAB ALT COVER | — |
 | 771 | [Shadow Of The Day Guitar Tutorial - Linkin Park Guitar Lesson 🎸 \|Chords + Solo + Cover\|](https://www.youtube.com/watch?v=3_P27ZV9ofw) | ALT COVER | ✅ Linkin Park — Shadow Of The Day |
-| 772 | [Brother Guitar Tutorial - Kodaline Guitar Lesson 🎸 \|Chords + Guitar Cover\|](https://www.youtube.com/watch?v=4FW1nVB6zow) | COVER | — |
+| 772 | [Brother Guitar Tutorial - Kodaline Guitar Lesson 🎸 \|Chords + Guitar Cover\|](https://www.youtube.com/watch?v=4FW1nVB6zow) | COVER | ✅ Kodaline — Brother |
 | 773 | [Numb Guitar Tutorial - Linkin Park Guitar Lesson 🎸 \|Chords + Tabs + Cover\|](https://www.youtube.com/watch?v=fFbDvmZ7XWo) | TAB ALT COVER | ✅ Linkin Park — Numb |
 | 774 | [That's What I Like Guitar Tutorial - Bruno Mars Guitar Lesson 🎸 \|Chords + Tabs + No Capo\|](https://www.youtube.com/watch?v=6YhPMhcgw2g) | TAB POP COVER | ✅ Bruno Mars — That's What I Like |
 | 775 | [When You Say Nothing At All Guitar Tutorial - Ronan Keating Guitar Lesson 🎸 \|Tabs + No Capo\|](https://www.youtube.com/watch?v=jNTah4UFF_Q) | TAB COVER | — |
@@ -786,7 +786,7 @@
 | 778 | [There's Nothing Holding Me Back Guitar Tutorial - Shawn Mendes Guitar Lesson 🎸 \|Chords + No Capo\|](https://www.youtube.com/watch?v=VftCc16_gGc) | COVER | — |
 | 779 | [Lucky Guitar Tutorial - Jason Mraz Colbie Caillat Guitar Lesson 🎸 \|Easy Chords + Guitar Cover\|](https://www.youtube.com/watch?v=zUWPeHM00jA) | COVER | ✅ Jason Mraz Colbie Caillat — Lucky |
 | 780 | [Symphony Guitar Tutorial - Clean Bandit Zara Larsson Guitar Lesson 🎸 \|Easy Chords + Guitar Cover\|](https://www.youtube.com/watch?v=W8rrXVOBAHA) | COVER | ✅ Clean Bandit Zara Larsson — Symphony |
-| 781 | [All I Want Guitar Tutorial - Kodaline Guitar Lesson 🎸 \|Easy Chords + Tabs + No Capo\|](https://www.youtube.com/watch?v=yTXwBDHxepA) | TAB COVER | — |
+| 781 | [All I Want Guitar Tutorial - Kodaline Guitar Lesson 🎸 \|Easy Chords + Tabs + No Capo\|](https://www.youtube.com/watch?v=yTXwBDHxepA) | TAB COVER | ✅ Kodaline — All I Want |
 | 782 | [Despacito Guitar Tutorial - Luis Fonsi Justin Bieber Guitar Lesson 🎸 \|Easy Chords No Capo + Tabs\|](https://www.youtube.com/watch?v=DOW--kK1gh4) | TAB COVER | — |
 | 783 | [Everything Has Changed Guitar Tutorial - Taylor Swift Ed Sheeran Guitar Lesson 🎸 \|Chords + Cover\|](https://www.youtube.com/watch?v=eh6QleuKRuc) | POP COVER | ✅ Ed Sheeran Taylor Swift — Everything Has Changed |
 | 784 | [Two Ghosts Guitar Tutorial - Harry Styles Guitar Lesson 🎸 \|Chords + Tabs + Guitar Cover\|](https://www.youtube.com/watch?v=NUcYC6zpXjo) | TAB COVER | ✅ Harry Styles — Two Ghosts |
@@ -816,7 +816,7 @@
 | 808 | [I Won't Give Up Guitar Tutorial - Jason Mraz Guitar Lesson 🎸 \|Chords + Tabs + Guitar Cover\|](https://www.youtube.com/watch?v=xJgZAie3jrg) | TAB COVER | — |
 | 809 | [Something Just Like This Guitar Tutorial - The Chainsmokers Coldplay Guitar Lesson 🎸 \|Chords + Tab\|](https://www.youtube.com/watch?v=C9_Xu5VHvoo) | TAB ALT COVER | ✅ Coldplay & The Chainsmokers — Something Just Like This |
 | 810 | [How Would You Feel Guitar Tutorial - Ed Sheeran Guitar Lesson 🎸 \|Chords + Solo Tabs + Guitar Cover\|](https://www.youtube.com/watch?v=s4FRBBJzBUo) | TAB POP COVER | ✅ Ed Sheeran — How Would You Feel |
-| 811 | [High Hopes Guitar Tutorial - Kodaline Guitar Lesson 🎸 \|Easy Chords + Guitar Cover\|](https://www.youtube.com/watch?v=s421dqCzFyw) | COVER | — |
+| 811 | [High Hopes Guitar Tutorial - Kodaline Guitar Lesson 🎸 \|Easy Chords + Guitar Cover\|](https://www.youtube.com/watch?v=s421dqCzFyw) | COVER | ✅ Kodaline — High Hopes |
 | 812 | [Scared To Be Lonely Guitar Tutorial - Martin Garrix Feat. Dua Lipa Guitar Lesson 🎸 \|Chords + Cover\|](https://www.youtube.com/watch?v=8-EihvXIvZw) | POP COVER | — |
 | 813 | [Do I Wanna Know Guitar Tutorial - The Arctic Monkeys Guitar Lesson 🎸 \|Tabs + Guitar Cover\|](https://www.youtube.com/watch?v=DdO0Z3FDSgI) | TAB ALT COVER | — |
 | 814 | [Truthfully Guitar Tutorial - DNCE Guitar Lesson 🎸 \|Tabs + Guitar Cover\|](https://www.youtube.com/watch?v=CbnIaeEZwT0) | TAB COVER | — |
@@ -846,7 +846,7 @@
 | 838 | [Take Me To Church Guitar Tutorial - Hozier Guitar Lesson \|Easy Chords + Guitar Cover\|](https://www.youtube.com/watch?v=S2Mn_heYH2c) | COVER | — |
 | 839 | [Love On The Weekend Guitar Tutorial - John Mayer Guitar Lesson \|Easy Chords + Guitar Cover\|](https://www.youtube.com/watch?v=hu5XDqccBLg) | COVER | ✅ John Mayer — Love On The Weekend |
 | 840 | [Better Man Guitar Tutorial - Little Big Town Guitar Lesson \|Easy Chords + Guitar Cover\|](https://www.youtube.com/watch?v=_3B5QJyCkUw) | COVER | — |
-| 841 | [Hallelujah Guitar Tutorial - Leonard Cohen Guitar Lesson: Fingerpicking + Easy Chords + Guitar Cover](https://www.youtube.com/watch?v=Ywp8hVlgyUQ) | COVER | — |
+| 841 | [Hallelujah Guitar Tutorial - Leonard Cohen Guitar Lesson: Fingerpicking + Easy Chords + Guitar Cover](https://www.youtube.com/watch?v=Ywp8hVlgyUQ) | COVER | ✅ Leonard Cohen — Hallelujah |
 | 842 | [Like I'm Gonna Lose You Guitar Tutorial - Meghan Trainor Guitar Lesson \|Fingerpicking + Easy Chords\|](https://www.youtube.com/watch?v=YkPtvKolqYs) | COVER | — |
 | 843 | [I'm A Mess Guitar Tutorial - Ed Sheeran Guitar Lesson \|Studio Version + Easy Chords + Guitar Cover\|](https://www.youtube.com/watch?v=VWFjgFJsJ7E) | POP COVER | ✅ Ed Sheeran — I'm A Mess |
 | 844 | [Robbers Guitar Tutorial - The 1975 Guitar Lesson \|Tabs + Easy Chords + Guitar Cover\|](https://www.youtube.com/watch?v=zbh5jINypmg) | TAB COVER | — |
@@ -983,7 +983,7 @@
 | 975 | [Everglow Coldplay Guitar Lesson Tutorial Acoustic](https://www.youtube.com/watch?v=19dcZtVxsdA) | ALT COVER | — |
 | 976 | [Stitches Shawn Mendes Guitar Lesson Acoustic](https://www.youtube.com/watch?v=6pN3QqdQ9QU) | COVER | — |
 | 977 | [How To Play Guitar Barre Chords - Beginner's Guitar Lesson](https://www.youtube.com/watch?v=p1VsJvuoBN4) | COVER | — |
-| 978 | [Love Yourself Guitar Tutorial Justin Bieber Guitar Lesson (Easy Version + Studio Version)](https://www.youtube.com/watch?v=Gb50IDe1fRo) | COVER | — |
+| 978 | [Love Yourself Guitar Tutorial Justin Bieber Guitar Lesson (Easy Version + Studio Version)](https://www.youtube.com/watch?v=Gb50IDe1fRo) | COVER | ✅ Justin Bieber — Love Yourself |
 | 979 | [How To Play Guitar Power Chords - Beginner's Guitar Lesson](https://www.youtube.com/watch?v=WafggLrshGI) | COVER | — |
 | 980 | [Roots - Imagine Dragons Guitar Tutorial](https://www.youtube.com/watch?v=Ba22WkaUbiw) | COVER | — |
 | 981 | [Sorry Justin Bieber Acoustic Guitar Tutorial](https://www.youtube.com/watch?v=J2W5eHhDPQw) | COVER | — |

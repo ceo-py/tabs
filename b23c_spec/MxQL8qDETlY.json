@@ -1,0 +1,16 @@
+{
+  "title": "FROM THE START",
+  "subtitle": "Laufey  ·  Guitar Cover  ·  Tabs + Chords  ·  GuitarZero2HeroExpress",
+  "out": "out_gz/Laufey-From-The-Start.png",
+  "panels": [
+    {"label": "TAB  ·  INTRO", "t": 8, "bbox": [250, 560, 1670, 516], "png": "frames/b23c_MxQL8qDETlY/p_intro.png"},
+    {"label": "TAB  ·  VERSE 1", "t": 30, "bbox": [250, 560, 1670, 516], "png": "frames/b23c_MxQL8qDETlY/p_verse1.png"},
+    {"label": "TAB  ·  CHORUS 1", "t": 76, "bbox": [250, 560, 1670, 516], "png": "frames/b23c_MxQL8qDETlY/p_chorus1.png"},
+    {"label": "TAB  ·  BREAK", "t": 96, "bbox": [250, 560, 1670, 516], "png": "frames/b23c_MxQL8qDETlY/p_break.png"},
+    {"label": "TAB  ·  VERSE 2", "t": 120, "bbox": [250, 560, 1670, 516], "png": "frames/b23c_MxQL8qDETlY/p_verse2.png"},
+    {"label": "TAB  ·  CHORUS 2", "t": 144, "bbox": [250, 560, 1670, 516], "png": "frames/b23c_MxQL8qDETlY/p_chorus2.png"},
+    {"label": "TAB  ·  OUTRO", "t": 164, "bbox": [250, 560, 1670, 516], "png": "frames/b23c_MxQL8qDETlY/p_outro.png"}
+  ],
+  "note": "Chords: Ebm9 Ab13 Dbmaj7 Fm7 Bb7 Bb7(13) — printed above the TAB staff of every section; the verse/chorus lines repeat Ebm9 Ab13 Dbmaj7 and the second lines add Fm7 Bb7 Bb7(13)   Strumming: not shown in the video",
+  "diagram": "LETTERS"
+}

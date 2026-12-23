@@ -1,0 +1,47 @@
+[
+ {
+  "id": "AHdbcD-KHXE",
+  "artist": "Julia Michaels",
+  "song": "Issues",
+  "tag": "Tabs + Chords",
+  "rock": false,
+  "out": "out_gz/Julia-Michaels-Issues.png",
+  "url": "https://www.youtube.com/watch?v=AHdbcD-KHXE"
+ },
+ {
+  "id": "dEkHtkkBL-w",
+  "artist": "Justin Bieber",
+  "song": "Ghost",
+  "tag": "Tabs + Chords",
+  "rock": false,
+  "out": "out_gz/Justin-Bieber-Ghost.png",
+  "url": "https://www.youtube.com/watch?v=dEkHtkkBL-w"
+ },
+ {
+  "id": "RqsAimZAaVs",
+  "artist": "Keane",
+  "song": "Somewhere Only We Know",
+  "tag": "Tabs + Chords",
+  "rock": true,
+  "out": "out_gz/Keane-Somewhere-Only-We-Know.png",
+  "url": "https://www.youtube.com/watch?v=RqsAimZAaVs"
+ },
+ {
+  "id": "lm889zawCjQ",
+  "artist": "Kodaline",
+  "song": "Brother",
+  "tag": "Tabs + Chords",
+  "rock": false,
+  "out": "out_gz/Kodaline-Brother.png",
+  "url": "https://www.youtube.com/watch?v=lm889zawCjQ"
+ },
+ {
+  "id": "s949Lv3agb8",
+  "artist": "Lewis Capaldi",
+  "song": "Before You Go",
+  "tag": "Tabs + Chords",
+  "rock": false,
+  "out": "out_gz/Lewis-Capaldi-Before-You-Go.png",
+  "url": "https://www.youtube.com/watch?v=s949Lv3agb8"
+ }
+]

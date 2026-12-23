@@ -1436,7 +1436,7 @@
 | 1428 | [Trey Anastasio Inspired Blues Rock Lick](https://www.youtube.com/watch?v=OPnXHLiOANU) |  | — |
 | 1429 | [Machine Gun Kelly (feat. blackbear) My Ex's Best Friend Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=rRdSVql_AW0) | COVER | — |
 | 1430 | [Secrets To Developing Your SIGNATURE Guitar Sound (feat. @lindsayell)](https://www.youtube.com/watch?v=SAOhGXlVNAw) |  | — |
-| 1431 | [If The World Was Ending JP Saxe (feat. Julia Michaels) Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=Zae5SZXN00E) | COVER | — |
+| 1431 | [If The World Was Ending JP Saxe (feat. Julia Michaels) Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=Zae5SZXN00E) | COVER | ✅ JP Saxe Julia Michaels — If The World Was Ending |
 | 1432 | [100 Cringey Guitarist Cliches ROUND 3](https://www.youtube.com/watch?v=T4_ubckklU8) |  | — |
 | 1433 | [Lou Reed Walk On The Wild Side Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=QftTWkHSMUQ) | COVER | — |
 | 1434 | [Elvis Presley A Little Less Conversation Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=DQaeIR4Iv0g) | COVER | — |
@@ -1612,7 +1612,7 @@
 | 1604 | [Lit My Own Worst Enemy Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=Diphz4RDt8c) | COVER | — |
 | 1605 | [PRO Guitar Licks: Mastering the Mixolydian Scale](https://www.youtube.com/watch?v=dDGQKZidk30) |  | — |
 | 1606 | [Dashboard Confessional's Guitar Rig](https://www.youtube.com/watch?v=I0hWutU8AtM) |  | — |
-| 1607 | [Kings Of Leon Use Somebody Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=Pqmkyc1VflQ) | COVER | — |
+| 1607 | [Kings Of Leon Use Somebody Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=Pqmkyc1VflQ) | COVER | ✅ Kings Of Leon — Use Somebody |
 | 1608 | [Blues + Funk Chords Used By the PROS!](https://www.youtube.com/watch?v=lACTuapPm8o) |  | — |
 | 1609 | [AC/DC Moneytalks Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=fLKWqbexDOc) | CLASSIC COVER | — |
 | 1610 | [Keith Richards And Angus Young Stole THIS RIFF From Chuck Berry](https://www.youtube.com/watch?v=cGtckOlGVls) |  | — |
@@ -1723,7 +1723,7 @@
 | 1715 | [Sheryl Crow All I Wanna Do Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=NKggKao3MVU) | COVER | — |
 | 1716 | [I Played One of The First Telecasters Ever Made!](https://www.youtube.com/watch?v=B_LXrWRmd60) |  | — |
 | 1717 | [Welcome to Marty Music!](https://www.youtube.com/watch?v=rq2e7H4BxXA) |  | — |
-| 1718 | [Lewis Capaldi Someone You Loved Guitar Lesson +Tutorial](https://www.youtube.com/watch?v=N-xFBzN27lk) | COVER | — |
+| 1718 | [Lewis Capaldi Someone You Loved Guitar Lesson +Tutorial](https://www.youtube.com/watch?v=N-xFBzN27lk) | COVER | ✅ Lewis Capaldi — Someone You Loved |
 | 1719 | [Ukulele Buying Guide! Why Every Guitarist NEEDS A Ukulele](https://www.youtube.com/watch?v=IijcsaNKQuA) |  | — |
 | 1720 | [Steve Miller Band Take The Money And Run Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=FtFk21NlDjA) | COVER | — |
 | 1721 | [Pink Floyd Money Bass Lesson + Tutorial](https://www.youtube.com/watch?v=13ZJ9iGKKmI) | CLASSIC BASS COVER | — |
@@ -2117,7 +2117,7 @@
 | 2109 | [Jimi Hendrix Wind Cries Mary Electric Guitar Solo Lesson](https://www.youtube.com/watch?v=nRJAbHIMUAE) | CLASSIC COVER | — |
 | 2110 | [Jimi Hendrix Wind Cries Mary Electric Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=BhKm_IguQJE) | CLASSIC COVER | — |
 | 2111 | [Top 7 Weirdest Subgenres \| Marty Schwartz](https://www.youtube.com/watch?v=iUNQGjgh9cQ) |  | — |
-| 2112 | [Kodaline "All I Want" Guitar Lesson (Easy Acoustic)](https://www.youtube.com/watch?v=ZbBjxVSL1XU) | COVER | — |
+| 2112 | [Kodaline "All I Want" Guitar Lesson (Easy Acoustic)](https://www.youtube.com/watch?v=ZbBjxVSL1XU) | COVER | ✅ Kodaline — All I Want |
 | 2113 | [Acoustic Blues Guitar Lesson - Tasty Turnaround](https://www.youtube.com/watch?v=2-7uUJmyL9Y) | COVER | — |
 | 2114 | [Gibson SG and Blackstar Club 40 - Potent Pairings: Thursday Gear](https://www.youtube.com/watch?v=3QQ590Ro5uI) |  | — |
 | 2115 | [Greta Van Fleet "Black Smoke Rising" Guitar Lesson](https://www.youtube.com/watch?v=yCi4qnzZ9lc) | COVER | — |
@@ -2214,7 +2214,7 @@
 | 2206 | [Nobels ODR-1 Overdrive Pedal - Guitar Effects, Gear, Demos,](https://www.youtube.com/watch?v=6Ca4WDStIeA) |  | — |
 | 2207 | [How to Play "Arms of a Woman" by Amos Lee - Acoustic Songs](https://www.youtube.com/watch?v=HyvBzr_Ppag) | COVER | — |
 | 2208 | [Top 5 Craziest Road Antics \| Marty Schwartz](https://www.youtube.com/watch?v=yhh2s5DyXRk) |  | — |
-| 2209 | [Justin Timberlake and Chris Stapleton "Say Something" Easy Acoustic Song Guitar Lesson](https://www.youtube.com/watch?v=_HgKJcSkviM) | COVER | — |
+| 2209 | [Justin Timberlake and Chris Stapleton "Say Something" Easy Acoustic Song Guitar Lesson](https://www.youtube.com/watch?v=_HgKJcSkviM) | COVER | ✅ Justin Timberlake Chris Stapleton — Say Something |
 | 2210 | [How to Play "Money" by Pink Floyd - Guitar Lesson and Bass](https://www.youtube.com/watch?v=WvMxXguIJhE) | CLASSIC BASS COVER | — |
 | 2211 | [The Gibson L - Jr. \| Marty's Guitar Tours](https://www.youtube.com/watch?v=u8Vu8Cz1PJE) |  | — |
 | 2212 | [How to Play Melodic Lead Guitar by Targeting Chord Tones](https://www.youtube.com/watch?v=u3yJwWwWuPw) | COVER | — |
@@ -2611,7 +2611,7 @@
 | 2603 | [BB Box Blues Guitar Lesson - How to Play Lead - Scales, Techniques](https://www.youtube.com/watch?v=9446ZCmzlgU) | COVER | — |
 | 2604 | [Ibanez Tube Screamer TS9 - Guitar Pedal Review and Demo](https://www.youtube.com/watch?v=2O0jFYnAu8E) |  | — |
 | 2605 | [The Weeknd (Feat. Daft Punk) - Starboy - Guitar Lesson, How to Play Easy Beginner Acoustic Songs](https://www.youtube.com/watch?v=1hSHUVvSEJg) | PUNK COVER | — |
-| 2606 | [Dust in the Wind Kansas Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=tvwsFfmKw6A) | CLASSIC COVER | — |
+| 2606 | [Dust in the Wind Kansas Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=tvwsFfmKw6A) | CLASSIC COVER | ✅ Kansas — Dust In The Wind |
 | 2607 | [Blues Jam Track Key of G - 12/8 Time - Medium Tempo](https://www.youtube.com/watch?v=KiNgsk3ld8s) |  | — |
 | 2608 | [Guitar Lesson - Lead Guitar Solos - Mixing Major and Minor Pentatonic Scales for Blues](https://www.youtube.com/watch?v=Ba5bOKixERY) | COVER | — |
 | 2609 | [Overdrive Distortion Pedals - Fulltone Plimsoul - Marty's Thursday Gear Videos](https://www.youtube.com/watch?v=G3vfpJJLZXk) |  | — |

@@ -1,0 +1,14 @@
+{
+  "title": "DUST IN THE WIND",
+  "subtitle": "Kansas  ·  Guitar Cover  ·  Tabs + Chords  ·  GuitarZero2HeroExpress",
+  "out": "out_gz/Kansas-Dust-In-The-Wind.png",
+  "panels": [
+    {"label": "TAB  ·  INTRO", "t": 16, "bbox": [256, 560, 1664, 516], "png": "frames/b23b_a9fgAzcVyuY/p_intro.png"},
+    {"label": "TAB  ·  VERSE", "t": 44, "bbox": [256, 560, 1664, 516], "png": "frames/b23b_a9fgAzcVyuY/p_verse.png"},
+    {"label": "TAB  ·  CHORUS 1", "t": 48, "bbox": [256, 560, 1664, 516], "png": "frames/b23b_a9fgAzcVyuY/p_chorus1.png"},
+    {"label": "TAB  ·  BRIDGE", "t": 92, "bbox": [256, 560, 1664, 516], "png": "frames/b23b_a9fgAzcVyuY/p_bridge.png"},
+    {"label": "TAB  ·  OUTRO", "t": 192, "bbox": [256, 560, 1664, 516], "png": "frames/b23b_a9fgAzcVyuY/p_outro.png"}
+  ],
+  "note": "Chords: C Cmaj7 Cadd9 Asus2 Asus4 Am G/B G Dm7 D/F# Am/G Amadd9(no5) G/A F(#11)/A F6/A Asus4(b13)   Strumming: not shown in the video - the channel prints chord names above the TAB staff only (no strumming pattern)",
+  "diagram": "LETTERS"
+}

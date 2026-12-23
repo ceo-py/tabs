@@ -1070,6 +1070,13 @@
   "card_artist": "Red Hot Chili Peppers",
   "card_title": "Snow (Hey Oh)"
  },
+ "https://www.youtube.com/watch?v=tFXfLY2_OfU": {
+  "channel": "Dotti Brothers",
+  "title": "【GUNS N' ROSES】[ Don't Cry ] cover Dotti Brothers | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Don't Cry"
+ },
  "https://www.youtube.com/watch?v=_fi9AswLA24": {
   "channel": "Dotti Brothers",
   "title": "【LINKIN PARK】[ Numb ] cover by Dotti Brothers | LESSON | GUITAR TAB",
@@ -1224,6 +1231,13 @@
   "card_artist": "Red Hot Chili Peppers",
   "card_title": "Californication"
  },
+ "https://www.youtube.com/watch?v=JEhPMywtGGU": {
+  "channel": "Dotti Brothers",
+  "title": "How to Play “Don’t Cry” – Guns N’ Roses (Guitar Lesson + Tabs)",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Don't Cry"
+ },
  "https://www.youtube.com/watch?v=kdTySV-AFdE": {
   "channel": "Dotti Brothers",
   "title": "Rage Against the Machine - Killing in the Name【BASS RIFFS | TABS】",
@@ -1265,6 +1279,13 @@
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Lithium"
+ },
+ "https://www.youtube.com/watch?v=RyWtJLJSoXI": {
+  "channel": "Dotti Brothers",
+  "title": "【KANSAS】[ Dust In The Wind ] cover Dotti Brothers | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Kansas",
+  "card_title": "Dust In The Wind"
  },
  "https://www.youtube.com/watch?v=0RiuNKZoa1o": {
   "channel": "Dotti Brothers",
@@ -1720,6 +1741,13 @@
   "match": "exact",
   "card_artist": "The Eagles",
   "card_title": "Hotel California"
+ },
+ "https://www.youtube.com/watch?v=m9zuBvkoLXE": {
+  "channel": "Nikola Gugoski",
+  "title": "Guns N' Roses - Don't cry solo (slow + Play Along Tab)",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Don't Cry"
  },
  "https://www.youtube.com/watch?v=LlTPfs_MCa0": {
   "channel": "Nikola Gugoski",
@@ -2435,6 +2463,13 @@
   "card_artist": "Nirvana",
   "card_title": "Lithium"
  },
+ "https://www.youtube.com/watch?v=FLbr-GwUbqc": {
+  "channel": "Matt Ten",
+  "title": "DUST IN THE WIND Guitar Tutorial Fingerstyle | LESSON + TAB | Acoustic Guitar Tutorial | KANSAS",
+  "match": "exact",
+  "card_artist": "Kansas",
+  "card_title": "Dust In The Wind"
+ },
  "https://www.youtube.com/watch?v=aeLhUNTfpCY": {
   "channel": "Matt Ten",
   "title": "Angie INTRO (The Rolling Stones) GUITAR LESSON with TAB",
@@ -2448,6 +2483,13 @@
   "match": "exact",
   "card_artist": "John Denver",
   "card_title": "Take Me Home Country Roads"
+ },
+ "https://www.youtube.com/watch?v=yOy_LdECpEs": {
+  "channel": "Matt Ten",
+  "title": "Don't Cry SOLO (Guns 'N Roses) GUITAR LESSON with TAB",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Don't Cry"
  },
  "https://www.youtube.com/watch?v=_vH8HysuWws": {
   "channel": "Matt Ten",
@@ -2610,6 +2652,13 @@
   "card_artist": "Green Day",
   "card_title": "When I Come Around"
  },
+ "https://www.youtube.com/watch?v=clboXFHGBD0": {
+  "channel": "Mr. Tabs (real)",
+  "title": "Kansas - Dust in the Wind - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Kansas",
+  "card_title": "Dust In The Wind"
+ },
  "https://www.youtube.com/watch?v=jPI7hb1jFl8": {
   "channel": "Mr. Tabs (real)",
   "title": "Red Hot Chili Peppers - Black Summer - Guitar Tab | Lesson | Cover | Tutorial",
@@ -2700,6 +2749,13 @@
   "match": "exact",
   "card_artist": "Chuck Berry",
   "card_title": "Johnny B. Goode"
+ },
+ "https://www.youtube.com/watch?v=eaLPAkNgpJE": {
+  "channel": "Mr. Tabs (real)",
+  "title": "Guns N' Roses - Don’t Cry - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Don't Cry"
  },
  "https://www.youtube.com/watch?v=oYwi9osyiOM": {
   "channel": "GuitarZero2Hero Express",
@@ -2924,6 +2980,13 @@
   "match": "exact",
   "card_artist": "The Rolling Stones",
   "card_title": "(I Can't Get No) Satisfaction"
+ },
+ "https://www.youtube.com/watch?v=Hfwi-fAsT9I": {
+  "channel": "GuitarZero2Hero Express",
+  "title": "DAISIES Guitar Cover Justin Bieber 🎸|Tabs + Chords|",
+  "match": "exact",
+  "card_artist": "Justin Bieber",
+  "card_title": "DAISIES"
  },
  "https://www.youtube.com/watch?v=ebAKSXveXNw": {
   "channel": "GuitarZero2Hero Express",
@@ -3233,6 +3296,13 @@
   "card_artist": "America",
   "card_title": "A Horse With No Name"
  },
+ "https://www.youtube.com/watch?v=MxQL8qDETlY": {
+  "channel": "GuitarZero2Hero Express",
+  "title": "From The Start Guitar Cover Laufey 🎸|Tabs + Chords|",
+  "match": "exact",
+  "card_artist": "Laufey",
+  "card_title": "From The Start"
+ },
  "https://www.youtube.com/watch?v=1MRVR_c7qQw": {
   "channel": "GuitarZero2Hero Express",
   "title": "Lovely Guitar Cover Billie Eilish 🎸|Tabs + Chords|",
@@ -3450,6 +3520,13 @@
   "card_artist": "Foo Fighters",
   "card_title": "Best Of You"
  },
+ "https://www.youtube.com/watch?v=XLpnKdqSkj8": {
+  "channel": "GuitarZero2Hero Express",
+  "title": "Forget Me Guitar Cover Lewis Capaldi 🎸|Tabs + Chords|",
+  "match": "exact",
+  "card_artist": "Lewis Capaldi",
+  "card_title": "Forget Me"
+ },
  "https://www.youtube.com/watch?v=NF7xSm-WC4c": {
   "channel": "GuitarZero2Hero Express",
   "title": "Lithium Guitar Cover Nirvana 🎸|Tabs + Chords|",
@@ -3463,6 +3540,13 @@
   "match": "exact",
   "card_artist": "Blink-182",
   "card_title": "Edging"
+ },
+ "https://www.youtube.com/watch?v=-s5TXyaTyBQ": {
+  "channel": "GuitarZero2Hero Express",
+  "title": "Pointless Guitar Cover Lewis Capaldi 🎸|Tabs + Chords|",
+  "match": "exact",
+  "card_artist": "Lewis Capaldi",
+  "card_title": "Pointless"
  },
  "https://www.youtube.com/watch?v=FYjcPj2WNTY": {
   "channel": "GuitarZero2Hero Express",
@@ -3590,6 +3674,13 @@
   "card_artist": "The Smashing Pumpkins",
   "card_title": "Tonight Tonight"
  },
+ "https://www.youtube.com/watch?v=dEkHtkkBL-w": {
+  "channel": "GuitarZero2Hero Express",
+  "title": "Ghost Guitar Cover Justin Bieber 🎸|Tabs + Chords|",
+  "match": "exact",
+  "card_artist": "Justin Bieber",
+  "card_title": "Ghost"
+ },
  "https://www.youtube.com/watch?v=2D7mqcVYqYA": {
   "channel": "GuitarZero2Hero Express",
   "title": "Learn To Fly Guitar Cover Foo Fighters 🎸|Tabs + Chords|",
@@ -3715,6 +3806,13 @@
   "match": "exact",
   "card_artist": "John Mayer",
   "card_title": "Neon"
+ },
+ "https://www.youtube.com/watch?v=yASMXbB2a6Y": {
+  "channel": "GuitarZero2Hero Express",
+  "title": "Love Yourself Guitar Cover Justin Bieber 🎸|Tabs + Chords|",
+  "match": "exact",
+  "card_artist": "Justin Bieber",
+  "card_title": "Love Yourself"
  },
  "https://www.youtube.com/watch?v=4iTqHXa_JuI": {
   "channel": "GuitarZero2Hero Express",
@@ -3891,6 +3989,13 @@
   "card_artist": "John Mayer",
   "card_title": "Last Train Home"
  },
+ "https://www.youtube.com/watch?v=TT9CQUz5qWw": {
+  "channel": "GuitarZero2Hero Express",
+  "title": "Say Something Guitar Cover Justin Timberlake Chris Stapleton 🎸|Tabs + Chords|",
+  "match": "exact",
+  "card_artist": "Justin Timberlake Chris Stapleton",
+  "card_title": "Say Something"
+ },
  "https://www.youtube.com/watch?v=0LRhCPfRcb4": {
   "channel": "GuitarZero2Hero Express",
   "title": "Edge Of Desire Acoustic Guitar Cover John Mayer 🎸|Tabs + Chords|",
@@ -3932,6 +4037,13 @@
   "match": "exact",
   "card_artist": "Adele",
   "card_title": "Someone Like You"
+ },
+ "https://www.youtube.com/watch?v=i8J7nFjz_gM": {
+  "channel": "GuitarZero2Hero Express",
+  "title": "Off My Face Guitar Cover Justin Bieber 🎸|Tabs + Chords|",
+  "match": "exact",
+  "card_artist": "Justin Bieber",
+  "card_title": "Off My Face"
  },
  "https://www.youtube.com/watch?v=G2Z914mnAX0": {
   "channel": "GuitarZero2Hero Express",
@@ -4073,6 +4185,13 @@
   "card_artist": "Hinder",
   "card_title": "Lips Of An Angel"
  },
+ "https://www.youtube.com/watch?v=RqsAimZAaVs": {
+  "channel": "GuitarZero2Hero Express",
+  "title": "Somewhere Only We Know Guitar Cover Keane 🎸|Tabs + Chords|",
+  "match": "exact",
+  "card_artist": "Keane",
+  "card_title": "Somewhere Only We Know"
+ },
  "https://www.youtube.com/watch?v=FhbFCfcXXAM": {
   "channel": "GuitarZero2Hero Express",
   "title": "Shrike Guitar Cover Hozier 🎸|Tabs + Chords|",
@@ -4093,6 +4212,13 @@
   "match": "exact",
   "card_artist": "Fleetwood Mac",
   "card_title": "Dreams"
+ },
+ "https://www.youtube.com/watch?v=-_QZvUqY7t0": {
+  "channel": "GuitarZero2Hero Express",
+  "title": "Lonely Guitar Cover Justin Bieber 🎸|Tabs + Chords|",
+  "match": "exact",
+  "card_artist": "Justin Bieber",
+  "card_title": "Lonely"
  },
  "https://www.youtube.com/watch?v=MnNjdQSqIIA": {
   "channel": "GuitarZero2Hero Express",
@@ -4150,6 +4276,13 @@
   "card_artist": "The Police",
   "card_title": "Every Breath You Take"
  },
+ "https://www.youtube.com/watch?v=IfLcj0S_-IM": {
+  "channel": "GuitarZero2Hero Express",
+  "title": "Blue Ain't Your Color Guitar Cover Keith Urban 🎸|Tabs + Chords|",
+  "match": "exact",
+  "card_artist": "Keith Urban",
+  "card_title": "Blue Ain't Your Color"
+ },
  "https://www.youtube.com/watch?v=gTvUtzR1mM0": {
   "channel": "GuitarZero2Hero Express",
   "title": "The Reason Guitar Cover Hoobastank 🎸|Tabs + Chords|",
@@ -4170,6 +4303,13 @@
   "match": "exact",
   "card_artist": "Coldplay",
   "card_title": "Viva La Vida"
+ },
+ "https://www.youtube.com/watch?v=ZyWnEL-26VY": {
+  "channel": "GuitarZero2Hero Express",
+  "title": "True Colors Guitar Cover Justin Timberlake Anna Kendrick 🎸|Tabs + Chords|",
+  "match": "exact",
+  "card_artist": "Justin Timberlake Anna Kendrick",
+  "card_title": "True Colors"
  },
  "https://www.youtube.com/watch?v=V4qnpyO_UFE": {
   "channel": "GuitarZero2Hero Express",
@@ -4311,6 +4451,13 @@
   "card_artist": "The Rolling Stones",
   "card_title": "Paint It Black"
  },
+ "https://www.youtube.com/watch?v=a9fgAzcVyuY": {
+  "channel": "GuitarZero2Hero Express",
+  "title": "Dust In The Wind Guitar Cover Kansas 🎸|Tabs + Chords|",
+  "match": "exact",
+  "card_artist": "Kansas",
+  "card_title": "Dust In The Wind"
+ },
  "https://www.youtube.com/watch?v=5KOMevMS300": {
   "channel": "GuitarZero2Hero Express",
   "title": "Careless Whisper Guitar Cover George Michael 🎸|Tabs + Chords|",
@@ -4360,6 +4507,13 @@
   "card_artist": "Ed Sheeran",
   "card_title": "One"
  },
+ "https://www.youtube.com/watch?v=iHtNIMJmDiQ": {
+  "channel": "GuitarZero2Hero Express",
+  "title": "If The World Was Ending Guitar Cover JP Saxe Julia Michaels  🎸|Tabs + Chords|",
+  "match": "exact",
+  "card_artist": "JP Saxe Julia Michaels",
+  "card_title": "If The World Was Ending"
+ },
  "https://www.youtube.com/watch?v=TsB1lxFq468": {
   "channel": "GuitarZero2Hero Express",
   "title": "Better Be Home Soon Guitar Cover Crowded House 🎸|Tabs + Chords|",
@@ -4401,6 +4555,13 @@
   "match": "exact",
   "card_artist": "Chuck Berry",
   "card_title": "Johnny B. Goode"
+ },
+ "https://www.youtube.com/watch?v=s949Lv3agb8": {
+  "channel": "GuitarZero2Hero Express",
+  "title": "Before You Go Guitar Cover Lewis Capaldi 🎸|Tabs + Chords|",
+  "match": "exact",
+  "card_artist": "Lewis Capaldi",
+  "card_title": "Before You Go"
  },
  "https://www.youtube.com/watch?v=b_qV8daWEgo": {
   "channel": "GuitarZero2Hero Express",
@@ -4591,6 +4752,13 @@
   "card_artist": "Billie Eilish",
   "card_title": "I Love You"
  },
+ "https://www.youtube.com/watch?v=f8RdxRNM6nQ": {
+  "channel": "GuitarZero2Hero Express",
+  "title": "Someone You Loved Guitar Cover Lewis Capaldi  🎸 |Tabs + Chords|",
+  "match": "exact",
+  "card_artist": "Lewis Capaldi",
+  "card_title": "Someone You Loved"
+ },
  "https://www.youtube.com/watch?v=uurEtjnv9VA": {
   "channel": "GuitarZero2Hero Express",
   "title": "Stay Awake Guitar Cover Dean Lewis  🎸 |Tabs + Chords|",
@@ -4766,6 +4934,13 @@
   "card_artist": "James Arthur",
   "card_title": "Empty Space"
  },
+ "https://www.youtube.com/watch?v=bGx6fTiOLo4": {
+  "channel": "GuitarZero2Hero Express",
+  "title": "Expectations Guitar Cover - Lauren Jauregui  🎸 |Solo + Tabs + Chords|",
+  "match": "exact",
+  "card_artist": "Lauren Jauregui",
+  "card_title": "Expectations"
+ },
  "https://www.youtube.com/watch?v=YGGjna1GkK0": {
   "channel": "GuitarZero2Hero Express",
   "title": "Always Remember Us This Way Guitar Cover Acoustic - Lady Gaga  🎸 |Tabs + Chords|",
@@ -4864,6 +5039,13 @@
   "card_artist": "Avicii",
   "card_title": "Wake Me Up"
  },
+ "https://www.youtube.com/watch?v=KXmVvZYUQfw": {
+  "channel": "GuitarZero2Hero Express",
+  "title": "Use Somebody Guitar Cover Acoustic - Kings Of Leon 🎸 |Tabs + Chords|",
+  "match": "exact",
+  "card_artist": "Kings Of Leon",
+  "card_title": "Use Somebody"
+ },
  "https://www.youtube.com/watch?v=bWdXajwb7ec": {
   "channel": "GuitarZero2Hero Express",
   "title": "Us Guitar Cover Acoustic - James Bay  🎸 |Tabs + Chords|",
@@ -4947,6 +5129,13 @@
   "match": "exact",
   "card_artist": "John Mayer",
   "card_title": "Free Fallin"
+ },
+ "https://www.youtube.com/watch?v=9jSH73ybO58": {
+  "channel": "GuitarZero2Hero Express",
+  "title": "Boyfriend Guitar Cover Acoustic - Justin Bieber 🎸 |Tabs + Chords|",
+  "match": "exact",
+  "card_artist": "Justin Bieber",
+  "card_title": "Boyfriend"
  },
  "https://www.youtube.com/watch?v=4h6wiKaXnC8": {
   "channel": "GuitarZero2Hero Express",
@@ -5067,6 +5256,13 @@
   "card_artist": "Isaiah",
   "card_title": "It's Gotta Be You"
  },
+ "https://www.youtube.com/watch?v=AHdbcD-KHXE": {
+  "channel": "GuitarZero2Hero Express",
+  "title": "Issues Guitar Cover Acoustic - Julia Michaels 🎸 |Tabs + Chords|",
+  "match": "exact",
+  "card_artist": "Julia Michaels",
+  "card_title": "Issues"
+ },
  "https://www.youtube.com/watch?v=dGqegPKsGys": {
   "channel": "GuitarZero2Hero Express",
   "title": "In My Place Guitar Cover Acoustic - Coldplay 🎸 |Tabs + Chords|",
@@ -5088,6 +5284,13 @@
   "card_artist": "Linkin Park",
   "card_title": "Crawling"
  },
+ "https://www.youtube.com/watch?v=lm889zawCjQ": {
+  "channel": "GuitarZero2Hero Express",
+  "title": "Brother Guitar Cover Acoustic - Kodaline 🎸 |Tabs + Chords|",
+  "match": "exact",
+  "card_artist": "Kodaline",
+  "card_title": "Brother"
+ },
  "https://www.youtube.com/watch?v=W3H68yxA3Dg": {
   "channel": "GuitarZero2Hero Express",
   "title": "Attention Guitar Cover Acoustic - Charlie Puth 🎸 |Tabs + Chords|",
@@ -5095,12 +5298,26 @@
   "card_artist": "Charlie Puth",
   "card_title": "Attention"
  },
+ "https://www.youtube.com/watch?v=i43b_HbgepE": {
+  "channel": "GuitarZero2Hero Express",
+  "title": "All I Want Guitar Cover Acoustic - Kodaline 🎸 |Tabs + Chords|",
+  "match": "exact",
+  "card_artist": "Kodaline",
+  "card_title": "All I Want"
+ },
  "https://www.youtube.com/watch?v=Z5qMvrEuOpI": {
   "channel": "GuitarZero2Hero Express",
   "title": "Hearts Don't Break Around Here Guitar Cover Acoustic - Ed Sheeran 🎸 |Tabs + Chords|",
   "match": "exact",
   "card_artist": "Ed Sheeran",
   "card_title": "Hearts Don't Break Around Here"
+ },
+ "https://www.youtube.com/watch?v=FSm62X5wLIQ": {
+  "channel": "GuitarZero2Hero Express",
+  "title": "High Hopes Guitar Cover Acoustic - Kodaline 🎸 |Tabs + Chords|",
+  "match": "exact",
+  "card_artist": "Kodaline",
+  "card_title": "High Hopes"
  },
  "https://www.youtube.com/watch?v=zgPeDuZnTRo": {
   "channel": "GuitarZero2Hero Express",
@@ -5200,6 +5417,13 @@
   "card_artist": "Ed Sheeran",
   "card_title": "Lego House"
  },
+ "https://www.youtube.com/watch?v=P7se9cj39Kw": {
+  "channel": "GuitarZero2Hero Express",
+  "title": "Hallelujah Guitar Cover Acoustic - Leonard Cohen 🎸 |Tabs + Chords|",
+  "match": "exact",
+  "card_artist": "Leonard Cohen",
+  "card_title": "Hallelujah"
+ },
  "https://www.youtube.com/watch?v=GWjHB3ZkiVY": {
   "channel": "GuitarZero2Hero Express",
   "title": "Skinny Love Guitar Cover Acoustic - Bon Iver 🎸 |Tabs + Chords|",
@@ -5283,6 +5507,13 @@
   "match": "exact",
   "card_artist": "Elvis Presley",
   "card_title": "Can't Help Falling In Love"
+ },
+ "https://www.youtube.com/watch?v=hxE5Yo5R6aI": {
+  "channel": "GuitarZero2Hero Express",
+  "title": "As Long As You Love Me Guitar Cover Acoustic - 🎸  Justin Bieber |Chords + Tabs|",
+  "match": "exact",
+  "card_artist": "Justin Bieber",
+  "card_title": "As Long As You Love Me"
  },
  "https://www.youtube.com/watch?v=ylvAxsx9JQc": {
   "channel": "Lex Guitar Tabs",
@@ -5809,6 +6040,13 @@
   "card_artist": "Metallica",
   "card_title": "Enter Sandman"
  },
+ "https://www.youtube.com/watch?v=h189XiOaSJM": {
+  "channel": "GuitarZero2Hero",
+  "title": "DAISIES Guitar Tutorial Justin Bieber Easy Acoustic Guitar Chords",
+  "match": "exact",
+  "card_artist": "Justin Bieber",
+  "card_title": "DAISIES"
+ },
  "https://www.youtube.com/watch?v=RUTwtOyEDdI": {
   "channel": "GuitarZero2Hero",
   "title": "(I Can't Get No) Satisfaction Guitar Tutorial The Rolling Stones | Rhythm + Lead Parts + TAB",
@@ -6117,6 +6355,13 @@
   "card_artist": "Jack Johnson",
   "card_title": "Banana Pancakes"
  },
+ "https://www.youtube.com/watch?v=CEp6_n2SbaQ": {
+  "channel": "GuitarZero2Hero",
+  "title": "From The Start Guitar Tutorial Laufey Guitar Chords |Fingerpicking + Strumming|",
+  "match": "exact",
+  "card_artist": "Laufey",
+  "card_title": "From The Start"
+ },
  "https://www.youtube.com/watch?v=KaOu21GVqC0": {
   "channel": "GuitarZero2Hero",
   "title": "Through Glass Guitar Tutorial Stone Sour Guitar Lesson |Chords + Strumming + TAB|",
@@ -6285,6 +6530,13 @@
   "card_artist": "Fleetwood Mac",
   "card_title": "Never Going Back Again"
  },
+ "https://www.youtube.com/watch?v=UYC5fHkEH5k": {
+  "channel": "GuitarZero2Hero",
+  "title": "Pointless Guitar Tutorial - Lewis Capaldi Guitar Lesson Acoustic & Studio Version Chords",
+  "match": "exact",
+  "card_artist": "Lewis Capaldi",
+  "card_title": "Pointless"
+ },
  "https://www.youtube.com/watch?v=XzcOx1yTDNw": {
   "channel": "GuitarZero2Hero",
   "title": "Feliz Navidad Guitar Tutorial - José Feliciano Guitar Lesson |Easy Chords + Lead Guitar|",
@@ -6326,6 +6578,13 @@
   "match": "exact",
   "card_artist": "Blink-182",
   "card_title": "What's My Age Again"
+ },
+ "https://www.youtube.com/watch?v=YwikTiQO3Do": {
+  "channel": "GuitarZero2Hero",
+  "title": "Forget Me Guitar Tutorial Lewis Capaldi Guitar Lesson |Easy Chords + Strumming|",
+  "match": "exact",
+  "card_artist": "Lewis Capaldi",
+  "card_title": "Forget Me"
  },
  "https://www.youtube.com/watch?v=S00vCSkWaBI": {
   "channel": "GuitarZero2Hero",
@@ -6488,6 +6747,13 @@
   "card_artist": "Red Hot Chili Peppers",
   "card_title": "Black Summer"
  },
+ "https://www.youtube.com/watch?v=m8ige3ySvYA": {
+  "channel": "GuitarZero2Hero",
+  "title": "Ghost Guitar Tutorial - Justin Bieber Guitar Lesson |Chords + Strumming + Lead|",
+  "match": "exact",
+  "card_artist": "Justin Bieber",
+  "card_title": "Ghost"
+ },
  "https://www.youtube.com/watch?v=N5cw2WURib4": {
   "channel": "GuitarZero2Hero",
   "title": "Don't Panic Guitar Tutorial Coldplay Guitar Lesson |Chords + Strumming + Lead|",
@@ -6599,6 +6865,13 @@
   "match": "exact",
   "card_artist": "Bring Me The Horizon",
   "card_title": "DiE4U"
+ },
+ "https://www.youtube.com/watch?v=5RUn_jQE6dU": {
+  "channel": "GuitarZero2Hero",
+  "title": "Love Yourself Guitar Tutorial Justin Bieber Guitar Lesson |Fingerpicking + Easy Chords|",
+  "match": "exact",
+  "card_artist": "Justin Bieber",
+  "card_title": "Love Yourself"
  },
  "https://www.youtube.com/watch?v=5c3oEKZgkQ4": {
   "channel": "GuitarZero2Hero",
@@ -6803,12 +7076,26 @@
   "card_artist": "John Mayer",
   "card_title": "Edge Of Desire"
  },
+ "https://www.youtube.com/watch?v=Uwmv_QuW94A": {
+  "channel": "GuitarZero2Hero",
+  "title": "Say Something Guitar Tutorial Justin Timberlake Chris Stapleton Guitar Lesson |Easy Chords|",
+  "match": "exact",
+  "card_artist": "Justin Timberlake Chris Stapleton",
+  "card_title": "Say Something"
+ },
  "https://www.youtube.com/watch?v=3cBneJP3s_4": {
   "channel": "GuitarZero2Hero",
   "title": "Someone Like You Guitar Tutorial Adele Guitar Lesson  |Easy Chords + Intro Picking|",
   "match": "exact",
   "card_artist": "Adele",
   "card_title": "Someone Like You"
+ },
+ "https://www.youtube.com/watch?v=i3iCatZ8X1M": {
+  "channel": "GuitarZero2Hero",
+  "title": "Off My Face Guitar Tutorial Justin Bieber Guitar Lesson  |No Capo + Fingerpicking + Easy Chords|",
+  "match": "exact",
+  "card_artist": "Justin Bieber",
+  "card_title": "Off My Face"
  },
  "https://www.youtube.com/watch?v=mLHQUDjQ23g": {
   "channel": "GuitarZero2Hero",
@@ -6936,6 +7223,13 @@
   "card_artist": "Cat Stevens",
   "card_title": "Father & Son"
  },
+ "https://www.youtube.com/watch?v=SBsjx6k6nbQ": {
+  "channel": "GuitarZero2Hero",
+  "title": "Lonely Guitar Tutorial - Justin Bieber Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Justin Bieber",
+  "card_title": "Lonely"
+ },
  "https://www.youtube.com/watch?v=Hzsj60THn40": {
   "channel": "GuitarZero2Hero",
   "title": "Time After Time Guitar Tutorial Eva Cassidy Guitar Lesson |Fingerpicking|",
@@ -6964,6 +7258,13 @@
   "card_artist": "Hinder",
   "card_title": "Lips Of An Angel"
  },
+ "https://www.youtube.com/watch?v=e047zSoJfU8": {
+  "channel": "GuitarZero2Hero",
+  "title": "Somewhere Only We Know Guitar Tutorial Keane Guitar Lesson |Acoustic Chords|",
+  "match": "exact",
+  "card_artist": "Keane",
+  "card_title": "Somewhere Only We Know"
+ },
  "https://www.youtube.com/watch?v=Qfh4GTmmo-I": {
   "channel": "GuitarZero2Hero",
   "title": "The Reason Acoustic Guitar Tutorial Hoobastank Guitar Lesson |Lead + Chords + TABs|",
@@ -6977,6 +7278,13 @@
   "match": "exact",
   "card_artist": "Foo Fighters",
   "card_title": "Times Like These"
+ },
+ "https://www.youtube.com/watch?v=j5CzzKQ1-qU": {
+  "channel": "GuitarZero2Hero",
+  "title": "Blue Ain't Your Color Guitar Tutorial Keith Urban Guitar Lesson |Chords + Solo|",
+  "match": "exact",
+  "card_artist": "Keith Urban",
+  "card_title": "Blue Ain't Your Color"
  },
  "https://www.youtube.com/watch?v=_xUE9ALNoTE": {
   "channel": "GuitarZero2Hero",
@@ -7026,6 +7334,13 @@
   "match": "exact",
   "card_artist": "The Police",
   "card_title": "Every Breath You Take"
+ },
+ "https://www.youtube.com/watch?v=IQTGdfhFAI8": {
+  "channel": "GuitarZero2Hero",
+  "title": "True Colors Guitar Tutorial - Justin Timberlake Anna Kendrick Guitar Lesson |Fingerpicking + TABs|",
+  "match": "exact",
+  "card_artist": "Justin Timberlake Anna Kendrick",
+  "card_title": "True Colors"
  },
  "https://www.youtube.com/watch?v=2SqENt4gMuI": {
   "channel": "GuitarZero2Hero",
@@ -7167,6 +7482,13 @@
   "card_artist": "Bill Withers",
   "card_title": "Ain't No Sunshine"
  },
+ "https://www.youtube.com/watch?v=OxmWRVZ3vo0": {
+  "channel": "GuitarZero2Hero",
+  "title": "Dust In The Wind Guitar Tutorial 🎸Kansas Guitar Lesson |Fingerpicking + TAB",
+  "match": "exact",
+  "card_artist": "Kansas",
+  "card_title": "Dust In The Wind"
+ },
  "https://www.youtube.com/watch?v=DIFleG8MgUw": {
   "channel": "GuitarZero2Hero",
   "title": "Paint It Black Guitar Tutorial 🎸The Rolling Stones Guitar Lesson |Riff + Chords + TAB|",
@@ -7223,6 +7545,13 @@
   "card_artist": "Harry Styles",
   "card_title": "Sweet Creature"
  },
+ "https://www.youtube.com/watch?v=XLGDHurQNzY": {
+  "channel": "GuitarZero2Hero",
+  "title": "If The World Was Ending Guitar Tutorial 🎸 JP Saxe Julia Michaels Guitar Lesson |Easy Chords|",
+  "match": "exact",
+  "card_artist": "JP Saxe Julia Michaels",
+  "card_title": "If The World Was Ending"
+ },
  "https://www.youtube.com/watch?v=j2usScoyhfQ": {
   "channel": "GuitarZero2Hero",
   "title": "No Time to Die Guitar Tutorial  🎸 Billie Eilish Guitar Lesson |Fingerpicking + Easy Chords|",
@@ -7271,6 +7600,13 @@
   "match": "exact",
   "card_artist": "Jesse McCartney",
   "card_title": "Beautiful Soul"
+ },
+ "https://www.youtube.com/watch?v=xynOZh5dLEg": {
+  "channel": "GuitarZero2Hero",
+  "title": "Before You Go Guitar Tutorial 🎸 Lewis Capaldi Guitar Lesson |Fingerpicking + TAB|",
+  "match": "exact",
+  "card_artist": "Lewis Capaldi",
+  "card_title": "Before You Go"
  },
  "https://www.youtube.com/watch?v=K4Vt_gLWMY8": {
   "channel": "GuitarZero2Hero",
@@ -7440,6 +7776,13 @@
   "card_artist": "Billie Eilish",
   "card_title": "I Love You"
  },
+ "https://www.youtube.com/watch?v=Z0OcYM5tixs": {
+  "channel": "GuitarZero2Hero",
+  "title": "Someone You Loved Guitar Tutorial Lewis Capaldi Guitar Lesson 🎸|Fingerpicking + Easy Chords + TAB|",
+  "match": "exact",
+  "card_artist": "Lewis Capaldi",
+  "card_title": "Someone You Loved"
+ },
  "https://www.youtube.com/watch?v=-WTLLr27F-I": {
   "channel": "GuitarZero2Hero",
   "title": "Game Of Thrones Theme Fingerstyle Cover 🎸🐺🔥❄",
@@ -7565,6 +7908,13 @@
   "match": "exact",
   "card_artist": "INXS",
   "card_title": "Never Tear Us Apart"
+ },
+ "https://www.youtube.com/watch?v=IPBX7tP1yUU": {
+  "channel": "GuitarZero2Hero",
+  "title": "Expectations Guitar Tutorial - Lauren Jauregui Guitar Lesson 🎸 |Easy Chords + Solo + Guitar Cover|",
+  "match": "exact",
+  "card_artist": "Lauren Jauregui",
+  "card_title": "Expectations"
  },
  "https://www.youtube.com/watch?v=djMovbsExGs": {
   "channel": "GuitarZero2Hero",
@@ -7734,6 +8084,13 @@
   "card_artist": "Anne-Marie",
   "card_title": "2002"
  },
+ "https://www.youtube.com/watch?v=51kbvSP_4UA": {
+  "channel": "GuitarZero2Hero",
+  "title": "Use Somebody Guitar Tutorial - Kings Of Leon Guitar Lesson 🎸 |Tabs + Solo + Guitar Cover|",
+  "match": "exact",
+  "card_artist": "Kings Of Leon",
+  "card_title": "Use Somebody"
+ },
  "https://www.youtube.com/watch?v=j4m-MAGpO7Y": {
   "channel": "GuitarZero2Hero",
   "title": "Bloodstream Guitar Tutorial - Ed Sheeran Guitar Lesson  🎸|Fingerpicking + Chords + Guitar Cover|",
@@ -7804,6 +8161,13 @@
   "card_artist": "John Mayer",
   "card_title": "Free Fallin"
  },
+ "https://www.youtube.com/watch?v=MSFJO7jbiyY": {
+  "channel": "GuitarZero2Hero",
+  "title": "Boyfriend Guitar Tutorial - Justin Bieber Acoustic Guitar Lesson 🎸 |Tabs + Chords + Guitar Cover|",
+  "match": "exact",
+  "card_artist": "Justin Bieber",
+  "card_title": "Boyfriend"
+ },
  "https://www.youtube.com/watch?v=swpSb7w-Ftk": {
   "channel": "GuitarZero2Hero",
   "title": "21 Guns Guitar Tutorial - Green Day Guitar Lesson 🎸 |Tabs + Solo + Guitar Cover|",
@@ -7832,6 +8196,13 @@
   "card_artist": "Nirvana",
   "card_title": "Polly"
  },
+ "https://www.youtube.com/watch?v=N7oQcdtc8jY": {
+  "channel": "GuitarZero2Hero",
+  "title": "Issues Guitar Tutorial - Julia Michaels Guitar Lesson 🎸 |Easy Chords + Guitar Cover|",
+  "match": "exact",
+  "card_artist": "Julia Michaels",
+  "card_title": "Issues"
+ },
  "https://www.youtube.com/watch?v=3LwnO7LvOcY": {
   "channel": "GuitarZero2Hero",
   "title": "Snuff Guitar Tutorial - Slipknot Guitar Lesson 🎸 |Easy Chords + Tab + Guitar Cover|",
@@ -7846,6 +8217,13 @@
   "card_artist": "Ed Sheeran",
   "card_title": "Hearts Don't Break Around Here"
  },
+ "https://www.youtube.com/watch?v=irsiUww12tA": {
+  "channel": "GuitarZero2Hero",
+  "title": "As Long As You Love Me Acoustic Guitar Tutorial - Justin Bieber Guitar Lesson 🎸 |Chords + Tabs|",
+  "match": "exact",
+  "card_artist": "Justin Bieber",
+  "card_title": "As Long As You Love Me"
+ },
  "https://www.youtube.com/watch?v=0AzS6I05qDk": {
   "channel": "GuitarZero2Hero",
   "title": "Thunder Guitar Tutorial - Imagine Dragons Guitar Lesson 🎸 |Chords + Tabs + Cover|",
@@ -7859,6 +8237,13 @@
   "match": "exact",
   "card_artist": "Linkin Park",
   "card_title": "Shadow Of The Day"
+ },
+ "https://www.youtube.com/watch?v=4FW1nVB6zow": {
+  "channel": "GuitarZero2Hero",
+  "title": "Brother Guitar Tutorial - Kodaline Guitar Lesson 🎸 |Chords + Guitar Cover|",
+  "match": "exact",
+  "card_artist": "Kodaline",
+  "card_title": "Brother"
  },
  "https://www.youtube.com/watch?v=fFbDvmZ7XWo": {
   "channel": "GuitarZero2Hero",
@@ -7894,6 +8279,13 @@
   "match": "exact",
   "card_artist": "Clean Bandit Zara Larsson",
   "card_title": "Symphony"
+ },
+ "https://www.youtube.com/watch?v=yTXwBDHxepA": {
+  "channel": "GuitarZero2Hero",
+  "title": "All I Want Guitar Tutorial - Kodaline Guitar Lesson 🎸 |Easy Chords + Tabs + No Capo|",
+  "match": "exact",
+  "card_artist": "Kodaline",
+  "card_title": "All I Want"
  },
  "https://www.youtube.com/watch?v=eh6QleuKRuc": {
   "channel": "GuitarZero2Hero",
@@ -8021,6 +8413,13 @@
   "card_artist": "Ed Sheeran",
   "card_title": "How Would You Feel"
  },
+ "https://www.youtube.com/watch?v=s421dqCzFyw": {
+  "channel": "GuitarZero2Hero",
+  "title": "High Hopes Guitar Tutorial - Kodaline Guitar Lesson 🎸 |Easy Chords + Guitar Cover|",
+  "match": "exact",
+  "card_artist": "Kodaline",
+  "card_title": "High Hopes"
+ },
  "https://www.youtube.com/watch?v=JRjtvO88Wto": {
   "channel": "GuitarZero2Hero",
   "title": "Yellow Guitar Tutorial - Coldplay Guitar Lesson 🎸 |Studio Version + Easy Version + Guitar Cover|",
@@ -8041,6 +8440,13 @@
   "match": "exact",
   "card_artist": "John Mayer",
   "card_title": "Love On The Weekend"
+ },
+ "https://www.youtube.com/watch?v=Ywp8hVlgyUQ": {
+  "channel": "GuitarZero2Hero",
+  "title": "Hallelujah Guitar Tutorial - Leonard Cohen Guitar Lesson: Fingerpicking + Easy Chords + Guitar Cover",
+  "match": "exact",
+  "card_artist": "Leonard Cohen",
+  "card_title": "Hallelujah"
  },
  "https://www.youtube.com/watch?v=VWFjgFJsJ7E": {
   "channel": "GuitarZero2Hero",
@@ -8153,6 +8559,13 @@
   "match": "exact",
   "card_artist": "Tracy Chapman",
   "card_title": "Fast Car"
+ },
+ "https://www.youtube.com/watch?v=Gb50IDe1fRo": {
+  "channel": "GuitarZero2Hero",
+  "title": "Love Yourself Guitar Tutorial Justin Bieber Guitar Lesson (Easy Version + Studio Version)",
+  "match": "exact",
+  "card_artist": "Justin Bieber",
+  "card_title": "Love Yourself"
  },
  "https://www.youtube.com/watch?v=BtUGGIsL0QI": {
   "channel": "Rockin Tabs",
@@ -8553,6 +8966,13 @@
   "card_artist": "The Rolling Stones",
   "card_title": "Paint It Black"
  },
+ "https://www.youtube.com/watch?v=sCltrQ_-XyM": {
+  "channel": "De Gaspari Guitar",
+  "title": "Don't Cry | Guitar Cover Tab | Guitar Solo Lesson | Backing Track with Vocals 🎸 GUNS N' ROSES",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Don't Cry"
+ },
  "https://www.youtube.com/watch?v=u1otnPHbtO8": {
   "channel": "De Gaspari Guitar",
   "title": "Californication | Guitar Cover Tab | Solo Lesson | Backing Track with Vocals 🎸 RED HOT CHILI PEPPERS",
@@ -8776,6 +9196,13 @@
   "match": "exact",
   "card_artist": "Foo Fighters",
   "card_title": "Everlong"
+ },
+ "https://www.youtube.com/watch?v=YPmFMDuLY9I": {
+  "channel": "De Gaspari Guitar",
+  "title": "Don't Cry | Guitar Solo Lesson | Guitar Cover Tab 🎸 GUNS N' ROSES",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Don't Cry"
  },
  "https://www.youtube.com/watch?v=Aos_CpcKMkY": {
   "channel": "De Gaspari Guitar",
@@ -9141,12 +9568,54 @@
   "card_artist": "Ed Sheeran",
   "card_title": "Afterglow"
  },
+ "https://www.youtube.com/watch?v=-vM6XLes4Dk": {
+  "channel": "Gareth Evans",
+  "title": "Somewhere Only We Know / Keane (Fingerstyle Guitar)",
+  "match": "exact",
+  "card_artist": "Keane",
+  "card_title": "Somewhere Only We Know"
+ },
+ "https://www.youtube.com/watch?v=tpYwlQJMzOg": {
+  "channel": "Gareth Evans",
+  "title": "Before You Go (Lewis Capaldi) - Fingerstyle Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Lewis Capaldi",
+  "card_title": "Before You Go"
+ },
+ "https://www.youtube.com/watch?v=M8gRa_3Dkqc": {
+  "channel": "Gareth Evans",
+  "title": "Before You Go (Lewis Capaldi) - Fingerstyle Guitar Cover",
+  "match": "exact",
+  "card_artist": "Lewis Capaldi",
+  "card_title": "Before You Go"
+ },
+ "https://www.youtube.com/watch?v=gKLsH4X7c5Q": {
+  "channel": "Gareth Evans",
+  "title": "Someone You Loved - Lewis Capaldi | Solo Fingerstyle Guitar",
+  "match": "exact",
+  "card_artist": "Lewis Capaldi",
+  "card_title": "Someone You Loved"
+ },
  "https://www.youtube.com/watch?v=55c3YcpP28U": {
   "channel": "Gareth Evans",
   "title": "Sweet Creature - Harry Styles (Acoustic Cover) | Gareth & Emmi",
   "match": "exact",
   "card_artist": "Harry Styles",
   "card_title": "Sweet Creature"
+ },
+ "https://www.youtube.com/watch?v=6JmwlSACLIg": {
+  "channel": "Gareth Evans",
+  "title": "Love Yourself | Justin Bieber | Guitar Lesson & Tabs",
+  "match": "exact",
+  "card_artist": "Justin Bieber",
+  "card_title": "Love Yourself"
+ },
+ "https://www.youtube.com/watch?v=g1dXIaw5shs": {
+  "channel": "Gareth Evans",
+  "title": "Love Yourself - Justin Bieber (Fingerstyle Guitar)",
+  "match": "exact",
+  "card_artist": "Justin Bieber",
+  "card_title": "Love Yourself"
  },
  "https://www.youtube.com/watch?v=WLsCqc73sHE": {
   "channel": "Gareth Evans",
@@ -9378,6 +9847,13 @@
   "match": "exact",
   "card_artist": "Green Day",
   "card_title": "American Idiot"
+ },
+ "https://www.youtube.com/watch?v=A-h11rGGCqw": {
+  "channel": "Kevin Balke",
+  "title": "Kings of Leon - Use Somebody | Guitar Tabs Tutorial",
+  "match": "exact",
+  "card_artist": "Kings Of Leon",
+  "card_title": "Use Somebody"
  },
  "https://www.youtube.com/watch?v=dCmr4zf9UWg": {
   "channel": "Kevin Balke",
@@ -10366,6 +10842,27 @@
   "card_artist": "BTS",
   "card_title": "Fake Love"
  },
+ "https://www.youtube.com/watch?v=Npkok52CQ00": {
+  "channel": "Mike Atsushi",
+  "title": "Love Yourself | with TABS |【Guitar Cover】|©Justin Bieber",
+  "match": "exact",
+  "card_artist": "Justin Bieber",
+  "card_title": "Love Yourself"
+ },
+ "https://www.youtube.com/watch?v=HcbuUsrRSCc": {
+  "channel": "Mike Atsushi",
+  "title": "One Less Lonely Girl | with TABS |【Guitar Cover】|©Justin Bieber",
+  "match": "exact",
+  "card_artist": "Justin Bieber",
+  "card_title": "Lonely"
+ },
+ "https://www.youtube.com/watch?v=WjtsW2c-iOA": {
+  "channel": "Mike Atsushi",
+  "title": "From The Start | with TABS |【Guitar Solo Cover】|©Laufey",
+  "match": "exact",
+  "card_artist": "Laufey",
+  "card_title": "From The Start"
+ },
  "https://www.youtube.com/watch?v=hVTx5JQetr0": {
   "channel": "Mike Atsushi",
   "title": "Viva la Vida | with TABS |【Guitar Cover】|©Coldplay",
@@ -10435,6 +10932,13 @@
   "match": "exact",
   "card_artist": "Radiohead",
   "card_title": "Fake Plastic Trees"
+ },
+ "https://www.youtube.com/watch?v=9iWGcVoutSU": {
+  "channel": "Mike Atsushi",
+  "title": "DAISIES |©Justin Bieber |【Guitar Cover】with TABS",
+  "match": "exact",
+  "card_artist": "Justin Bieber",
+  "card_title": "DAISIES"
  },
  "https://www.youtube.com/watch?v=1S3GUIWvcNY": {
   "channel": "Mike Atsushi",
@@ -10583,6 +11087,13 @@
   "card_artist": "Frank Sinatra",
   "card_title": "Fly Me To The Moon"
  },
+ "https://www.youtube.com/watch?v=wvWNXoFw83k": {
+  "channel": "Mike Atsushi",
+  "title": "From The Start |©Laufey |【Guitar Cover】with TABS",
+  "match": "exact",
+  "card_artist": "Laufey",
+  "card_title": "From The Start"
+ },
  "https://www.youtube.com/watch?v=--_1k59TUFU": {
   "channel": "Mike Atsushi",
   "title": "I Wanna Be Yours |©Arctic Monkeys |【Guitar Cover】with TABS",
@@ -10632,6 +11143,13 @@
   "card_artist": "George Michael",
   "card_title": "Careless Whisper"
  },
+ "https://www.youtube.com/watch?v=jP9XdMFAESw": {
+  "channel": "Mike Atsushi",
+  "title": "Ghost |©Justin Bieber |【Guitar Cover】with TABS",
+  "match": "exact",
+  "card_artist": "Justin Bieber",
+  "card_title": "Ghost"
+ },
  "https://www.youtube.com/watch?v=IVnanJei8Ow": {
   "channel": "Mike Atsushi",
   "title": "I'll Be |©Edwin McCain |【Guitar Cover】with TABS",
@@ -10659,6 +11177,13 @@
   "match": "exact",
   "card_artist": "James Arthur Anne Marie",
   "card_title": "Rewrite The Stars"
+ },
+ "https://www.youtube.com/watch?v=SK3a1YSWWEI": {
+  "channel": "Mike Atsushi",
+  "title": "Somewhere Only We Know | ©Keane |【Guitar Cover】with TABS",
+  "match": "exact",
+  "card_artist": "Keane",
+  "card_title": "Somewhere Only We Know"
  },
  "https://www.youtube.com/watch?v=dlvstNbQaCY": {
   "channel": "Mike Atsushi",
@@ -11297,6 +11822,13 @@
   "card_artist": "Bob Marley",
   "card_title": "Three Little Birds"
  },
+ "https://www.youtube.com/watch?v=x1yEFzM9KoM": {
+  "channel": "SAW",
+  "title": "Slow Tempo ‼️ Use Somebody ~ Kings Of Leon (Easy Fingerstyle Guitar TAB)",
+  "match": "exact",
+  "card_artist": "Kings Of Leon",
+  "card_title": "Use Somebody"
+ },
  "https://www.youtube.com/watch?v=TAW_9L1ksMk": {
   "channel": "SAW",
   "title": "( Backing Track ) Better Together - Jack Johnson | EASY Guitar Lessons TAB - Guitar Tutorial",
@@ -11780,6 +12312,13 @@
   "card_artist": "Nirvana",
   "card_title": "Smells Like Teen Spirit"
  },
+ "https://www.youtube.com/watch?v=Ltl4a-VYQd4": {
+  "channel": "SAW",
+  "title": "(Slow Tempo) Someone You Loved - Lewis Capaldi (Emotional Ballad Cover) | Easy Fingerstyle Guitar",
+  "match": "exact",
+  "card_artist": "Lewis Capaldi",
+  "card_title": "Someone You Loved"
+ },
  "https://www.youtube.com/watch?v=_x0uxGqFB4E": {
   "channel": "SAW",
   "title": "( Slow Tempo ) With or Without You – Fingerstyle Guitar Cover (U2)",
@@ -11870,6 +12409,27 @@
   "match": "exact",
   "card_artist": "Tracy Chapman",
   "card_title": "Fast Car"
+ },
+ "https://www.youtube.com/watch?v=3KapZiGuN9Q": {
+  "channel": "SAW",
+  "title": "Backing Track ~ Use Somebody ~ Kings Of Leon (Easy Fingerstyle Guitar TAB)",
+  "match": "exact",
+  "card_artist": "Kings Of Leon",
+  "card_title": "Use Somebody"
+ },
+ "https://www.youtube.com/watch?v=QM7QSVrHo6Q": {
+  "channel": "SAW",
+  "title": "Melody ~ Use Somebody ~ Kings Of Leon (Easy Fingerstyle Guitar TAB)",
+  "match": "exact",
+  "card_artist": "Kings Of Leon",
+  "card_title": "Use Somebody"
+ },
+ "https://www.youtube.com/watch?v=h0cBmoYznV4": {
+  "channel": "SAW",
+  "title": "Use Somebody ~ Kings Of Leon (Easy Fingerstyle Guitar TAB)",
+  "match": "exact",
+  "card_artist": "Kings Of Leon",
+  "card_title": "Use Somebody"
  },
  "https://www.youtube.com/watch?v=ohD5daM4AkI": {
   "channel": "SAW",
@@ -12066,6 +12626,27 @@
   "match": "exact",
   "card_artist": "Bee Gees",
   "card_title": "How Deep Is Your Love"
+ },
+ "https://www.youtube.com/watch?v=7m1SfR6137c": {
+  "channel": "SAW",
+  "title": "(Melody) Don't Cry - Guns N' Roses  - Super Easy Fingerstyle Guitar TAB",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Don't Cry"
+ },
+ "https://www.youtube.com/watch?v=1a_oZhWW0HM": {
+  "channel": "SAW",
+  "title": "(Backing Track) Don't Cry - Guns N' Roses  - Super Easy Fingerstyle Guitar TAB",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Don't Cry"
+ },
+ "https://www.youtube.com/watch?v=vqEagexWIC4": {
+  "channel": "SAW",
+  "title": "Don't Cry - Guns N' Roses  - Super Easy Fingerstyle Guitar TAB",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Don't Cry"
  },
  "https://www.youtube.com/watch?v=YNtLuRAi-XA": {
   "channel": "SAW",
@@ -12290,6 +12871,20 @@
   "match": "exact",
   "card_artist": "The Rolling Stones",
   "card_title": "Angie"
+ },
+ "https://www.youtube.com/watch?v=soCtXgjv67E": {
+  "channel": "SAW",
+  "title": "Guitar Backing track - Someone You Loved - Lewis Capaldi  | Easy Fingerstyle Guitar TAB",
+  "match": "exact",
+  "card_artist": "Lewis Capaldi",
+  "card_title": "Someone You Loved"
+ },
+ "https://www.youtube.com/watch?v=4UzSec2S7n0": {
+  "channel": "SAW",
+  "title": "Someone You Loved - Lewis Capaldi  | Easy Fingerstyle Guitar TAB",
+  "match": "exact",
+  "card_artist": "Lewis Capaldi",
+  "card_title": "Someone You Loved"
  },
  "https://www.youtube.com/watch?v=LDS8Ae_POck": {
   "channel": "SAW",
@@ -13089,6 +13684,20 @@
   "card_artist": "Billie Eilish",
   "card_title": "No Time to Die"
  },
+ "https://www.youtube.com/watch?v=Zukqxnjp85w": {
+  "channel": "Fiddling with my Whistle",
+  "title": "Before You Go - Lewis Capaldi - Violin - Play Along Tab Tutorial",
+  "match": "exact",
+  "card_artist": "Lewis Capaldi",
+  "card_title": "Before You Go"
+ },
+ "https://www.youtube.com/watch?v=WPuQkHSLLfo": {
+  "channel": "Fiddling with my Whistle",
+  "title": "Before You Go - Lewis Capaldi - Tin Whistle - Play Along Tab Tutorial",
+  "match": "exact",
+  "card_artist": "Lewis Capaldi",
+  "card_title": "Before You Go"
+ },
  "https://www.youtube.com/watch?v=6b6YNBvfsoI": {
   "channel": "Fiddling with my Whistle",
   "title": "I see Fire - Ed Sheeran - Violin - Play Along Tab Tutorial",
@@ -13130,6 +13739,34 @@
   "match": "exact",
   "card_artist": "Pink Floyd",
   "card_title": "Wish You Were Here"
+ },
+ "https://www.youtube.com/watch?v=jrptt3XJQug": {
+  "channel": "Fiddling with my Whistle",
+  "title": "Somewhere Only We Know - Keane - Violin - Play Along Tab Tutorial",
+  "match": "exact",
+  "card_artist": "Keane",
+  "card_title": "Somewhere Only We Know"
+ },
+ "https://www.youtube.com/watch?v=JWZKtG7Rt2I": {
+  "channel": "Fiddling with my Whistle",
+  "title": "Somewhere Only We Know - Keane - Tin Whistle - Play Along Tab Tutorial",
+  "match": "exact",
+  "card_artist": "Keane",
+  "card_title": "Somewhere Only We Know"
+ },
+ "https://www.youtube.com/watch?v=YppbRbWYQVo": {
+  "channel": "Fiddling with my Whistle",
+  "title": "Dust in the Wind - Kansas - Violin - Play Along Tab Tutorial",
+  "match": "exact",
+  "card_artist": "Kansas",
+  "card_title": "Dust In The Wind"
+ },
+ "https://www.youtube.com/watch?v=oKfmngACOB0": {
+  "channel": "Fiddling with my Whistle",
+  "title": "Dust in the Wind - Kansas - Tin Whistle - Play Along Tab Tutorial",
+  "match": "exact",
+  "card_artist": "Kansas",
+  "card_title": "Dust In The Wind"
  },
  "https://www.youtube.com/watch?v=JjJ3-jFK-gw": {
   "channel": "Fiddling with my Whistle",
@@ -13243,6 +13880,20 @@
   "card_artist": "John Denver",
   "card_title": "Take Me Home Country Roads"
  },
+ "https://www.youtube.com/watch?v=yheeIf7ncxw": {
+  "channel": "Fiddling with my Whistle",
+  "title": "Someone You Loved - Lewis Capaldi - Violin - Play Along Tab Tutorial",
+  "match": "exact",
+  "card_artist": "Lewis Capaldi",
+  "card_title": "Someone You Loved"
+ },
+ "https://www.youtube.com/watch?v=oy1fhNoEkaY": {
+  "channel": "Fiddling with my Whistle",
+  "title": "Someone You Loved - Lewis Capaldi - Tin Whistle - Play Along Tab Tutorial",
+  "match": "exact",
+  "card_artist": "Lewis Capaldi",
+  "card_title": "Someone You Loved"
+ },
  "https://www.youtube.com/watch?v=ikuSw48xUKg": {
   "channel": "Fiddling with my Whistle",
   "title": "I Don't Care - Ed Sheeran & Justin Bieber - Violin - Play Along Tab Tutorial",
@@ -13298,6 +13949,20 @@
   "match": "exact",
   "card_artist": "Guns N' Roses",
   "card_title": "Sweet Child O' Mine"
+ },
+ "https://www.youtube.com/watch?v=U68nfdd31xU": {
+  "channel": "Fiddling with my Whistle",
+  "title": "True Colors - Timberlake - Kendrick - Trolls - Violin - Play Along Tab Tutorial",
+  "match": "exact",
+  "card_artist": "Justin Timberlake Anna Kendrick",
+  "card_title": "True Colors"
+ },
+ "https://www.youtube.com/watch?v=J_UW3aLtPnU": {
+  "channel": "Fiddling with my Whistle",
+  "title": "True Colors - Timberlake - Kendrick - Trolls - Tin Whistle - Play Along Tab Tutorial",
+  "match": "exact",
+  "card_artist": "Justin Timberlake Anna Kendrick",
+  "card_title": "True Colors"
  },
  "https://www.youtube.com/watch?v=Iz9usiJoz8s": {
   "channel": "Fiddling with my Whistle",
@@ -13536,6 +14201,13 @@
   "match": "exact",
   "card_artist": "R.E.M.",
   "card_title": "Losing My Religion"
+ },
+ "https://www.youtube.com/watch?v=x4PtZ40mZwM": {
+  "channel": "Yoni Schlesinger",
+  "title": "Don't Cry (Guns N' Roses)- Acoustic Cover (+ Tutorial & Tabs)",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Don't Cry"
  },
  "https://www.youtube.com/watch?v=yVQY6z7lyQ8": {
   "channel": "Yoni Schlesinger",
@@ -14090,6 +14762,27 @@
   "card_artist": "Elvis Presley",
   "card_title": "Can't Help Falling In Love"
  },
+ "https://www.youtube.com/watch?v=fxho8NYUeHI": {
+  "channel": "EZ Song Lessons",
+  "title": "Use Somebody - Kings of Leon [UKULELE Rhythm/Chords Cover/Lesson/Arrangement with TABs/Scores]",
+  "match": "exact",
+  "card_artist": "Kings Of Leon",
+  "card_title": "Use Somebody"
+ },
+ "https://www.youtube.com/watch?v=I1v4iCE3lhg": {
+  "channel": "EZ Song Lessons",
+  "title": "Use Somebody - Kings of Leon [UKULELE Melody Cover/Lesson/Arrangement with TABs/Scores]",
+  "match": "exact",
+  "card_artist": "Kings Of Leon",
+  "card_title": "Use Somebody"
+ },
+ "https://www.youtube.com/watch?v=ywsciq9QULM": {
+  "channel": "EZ Song Lessons",
+  "title": "Use Somebody - Kings of Leon [UKULELE DUET & karaoke]",
+  "match": "exact",
+  "card_artist": "Kings Of Leon",
+  "card_title": "Use Somebody"
+ },
  "https://www.youtube.com/watch?v=uBxgOXbmEI0": {
   "channel": "EZ Song Lessons",
   "title": "In the End - Linkin Park [Bass Cover/Playthrough/Lesson with TAB/Score]",
@@ -14187,6 +14880,20 @@
   "match": "exact",
   "card_artist": "Fall Out Boy",
   "card_title": "Dance Dance"
+ },
+ "https://www.youtube.com/watch?v=K1E15YlN_P0": {
+  "channel": "EZ Song Lessons",
+  "title": "Love Yourself - Justin Bieber [Melody/Vocal line - All Bass Cover with Score/TAB]",
+  "match": "exact",
+  "card_artist": "Justin Bieber",
+  "card_title": "Love Yourself"
+ },
+ "https://www.youtube.com/watch?v=HATjLy6SYeg": {
+  "channel": "EZ Song Lessons",
+  "title": "Love Yourself - Justin Bieber  [All Bass Cover with Score/TAB]",
+  "match": "exact",
+  "card_artist": "Justin Bieber",
+  "card_title": "Love Yourself"
  },
  "https://www.youtube.com/watch?v=_oFK16pyIs0": {
   "channel": "Bayou Stage",
@@ -14559,6 +15266,20 @@
   "card_artist": "Coldplay",
   "card_title": "Viva La Vida"
  },
+ "https://www.youtube.com/watch?v=XaFvC4o-SBs": {
+  "channel": "christianvib",
+  "title": "Someone You Loved - Lewis Capaldi PIANO SUPER FACIL  | Christianvib Clases de Piano",
+  "match": "exact",
+  "card_artist": "Lewis Capaldi",
+  "card_title": "Someone You Loved"
+ },
+ "https://www.youtube.com/watch?v=veGZeO0o2s8": {
+  "channel": "christianvib",
+  "title": "Someone You Loved - Lewis Capaldi 🎸 TABS + CHORDS | Christianvib Guitarra Cover",
+  "match": "exact",
+  "card_artist": "Lewis Capaldi",
+  "card_title": "Someone You Loved"
+ },
  "https://www.youtube.com/watch?v=CVdr5soVBWk": {
   "channel": "christianvib",
   "title": "21 GUNS Green Day Guitar Tutorial TABS | Cover Guitarra Christianvib",
@@ -14629,6 +15350,20 @@
   "card_artist": "Guns N' Roses",
   "card_title": "Sweet Child O' Mine"
  },
+ "https://www.youtube.com/watch?v=0vTF0S0XZyQ": {
+  "channel": "christianvib",
+  "title": "Don't Cry Solo | Guns 'N Roses | Acustico Guitarra Cover Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Don't Cry"
+ },
+ "https://www.youtube.com/watch?v=H0n9QOg-aKw": {
+  "channel": "christianvib",
+  "title": "Don't Cry GUNS N ROSES | Christianvib Cover Guitarra SOLO",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Don't Cry"
+ },
  "https://www.youtube.com/watch?v=_kSD2Rzwwrk": {
   "channel": "christianvib",
   "title": "Nothing Else Matters METALLICA | Christianvib Guitarra Cover SOLO",
@@ -14685,6 +15420,20 @@
   "card_artist": "Metallica",
   "card_title": "Enter Sandman"
  },
+ "https://www.youtube.com/watch?v=fGxM4WPIViI": {
+  "channel": "christianvib",
+  "title": "Love Yourself Justin Bieber Guitar Lesson Tutorial Chords | Demo Christianvib",
+  "match": "exact",
+  "card_artist": "Justin Bieber",
+  "card_title": "Love Yourself"
+ },
+ "https://www.youtube.com/watch?v=QzK8oflkG-Q": {
+  "channel": "christianvib",
+  "title": "Como tocar LOVE YOURSELF en Guitarra | Justin Bieber VERSION ORIGINAL",
+  "match": "exact",
+  "card_artist": "Justin Bieber",
+  "card_title": "Love Yourself"
+ },
  "https://www.youtube.com/watch?v=iQ190VDmt5k": {
   "channel": "christianvib",
   "title": "How to Play The Pretender by FOO FIGHTERS on Acoustic or Electric Guitar | COMPLETE Tutorial",
@@ -14740,6 +15489,13 @@
   "match": "exact",
   "card_artist": "Red Hot Chili Peppers",
   "card_title": "Otherside"
+ },
+ "https://www.youtube.com/watch?v=AorRwdMexsc": {
+  "channel": "christianvib",
+  "title": "Cómo tocar \"Don't Cry\" de Guns N' Roses en Guitarra Eléctrica (HD) Tutorial - Christianvib",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Don't Cry"
  },
  "https://www.youtube.com/watch?v=av4rmpd-w5o": {
   "channel": "christianvib",
@@ -14901,6 +15657,13 @@
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "About A Girl"
+ },
+ "https://www.youtube.com/watch?v=h7HlBpzfUqw": {
+  "channel": "christianvib",
+  "title": "Cómo tocar \"Don't Cry\" de Guns N' Roses en Guitarra Acústica (HD) Tutorial - Christianvib",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Don't Cry"
  },
  "https://www.youtube.com/watch?v=NDVgDhxDRHk": {
   "channel": "christianvib",
@@ -15084,6 +15847,13 @@
   "card_artist": "Tracy Chapman",
   "card_title": "Fast Car"
  },
+ "https://www.youtube.com/watch?v=S3_G-qOPoGY": {
+  "channel": "Corey Heuvel",
+  "title": "Dust in the Wind | Kansas (cover)",
+  "match": "exact",
+  "card_artist": "Kansas",
+  "card_title": "Dust In The Wind"
+ },
  "https://www.youtube.com/watch?v=XCjY2hQHSm4": {
   "channel": "Corey Heuvel",
   "title": "Dreams - Fleetwood Mac (acoustic cover)",
@@ -15154,6 +15924,13 @@
   "card_artist": "Enrique Iglesias",
   "card_title": "Hero"
  },
+ "https://www.youtube.com/watch?v=9d4U2dr4snE": {
+  "channel": "Soumyajit Bhattacharya",
+  "title": "Guns N' Roses - Don't Cry Guitar Instrumental Lesson With Guitar Tab",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Don't Cry"
+ },
  "https://www.youtube.com/watch?v=CfdYIgaUI6c": {
   "channel": "Soumyajit Bhattacharya",
   "title": "John Denver - Take Me Home, Country Roads Guitar Instrumental Lesson With Guitar Tab",
@@ -15223,6 +16000,13 @@
   "match": "exact",
   "card_artist": "The Eagles",
   "card_title": "Hotel California"
+ },
+ "https://www.youtube.com/watch?v=s2vxfXAtaV0": {
+  "channel": "Soumyajit Bhattacharya",
+  "title": "Guns N' Roses - Don't Cry Guitar Solo Lesson With Guitar Tab",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Don't Cry"
  },
  "https://www.youtube.com/watch?v=bZWOntI26g8": {
   "channel": "Felipe Quintero Músic",
@@ -15511,6 +16295,13 @@
   "card_artist": "Bob Marley",
   "card_title": "Three Little Birds"
  },
+ "https://www.youtube.com/watch?v=DMB5zRxka2E": {
+  "channel": "Thomas Friedt Music",
+  "title": "HALLELUJAH | LEONARD COHEN | TAB & Sheet Music | Chords, Melody & Lyrics | Guitar Lesson | Tutorial",
+  "match": "exact",
+  "card_artist": "Leonard Cohen",
+  "card_title": "Hallelujah"
+ },
  "https://www.youtube.com/watch?v=pqcslsQiypo": {
   "channel": "Thomas Friedt Music",
   "title": "CAN'T HELP FALLING IN LOVE | ELVIS PRESLEY | Guitar Lesson | Tutorial | Sheet music & TAB",
@@ -15580,6 +16371,13 @@
   "match": "exact",
   "card_artist": "Green Day",
   "card_title": "American Idiot"
+ },
+ "https://www.youtube.com/watch?v=jR7Whl4ddSQ": {
+  "channel": "Yuuki Tsujimura",
+  "title": "Guns N' Roses - Don't Cry [GUITAR SOLO COVER] [INSTRUMENTAL COVER] by Yuuki-T",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Don't Cry"
  },
  "https://www.youtube.com/watch?v=31PykHaZAJQ": {
   "channel": "Guitar Tab Lab",
@@ -15790,6 +16588,13 @@
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Smells Like Teen Spirit"
+ },
+ "https://www.youtube.com/watch?v=FXRx2zlcCeg": {
+  "channel": "Rock Factory",
+  "title": "LEONARD COHEN - Hallelujah [CHORD PROGRESSION]",
+  "match": "exact",
+  "card_artist": "Leonard Cohen",
+  "card_title": "Hallelujah"
  },
  "https://www.youtube.com/watch?v=NAmt3EPbzeI": {
   "channel": "Rock Factory",
@@ -17156,6 +17961,13 @@
   "card_artist": "Daniel Caesar Feat H.E.R",
   "card_title": "Best Part"
  },
+ "https://www.youtube.com/watch?v=Zae5SZXN00E": {
+  "channel": "Marty Music",
+  "title": "If The World Was Ending JP Saxe (feat. Julia Michaels) Guitar Lesson + Tutorial",
+  "match": "exact",
+  "card_artist": "JP Saxe Julia Michaels",
+  "card_title": "If The World Was Ending"
+ },
  "https://www.youtube.com/watch?v=TaGGDyL5aPw": {
   "channel": "Marty Music",
   "title": "Alanis Morissette Ironic Guitar Lesson + Tutorial",
@@ -17226,6 +18038,13 @@
   "card_artist": "Death Cab For Cutie",
   "card_title": "I Will Follow You Into The Dark"
  },
+ "https://www.youtube.com/watch?v=Pqmkyc1VflQ": {
+  "channel": "Marty Music",
+  "title": "Kings Of Leon Use Somebody Guitar Lesson + Tutorial",
+  "match": "exact",
+  "card_artist": "Kings Of Leon",
+  "card_title": "Use Somebody"
+ },
  "https://www.youtube.com/watch?v=0R8bwr5fh-Q": {
   "channel": "Marty Music",
   "title": "Foo Fighters Best Of You Guitar Lesson + Tutorial",
@@ -17295,6 +18114,13 @@
   "match": "exact",
   "card_artist": "Dave Matthews Band",
   "card_title": "Crash Into Me"
+ },
+ "https://www.youtube.com/watch?v=N-xFBzN27lk": {
+  "channel": "Marty Music",
+  "title": "Lewis Capaldi Someone You Loved Guitar Lesson +Tutorial",
+  "match": "exact",
+  "card_artist": "Lewis Capaldi",
+  "card_title": "Someone You Loved"
  },
  "https://www.youtube.com/watch?v=xXdM57bt3u8": {
   "channel": "Marty Music",
@@ -17499,6 +18325,13 @@
   "card_artist": "Calum Scott",
   "card_title": "You Are The Reason"
  },
+ "https://www.youtube.com/watch?v=ZbBjxVSL1XU": {
+  "channel": "Marty Music",
+  "title": "Kodaline \"All I Want\" Guitar Lesson (Easy Acoustic)",
+  "match": "exact",
+  "card_artist": "Kodaline",
+  "card_title": "All I Want"
+ },
  "https://www.youtube.com/watch?v=ryGJpnT98-E": {
   "channel": "Marty Music",
   "title": "Red Hot Chili Peppers \"Californication\" Guitar Lesson",
@@ -17547,6 +18380,13 @@
   "match": "exact",
   "card_artist": "Rage Against The Machine",
   "card_title": "Killing In The Name"
+ },
+ "https://www.youtube.com/watch?v=_HgKJcSkviM": {
+  "channel": "Marty Music",
+  "title": "Justin Timberlake and Chris Stapleton \"Say Something\" Easy Acoustic Song Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Justin Timberlake Chris Stapleton",
+  "card_title": "Say Something"
  },
  "https://www.youtube.com/watch?v=Cda88AP_hjc": {
   "channel": "Marty Music",
@@ -17778,6 +18618,13 @@
   "match": "exact",
   "card_artist": "AC/DC",
   "card_title": "Back in Black"
+ },
+ "https://www.youtube.com/watch?v=tvwsFfmKw6A": {
+  "channel": "Marty Music",
+  "title": "Dust in the Wind Kansas Guitar Lesson + Tutorial",
+  "match": "exact",
+  "card_artist": "Kansas",
+  "card_title": "Dust In The Wind"
  },
  "https://www.youtube.com/watch?v=SY9_oEbyiVo": {
   "channel": "Marty Music",
@@ -18213,12 +19060,33 @@
   "card_artist": "Billie Eilish",
   "card_title": "Happier Than Ever"
  },
+ "https://www.youtube.com/watch?v=daq4A4HD7kw": {
+  "channel": "Easy Guitar Tabs Tutorial ",
+  "title": "Justin Bieber - Ghost (EASY guitar tutorial tab)",
+  "match": "exact",
+  "card_artist": "Justin Bieber",
+  "card_title": "Ghost"
+ },
  "https://www.youtube.com/watch?v=o4m2cURAapA": {
   "channel": "Easy Guitar Tabs Tutorial ",
   "title": "Harry Styles - As It Was (Easy Guitar Tabs Tutorial)",
   "match": "exact",
   "card_artist": "Harry Styles",
   "card_title": "As It Was"
+ },
+ "https://www.youtube.com/watch?v=-MMnlT1UZfk": {
+  "channel": "Easy Guitar Tabs Tutorial ",
+  "title": "Justin Bieber, Benny Blanco - Lonely (Easy Guitar Tabs Tutorial)",
+  "match": "exact",
+  "card_artist": "Justin Bieber",
+  "card_title": "Lonely"
+ },
+ "https://www.youtube.com/watch?v=OetcpYZF7Hw": {
+  "channel": "Easy Guitar Tabs Tutorial ",
+  "title": "Justin Bieber - Ghost (Easy Guitar Tabs Tutorial)",
+  "match": "exact",
+  "card_artist": "Justin Bieber",
+  "card_title": "Ghost"
  },
  "https://www.youtube.com/watch?v=4q7K17ffqwo": {
   "channel": "Easy Guitar Tabs Tutorial ",
@@ -18247,6 +19115,13 @@
   "match": "exact",
   "card_artist": "Ed Sheeran",
   "card_title": "Visiting Hours"
+ },
+ "https://www.youtube.com/watch?v=E2Bp28PDSEE": {
+  "channel": "Easy Guitar Tabs Tutorial ",
+  "title": "(Lewis Capaldi) someone you loved - guitar tab / cover / melody",
+  "match": "exact",
+  "card_artist": "Lewis Capaldi",
+  "card_title": "Someone You Loved"
  },
  "https://www.youtube.com/watch?v=WikPP7DLcr0": {
   "channel": "Easy Guitar Tabs Tutorial ",
@@ -18289,6 +19164,13 @@
   "match": "exact",
   "card_artist": "Dolly Parton",
   "card_title": "Jolene"
+ },
+ "https://www.youtube.com/watch?v=NWohqf_nUsA": {
+  "channel": "Martijn Deuling",
+  "title": "Guitar Solo Tutorial Don't Cry - Guns 'n Roses",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Don't Cry"
  },
  "https://www.youtube.com/watch?v=RX3QknvODRE": {
   "channel": "Will Ripley Guitar",
@@ -18359,6 +19241,27 @@
   "match": "exact",
   "card_artist": "INXS",
   "card_title": "Never Tear Us Apart"
+ },
+ "https://www.youtube.com/watch?v=A4duqPGzrlg": {
+  "channel": "Music2 Soul",
+  "title": "All I Want by Kodaline - Guitar Chords and Lyrics",
+  "match": "exact",
+  "card_artist": "Kodaline",
+  "card_title": "All I Want"
+ },
+ "https://www.youtube.com/watch?v=PV2zLTPDfeo": {
+  "channel": "Music2 Soul",
+  "title": "Issues by Julia Michaels - Easy Guitar Chords and Lyrics ~ Capo on 1st fret ~",
+  "match": "exact",
+  "card_artist": "Julia Michaels",
+  "card_title": "Issues"
+ },
+ "https://www.youtube.com/watch?v=xg0YqGCZfHA": {
+  "channel": "Music2 Soul",
+  "title": "Someone You Loved by Lewis Capaldi - Guitar Chords and Lyrics",
+  "match": "exact",
+  "card_artist": "Lewis Capaldi",
+  "card_title": "Someone You Loved"
  },
  "https://www.youtube.com/watch?v=v6VAk8B_hgo": {
   "channel": "Music2 Soul",

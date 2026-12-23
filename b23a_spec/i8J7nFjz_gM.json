@@ -1,0 +1,15 @@
+{
+ "title": "OFF MY FACE",
+ "subtitle": "Justin Bieber  ·  Guitar Cover  ·  Tabs + Chords  ·  GuitarZero2HeroExpress",
+ "out": "out_gz/Justin-Bieber-Off-My-Face.png",
+ "panels": [
+  {"label": "TAB  ·  INTRO", "t": 12, "bbox": [246, 560, 1674, 520], "png": "frames/b23a_i8J7nFjz_gM/p_12.png"},
+  {"label": "TAB  ·  VERSE", "t": 44, "bbox": [246, 560, 1674, 520], "png": "frames/b23a_i8J7nFjz_gM/p_44.png"},
+  {"label": "TAB  ·  CHORUS", "t": 64, "bbox": [246, 560, 1674, 520], "png": "frames/b23a_i8J7nFjz_gM/p_64.png"},
+  {"label": "TAB  ·  BRIDGE", "t": 108, "bbox": [246, 560, 1674, 520], "png": "frames/b23a_i8J7nFjz_gM/p_108.png"},
+  {"label": "TAB  ·  FINAL CHORUS", "t": 156, "bbox": [246, 560, 1674, 520], "png": "frames/b23a_i8J7nFjz_gM/p_156.png"},
+  {"label": "CHORUS  ·  STUDIO VERSION", "t": 250, "bbox": [246, 560, 1674, 520], "png": "frames/b23a_i8J7nFjz_gM/p_studio.png"}
+ ],
+ "note": "Chords: Intro and Verse C E Am7 G   ·   Chorus F G C G/B Am7 G   ·   Bridge Am G/B C F C Am7 G   ·   Final Chorus F G C G/B Am7 G   ·   Studio version chorus A B E B/D# C#m7 B   ·   Strumming: not shown in the video",
+ "diagram": "LETTERS"
+}

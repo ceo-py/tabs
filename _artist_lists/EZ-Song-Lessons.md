@@ -63,7 +63,7 @@
 | 57 | Benny Hill Theme | 2 | — |
 | 58 | Μοιάζεις κι εσύ σαν θάλασσα | 2 | — |
 | 59 | Can't Help Falling | 2 | — |
-| 60 | Use Somebody | 2 | — |
+| 60 | Use Somebody | 2 | ✅ 2 |
 | 61 | Heathens | 2 | — |
 | 62 | Find Me | 2 | — |
 | 63 | Linkin Park | 2 | ✅ 1 |
@@ -163,8 +163,8 @@
 | 157 | Electric 1 SOLO with /Score | 1 | — |
 | 158 | Electric 2 SOLO with /Score | 1 | — |
 | 159 | Electric SOLO with & Score | 1 | — |
-| 160 | Justin Bieber Melody/Vocal line | 1 | — |
-| 161 | All with Score/ | 1 | — |
+| 160 | Justin Bieber Melody/Vocal line | 1 | ✅ 1 |
+| 161 | All with Score/ | 1 | ✅ 1 |
 | 162 | Let it go | 1 | — |
 | 163 | Desolate Ways | 1 | — |
 | 164 | Chocolate | 1 | — |

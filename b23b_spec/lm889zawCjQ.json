@@ -1,0 +1,75 @@
+{
+ "title": "BROTHER",
+ "subtitle": "Kodaline  ·  Guitar Cover  ·  Tabs + Chords  ·  GuitarZero2HeroExpress",
+ "out": "out_gz/Kodaline-Brother.png",
+ "panels": [
+  {
+   "label": "CHORD PATTERN & COUNT  ·  VERSE 1",
+   "t": 8,
+   "bbox": [
+    826,
+    176,
+    1082,
+    144
+   ],
+   "png": "frames/b23b_lm889zawCjQ/p_verse1.png"
+  },
+  {
+   "label": "CHORD PATTERN & STRUMMING  ·  PRECHORUS",
+   "t": 28,
+   "bbox": [
+    1180,
+    108,
+    630,
+    432
+   ],
+   "png": "frames/b23b_lm889zawCjQ/p_prechorus.png"
+  },
+  {
+   "label": "CHORD PATTERN & STRUMMING  ·  CHORUS",
+   "t": 44,
+   "bbox": [
+    1180,
+    108,
+    630,
+    432
+   ],
+   "png": "frames/b23b_lm889zawCjQ/p_chorus.png"
+  },
+  {
+   "label": "CHORD PATTERN  ·  POST CHORUS",
+   "t": 60,
+   "bbox": [
+    1180,
+    108,
+    630,
+    190
+   ],
+   "png": "frames/b23b_lm889zawCjQ/p_postchorus.png"
+  },
+  {
+   "label": "CHORD PATTERN & STRUMMING  ·  VERSE 2",
+   "t": 76,
+   "bbox": [
+    1180,
+    108,
+    630,
+    432
+   ],
+   "png": "frames/b23b_lm889zawCjQ/p_verse2.png"
+  },
+  {
+   "label": "CHORD PATTERN & STRUMMING  ·  BRIDGE",
+   "t": 132,
+   "bbox": [
+    1180,
+    108,
+    630,
+    432
+   ],
+   "png": "frames/b23b_lm889zawCjQ/p_bridge.png"
+  }
+ ],
+ "note": "Chords: Verse 1 Em C G G   Prechorus Em C G D/F# / Em C G   Chorus C Em G C   Post Chorus C - Em G   Verse 2 Em C G G   Bridge C C Em D   Strumming: D-DUDUDU (prechorus, verse 2), D-D-D-DU (chorus), DDDDDDDD (bridge)",
+ "diagram": "LETTERS"
+}

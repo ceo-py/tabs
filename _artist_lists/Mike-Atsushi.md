@@ -43,7 +43,7 @@
 | 37 | Cold | 2 | — |
 | 38 | Fray | 2 | — |
 | 39 | Travis | 2 | — |
-| 40 | Ghost | 2 | — |
+| 40 | Ghost | 2 | ✅ 1 |
 | 41 | Kung Wala Ka | 2 | — |
 | 42 | I Need You | 2 | — |
 | 43 | Tad | 2 | — |
@@ -177,7 +177,7 @@
 | 171 | YUKON \| with | 1 | — |
 | 172 | What if I | 1 | — |
 | 173 | Lil Kasalanan Shortie | 1 | — |
-| 174 | Love Yourself \| | 1 | — |
+| 174 | Love Yourself \| | 1 | ✅ 1 |
 | 175 | Magnolia \| with | 1 | — |
 | 176 | Halik Sobrang Diin | 1 | — |
 | 177 | Oops!... I Did | 1 | — |
@@ -187,14 +187,14 @@
 | 181 | Your Love \| | 1 | — |
 | 182 | Visitor \| with | 1 | — |
 | 183 | Made In Japan | 1 | — |
-| 184 | One Less Lonely | 1 | — |
+| 184 | One Less Lonely | 1 | ✅ 1 |
 | 185 | Torete \| with | 1 | — |
 | 186 | Heat Waves \| | 1 | — |
 | 187 | Magkabilang Mundo \| | 1 | — |
 | 188 | Bakit Nga Ba | 1 | — |
 | 189 | New Thang \| | 1 | — |
 | 190 | Levitating \| with | 1 | — |
-| 191 | From Start \| | 1 | — |
+| 191 | From Start \| | 1 | ✅ 1 |
 | 192 | Saranggola \| with | 1 | — |
 | 193 | Babydoll \| with | 1 | — |
 | 194 | Almost Is Never | 1 | — |
@@ -350,7 +350,7 @@
 | 344 | Sunflower \|©Rex Orange | 1 | — |
 | 345 | Beautiful \|©Bazzi feat. | 1 | — |
 | 346 | Hayaan \|©Cup of | 1 | — |
-| 347 | DAISIES \|©Justin Bieber | 1 | — |
+| 347 | DAISIES \|©Justin Bieber | 1 | ✅ 1 |
 | 348 | Lia \|©Zild \| | 1 | — |
 | 349 | FORBIDDEN FRUIT \|©Tommee | 1 | — |
 | 350 | What It Sounds | 1 | — |
@@ -680,7 +680,7 @@
 | 674 | intro end of | 1 | — |
 | 675 | Fly Me Moon | 1 | ✅ 1 |
 | 676 | Saturn \|©SZA \| | 1 | — |
-| 677 | From Start \|©Laufey | 1 | — |
+| 677 | From Start \|©Laufey | 1 | ✅ 1 |
 | 678 | Binibini \|©Brownman Revival | 1 | — |
 | 679 | 14 \|©Silent Sanctuary | 1 | — |
 | 680 | Unti unti \|©Up | 1 | — |
@@ -957,7 +957,7 @@
 | 951 | Ligaya \| ©mrld | 1 | — |
 | 952 | Man Who Can't | 1 | — |
 | 953 | Breakeven \| © | 1 | — |
-| 954 | Keane | 1 | — |
+| 954 | Keane | 1 | ✅ 1 |
 | 955 | Stay \| ©Cueshé | 1 | — |
 | 956 | IKAW LANG \| | 1 | — |
 | 957 | Love \| ©Keyshia | 1 | — |

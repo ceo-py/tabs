@@ -143,7 +143,7 @@
 | 137 | Minecraft | 1 | — |
 | 138 | Coffin Dance Meme | 1 | — |
 | 139 | Pennywise | 1 | — |
-| 140 | Use Somebody | 1 | — |
+| 140 | Use Somebody | 1 | ✅ 1 |
 | 141 | MC Hammer | 1 | — |
 | 142 | Queen | 1 | — |
 | 143 | Roy Orbison | 1 | — |

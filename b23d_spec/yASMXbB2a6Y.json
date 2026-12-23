@@ -1,0 +1,64 @@
+{
+ "title": "LOVE YOURSELF",
+ "subtitle": "Justin Bieber  ·  Guitar Cover  ·  Tabs + Chords  ·  GuitarZero2HeroExpress",
+ "out": "out_gz/Justin-Bieber-Love-Yourself.png",
+ "panels": [
+  {
+   "label": "TAB  ·  VERSE",
+   "t": 10,
+   "bbox": [
+    246,
+    560,
+    1672,
+    516
+   ],
+   "png": "frames/b23d_yASMXbB2a6Y/p_verse.png"
+  },
+  {
+   "label": "TAB  ·  CHORUS",
+   "t": 64,
+   "bbox": [
+    246,
+    560,
+    1672,
+    516
+   ],
+   "png": "frames/b23d_yASMXbB2a6Y/p_chorus.png"
+  },
+  {
+   "label": "TAB  ·  BREAK",
+   "t": 160,
+   "bbox": [
+    246,
+    560,
+    1672,
+    516
+   ],
+   "png": "frames/b23d_yASMXbB2a6Y/p_break.png"
+  },
+  {
+   "label": "TAB  ·  FINAL CHORUS",
+   "t": 214,
+   "bbox": [
+    246,
+    560,
+    1672,
+    516
+   ],
+   "png": "frames/b23d_yASMXbB2a6Y/p_finalchorus.png"
+  },
+  {
+   "label": "CHORD PATTERN & STRUMMING  ·  PRECHORUS",
+   "t": 276,
+   "bbox": [
+    248,
+    560,
+    1670,
+    516
+   ],
+   "png": "frames/b23d_yASMXbB2a6Y/p_prechorus.png"
+  }
+ ],
+ "note": "Chords: VERSE E B/Eb C#m F#m; CHORUS / BREAK / FINAL CHORUS E B C#m A; PRECHORUS Am F C G (x2)   Strumming: PRECHORUS panel shows the row D -- U X - D ----- X ---, the highlighted strum marks the chord change",
+ "diagram": "LETTERS"
+}

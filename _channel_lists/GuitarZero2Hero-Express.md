@@ -59,7 +59,7 @@
 | 51 | [Enter Sandman Guitar Cover Metallica 🎸\|Kirk & James' Parts + Wah + TAB\|](https://www.youtube.com/watch?v=Jfcvloq3bzs) | TAB METAL COVER | ✅ Metallica — Enter Sandman |
 | 52 | [3AM Guitar Cover Matchbox Twenty 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=qWLKGrpXHUE) | TAB COVER | — |
 | 53 | [(I Can't Get No) Satisfaction Guitar Cover The Rolling Stones 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=w92cqb5uuwo) | TAB COVER | ✅ The Rolling Stones — (I Can't Get No) Satisfaction |
-| 54 | [DAISIES Guitar Cover Justin Bieber 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=Hfwi-fAsT9I) | TAB COVER | — |
+| 54 | [DAISIES Guitar Cover Justin Bieber 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=Hfwi-fAsT9I) | TAB COVER | ✅ Justin Bieber — DAISIES |
 | 55 | [Cigarette Daydreams Guitar Cover Cage The Elephant 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=ebAKSXveXNw) | TAB COVER | ✅ Cage The Elephant — Cigarette Daydreams |
 | 56 | [God Only Knows Guitar Cover The Beach Boys 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=8s4GwBYfeDk) | TAB COVER | — |
 | 57 | [Complicated Guitar Cover Avril Lavigne 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=fHp3B-xgRNE) | TAB COVER | ✅ Avril Lavigne — Complicated |
@@ -134,7 +134,7 @@
 | 126 | [A Horse With No Name Guitar Cover America 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=YirmKgJ0h44) | TAB COVER | ✅ America — A Horse With No Name |
 | 127 | [Stick Season Guitar Cover Noah Kahan 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=HPvZMkoR_m4) | TAB COVER | — |
 | 128 | [Now And Then Guitar Cover The Beatles 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=GUD6qxFOj7M) | TAB COVER | — |
-| 129 | [From The Start Guitar Cover Laufey 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=MxQL8qDETlY) | TAB COVER | — |
+| 129 | [From The Start Guitar Cover Laufey 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=MxQL8qDETlY) | TAB COVER | ✅ Laufey — From The Start |
 | 130 | [I'm Not Okay I Promise Guitar Cover My Chemical Romance 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=9bNCHQppJX0) | TAB COVER | — |
 | 131 | [Lovely Guitar Cover Billie Eilish 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=1MRVR_c7qQw) | TAB COVER | ✅ Billie Eilish — Lovely |
 | 132 | [Take Me Out Guitar Cover Franz Ferdinand 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=azRhmCZfSPw) | TAB COVER | ✅ Franz Ferdinand — Take Me Out |
@@ -193,10 +193,10 @@
 | 185 | [No Surprises Guitar Cover Radiohead 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=FJq0qfTcGok) | TAB ALT COVER | ✅ Radiohead — No Surprises |
 | 186 | [What's My Age Again Guitar Cover Blink-182 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=l7j7KYSD8PM) | TAB ALT COVER | ✅ Blink-182 — What's My Age Again |
 | 187 | [Best Of You Guitar Cover Foo Fighters 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=c_BH-5ppsVE) | TAB ALT COVER | ✅ Foo Fighters — Best Of You |
-| 188 | [Forget Me Guitar Cover Lewis Capaldi 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=XLpnKdqSkj8) | TAB COVER | — |
+| 188 | [Forget Me Guitar Cover Lewis Capaldi 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=XLpnKdqSkj8) | TAB COVER | ✅ Lewis Capaldi — Forget Me |
 | 189 | [Lithium Guitar Cover Nirvana 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=NF7xSm-WC4c) | TAB GRUNGE ALT COVER | ✅ Nirvana — Lithium |
 | 190 | [Edging Guitar Cover Blink-182 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=Amc1SCYFwmU) | TAB ALT COVER | ✅ Blink-182 — Edging |
-| 191 | [Pointless Guitar Cover Lewis Capaldi 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=-s5TXyaTyBQ) | TAB COVER | — |
+| 191 | [Pointless Guitar Cover Lewis Capaldi 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=-s5TXyaTyBQ) | TAB COVER | ✅ Lewis Capaldi — Pointless |
 | 192 | [Feliz Navidad Guitar Cover José Feliciano 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=FYjcPj2WNTY) | TAB COVER | ✅ José Feliciano — Feliz Navidad |
 | 193 | [Something In The Orange Guitar Cover Zach Bryan 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=DTYP8ldrGZA) | TAB COVER | — |
 | 194 | [Another Love Guitar Cover Tom Odell 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=zWQjVv3Ya6I) | TAB COVER | — |
@@ -228,7 +228,7 @@
 | 220 | [Would That I Guitar Cover Hozier 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=fUE0OwEu_p8) | TAB COVER | ✅ Hozier — Would That I |
 | 221 | [A.M. Radio Guitar Cover The Lumineers 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=i1XPlIYzrmw) | TAB COVER | — |
 | 222 | [Tonight Tonight Guitar Cover The Smashing Pumpkins 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=QNNEfzG1UlU) | TAB ALT COVER | ✅ The Smashing Pumpkins — Tonight Tonight |
-| 223 | [Ghost Guitar Cover Justin Bieber 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=dEkHtkkBL-w) | TAB METAL COVER | — |
+| 223 | [Ghost Guitar Cover Justin Bieber 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=dEkHtkkBL-w) | TAB METAL COVER | ✅ Justin Bieber — Ghost |
 | 224 | [Learn To Fly Guitar Cover Foo Fighters 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=2D7mqcVYqYA) | TAB ALT COVER | ✅ Foo Fighters — Learn To Fly |
 | 225 | [Fake Plastic Trees Guitar Cover Radiohead 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=UDwjKCZJKYs) | TAB ALT COVER | ✅ Radiohead — Fake Plastic Trees |
 | 226 | [When You're Gone Guitar Cover Shawn Mendes 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=Y4JjZ9K0jpo) | TAB COVER | — |
@@ -249,7 +249,7 @@
 | 241 | [Easy On Me Guitar Cover Adele 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=7S59m2CAwXI) | TAB POP COVER | ✅ Adele — Easy On Me |
 | 242 | [Vincent (Starry Starry Night) Guitar Cover Don McLean 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=yCreWjATJqY) | TAB COVER | ✅ Don McLean — Vincent (Starry Starry Night) |
 | 243 | [Neon Guitar Cover John Mayer 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=j2VE58of1jU) | TAB COVER | ✅ John Mayer — Neon |
-| 244 | [Love Yourself Guitar Cover Justin Bieber 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=yASMXbB2a6Y) | TAB COVER | — |
+| 244 | [Love Yourself Guitar Cover Justin Bieber 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=yASMXbB2a6Y) | TAB COVER | ✅ Justin Bieber — Love Yourself |
 | 245 | [My Universe Guitar Cover BTS 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=4iTqHXa_JuI) | TAB POP COVER | ✅ BTS — My Universe |
 | 246 | [Why You No Love Me Guitar Cover John Mayer 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=wkhrvUycpM4) | TAB COVER | ✅ John Mayer — Why You No Love Me |
 | 247 | [Shivers Guitar Cover Ed Sheeran 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=jUo76Aawb3c) | TAB POP COVER | ✅ Ed Sheeran — Shivers |
@@ -282,7 +282,7 @@
 | 274 | [Enough For You Guitar Cover Olivia Rodrigo 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=oUvTU_0ZeSw) | TAB COVER | — |
 | 275 | [Favorite Crime Guitar Cover Olivia Rodrigo 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=714HWUK2TX8) | TAB COVER | — |
 | 276 | [Last Train Home Guitar Cover John Mayer 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=P-Eb6C-8vso) | TAB COVER | ✅ John Mayer — Last Train Home |
-| 277 | [Say Something Guitar Cover Justin Timberlake Chris Stapleton 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=TT9CQUz5qWw) | TAB COVER | — |
+| 277 | [Say Something Guitar Cover Justin Timberlake Chris Stapleton 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=TT9CQUz5qWw) | TAB COVER | ✅ Justin Timberlake Chris Stapleton — Say Something |
 | 278 | [Edge Of Desire Acoustic Guitar Cover John Mayer 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=0LRhCPfRcb4) | TAB COVER | ✅ John Mayer — Edge Of Desire |
 | 279 | [Edge Of Desire Guitar Cover John Mayer 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=JkD0QZAXAb8) | TAB COVER | ✅ John Mayer — Edge Of Desire |
 | 280 | [Astronomy Guitar Cover Conan Gray 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=m5bN4DFlVwU) | TAB COVER | ✅ Conan Gray — Astronomy |
@@ -290,7 +290,7 @@
 | 282 | [Save Your Tears Guitar Cover The Weeknd 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=NF-gjc8-fz0) | TAB COVER | — |
 | 283 | [Your Power Guitar Cover Billie Eilish 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=nawO_5uPNb4) | TAB COVER | ✅ Billie Eilish — Your Power |
 | 284 | [Someone Like You Guitar Cover Adele 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=mjwqrQkMLpQ) | TAB POP COVER | ✅ Adele — Someone Like You |
-| 285 | [Off My Face Guitar Cover Justin Bieber 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=i8J7nFjz_gM) | TAB COVER | — |
+| 285 | [Off My Face Guitar Cover Justin Bieber 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=i8J7nFjz_gM) | TAB COVER | ✅ Justin Bieber — Off My Face |
 | 286 | [Torn Guitar Cover Natalie Imbruglia 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=7HUXmpaTaXk) | TAB COVER | — |
 | 287 | [Visiting Hours Guitar Cover Ed Sheeran 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=G2Z914mnAX0) | TAB POP COVER | ✅ Ed Sheeran — Visiting Hours |
 | 288 | [Landslide Guitar Cover Fleetwood Mac 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=GXpxBDs-n4A) | TAB COVER | ✅ Fleetwood Mac — Landslide |
@@ -329,7 +329,7 @@
 | 321 | [Without You Guitar Cover The Kid LAROI 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=ayhT2swtB0w) | TAB COVER | — |
 | 322 | [O Holy Night Guitar Cover 🎸\|Christmas Tabs + Chords\|](https://www.youtube.com/watch?v=B2T1EQ7ClBY) | TAB COVER | ✅ Christmas — O Holy Night |
 | 323 | [Lips Of An Angel Guitar Cover Hinder 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=OPW_g_pdHgw) | TAB COVER | ✅ Hinder — Lips Of An Angel |
-| 324 | [Somewhere Only We Know Guitar Cover Keane 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=RqsAimZAaVs) | TAB ALT COVER | — |
+| 324 | [Somewhere Only We Know Guitar Cover Keane 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=RqsAimZAaVs) | TAB ALT COVER | ✅ Keane — Somewhere Only We Know |
 | 325 | [Shrike Guitar Cover Hozier 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=FhbFCfcXXAM) | TAB COVER | ✅ Hozier — Shrike |
 | 326 | [The Ghost Of You Acoustic Guitar Cover My Chemical Romance 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=wTOiQ0Hac8o) | TAB METAL COVER | — |
 | 327 | [The Ghost of You Guitar Cover My Chemical Romance 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=gxryAZ96pBo) | TAB METAL COVER | — |
@@ -338,7 +338,7 @@
 | 330 | [Welcome To The Black Parade Guitar Cover My Chemical Romance 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=RSPTME6iA9M) | TAB COVER | — |
 | 331 | [Dreams Guitar Cover Fleetwood Mac 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=639DIA537yE) | TAB COVER | ✅ Fleetwood Mac — Dreams |
 | 332 | [Norwegian Wood Guitar Cover The Beatles 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=FESvPW_phoY) | TAB COVER | — |
-| 333 | [Lonely Guitar Cover Justin Bieber 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=-_QZvUqY7t0) | TAB COVER | — |
+| 333 | [Lonely Guitar Cover Justin Bieber 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=-_QZvUqY7t0) | TAB COVER | ✅ Justin Bieber — Lonely |
 | 334 | [Wonder Guitar Cover Shawn Mendes 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=eP1eO9k9PW0) | TAB COVER | — |
 | 335 | [Times Like These Guitar Cover Foo Fighters 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=MnNjdQSqIIA) | TAB ALT COVER | ✅ Foo Fighters — Times Like These |
 | 336 | [Say Guitar Cover John Mayer 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=aOvFfNySrlE) | TAB COVER | ✅ John Mayer — Say |
@@ -351,14 +351,14 @@
 | 343 | [Everything Guitar Cover Lifehouse 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=wcYJMaag89Y) | TAB COVER | — |
 | 344 | [Every Breath You Take Guitar Cover The Police 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=JvRLYuiyURk) | TAB COVER | ✅ The Police — Every Breath You Take |
 | 345 | [Every Breath You Take Acoustic Guitar Cover The Police 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=_YrDIC5tZcA) | TAB COVER | ✅ The Police — Every Breath You Take |
-| 346 | [Blue Ain't Your Color Guitar Cover Keith Urban 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=IfLcj0S_-IM) | TAB COVER | — |
+| 346 | [Blue Ain't Your Color Guitar Cover Keith Urban 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=IfLcj0S_-IM) | TAB COVER | ✅ Keith Urban — Blue Ain't Your Color |
 | 347 | [Broken Guitar Cover Seether & Amy Lee 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=GssKsmS2pkg) | TAB COVER | — |
 | 348 | [The Reason Guitar Cover Hoobastank 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=gTvUtzR1mM0) | TAB COVER | ✅ Hoobastank — The Reason |
 | 349 | [Best Part Guitar Cover Daniel Caesar Feat H.E.R 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=2vl3cpkzFik) | TAB COVER | ✅ Daniel Caesar Feat H.E.R — Best Part |
 | 350 | [What A Wonderful World Guitar Cover Louis Armstrong 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=QXLL5cPV5h0) | TAB COVER | — |
 | 351 | [You & Me Guitar Cover Lifehouse 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=ryqmcUCqvnY) | TAB COVER | — |
 | 352 | [Viva La Vida Guitar Cover Coldplay 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=lhR434nrXK4) | TAB ALT COVER | ✅ Coldplay — Viva La Vida |
-| 353 | [True Colors Guitar Cover Justin Timberlake Anna Kendrick 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=ZyWnEL-26VY) | TAB COVER | — |
+| 353 | [True Colors Guitar Cover Justin Timberlake Anna Kendrick 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=ZyWnEL-26VY) | TAB COVER | ✅ Justin Timberlake Anna Kendrick — True Colors |
 | 354 | [Somewhere Over The Rainbow Guitar Cover Israel IZ Kamakawiwoʻole 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=V4qnpyO_UFE) | TAB COVER | ✅ Israel IZ Kamakawiwoʻole — Somewhere Over The Rainbow |
 | 355 | [Simple Man Guitar Cover Lynyrd Skynyrd 🎸\|STANDARD TUNING Tabs + Chords\|](https://www.youtube.com/watch?v=3it4F3kpsC8) | TAB CLASSIC COVER | — |
 | 356 | [Roller Coaster Guitar Cover Danny Vera 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=Gl1tK7lBB0U) | TAB COVER | ✅ Danny Vera — Roller Coaster |
@@ -387,7 +387,7 @@
 | 379 | [Paint It Black Guitar Cover The Rolling Stones 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=ykAwaVetckg) | TAB COVER | ✅ The Rolling Stones — Paint It Black |
 | 380 | [Lay Your Head On Me Guitar Cover Marcus Mumford Major Lazer 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=q63PX69vSTU) | TAB COVER | — |
 | 381 | [Jesus Christ 2005 God Bless America Guitar Cover The 1975 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=XxO6siPeWVU) | TAB COVER | — |
-| 382 | [Dust In The Wind Guitar Cover Kansas 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=a9fgAzcVyuY) | TAB CLASSIC COVER | — |
+| 382 | [Dust In The Wind Guitar Cover Kansas 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=a9fgAzcVyuY) | TAB CLASSIC COVER | ✅ Kansas — Dust In The Wind |
 | 383 | [Careless Whisper Guitar Cover George Michael 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=5KOMevMS300) | TAB COVER | ✅ George Michael — Careless Whisper |
 | 384 | [Black & White Guitar Cover Niall Horan 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=xGzsxp3DZtE) | TAB COVER | — |
 | 385 | [Tequila Guitar Cover Dan + Shay 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=OoHr0D1Ar6E) | TAB COVER | ✅ Dan — Tequila |
@@ -400,7 +400,7 @@
 | 392 | [Sweet Creature Guitar Cover Harry Styles 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=XogQz-QBLII) | TAB COVER | ✅ Harry Styles — Sweet Creature |
 | 393 | [One Life Guitar Cover Ed Sheeran 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=4rGimHDLb68) | TAB POP COVER | ✅ Ed Sheeran — One |
 | 394 | [Kiss Me Guitar Cover Sixpence None The Richer 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=fsXxRPslOx0) | TAB METAL COVER | — |
-| 395 | [If The World Was Ending Guitar Cover JP Saxe Julia Michaels 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=iHtNIMJmDiQ) | TAB COVER | — |
+| 395 | [If The World Was Ending Guitar Cover JP Saxe Julia Michaels 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=iHtNIMJmDiQ) | TAB COVER | ✅ JP Saxe Julia Michaels — If The World Was Ending |
 | 396 | [Black Hole Sun Guitar Cover Soundgarden Chris Cornell 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=55F-PKBrDpQ) | TAB GRUNGE ALT COVER | — |
 | 397 | [Better Be Home Soon Guitar Cover Crowded House 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=TsB1lxFq468) | TAB COVER | ✅ Crowded House — Better Be Home Soon |
 | 398 | [No Time to Die Guitar Cover Billie Eilish 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=Sjw68txPZvo) | TAB COVER | ✅ Billie Eilish — No Time to Die |
@@ -414,7 +414,7 @@
 | 406 | [All I Want For Christmas Is You Guitar Cover Mariah Carey 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=bkDlng69K20) | TAB COVER | — |
 | 407 | [Happy Xmas Guitar Cover 🎄War Is Over John Lennon🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=ibGXTK2fT80) | TAB COVER | — |
 | 408 | [Johnny B. Goode Guitar Cover Chuck Berry 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=OvzhSEoRwBc) | TAB COVER | ✅ Chuck Berry — Johnny B. Goode |
-| 409 | [Before You Go Guitar Cover Lewis Capaldi 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=s949Lv3agb8) | TAB COVER | — |
+| 409 | [Before You Go Guitar Cover Lewis Capaldi 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=s949Lv3agb8) | TAB COVER | ✅ Lewis Capaldi — Before You Go |
 | 410 | [Tongue Tied Guitar Cover Marshmello YUNGBLUD 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=zmahoLrtne0) | TAB COVER | — |
 | 411 | [Beautiful Soul Guitar Cover Jesse McCartney 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=b_qV8daWEgo) | TAB COVER | ✅ Jesse McCartney — Beautiful Soul |
 | 412 | [Everything I Wanted Guitar Cover Billie Eilish 🎸\|Tabs + Chords\|](https://www.youtube.com/watch?v=-zxagWw41PA) | TAB COVER | ✅ Billie Eilish — Everything I Wanted |
@@ -463,7 +463,7 @@
 | 455 | [If I Can't Have You Guitar Cover Shawn Mendes 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=a0wOlXkJb-k) | TAB COVER | — |
 | 456 | [In Your Atmosphere Guitar Cover John Mayer 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=dHAPjMFC33s) | TAB COVER | ✅ John Mayer — In Your Atmosphere |
 | 457 | [I Love You Guitar Cover Billie Eilish 🎸 \|Tabs + Fingerpicking + Strumming + Chords\|](https://www.youtube.com/watch?v=w2pv_KYG1so) | TAB COVER | ✅ Billie Eilish — I Love You |
-| 458 | [Someone You Loved Guitar Cover Lewis Capaldi 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=f8RdxRNM6nQ) | TAB COVER | — |
+| 458 | [Someone You Loved Guitar Cover Lewis Capaldi 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=f8RdxRNM6nQ) | TAB COVER | ✅ Lewis Capaldi — Someone You Loved |
 | 459 | [Stay Awake Guitar Cover Dean Lewis 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=uurEtjnv9VA) | TAB COVER | ✅ Dean Lewis — Stay Awake |
 | 460 | [Outta My Head Guitar Cover Including Solo Khalid John Mayer 🎸 \|Tabs + Solo + Chords\|](https://www.youtube.com/watch?v=cSkqez_cCQA) | TAB COVER | ✅ Including Solo Khalid John Mayer — Outta My Head |
 | 461 | [Cool Guitar Cover Jonas Brothers 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=ftwFZxxH7nk) | TAB COVER | ✅ Jonas Brothers — Cool |
@@ -495,7 +495,7 @@
 | 487 | [Never Tear Us Apart Guitar Cover Acoustic - INXS 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=YhJYJqVPqSU) | TAB COVER | ✅ INXS — Never Tear Us Apart |
 | 488 | [Lights Down Low Guitar Cover Acoustic - MAX 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=5Z5A7LW5mrU) | TAB COVER | — |
 | 489 | [Empty Space Guitar Cover Acoustic - James Arthur 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=u_GW-xBXMVs) | TAB COVER | ✅ James Arthur — Empty Space |
-| 490 | [Expectations Guitar Cover - Lauren Jauregui 🎸 \|Solo + Tabs + Chords\|](https://www.youtube.com/watch?v=bGx6fTiOLo4) | TAB COVER | — |
+| 490 | [Expectations Guitar Cover - Lauren Jauregui 🎸 \|Solo + Tabs + Chords\|](https://www.youtube.com/watch?v=bGx6fTiOLo4) | TAB COVER | ✅ Lauren Jauregui — Expectations |
 | 491 | [Always Remember Us This Way Guitar Cover Acoustic - Lady Gaga 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=YGGjna1GkK0) | TAB COVER | ✅ Lady Gaga — Always Remember Us This Way |
 | 492 | [I'll Never Love Again Guitar Cover Acoustic - Lady Gaga 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=gz0mC6yiMFQ) | TAB COVER | ✅ Lady Gaga — I'll Never Love Again |
 | 493 | [Iris Guitar Cover Acoustic - Goo Goo Dolls 🎸 Standard & Alternate Tuning \|Tabs + Chords\|](https://www.youtube.com/watch?v=H3CbPR2IOS0) | TAB COVER | ✅ Goo Goo Dolls Standard & Alternate Tuning — Iris |
@@ -515,7 +515,7 @@
 | 507 | [God Is A Woman Guitar Cover Acoustic - Ariana Grande 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=0cmhN-9DFLY) | TAB COVER | ✅ Ariana Grande — God Is A Woman |
 | 508 | [Where Were You In The Morning Guitar Cover Acoustic - Shawn Mendes 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=nMDb6996yAE) | TAB COVER | — |
 | 509 | [Wake Me Up Guitar Cover Acoustic - Avicii 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=ttQ4zKNH3l0) | TAB COVER | ✅ Avicii — Wake Me Up |
-| 510 | [Use Somebody Guitar Cover Acoustic - Kings Of Leon 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=KXmVvZYUQfw) | TAB COVER | — |
+| 510 | [Use Somebody Guitar Cover Acoustic - Kings Of Leon 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=KXmVvZYUQfw) | TAB COVER | ✅ Kings Of Leon — Use Somebody |
 | 511 | [Us Guitar Cover Acoustic - James Bay 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=bWdXajwb7ec) | TAB COVER | ✅ James Bay — Us |
 | 512 | [One Guitar Cover Acoustic - Ed Sheeran 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=AleTTEqmkOI) | TAB POP COVER | ✅ Ed Sheeran — One |
 | 513 | [New Light Guitar Cover Acoustic - John Mayer 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=-CBc06v4-ac) | TAB COVER | ✅ John Mayer — New Light |
@@ -542,7 +542,7 @@
 | 534 | [Dusk Till Dawn Guitar Cover Acoustic - Zayn Feat Sia 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=qT8s6mvDzxw) | TAB COVER | — |
 | 535 | [Too Much To Ask Guitar Cover Acoustic - Niall Horan 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=14XawsvcziU) | TAB COVER | — |
 | 536 | [Decode Guitar Cover - Paramore 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=88Nc8TaW6u0) | TAB COVER | — |
-| 537 | [Boyfriend Guitar Cover Acoustic - Justin Bieber 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=9jSH73ybO58) | TAB COVER | — |
+| 537 | [Boyfriend Guitar Cover Acoustic - Justin Bieber 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=9jSH73ybO58) | TAB COVER | ✅ Justin Bieber — Boyfriend |
 | 538 | [21 Guns Guitar Cover - Green Day 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=4h6wiKaXnC8) | TAB PUNK COVER | ✅ Green Day — 21 Guns |
 | 539 | [1-800-273-8255 Guitar Cover Acoustic - Logic & Alessia Cara🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=gfVwGSMxtcU) | TAB COVER | — |
 | 540 | [Your Body Is A Wonderland Guitar Cover Acoustic - John Mayer 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=uLVzhZm__Hk) | TAB COVER | ✅ John Mayer — Your Body Is A Wonderland |
@@ -567,19 +567,19 @@
 | 559 | [Like A Stone Guitar Cover Acoustic - Audioslave 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=fH4_UN1O12Q) | TAB COVER | ✅ Audioslave — Like A Stone |
 | 560 | [Let It Be Guitar Cover Acoustic - The Beatles 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=E1qyF7KqTao) | TAB COVER | — |
 | 561 | [It's Gotta Be You Guitar Cover Acoustic - Isaiah 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=M1tqgUK1ugw) | TAB COVER | ✅ Isaiah — It's Gotta Be You |
-| 562 | [Issues Guitar Cover Acoustic - Julia Michaels 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=AHdbcD-KHXE) | TAB COVER | — |
+| 562 | [Issues Guitar Cover Acoustic - Julia Michaels 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=AHdbcD-KHXE) | TAB COVER | ✅ Julia Michaels — Issues |
 | 563 | [In My Place Guitar Cover Acoustic - Coldplay 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=dGqegPKsGys) | TAB ALT COVER | ✅ Coldplay — In My Place |
 | 564 | [Hey Soul Sister Guitar Cover Acoustic - Train 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=aTxLrUBNGuM) | TAB COVER | — |
 | 565 | [Everything Has Changed Guitar Cover Acoustic - Ed Sheeran Taylor Swift 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=8BZuUS4_5A0) | TAB POP COVER | ✅ Ed Sheeran Taylor Swift — Everything Has Changed |
 | 566 | [Despacito Guitar Cover Acoustic - Luis Fonsi Feat Justin Bieber 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=cCI83Syjul4) | TAB COVER | — |
 | 567 | [Crawling Guitar Cover Acoustic - Linkin Park 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=RlPlrXH1QGs) | TAB ALT COVER | ✅ Linkin Park — Crawling |
-| 568 | [Brother Guitar Cover Acoustic - Kodaline 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=lm889zawCjQ) | TAB COVER | — |
+| 568 | [Brother Guitar Cover Acoustic - Kodaline 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=lm889zawCjQ) | TAB COVER | ✅ Kodaline — Brother |
 | 569 | [Attention Guitar Cover Acoustic - Charlie Puth 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=W3H68yxA3Dg) | TAB COVER | ✅ Charlie Puth — Attention |
-| 570 | [All I Want Guitar Cover Acoustic - Kodaline 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=i43b_HbgepE) | TAB COVER | — |
+| 570 | [All I Want Guitar Cover Acoustic - Kodaline 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=i43b_HbgepE) | TAB COVER | ✅ Kodaline — All I Want |
 | 571 | [Do I Wanna Know Guitar Cover Acoustic - The Arctic Monkeys 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=Bvte8dWIw7E) | TAB ALT COVER | — |
 | 572 | [Hearts Don't Break Around Here Guitar Cover Acoustic - Ed Sheeran 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=Z5qMvrEuOpI) | TAB POP COVER | ✅ Ed Sheeran — Hearts Don't Break Around Here |
 | 573 | [Scared To Be Lonely Guitar Cover Acoustic - Martin Garrix Dua Lipa 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=FVMkxTKDsus) | TAB POP COVER | — |
-| 574 | [High Hopes Guitar Cover Acoustic - Kodaline 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=FSm62X5wLIQ) | TAB COVER | — |
+| 574 | [High Hopes Guitar Cover Acoustic - Kodaline 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=FSm62X5wLIQ) | TAB COVER | ✅ Kodaline — High Hopes |
 | 575 | [Westworld Theme Guitar Cover Acoustic 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=zgPeDuZnTRo) | TAB COVER | ✅ Acoustic — Westworld Theme |
 | 576 | [How Would You Feel Guitar Cover Acoustic - Ed Sheeran 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=FPU2cThXAFU) | TAB POP COVER | ✅ Ed Sheeran — How Would You Feel |
 | 577 | [Something Just Like This Guitar Cover Acoustic - Coldplay & The Chainsmokers 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=lif_1sv1-u4) | TAB ALT COVER | ✅ Coldplay & The Chainsmokers — Something Just Like This |
@@ -601,7 +601,7 @@
 | 593 | [I'm A Mess Guitar Cover Acoustic - Ed Sheeran 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=0JDPugiwFRI) | TAB POP COVER | ✅ Ed Sheeran — I'm A Mess |
 | 594 | [I Know What You Did Last Summer Guitar Cover Acoustic - Shawn Mendes & Camila Cabello 🎸 \|Chords\|](https://www.youtube.com/watch?v=MZIw3lbMvtg) | COVER | — |
 | 595 | [Lego House Guitar Cover Acoustic - Ed Sheeran 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=fUTl3vAMyzM) | TAB POP COVER | ✅ Ed Sheeran — Lego House |
-| 596 | [Hallelujah Guitar Cover Acoustic - Leonard Cohen 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=P7se9cj39Kw) | TAB COVER | — |
+| 596 | [Hallelujah Guitar Cover Acoustic - Leonard Cohen 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=P7se9cj39Kw) | TAB COVER | ✅ Leonard Cohen — Hallelujah |
 | 597 | [In My Blood Guitar Cover Acoustic - Shawn Mendes 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=hXxqeT74FiA) | TAB COVER | — |
 | 598 | [Don't Wanna Know Guitar Cover Acoustic - Maroon 5 🎸 \|Chords\|](https://www.youtube.com/watch?v=qhCQsa3_Ho8) | COVER | — |
 | 599 | [Chasing Cars Guitar Cover Acoustic - Snow Patrol 🎸 \|Tabs + Chords\|](https://www.youtube.com/watch?v=Ua5bx0Jo-Bc) | TAB COVER | — |
@@ -645,7 +645,7 @@
 | 637 | [Fall For You Guitar Cover Acoustic Secondhand Serenade](https://www.youtube.com/watch?v=K6H3iSoVL7g) | COVER | — |
 | 638 | [Like I'm Gonna Lose You Guitar Cover - Meghan Trainor 🎸 \|Chords + Tabs\|](https://www.youtube.com/watch?v=qkMlEMUKoVs) | TAB COVER | — |
 | 639 | [Thinking Out Loud Guitar Cover Acoustic Ed Sheeran](https://www.youtube.com/watch?v=VHLTTsLRHc0) | POP COVER | — |
-| 640 | [As Long As You Love Me Guitar Cover Acoustic - 🎸 Justin Bieber \|Chords + Tabs\|](https://www.youtube.com/watch?v=hxE5Yo5R6aI) | TAB COVER | — |
+| 640 | [As Long As You Love Me Guitar Cover Acoustic - 🎸 Justin Bieber \|Chords + Tabs\|](https://www.youtube.com/watch?v=hxE5Yo5R6aI) | TAB COVER | ✅ Justin Bieber — As Long As You Love Me |
 | 641 | [A Thousand Years Guitar Cover Acoustic - Christina Perri 🎸 \|Chords\|](https://www.youtube.com/watch?v=AUmtLi9IF4U) | COVER | — |
 | 642 | [There's Nothing Holding Me Back Guitar Cover Acoustic - Shawn Mendes + Onscreen Chords](https://www.youtube.com/watch?v=p8I5tZri6eE) | COVER | — |
 | 643 | [The Scientist Guitar Cover Acoustic - Coldplay + Onscreen Chords](https://www.youtube.com/watch?v=dqxBsRx9gxw) | ALT COVER | — |

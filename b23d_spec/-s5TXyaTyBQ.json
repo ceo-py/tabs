@@ -1,0 +1,15 @@
+{
+ "title": "POINTLESS",
+ "subtitle": "Lewis Capaldi  ·  Guitar Cover  ·  Tabs + Chords  ·  GuitarZero2HeroExpress",
+ "out": "out_gz/Lewis-Capaldi-Pointless.png",
+ "panels": [
+  {"label": "TAB  ·  INTRO", "t": 8, "bbox": [250, 558, 1670, 520], "png": "frames/b23d_-s5TXyaTyBQ/p_intro.png"},
+  {"label": "TAB  ·  VERSE", "t": 20, "bbox": [250, 558, 1670, 520], "png": "frames/b23d_-s5TXyaTyBQ/p_verse.png"},
+  {"label": "TAB  ·  PRECHORUS", "t": 50, "bbox": [250, 558, 1670, 520], "png": "frames/b23d_-s5TXyaTyBQ/p_prechorus.png"},
+  {"label": "TAB  ·  CHORUS 1", "t": 70, "bbox": [250, 558, 1670, 520], "png": "frames/b23d_-s5TXyaTyBQ/p_chorus1.png"},
+  {"label": "TAB  ·  BRIDGE", "t": 190, "bbox": [250, 558, 1670, 520], "png": "frames/b23d_-s5TXyaTyBQ/p_bridge.png"},
+  {"label": "TAB  ·  OUTRO", "t": 254, "bbox": [250, 558, 1670, 520], "png": "frames/b23d_-s5TXyaTyBQ/p_outro.png"}
+ ],
+ "note": "Chords: D D/G Asus4 Bm7 (the video note says to use a regular G chord if D/G is too hard)   Strumming: D - - U D U | D - - U D U (verse, prechorus, chorus and bridge; the outro panel shows no strumming pattern)",
+ "diagram": "LETTERS"
+}

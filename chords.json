@@ -324,6 +324,7 @@
   "D7",
   "C",
   "G7",
+  "Cmadd9",
   "Em"
  ],
  "out_gz/Blink182-Edging.png": [
@@ -337,6 +338,7 @@
   "G",
   "G/F#",
   "Em7",
+  "A7sus4",
   "G/B",
   "Dsus2",
   "C"
@@ -480,6 +482,7 @@
  ],
  "out_gz/Bruno-Mars-Lady-Gaga-Die-With-A-Smile.png": [
   "C#m7",
+  "F#7sus4",
   "F#7",
   "Bm7",
   "Bm7/E",
@@ -492,13 +495,16 @@
  ],
  "out_gz/Bruno-Mars-Risk-It-All.png": [
   "Em7",
+  "A7sus4",
   "A7",
   "Dmaj7",
+  "B7sus4",
   "B7",
   "A/G",
   "F#m7",
   "C6",
   "Gm6",
+  "Dmaj7sus2",
   "Gm7",
   "C",
   "Am",
@@ -841,6 +847,7 @@
   "C",
   "Dadd11",
   "E5",
+  "D6add11",
   "Em",
   "Cmaj7",
   "D5"
@@ -1043,6 +1050,7 @@
   "D",
   "G",
   "Cadd9",
+  "A7sus4",
   "D/F#"
  ],
  "out_gz/Ed-Sheeran-Elton-John-Merry-Christmas.png": [
@@ -1169,7 +1177,8 @@
   "F",
   "C",
   "G",
-  "Dm"
+  "Dm",
+  "Fmaj7sus2"
  ],
  "out_gz/Ed-Sheeran-Sandman.png": [
   "C",
@@ -1225,7 +1234,8 @@
   "Gadd9",
   "D5",
   "Aadd11",
-  "Bm7"
+  "Bm7",
+  "Em7add11"
  ],
  "out_gz/Ed-Sheeran-Tides.png": [
   "B",
@@ -1458,6 +1468,7 @@
   "D",
   "Am",
   "Cadd9",
+  "A7sus4",
   "A"
  ],
  "out_gz/Fleetwood-Mac-Dreams.png": [
@@ -1484,6 +1495,7 @@
  "out_gz/Fleetwood-Mac-The-Chain.png": [
   "D5",
   "G5",
+  "C6add9",
   "Bb6",
   "Bb5",
   "C5",
@@ -1513,6 +1525,7 @@
  ],
  "out_gz/Foo-Fighters-My-Hero.png": [
   "E",
+  "C#7sus2",
   "C#m7",
   "A"
  ],
@@ -1672,6 +1685,15 @@
   "Ebm7",
   "A7"
  ],
+ "out_gz/Guns-N-Roses-Dont-Cry.png": [
+  "Am",
+  "Dm",
+  "G",
+  "C",
+  "G/B",
+  "F",
+  "E"
+ ],
  "out_gz/Harry-Styles-Adore-You.png": [
   "Am7",
   "C",
@@ -1704,6 +1726,7 @@
  ],
  "out_gz/Harry-Styles-Matilda.png": [
   "D",
+  "Gmaj7sus2",
   "D5/A",
   "G",
   "Asus4",
@@ -1846,6 +1869,7 @@
   "Em",
   "Em9",
   "Cmaj7",
+  "Emadd11/A",
   "A7"
  ],
  "out_gz/Iron-Wine-Flightless-Bird-American-Mouth.png": [
@@ -1865,6 +1889,15 @@
   "Am",
   "F",
   "Em"
+ ],
+ "out_gz/JP-Saxe-Julia-Michaels-If-The-World-Was-Ending.png": [
+  "C",
+  "Am",
+  "F",
+  "G",
+  "G/B",
+  "Em7",
+  "Asus2"
  ],
  "out_gz/Jack-Johnson-Banana-Pancakes.png": [
   "G",
@@ -1968,6 +2001,7 @@
   "Bm7/E",
   "G",
   "D/F#",
+  "Em7sus4",
   "Em7",
   "Asus2"
  ],
@@ -2139,8 +2173,10 @@
  "out_gz/John-Mayer-Neon.png": [
   "Csus4",
   "Ebsus2",
+  "Fm7add11",
   "Absus2",
   "Csus2/Bb",
+  "Gm7add11",
   "Cm7",
   "Bbsus2"
  ],
@@ -2160,6 +2196,7 @@
   "Emaj9",
   "Amaj7",
   "Am11",
+  "D7sus4",
   "Aadd9",
   "Fmaj7",
   "B5",
@@ -2184,7 +2221,8 @@
   "G",
   "G6",
   "A6",
-  "Bm7"
+  "Bm7",
+  "G6sus2"
  ],
  "out_gz/John-Mayer-Shouldnt-Matter-But-It-Does.png": [
   "E",
@@ -2211,12 +2249,15 @@
   "Gmaj7",
   "G6",
   "E9",
+  "A7sus4",
   "A7",
   "Am7",
+  "A7sus2",
   "G",
   "G/B",
   "C#dim",
   "Dadd11",
+  "Amadd9",
   "Em7"
  ],
  "out_gz/John-Mayer-Til-The-Right-One-Comes.png": [
@@ -2255,6 +2296,7 @@
   "Csus2"
  ],
  "out_gz/John-Mayer-Why-You-No-Love-Me.png": [
+  "Cmaj7add13",
   "E",
   "Dm6",
   "Asus2/C#",
@@ -2341,6 +2383,152 @@
   "D",
   "B7"
  ],
+ "out_gz/Julia-Michaels-Issues.png": [
+  "C",
+  "D",
+  "G/B",
+  "G",
+  "D/F#",
+  "Em"
+ ],
+ "out_gz/Justin-Bieber-As-Long-As-You-Love-Me.png": [
+  "Am",
+  "F",
+  "G"
+ ],
+ "out_gz/Justin-Bieber-Boyfriend.png": [
+  "Am",
+  "Dm",
+  "Em",
+  "G",
+  "E/G#"
+ ],
+ "out_gz/Justin-Bieber-DAISIES.png": [
+  "G",
+  "Em",
+  "C",
+  "D",
+  "Dadd11",
+  "Bm7"
+ ],
+ "out_gz/Justin-Bieber-Ghost.png": [
+  "Bm",
+  "G",
+  "D",
+  "A",
+  "Em7",
+  "D/F#",
+  "Bm7",
+  "Am",
+  "F",
+  "C"
+ ],
+ "out_gz/Justin-Bieber-Lonely.png": [
+  "F",
+  "Em",
+  "Am",
+  "G"
+ ],
+ "out_gz/Justin-Bieber-Love-Yourself.png": [
+  "E",
+  "B/Eb",
+  "C#m",
+  "F#m"
+ ],
+ "out_gz/Justin-Bieber-Off-My-Face.png": [
+  "C",
+  "E",
+  "Am7",
+  "G",
+  "F",
+  "G/B",
+  "Am",
+  "A",
+  "B",
+  "B/D#",
+  "C#m7"
+ ],
+ "out_gz/Justin-Timberlake-Anna-Kendrick-True-Colors.png": [
+  "Am",
+  "G/B",
+  "C",
+  "F",
+  "G",
+  "E",
+  "Am7"
+ ],
+ "out_gz/Justin-Timberlake-Chris-Stapleton-Say-Something.png": [
+  "Am",
+  "C",
+  "G",
+  "D/F#"
+ ],
+ "out_gz/Kansas-Dust-In-The-Wind.png": [
+  "C",
+  "Cmaj7",
+  "Cadd9",
+  "Asus2",
+  "Asus4",
+  "Am",
+  "G/B",
+  "G",
+  "Dm7",
+  "D/F#",
+  "Am/G",
+  "Amadd9",
+  "G/A",
+  "F/A",
+  "F6/A",
+  "B13"
+ ],
+ "out_gz/Keane-Somewhere-Only-We-Know.png": [
+  "A",
+  "Am7",
+  "Asus4",
+  "Bm",
+  "Esus4",
+  "E",
+  "F#m",
+  "C#m",
+  "D",
+  "A/C#"
+ ],
+ "out_gz/Keith-Urban-Blue-Aint-Your-Color.png": [
+  "G",
+  "Am",
+  "C",
+  "D",
+  "C/B",
+  "Em"
+ ],
+ "out_gz/Kings-Of-Leon-Use-Somebody.png": [
+  "C",
+  "C/E",
+  "F",
+  "Am"
+ ],
+ "out_gz/Kodaline-All-I-Want.png": [
+  "C",
+  "F",
+  "G/B",
+  "Am",
+  "G"
+ ],
+ "out_gz/Kodaline-Brother.png": [
+  "Em",
+  "C",
+  "G",
+  "D/F#",
+  "D"
+ ],
+ "out_gz/Kodaline-High-Hopes.png": [
+  "C",
+  "G/B",
+  "Am",
+  "F",
+  "E7",
+  "G"
+ ],
  "out_gz/Lady-Gaga-Always-Remember-Us-This-Way.png": [
   "Am",
   "F",
@@ -2361,6 +2549,54 @@
   "C",
   "D",
   "F"
+ ],
+ "out_gz/Laufey-From-The-Start.png": [
+  "Ebm9",
+  "Ab13",
+  "Dbmaj7",
+  "Fm7",
+  "Bb7"
+ ],
+ "out_gz/Lauren-Jauregui-Expectations.png": [
+  "Am",
+  "Em",
+  "B7",
+  "Em7"
+ ],
+ "out_gz/Leonard-Cohen-Hallelujah.png": [
+  "C",
+  "G",
+  "Am",
+  "F",
+  "E"
+ ],
+ "out_gz/Lewis-Capaldi-Before-You-Go.png": [
+  "C",
+  "Am",
+  "F",
+  "Gadd11",
+  "G",
+  "Fmaj7"
+ ],
+ "out_gz/Lewis-Capaldi-Forget-Me.png": [
+  "Asus2",
+  "G#m",
+  "Bsus4",
+  "F#m"
+ ],
+ "out_gz/Lewis-Capaldi-Pointless.png": [
+  "D",
+  "D/G",
+  "Asus4",
+  "Bm7",
+  "G"
+ ],
+ "out_gz/Lewis-Capaldi-Someone-You-Loved.png": [
+  "C",
+  "G",
+  "Am",
+  "F",
+  "Dm"
  ],
  "out_gz/Linkin-Park-Crawling.png": [
   "Am",
@@ -2516,6 +2752,7 @@
   "Am",
   "Asus2",
   "D7",
+  "D7sus",
   "E"
  ],
  "out_gz/Oasis-I-Hope-I-Think-I-Know.png": [
@@ -2559,6 +2796,7 @@
   "E7",
   "Cmaj7/A",
   "Am9",
+  "Am6add9",
   "Fmaj7/A",
   "Bm11/A",
   "Am7"
@@ -2566,6 +2804,7 @@
  "out_gz/Oasis-Morning-Glory.png": [
   "Em7",
   "D",
+  "A7sus4",
   "Cadd9",
   "B"
  ],
@@ -2585,6 +2824,7 @@
   "G",
   "Cadd9",
   "G/B",
+  "A7sus4",
   "F"
  ],
  "out_gz/Oasis-Slide-Away.png": [
@@ -2616,6 +2856,7 @@
   "D",
   "Am",
   "C/B",
+  "B7add11",
   "Dsus4",
   "Em",
   "A7",
@@ -2639,6 +2880,7 @@
  ],
  "out_gz/Oasis-The-Hindu-Times.png": [
   "A",
+  "A7sus4",
   "A5",
   "D",
   "D5",
@@ -2653,11 +2895,15 @@
   "Em7",
   "Dsus4",
   "Cadd9",
+  "A7sus4",
+  "B7add11",
   "E",
   "A"
  ],
  "out_gz/Oasis-Who-Feels-Love.png": [
   "G5",
+  "Bb6add9",
+  "Am7add11",
   "Cadd9",
   "G",
   "G/B",
@@ -2671,6 +2917,7 @@
   "Em7",
   "G",
   "Dsus4",
+  "A7sus4",
   "Cadd9",
   "D/F#"
  ],
@@ -2700,6 +2947,7 @@
  "out_gz/Pink-Floyd-Wish-You-Were-Here.png": [
   "Em7",
   "G",
+  "A7sus4",
   "C",
   "D/F#",
   "Am"
@@ -2772,7 +3020,8 @@
   "Asus4",
   "Dmaj9/F#",
   "E6",
-  "Dsus2"
+  "Dsus2",
+  "Bm7add11"
  ],
  "out_gz/Radiohead-No-Surprises.png": [
   "D",
@@ -2817,7 +3066,8 @@
   "Gm",
   "E",
   "B",
-  "F#"
+  "F#",
+  "C#madd9"
  ],
  "out_gz/Red-Hot-Chili-Peppers-Soul-To-Squeeze.png": [
   "F",
@@ -2905,6 +3155,7 @@
  ],
  "out_gz/The-Police-Every-Breath-You-Take-Acoustic.png": [
   "Gadd9",
+  "Emadd9",
   "Cadd9",
   "Dsus2",
   "Aadd9"

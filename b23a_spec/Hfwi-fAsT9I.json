@@ -1,0 +1,14 @@
+{
+ "title": "DAISIES",
+ "subtitle": "Justin Bieber  ·  Guitar Cover  ·  Tabs + Chords  ·  GuitarZero2HeroExpress",
+ "out": "out_gz/Justin-Bieber-DAISIES.png",
+ "panels": [
+  {"label": "TAB  ·  Verse 1", "t": 30, "bbox": [248, 560, 1672, 520], "png": "frames/b23a_Hfwi-fAsT9I/p_30.png"},
+  {"label": "TAB  ·  Chorus", "t": 60, "bbox": [248, 560, 1672, 520], "png": "frames/b23a_Hfwi-fAsT9I/p_60.png"},
+  {"label": "TAB  ·  Verse 2", "t": 76, "bbox": [248, 560, 1672, 520], "png": "frames/b23a_Hfwi-fAsT9I/p_76.png"},
+  {"label": "TAB  ·  Bridge", "t": 120, "bbox": [248, 560, 1672, 520], "png": "frames/b23a_Hfwi-fAsT9I/p_120.png"},
+  {"label": "TAB  ·  Outro", "t": 168, "bbox": [248, 560, 1672, 520], "png": "frames/b23a_Hfwi-fAsT9I/p_168.png"}
+ ],
+ "note": "Chords: Verse G Em C D   ·   Chorus C Dadd11   ·   Verse 2 G Em C D G Bm7 C   ·   Bridge and Outro G Bm7 C   ·   Strumming: D U D U D U D U (8 strokes, the bold stroke is a moving playback marker)   ·   Change chords on the 3 beat, with swing feel",
+ "diagram": "LETTERS"
+}

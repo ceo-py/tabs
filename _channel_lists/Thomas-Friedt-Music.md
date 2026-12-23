@@ -621,7 +621,7 @@
 | 613 | [HALL OF THE MOUNTAIN KING \| GRIEG \| TAB & Sheet Music \| Guitar Lesson \| Tutorial](https://www.youtube.com/watch?v=OfmXrhNZHzE) | TAB COVER | — |
 | 614 | [DIAMONDS \| RIHANNA \| TAB & Sheet Music \| Chords, Melody & Lyrics \| Guitar Lesson \| Tutorial](https://www.youtube.com/watch?v=D9cGyl8AylI) | TAB POP COVER | — |
 | 615 | [HM \| THOMAS FRIEDT \| Fingerstyle \| TAB & Sheet Music \| Guitar Lesson \| Tutorial \| PDF](https://www.youtube.com/watch?v=c_yBTBDL2M0) | TAB COVER | — |
-| 616 | [HALLELUJAH \| LEONARD COHEN \| TAB & Sheet Music \| Chords, Melody & Lyrics \| Guitar Lesson \| Tutorial](https://www.youtube.com/watch?v=DMB5zRxka2E) | TAB COVER | — |
+| 616 | [HALLELUJAH \| LEONARD COHEN \| TAB & Sheet Music \| Chords, Melody & Lyrics \| Guitar Lesson \| Tutorial](https://www.youtube.com/watch?v=DMB5zRxka2E) | TAB COVER | ✅ Leonard Cohen — Hallelujah |
 | 617 | [IN THE AIR TONIGHT \| PHIL COLLINS \| Guitar Lesson \| TAB & Sheet Music \| Chords, Melody & Lyrics](https://www.youtube.com/watch?v=seAGMzpGdS8) | TAB COVER | — |
 | 618 | [JUST THE TWO OF US \| BILL WITHERS \| TAB & Sheet Music \| Chords, Melody & Lyrics \| Guitar Lesson](https://www.youtube.com/watch?v=riUA3p7tCbk) | TAB COVER | — |
 | 619 | [WAYFARING STRANGER \| Chords, Melody & Lyrics \| TAB & Sheet Music \| How to play \| Guitar Lesson](https://www.youtube.com/watch?v=Nw5SeryiDkA) | TAB COVER | — |

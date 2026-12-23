@@ -148,8 +148,8 @@
 | 140 | [O for a Thousand Tongues to Sing - Carl Glaser - Violin - Play Along Tab Tutorial](https://www.youtube.com/watch?v=FJjfmMcmqao) | TAB COVER | — |
 | 141 | [O for a Thousand Tongues to Sing - Carl Glaser - Tin Whistle - Play Along Tab Tutorial](https://www.youtube.com/watch?v=8gzqLOqvBas) | TAB COVER | — |
 | 142 | [Perfect - Original Key Ab - Ed Sheeran - Violin - Play Along Tab Tutorial](https://www.youtube.com/watch?v=l6-CJkQ7n54) | TAB POP COVER | — |
-| 143 | [Before You Go - Lewis Capaldi - Violin - Play Along Tab Tutorial](https://www.youtube.com/watch?v=Zukqxnjp85w) | TAB COVER | — |
-| 144 | [Before You Go - Lewis Capaldi - Tin Whistle - Play Along Tab Tutorial](https://www.youtube.com/watch?v=WPuQkHSLLfo) | TAB COVER | — |
+| 143 | [Before You Go - Lewis Capaldi - Violin - Play Along Tab Tutorial](https://www.youtube.com/watch?v=Zukqxnjp85w) | TAB COVER | ✅ Lewis Capaldi — Before You Go |
+| 144 | [Before You Go - Lewis Capaldi - Tin Whistle - Play Along Tab Tutorial](https://www.youtube.com/watch?v=WPuQkHSLLfo) | TAB COVER | ✅ Lewis Capaldi — Before You Go |
 | 145 | [Rondeau - Piano Sonata K309 - Mozart - Violin - Play Along Tab Tutorial](https://www.youtube.com/watch?v=5bDWor6OStA) | TAB COVER | — |
 | 146 | [Rondeau - Piano Sonata K309 - Mozart - Tin Whistle - Play Along Tab Tutorial](https://www.youtube.com/watch?v=tuqcZLGVH3I) | TAB COVER | — |
 | 147 | [Amazing Grace - Traditional - F Major - Violin - Play Along Tab Tutorial](https://www.youtube.com/watch?v=YeOn43eoEXg) | TAB COVER | — |
@@ -277,8 +277,8 @@
 | 269 | [Let it snow - Christmas Carol - Violin - Play Along Tab Tutorial](https://www.youtube.com/watch?v=j1HLzn7CQlo) | TAB COVER | — |
 | 270 | [Let it snow - Christmas Carol - Tin Whistle - Play Along Tab Tutorial](https://www.youtube.com/watch?v=ZbiNsZw9wIY) | TAB COVER | — |
 | 271 | [Christmas Art Competition - Together with Whistling and Sundry](https://www.youtube.com/watch?v=btwCG0fz8IQ) |  | — |
-| 272 | [Somewhere Only We Know - Keane - Violin - Play Along Tab Tutorial](https://www.youtube.com/watch?v=jrptt3XJQug) | TAB ALT COVER | — |
-| 273 | [Somewhere Only We Know - Keane - Tin Whistle - Play Along Tab Tutorial](https://www.youtube.com/watch?v=JWZKtG7Rt2I) | TAB ALT COVER | — |
+| 272 | [Somewhere Only We Know - Keane - Violin - Play Along Tab Tutorial](https://www.youtube.com/watch?v=jrptt3XJQug) | TAB ALT COVER | ✅ Keane — Somewhere Only We Know |
+| 273 | [Somewhere Only We Know - Keane - Tin Whistle - Play Along Tab Tutorial](https://www.youtube.com/watch?v=JWZKtG7Rt2I) | TAB ALT COVER | ✅ Keane — Somewhere Only We Know |
 | 274 | [Can't Fight This Feeling - John Lewis Christmas Advert 2019 - Violin - Play Along Tab Tutorial](https://www.youtube.com/watch?v=sU5mUHjUBZ4) | TAB COVER | — |
 | 275 | [Can't Fight This Feeling - John Lewis Christmas Advert 2019 - Tin Whistle - Play Along Tab Tutorial](https://www.youtube.com/watch?v=LyPvhN6AGf0) | TAB COVER | — |
 | 276 | [Beautiful Crazy - Luke Combs - Violin - Play Along Tab Tutorial](https://www.youtube.com/watch?v=9gGaHuthaic) | TAB COVER | — |
@@ -287,8 +287,8 @@
 | 279 | [O Isis und Osiris - The Magic Flute - Mozart - Tin Whistle - Play Along Tab Tutorial](https://www.youtube.com/watch?v=2qkuSmW3bVs) | TAB COVER | — |
 | 280 | [Hava Nagila - Jewish Chassidic Melody - Violin - Play Along Tab Tutorial](https://www.youtube.com/watch?v=_-j5ol5P15E) | TAB COVER | — |
 | 281 | [Hava Nagila - Jewish Chassidic Melody - Tin Whistle - Play Along Tab Tutorial](https://www.youtube.com/watch?v=CC5efqTHnjg) | TAB COVER | — |
-| 282 | [Dust in the Wind - Kansas - Violin - Play Along Tab Tutorial](https://www.youtube.com/watch?v=YppbRbWYQVo) | TAB CLASSIC COVER | — |
-| 283 | [Dust in the Wind - Kansas - Tin Whistle - Play Along Tab Tutorial](https://www.youtube.com/watch?v=oKfmngACOB0) | TAB CLASSIC COVER | — |
+| 282 | [Dust in the Wind - Kansas - Violin - Play Along Tab Tutorial](https://www.youtube.com/watch?v=YppbRbWYQVo) | TAB CLASSIC COVER | ✅ Kansas — Dust In The Wind |
+| 283 | [Dust in the Wind - Kansas - Tin Whistle - Play Along Tab Tutorial](https://www.youtube.com/watch?v=oKfmngACOB0) | TAB CLASSIC COVER | ✅ Kansas — Dust In The Wind |
 | 284 | [All I want for Christmas is You - Violin - Play Along Tab Tutorial](https://www.youtube.com/watch?v=zGeoGryRJOA) | TAB COVER | — |
 | 285 | [All I want for Christmas is You - Tin Whistle - Play Along Tab Tutorial](https://www.youtube.com/watch?v=gtVrq8KKylc) | TAB COVER | — |
 | 286 | [Dreaming of a White Christmas - Violin - Play Along Tab Tutorial](https://www.youtube.com/watch?v=JO_mjZG641A) | TAB COVER | — |
@@ -587,8 +587,8 @@
 | 579 | [The Happy Farmer - Suzuki Book 1 - Play Along Piano Accompaniment Tutorial](https://www.youtube.com/watch?v=DmW5J7_cqys) | COVER | — |
 | 580 | [Earth - Lil Dicky - Violin - Play Along Tab Tutorial](https://www.youtube.com/watch?v=LlgdUhpkrpE) | TAB COVER | — |
 | 581 | [Earth - Lil Dicky - Tin Whistle - Play Along Tab Tutorial](https://www.youtube.com/watch?v=KUZOEKpKLiM) | TAB COVER | — |
-| 582 | [Someone You Loved - Lewis Capaldi - Violin - Play Along Tab Tutorial](https://www.youtube.com/watch?v=yheeIf7ncxw) | TAB COVER | — |
-| 583 | [Someone You Loved - Lewis Capaldi - Tin Whistle - Play Along Tab Tutorial](https://www.youtube.com/watch?v=oy1fhNoEkaY) | TAB COVER | — |
+| 582 | [Someone You Loved - Lewis Capaldi - Violin - Play Along Tab Tutorial](https://www.youtube.com/watch?v=yheeIf7ncxw) | TAB COVER | ✅ Lewis Capaldi — Someone You Loved |
+| 583 | [Someone You Loved - Lewis Capaldi - Tin Whistle - Play Along Tab Tutorial](https://www.youtube.com/watch?v=oy1fhNoEkaY) | TAB COVER | ✅ Lewis Capaldi — Someone You Loved |
 | 584 | [Irish Washerwoman - Folk Song - Violin - Play Along Tab Tutorial](https://www.youtube.com/watch?v=QtbLCHN1Klk) | TAB COVER | — |
 | 585 | [Irish Washerwoman - Folk Song - Tin Whislte - Play Along Tab Tutorial](https://www.youtube.com/watch?v=2uKSX0CoKGE) | TAB COVER | — |
 | 586 | [The Three Ravens - Folk Song - Violin - Play Along Tab Tutorial](https://www.youtube.com/watch?v=7P79ZeOjMEs) | TAB COVER | — |
@@ -748,8 +748,8 @@
 | 740 | [Ignite - K-391 - Alan Walker - Tin Whistle - Play Along Tab Tutorial](https://www.youtube.com/watch?v=VlywgLFTbu0) | TAB COVER | — |
 | 741 | [The Sound of Silence - Simon & Garfunkel - Violin - Play Along Tab Tutorial](https://www.youtube.com/watch?v=V8JYw9TCsGU) | TAB COVER | — |
 | 742 | [The Sound of Silence - Simon & Garfunkel - Tin Whistle - Play Along Tab Tutorial](https://www.youtube.com/watch?v=ROnELLp0asc) | TAB COVER | — |
-| 743 | [True Colors - Timberlake - Kendrick - Trolls - Violin - Play Along Tab Tutorial](https://www.youtube.com/watch?v=U68nfdd31xU) | TAB COVER | — |
-| 744 | [True Colors - Timberlake - Kendrick - Trolls - Tin Whistle - Play Along Tab Tutorial](https://www.youtube.com/watch?v=J_UW3aLtPnU) | TAB COVER | — |
+| 743 | [True Colors - Timberlake - Kendrick - Trolls - Violin - Play Along Tab Tutorial](https://www.youtube.com/watch?v=U68nfdd31xU) | TAB COVER | ✅ Justin Timberlake Anna Kendrick — True Colors |
+| 744 | [True Colors - Timberlake - Kendrick - Trolls - Tin Whistle - Play Along Tab Tutorial](https://www.youtube.com/watch?v=J_UW3aLtPnU) | TAB COVER | ✅ Justin Timberlake Anna Kendrick — True Colors |
 | 745 | [The Lonely Shepherd - Violin - Play Along Tab Tutorial](https://www.youtube.com/watch?v=GgHPqyG1O94) | TAB COVER | — |
 | 746 | [The Lonely Shepherd - Tin Whistle - Play Along Tab Tutorial](https://www.youtube.com/watch?v=4Jl7V_vZcWg) | TAB COVER | — |
 | 747 | [Samidare (Early Summer Rain) - Naruto - Violin - Play Along Tab Tutorial](https://www.youtube.com/watch?v=zJjSjF5BBlI) | TAB COVER | — |

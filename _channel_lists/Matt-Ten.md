@@ -329,7 +329,7 @@
 | 321 | [FLIGHT OF THE BUMBLEBEE Guitar Lesson with TAB \| Metal Shred Rock Version](https://www.youtube.com/watch?v=ijZuXkzXA38) | TAB COVER | — |
 | 322 | [THE PASSENGER Iggy Pop GUITAR LESSON and BASS LESSON with TABS - Beginner Rock Song](https://www.youtube.com/watch?v=NbV7lWN1cf0) | TAB BASS COVER | — |
 | 323 | [Guitar Warm Up Exercises Finger Independence - GUITAR LESSON with TAB](https://www.youtube.com/watch?v=mj7m8atebic) | TAB COVER | — |
-| 324 | [DUST IN THE WIND Guitar Tutorial Fingerstyle \| LESSON + TAB \| Acoustic Guitar Tutorial \| KANSAS](https://www.youtube.com/watch?v=FLbr-GwUbqc) | TAB CLASSIC COVER | — |
+| 324 | [DUST IN THE WIND Guitar Tutorial Fingerstyle \| LESSON + TAB \| Acoustic Guitar Tutorial \| KANSAS](https://www.youtube.com/watch?v=FLbr-GwUbqc) | TAB CLASSIC COVER | ✅ Kansas — Dust In The Wind |
 | 325 | [Blues Guitar Dominant Seventh Arpeggios GUITAR LESSON with TAB](https://www.youtube.com/watch?v=bSbpGjAU6ys) | TAB COVER | — |
 | 326 | [I LOVE ROCK N ROLL Guitar TAB Cover \| Easy Rock Song TABS \| Joan Jett & The Blackhearts](https://www.youtube.com/watch?v=4GDTpPfwVaI) | TAB COVER | — |
 | 327 | [Money (Pink Floyd) BASS TAB Slow Playalong](https://www.youtube.com/watch?v=1ue4_I6wpnE) | TAB CLASSIC BASS COVER | — |
@@ -388,7 +388,7 @@
 | 380 | [Pentatonic Sequences Alternate Picking GUITAR LESSON with TAB](https://www.youtube.com/watch?v=VT0Pxsf2FdM) | TAB COVER | — |
 | 381 | [Sweep Picking Arpeggios Sequence GUITAR LESSON with TAB](https://www.youtube.com/watch?v=w-j6x23eue0) | TAB COVER | — |
 | 382 | [Message In A Bottle RIFF (The Police) GUITAR LESSON with TAB](https://www.youtube.com/watch?v=RpqUSNYwb2A) | TAB COVER | — |
-| 383 | [Don't Cry SOLO (Guns 'N Roses) GUITAR LESSON with TAB](https://www.youtube.com/watch?v=yOy_LdECpEs) | TAB COVER | — |
+| 383 | [Don't Cry SOLO (Guns 'N Roses) GUITAR LESSON with TAB](https://www.youtube.com/watch?v=yOy_LdECpEs) | TAB COVER | ✅ Guns N' Roses — Don't Cry |
 | 384 | [Burn The Witch RIFF (Queens Of The Stone Age) GUITAR LESSON with TAB](https://www.youtube.com/watch?v=6nfHvGz_21E) | TAB METAL CLASSIC COVER | — |
 | 385 | [Mary Had A Little Lamb RIFF (Stevie Ray Vaughan) GUITAR LESSON with TAB - Standard Tuning](https://www.youtube.com/watch?v=avko6Nk8UcA) | TAB CLASSIC COVER | — |
 | 386 | [String Skipping Arpeggios Sequence GUITAR LESSON with TAB - Neoclassical Shred Guitar Lesson](https://www.youtube.com/watch?v=w6Wdr_v4kDk) | TAB COVER | — |

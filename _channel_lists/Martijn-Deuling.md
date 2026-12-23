@@ -43,5 +43,5 @@
 | 35 | [Guitar Tutorial We are never ever getting back together - Taylor Swift](https://www.youtube.com/watch?v=Tj19lHxMH6U) | POP COVER | — |
 | 36 | [Guitar tutorial Prayer in C - Lilly Wood & The Prick and Robin Schulz](https://www.youtube.com/watch?v=HMKRWhalNcg) | COVER | — |
 | 37 | [Guitar Tutorial Alesso - Heroes (we could be) ft. Tove Lo](https://www.youtube.com/watch?v=HPEXfrVqsVo) | COVER | — |
-| 38 | [Guitar Solo Tutorial Don't Cry - Guns 'n Roses](https://www.youtube.com/watch?v=NWohqf_nUsA) | COVER | — |
+| 38 | [Guitar Solo Tutorial Don't Cry - Guns 'n Roses](https://www.youtube.com/watch?v=NWohqf_nUsA) | COVER | ✅ Guns N' Roses — Don't Cry |
 | 39 | [Guitar Solo Tutorial Hail to the king - Avenged Sevenfold](https://www.youtube.com/watch?v=pzvzOtyvUAc) | METAL COVER | — |

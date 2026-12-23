@@ -43,7 +43,7 @@
 | 37 | Enhypen | 3 | — |
 | 38 | Dominic Fike | 3 | — |
 | 39 | Jennie | 3 | — |
-| 40 | Ghost | 3 | — |
+| 40 | Ghost | 3 | ✅ 2 |
 | 41 | ENHYPEN | 3 | — |
 | 42 | TXT | 3 | — |
 | 43 | Cortis | 3 | — |
@@ -740,7 +740,7 @@
 | 734 | Haechan NCT | 1 | — |
 | 735 | Rodrigo Amarante | 1 | — |
 | 736 | iPAD Easy | 1 | — |
-| 737 | Lonely Easy | 1 | — |
+| 737 | Lonely Easy | 1 | ✅ 1 |
 | 738 | Fairytale Easy | 1 | — |
 | 739 | Aurora | 1 | — |
 | 740 | Jaymes Young | 1 | — |
@@ -838,7 +838,7 @@
 | 832 | Date | 1 | — |
 | 833 | Filter | 1 | — |
 | 834 | Jimin, V | 1 | — |
-| 835 | / / melody | 1 | — |
+| 835 | / / melody | 1 | ✅ 1 |
 | 836 | Arizona Zervas Roxanne | 1 | — |
 | 837 | Falling | 1 | — |
 | 838 | Rockstar | 1 | — |

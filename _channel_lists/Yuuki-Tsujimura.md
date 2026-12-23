@@ -438,7 +438,7 @@
 | 430 | [Silverstein - Massachusetts [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=Y3CivlA9BQ8) | COVER | — |
 | 431 | [Guns N' Roses - You Could Be Mine [GUITAR SOLO COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=moGMqsgjnGw) | COVER | — |
 | 432 | [ONE OK ROCK - The Beginning [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=R2edsVL1RjA) | COVER | — |
-| 433 | [Guns N' Roses - Don't Cry [GUITAR SOLO COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=jR7Whl4ddSQ) | COVER | — |
+| 433 | [Guns N' Roses - Don't Cry [GUITAR SOLO COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=jR7Whl4ddSQ) | COVER | ✅ Guns N' Roses — Don't Cry |
 | 434 | [Andrew W.K. - She is Beautiful [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=-HkABEOf_bU) | COVER | — |
 | 435 | [Black Sabbath - Paranoid [GUITAR SOLO COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=NwPNXbDt7sw) | METAL COVER | — |
 | 436 | [My Chemical Romance - I'm Not Okay (I Promise) [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=WPg0wbkbFPY) | COVER | — |

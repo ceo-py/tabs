@@ -11,6 +11,11 @@
    "url": "https://www.youtube.com/@BernadetteTeachesMusic"
   },
   {
+   "id": "SAW",
+   "name": "SAW",
+   "url": "https://www.youtube.com/channel/UCpoE9dIyuddiKUXoYYEFGpw"
+  },
+  {
    "id": "Top Guitar Players",
    "name": "Top Guitar Players",
    "url": "https://www.youtube.com/channel/UCpMKt1zAnRPjwpk3RLr439g"
@@ -1247,6 +1252,7 @@
     "D7",
     "C",
     "G7",
+    "Cmadd9",
     "Em"
    ]
   },
@@ -1306,6 +1312,7 @@
     "G",
     "G/F#",
     "Em7",
+    "A7sus4",
     "G/B",
     "Dsus2",
     "C"
@@ -1743,13 +1750,16 @@
    "h": 2690,
    "chords": [
     "Em7",
+    "A7sus4",
     "A7",
     "Dmaj7",
+    "B7sus4",
     "B7",
     "A/G",
     "F#m7",
     "C6",
     "Gm6",
+    "Dmaj7sus2",
     "Gm7",
     "C",
     "Am",
@@ -1820,6 +1830,7 @@
    "h": 4292,
    "chords": [
     "C#m7",
+    "F#7sus4",
     "F#7",
     "Bm7",
     "Bm7/E",
@@ -2817,6 +2828,7 @@
     "C",
     "Dadd11",
     "E5",
+    "D6add11",
     "Em",
     "Cmaj7",
     "D5"
@@ -3333,6 +3345,7 @@
     "D",
     "G",
     "Cadd9",
+    "A7sus4",
     "D/F#"
    ]
   },
@@ -3683,7 +3696,8 @@
     "F",
     "C",
     "G",
-    "Dm"
+    "Dm",
+    "Fmaj7sus2"
    ]
   },
   {
@@ -3808,7 +3822,8 @@
     "Gadd9",
     "D5",
     "Aadd11",
-    "Bm7"
+    "Bm7",
+    "Em7add11"
    ]
   },
   {
@@ -4561,6 +4576,7 @@
     "D",
     "Am",
     "Cadd9",
+    "A7sus4",
     "A"
    ]
   },
@@ -4647,6 +4663,7 @@
    "chords": [
     "D5",
     "G5",
+    "C6add9",
     "Bb6",
     "Bb5",
     "C5",
@@ -4736,6 +4753,7 @@
    "h": 3951,
    "chords": [
     "E",
+    "C#7sus2",
     "C#m7",
     "A"
    ]
@@ -5267,6 +5285,30 @@
    ]
   },
   {
+   "id": "vqEagexWIC4",
+   "title": "Don't Cry",
+   "artist": "Guns N' Roses",
+   "tag": "Tabs + Chords",
+   "rock": true,
+   "channel": "SAW",
+   "url": "https://www.youtube.com/watch?v=vqEagexWIC4",
+   "card": "cards/Guns-N-Roses-Dont-Cry.webp?v=de013df8",
+   "thumb": "thumbs/Guns-N-Roses-Dont-Cry.webp?v=8eaa795e",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 3475,
+   "chords": [
+    "Am",
+    "Dm",
+    "G",
+    "C",
+    "G/B",
+    "F",
+    "E"
+   ]
+  },
+  {
    "id": "Sweet-Child-O-Mine.png",
    "title": "Sweet Child O' Mine",
    "artist": "Guns N' Roses",
@@ -5388,6 +5430,7 @@
    "h": 2671,
    "chords": [
     "D",
+    "Gmaj7sus2",
     "D5/A",
     "G",
     "Asus4",
@@ -5765,6 +5808,7 @@
     "Em",
     "Em9",
     "Cmaj7",
+    "Emadd11/A",
     "A7"
    ]
   },
@@ -6171,6 +6215,7 @@
     "Bm7/E",
     "G",
     "D/F#",
+    "Em7sus4",
     "Em7",
     "Asus2"
    ]
@@ -6683,8 +6728,10 @@
    "chords": [
     "Csus4",
     "Ebsus2",
+    "Fm7add11",
     "Absus2",
     "Csus2/Bb",
+    "Gm7add11",
     "Cm7",
     "Bbsus2"
    ]
@@ -6734,6 +6781,7 @@
     "Emaj9",
     "Amaj7",
     "Am11",
+    "D7sus4",
     "Aadd9",
     "Fmaj7",
     "B5",
@@ -6803,7 +6851,8 @@
     "G",
     "G6",
     "A6",
-    "Bm7"
+    "Bm7",
+    "G6sus2"
    ]
   },
   {
@@ -6875,12 +6924,15 @@
     "Gmaj7",
     "G6",
     "E9",
+    "A7sus4",
     "A7",
     "Am7",
+    "A7sus2",
     "G",
     "G/B",
     "C#dim",
     "Dadd11",
+    "Amadd9",
     "Em7"
    ]
   },
@@ -6979,6 +7031,7 @@
    "w": 1600,
    "h": 2653,
    "chords": [
+    "Cmaj7add13",
     "E",
     "Dm6",
     "Asus2/C#",
@@ -7245,6 +7298,431 @@
    "chords": []
   },
   {
+   "id": "iHtNIMJmDiQ",
+   "title": "If The World Was Ending",
+   "artist": "JP Saxe Julia Michaels",
+   "tag": "Tabs + Chords",
+   "rock": false,
+   "channel": "GuitarZero2HeroExpress",
+   "url": "https://www.youtube.com/watch?v=iHtNIMJmDiQ",
+   "card": "cards/JP-Saxe-Julia-Michaels-If-The-World-Was-Ending.webp?v=dca3afd5",
+   "thumb": "thumbs/JP-Saxe-Julia-Michaels-If-The-World-Was-Ending.webp?v=b9b39b83",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 3273,
+   "chords": [
+    "C",
+    "Am",
+    "F",
+    "G",
+    "G/B",
+    "Em7",
+    "Asus2"
+   ]
+  },
+  {
+   "id": "AHdbcD-KHXE",
+   "title": "Issues",
+   "artist": "Julia Michaels",
+   "tag": "Tabs + Chords",
+   "rock": false,
+   "channel": "GuitarZero2HeroExpress",
+   "url": "https://www.youtube.com/watch?v=AHdbcD-KHXE",
+   "card": "cards/Julia-Michaels-Issues.webp?v=eca78773",
+   "thumb": "thumbs/Julia-Michaels-Issues.webp?v=fb371352",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1400,
+   "h": 3308,
+   "chords": [
+    "C",
+    "D",
+    "G/B",
+    "G",
+    "D/F#",
+    "Em"
+   ]
+  },
+  {
+   "id": "hxE5Yo5R6aI",
+   "title": "As Long As You Love Me",
+   "artist": "Justin Bieber",
+   "tag": "Chords + Tabs",
+   "rock": false,
+   "channel": "GuitarZero2HeroExpress",
+   "url": "https://www.youtube.com/watch?v=hxE5Yo5R6aI",
+   "card": "cards/Justin-Bieber-As-Long-As-You-Love-Me.webp?v=15ba48b5",
+   "thumb": "thumbs/Justin-Bieber-As-Long-As-You-Love-Me.webp?v=f33b3027",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1572,
+   "h": 2038,
+   "chords": [
+    "Am",
+    "F",
+    "G"
+   ]
+  },
+  {
+   "id": "9jSH73ybO58",
+   "title": "Boyfriend",
+   "artist": "Justin Bieber",
+   "tag": "Tabs + Chords",
+   "rock": false,
+   "channel": "GuitarZero2HeroExpress",
+   "url": "https://www.youtube.com/watch?v=9jSH73ybO58",
+   "card": "cards/Justin-Bieber-Boyfriend.webp?v=80b03168",
+   "thumb": "thumbs/Justin-Bieber-Boyfriend.webp?v=3837b5b6",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1400,
+   "h": 3400,
+   "chords": [
+    "Am",
+    "Dm",
+    "Em",
+    "G",
+    "E/G#"
+   ]
+  },
+  {
+   "id": "Hfwi-fAsT9I",
+   "title": "DAISIES",
+   "artist": "Justin Bieber",
+   "tag": "Tabs + Chords",
+   "rock": false,
+   "channel": "GuitarZero2HeroExpress",
+   "url": "https://www.youtube.com/watch?v=Hfwi-fAsT9I",
+   "card": "cards/Justin-Bieber-DAISIES.webp?v=fb372b4c",
+   "thumb": "thumbs/Justin-Bieber-DAISIES.webp?v=38261b10",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 3273,
+   "chords": [
+    "G",
+    "Em",
+    "C",
+    "D",
+    "Dadd11",
+    "Bm7"
+   ]
+  },
+  {
+   "id": "dEkHtkkBL-w",
+   "title": "Ghost",
+   "artist": "Justin Bieber",
+   "tag": "Tabs + Chords",
+   "rock": false,
+   "channel": "GuitarZero2HeroExpress",
+   "url": "https://www.youtube.com/watch?v=dEkHtkkBL-w",
+   "card": "cards/Justin-Bieber-Ghost.webp?v=6033efcb",
+   "thumb": "thumbs/Justin-Bieber-Ghost.webp?v=941e58bd",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 3830,
+   "chords": [
+    "Bm",
+    "G",
+    "D",
+    "A",
+    "Em7",
+    "D/F#",
+    "Bm7",
+    "Am",
+    "F",
+    "C"
+   ]
+  },
+  {
+   "id": "-_QZvUqY7t0",
+   "title": "Lonely",
+   "artist": "Justin Bieber",
+   "tag": "Tabs + Chords",
+   "rock": false,
+   "channel": "GuitarZero2HeroExpress",
+   "url": "https://www.youtube.com/watch?v=-_QZvUqY7t0",
+   "card": "cards/Justin-Bieber-Lonely.webp?v=2a505a47",
+   "thumb": "thumbs/Justin-Bieber-Lonely.webp?v=2260684f",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 2428,
+   "chords": [
+    "F",
+    "Em",
+    "Am",
+    "G"
+   ]
+  },
+  {
+   "id": "yASMXbB2a6Y",
+   "title": "Love Yourself",
+   "artist": "Justin Bieber",
+   "tag": "Tabs + Chords",
+   "rock": false,
+   "channel": "GuitarZero2HeroExpress",
+   "url": "https://www.youtube.com/watch?v=yASMXbB2a6Y",
+   "card": "cards/Justin-Bieber-Love-Yourself.webp?v=8b42de2d",
+   "thumb": "thumbs/Justin-Bieber-Love-Yourself.webp?v=45ef6861",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 3255,
+   "chords": [
+    "E",
+    "B/Eb",
+    "C#m",
+    "F#m"
+   ]
+  },
+  {
+   "id": "i8J7nFjz_gM",
+   "title": "Off My Face",
+   "artist": "Justin Bieber",
+   "tag": "Tabs + Chords",
+   "rock": false,
+   "channel": "GuitarZero2HeroExpress",
+   "url": "https://www.youtube.com/watch?v=i8J7nFjz_gM",
+   "card": "cards/Justin-Bieber-Off-My-Face.webp?v=36965453",
+   "thumb": "thumbs/Justin-Bieber-Off-My-Face.webp?v=fa8b8a94",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 3847,
+   "chords": [
+    "C",
+    "E",
+    "Am7",
+    "G",
+    "F",
+    "G/B",
+    "Am",
+    "A",
+    "B",
+    "B/D#",
+    "C#m7"
+   ]
+  },
+  {
+   "id": "ZyWnEL-26VY",
+   "title": "True Colors",
+   "artist": "Justin Timberlake Anna Kendrick",
+   "tag": "Tabs + Chords",
+   "rock": false,
+   "channel": "GuitarZero2HeroExpress",
+   "url": "https://www.youtube.com/watch?v=ZyWnEL-26VY",
+   "card": "cards/Justin-Timberlake-Anna-Kendrick-True-Colors.webp?v=d07bda15",
+   "thumb": "thumbs/Justin-Timberlake-Anna-Kendrick-True-Colors.webp?v=5c681073",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 3200,
+   "chords": [
+    "Am",
+    "G/B",
+    "C",
+    "F",
+    "G",
+    "E",
+    "Am7"
+   ]
+  },
+  {
+   "id": "TT9CQUz5qWw",
+   "title": "Say Something",
+   "artist": "Justin Timberlake Chris Stapleton",
+   "tag": "Tabs + Chords",
+   "rock": false,
+   "channel": "GuitarZero2HeroExpress",
+   "url": "https://www.youtube.com/watch?v=TT9CQUz5qWw",
+   "card": "cards/Justin-Timberlake-Chris-Stapleton-Say-Something.webp?v=2f8ac78b",
+   "thumb": "thumbs/Justin-Timberlake-Chris-Stapleton-Say-Something.webp?v=a79dde8e",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 2050,
+   "chords": [
+    "Am",
+    "C",
+    "G",
+    "D/F#"
+   ]
+  },
+  {
+   "id": "a9fgAzcVyuY",
+   "title": "Dust In The Wind",
+   "artist": "Kansas",
+   "tag": "Tabs + Chords",
+   "rock": true,
+   "channel": "GuitarZero2HeroExpress",
+   "url": "https://www.youtube.com/watch?v=a9fgAzcVyuY",
+   "card": "cards/Kansas-Dust-In-The-Wind.webp?v=10a77e52",
+   "thumb": "thumbs/Kansas-Dust-In-The-Wind.webp?v=73ce3133",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 3270,
+   "chords": [
+    "C",
+    "Cmaj7",
+    "Cadd9",
+    "Asus2",
+    "Asus4",
+    "Am",
+    "G/B",
+    "G",
+    "Dm7",
+    "D/F#",
+    "Am/G",
+    "Amadd9",
+    "G/A",
+    "F/A",
+    "F6/A",
+    "B13"
+   ]
+  },
+  {
+   "id": "RqsAimZAaVs",
+   "title": "Somewhere Only We Know",
+   "artist": "Keane",
+   "tag": "Tabs + Chords",
+   "rock": true,
+   "channel": "GuitarZero2HeroExpress",
+   "url": "https://www.youtube.com/watch?v=RqsAimZAaVs",
+   "card": "cards/Keane-Somewhere-Only-We-Know.webp?v=693a9ca2",
+   "thumb": "thumbs/Keane-Somewhere-Only-We-Know.webp?v=c52555a0",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 3255,
+   "chords": [
+    "A",
+    "Am7",
+    "Asus4",
+    "Bm",
+    "Esus4",
+    "E",
+    "F#m",
+    "C#m",
+    "D",
+    "A/C#"
+   ]
+  },
+  {
+   "id": "IfLcj0S_-IM",
+   "title": "Blue Ain't Your Color",
+   "artist": "Keith Urban",
+   "tag": "Tabs + Chords",
+   "rock": false,
+   "channel": "GuitarZero2HeroExpress",
+   "url": "https://www.youtube.com/watch?v=IfLcj0S_-IM",
+   "card": "cards/Keith-Urban-Blue-Aint-Your-Color.webp?v=70c11421",
+   "thumb": "thumbs/Keith-Urban-Blue-Aint-Your-Color.webp?v=18521d9e",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 2684,
+   "chords": [
+    "G",
+    "Am",
+    "C",
+    "D",
+    "C/B",
+    "Em"
+   ]
+  },
+  {
+   "id": "KXmVvZYUQfw",
+   "title": "Use Somebody",
+   "artist": "Kings Of Leon",
+   "tag": "Tabs + Chords",
+   "rock": true,
+   "channel": "GuitarZero2HeroExpress",
+   "url": "https://www.youtube.com/watch?v=KXmVvZYUQfw",
+   "card": "cards/Kings-Of-Leon-Use-Somebody.webp?v=e14a4f9a",
+   "thumb": "thumbs/Kings-Of-Leon-Use-Somebody.webp?v=99704519",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1416,
+   "h": 3078,
+   "chords": [
+    "C",
+    "C/E",
+    "F",
+    "Am"
+   ]
+  },
+  {
+   "id": "i43b_HbgepE",
+   "title": "All I Want",
+   "artist": "Kodaline",
+   "tag": "Tabs + Chords",
+   "rock": false,
+   "channel": "GuitarZero2HeroExpress",
+   "url": "https://www.youtube.com/watch?v=i43b_HbgepE",
+   "card": "cards/Kodaline-All-I-Want.webp?v=9ae22b66",
+   "thumb": "thumbs/Kodaline-All-I-Want.webp?v=891db770",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 2789,
+   "chords": [
+    "C",
+    "F",
+    "G/B",
+    "Am",
+    "G"
+   ]
+  },
+  {
+   "id": "lm889zawCjQ",
+   "title": "Brother",
+   "artist": "Kodaline",
+   "tag": "Tabs + Chords",
+   "rock": false,
+   "channel": "GuitarZero2HeroExpress",
+   "url": "https://www.youtube.com/watch?v=lm889zawCjQ",
+   "card": "cards/Kodaline-Brother.webp?v=f41f4401",
+   "thumb": "thumbs/Kodaline-Brother.webp?v=71c8ed98",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1400,
+   "h": 3352,
+   "chords": [
+    "Em",
+    "C",
+    "G",
+    "D/F#",
+    "D"
+   ]
+  },
+  {
+   "id": "FSm62X5wLIQ",
+   "title": "High Hopes",
+   "artist": "Kodaline",
+   "tag": "Tabs + Chords",
+   "rock": false,
+   "channel": "GuitarZero2HeroExpress",
+   "url": "https://www.youtube.com/watch?v=FSm62X5wLIQ",
+   "card": "cards/Kodaline-High-Hopes.webp?v=98a69ef9",
+   "thumb": "thumbs/Kodaline-High-Hopes.webp?v=e62e4f0d",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1400,
+   "h": 3222,
+   "chords": [
+    "C",
+    "G/B",
+    "Am",
+    "F",
+    "E7",
+    "G"
+   ]
+  },
+  {
    "id": "YGGjna1GkK0",
    "title": "Always Remember Us This Way",
    "artist": "Lady Gaga",
@@ -7308,6 +7786,159 @@
     "G",
     "C",
     "D"
+   ]
+  },
+  {
+   "id": "MxQL8qDETlY",
+   "title": "From The Start",
+   "artist": "Laufey",
+   "tag": "Tabs + Chords",
+   "rock": false,
+   "channel": "GuitarZero2HeroExpress",
+   "url": "https://www.youtube.com/watch?v=MxQL8qDETlY",
+   "card": "cards/Laufey-From-The-Start.webp?v=3bc0d1ef",
+   "thumb": "thumbs/Laufey-From-The-Start.webp?v=dca78467",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 4410,
+   "chords": [
+    "Ebm9",
+    "Ab13",
+    "Dbmaj7",
+    "Fm7",
+    "Bb7"
+   ]
+  },
+  {
+   "id": "bGx6fTiOLo4",
+   "title": "Expectations",
+   "artist": "Lauren Jauregui",
+   "tag": "Solo + Tabs + Chords",
+   "rock": false,
+   "channel": "GuitarZero2HeroExpress",
+   "url": "https://www.youtube.com/watch?v=bGx6fTiOLo4",
+   "card": "cards/Lauren-Jauregui-Expectations.webp?v=12d85370",
+   "thumb": "thumbs/Lauren-Jauregui-Expectations.webp?v=b4208cc1",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1400,
+   "h": 1084,
+   "chords": [
+    "Am",
+    "Em",
+    "B7",
+    "Em7"
+   ]
+  },
+  {
+   "id": "P7se9cj39Kw",
+   "title": "Hallelujah",
+   "artist": "Leonard Cohen",
+   "tag": "Tabs + Chords",
+   "rock": true,
+   "channel": "GuitarZero2HeroExpress",
+   "url": "https://www.youtube.com/watch?v=P7se9cj39Kw",
+   "card": "cards/Leonard-Cohen-Hallelujah.webp?v=0eb74899",
+   "thumb": "thumbs/Leonard-Cohen-Hallelujah.webp?v=808179aa",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 1650,
+   "chords": [
+    "C",
+    "G",
+    "Am",
+    "F",
+    "E"
+   ]
+  },
+  {
+   "id": "s949Lv3agb8",
+   "title": "Before You Go",
+   "artist": "Lewis Capaldi",
+   "tag": "Tabs + Chords",
+   "rock": false,
+   "channel": "GuitarZero2HeroExpress",
+   "url": "https://www.youtube.com/watch?v=s949Lv3agb8",
+   "card": "cards/Lewis-Capaldi-Before-You-Go.webp?v=b6e62994",
+   "thumb": "thumbs/Lewis-Capaldi-Before-You-Go.webp?v=b4a476f4",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 4405,
+   "chords": [
+    "C",
+    "Am",
+    "F",
+    "Gadd11",
+    "G",
+    "Fmaj7"
+   ]
+  },
+  {
+   "id": "XLpnKdqSkj8",
+   "title": "Forget Me",
+   "artist": "Lewis Capaldi",
+   "tag": "Tabs + Chords",
+   "rock": false,
+   "channel": "GuitarZero2HeroExpress",
+   "url": "https://www.youtube.com/watch?v=XLpnKdqSkj8",
+   "card": "cards/Lewis-Capaldi-Forget-Me.webp?v=358c54cd",
+   "thumb": "thumbs/Lewis-Capaldi-Forget-Me.webp?v=09780f3c",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 2684,
+   "chords": [
+    "Asus2",
+    "G#m",
+    "Bsus4",
+    "F#m"
+   ]
+  },
+  {
+   "id": "-s5TXyaTyBQ",
+   "title": "Pointless",
+   "artist": "Lewis Capaldi",
+   "tag": "Tabs + Chords",
+   "rock": false,
+   "channel": "GuitarZero2HeroExpress",
+   "url": "https://www.youtube.com/watch?v=-s5TXyaTyBQ",
+   "card": "cards/Lewis-Capaldi-Pointless.webp?v=97e52ea1",
+   "thumb": "thumbs/Lewis-Capaldi-Pointless.webp?v=dfcad451",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 3855,
+   "chords": [
+    "D",
+    "D/G",
+    "Asus4",
+    "Bm7",
+    "G"
+   ]
+  },
+  {
+   "id": "f8RdxRNM6nQ",
+   "title": "Someone You Loved",
+   "artist": "Lewis Capaldi",
+   "tag": "Tabs + Chords",
+   "rock": false,
+   "channel": "GuitarZero2HeroExpress",
+   "url": "https://www.youtube.com/watch?v=f8RdxRNM6nQ",
+   "card": "cards/Lewis-Capaldi-Someone-You-Loved.webp?v=f88fa0bf",
+   "thumb": "thumbs/Lewis-Capaldi-Someone-You-Loved.webp?v=fd68c4f4",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 3634,
+   "chords": [
+    "C",
+    "G",
+    "Am",
+    "F",
+    "Dm"
    ]
   },
   {
@@ -7830,6 +8461,7 @@
     "Am",
     "Asus2",
     "D7",
+    "D7sus",
     "E"
    ]
   },
@@ -7944,6 +8576,7 @@
     "E7",
     "Cmaj7/A",
     "Am9",
+    "Am6add9",
     "Fmaj7/A",
     "Bm11/A",
     "Am7"
@@ -7966,6 +8599,7 @@
    "chords": [
     "Em7",
     "D",
+    "A7sus4",
     "Cadd9",
     "B"
    ]
@@ -8015,6 +8649,7 @@
     "G",
     "Cadd9",
     "G/B",
+    "A7sus4",
     "F"
    ]
   },
@@ -8138,6 +8773,7 @@
     "D",
     "Am",
     "C/B",
+    "B7add11",
     "Dsus4",
     "Em",
     "A7",
@@ -8206,6 +8842,7 @@
    "h": 3872,
    "chords": [
     "A",
+    "A7sus4",
     "A5",
     "D",
     "D5",
@@ -8235,6 +8872,8 @@
     "Em7",
     "Dsus4",
     "Cadd9",
+    "A7sus4",
+    "B7add11",
     "E",
     "A"
    ]
@@ -8255,6 +8894,8 @@
    "h": 1913,
    "chords": [
     "G5",
+    "Bb6add9",
+    "Am7add11",
     "Cadd9",
     "G",
     "G/B",
@@ -8283,6 +8924,7 @@
     "Em7",
     "G",
     "Dsus4",
+    "A7sus4",
     "Cadd9",
     "D/F#"
    ]
@@ -8388,6 +9030,7 @@
    "chords": [
     "Em7",
     "G",
+    "A7sus4",
     "C",
     "D/F#",
     "Am"
@@ -8546,7 +9189,8 @@
     "Asus4",
     "Dmaj9/F#",
     "E6",
-    "Dsus2"
+    "Dsus2",
+    "Bm7add11"
    ]
   },
   {
@@ -8697,7 +9341,8 @@
     "Gm",
     "E",
     "B",
-    "F#"
+    "F#",
+    "C#madd9"
    ]
   },
   {
@@ -9015,6 +9660,7 @@
    "h": 6359,
    "chords": [
     "Gadd9",
+    "Emadd9",
     "Cadd9",
     "Dsus2",
     "Aadd9"

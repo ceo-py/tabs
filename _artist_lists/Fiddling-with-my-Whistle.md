@@ -28,7 +28,7 @@
 | 22 | Hillsong | 6 | — |
 | 23 | Post Malone | 6 | — |
 | 24 | Hymn | 6 | — |
-| 25 | Lewis Capaldi | 6 | — |
+| 25 | Lewis Capaldi | 6 | ✅ 4 |
 | 26 | Sum | 6 | — |
 | 27 | Shawn Mendes | 6 | — |
 | 28 | Jewish Folk | 6 | — |
@@ -135,12 +135,12 @@
 | 129 | March | 2 | — |
 | 130 | Irving Berlin | 2 | — |
 | 131 | heart | 2 | — |
-| 132 | Keane | 2 | — |
+| 132 | Keane | 2 | ✅ 2 |
 | 133 | John Lewis Christmas Advert 2019 | 2 | — |
 | 134 | Luke Combs | 2 | — |
 | 135 | Magic Flute | 2 | — |
 | 136 | Jewish Chassidic Melody | 2 | — |
-| 137 | Kansas | 2 | — |
+| 137 | Kansas | 2 | ✅ 2 |
 | 138 | Maurice Ravel | 2 | — |
 | 139 | Frank Sinatra | 2 | ✅ 2 |
 | 140 | Van Morrison | 2 | — |
@@ -241,7 +241,7 @@
 | 235 | ft Selena Gómez | 2 | — |
 | 236 | One Direction | 2 | — |
 | 237 | K-391 | 2 | — |
-| 238 | Timberlake | 2 | — |
+| 238 | Timberlake | 2 | ✅ 2 |
 | 239 | John Legend | 2 | — |
 | 240 | U2 | 2 | — |
 | 241 | Camila Cabello ft Young Thug | 2 | — |

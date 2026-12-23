@@ -1,0 +1,14 @@
+{
+ "title": "AS LONG AS YOU LOVE ME",
+ "subtitle": "Justin Bieber  ·  Guitar Cover  ·  Chords + Tabs  ·  GuitarZero2HeroExpress",
+ "out": "out_gz/Justin-Bieber-As-Long-As-You-Love-Me.png",
+ "panels": [
+  {"label": "TAB  ·  INTRO", "t": 8, "bbox": [508, 156, 1412, 258], "png": "frames/b23c_hxE5Yo5R6aI/p_intro.png"},
+  {"label": "TAB  ·  VERSE", "t": 16, "bbox": [508, 156, 1412, 258], "png": "frames/b23c_hxE5Yo5R6aI/p_verse1.png"},
+  {"label": "TAB  ·  VERSE VAR.", "t": 40, "bbox": [508, 156, 1412, 258], "png": "frames/b23c_hxE5Yo5R6aI/p_versevar.png"},
+  {"label": "TAB  ·  VERSE 2", "t": 88, "bbox": [508, 156, 1412, 258], "png": "frames/b23c_hxE5Yo5R6aI/p_verse2.png"}
+ ],
+ "note": "Chords: Am F G G - printed above the TAB staff of the INTRO, the VERSE and the VERSE VAR. section, and repeated unchanged when the VERSE tab comes back later in the video   Strumming: not shown in the video",
+ "diagram": "LETTERS"
+}
+

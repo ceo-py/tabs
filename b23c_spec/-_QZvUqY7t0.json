@@ -1,0 +1,13 @@
+{
+ "title": "LONELY",
+ "subtitle": "Justin Bieber  ·  Guitar Cover  ·  Tabs + Chords  ·  GuitarZero2HeroExpress",
+ "out": "out_gz/Justin-Bieber-Lonely.png",
+ "panels": [
+  {"label": "TAB  ·  VERSE", "t": 20, "bbox": [250, 558, 1670, 370], "png": "frames/b23c_-_QZvUqY7t0/p_verse1.png"},
+  {"label": "TAB  ·  CHORUS", "t": 50, "bbox": [250, 558, 1670, 370], "png": "frames/b23c_-_QZvUqY7t0/p_chorus1.png"},
+  {"label": "CHORD PATTERN & STRUMMING  ·  VERSE", "t": 90, "bbox": [250, 560, 1670, 516], "png": "frames/b23c_-_QZvUqY7t0/p_verse2.png"},
+  {"label": "CHORD PATTERN & STRUMMING  ·  CHORUS", "t": 120, "bbox": [250, 560, 1670, 516], "png": "frames/b23c_-_QZvUqY7t0/p_chorus2.png"}
+ ],
+ "note": "Chords: Verse F Em Am Am, Chorus F G Em F   Strumming: D-D-D-D-D-D-D-DU on the chord-pattern panels (eight downstrokes, the last one followed by an upstroke; one strum is highlighted as the accent)",
+ "diagram": "LETTERS"
+}

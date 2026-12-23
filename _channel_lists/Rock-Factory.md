@@ -251,7 +251,7 @@
 | 243 | [THE CRANBERRIES - Animal Instinct - Full Band Cover [ROCK FACTORY]](https://www.youtube.com/watch?v=N9FewK8tDus) | ALT COVER | — |
 | 244 | [NIRVANA - Smells like teen spirit - Full Band Cover [ROCK FACTORY]](https://www.youtube.com/watch?v=LS59xM2C1UM) | GRUNGE ALT COVER | ✅ Nirvana — Smells Like Teen Spirit |
 | 245 | [THE SURFARIS - Wipe Out - Full Band Instrumental Cover [ROCK FACTORY]](https://www.youtube.com/watch?v=TqVqnMBmbEs) | COVER | — |
-| 246 | [LEONARD COHEN - Hallelujah [CHORD PROGRESSION]](https://www.youtube.com/watch?v=FXRx2zlcCeg) |  | — |
+| 246 | [LEONARD COHEN - Hallelujah [CHORD PROGRESSION]](https://www.youtube.com/watch?v=FXRx2zlcCeg) |  | ✅ Leonard Cohen — Hallelujah |
 | 247 | [THE CRANBERRIES - Animal Instinct [DRUMLESS BACKING TRACK + SCORE]](https://www.youtube.com/watch?v=oRhKDgLYb3k) | ALT | — |
 | 248 | [THE CRANBERRIES - Animal Instinct [DRUM SCORE]](https://www.youtube.com/watch?v=NputldEdM-o) | ALT | — |
 | 249 | [THE CRANBERRIES - Animal Instinct [DRUM TRACK ISOLATED]](https://www.youtube.com/watch?v=8pwMZhNfnzE) | ALT | — |

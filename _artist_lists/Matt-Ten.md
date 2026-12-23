@@ -265,7 +265,7 @@
 | 259 | Country with | 1 | — |
 | 260 | FLIGHT OF BUMBLEBEE | 1 | — |
 | 261 | Beginner Rock | 1 | — |
-| 262 | KANSAS | 1 | — |
+| 262 | KANSAS | 1 | ✅ 1 |
 | 263 | heart | 1 | — |
 | 264 | Pink Floyd | 1 | — |
 | 265 | Darkthrone | 1 | — |
@@ -302,7 +302,7 @@
 | 296 | Pentatonic Sequences Alternate Picking | 1 | — |
 | 297 | Sweep Picking Arpeggios Sequence | 1 | — |
 | 298 | Message In A Bottle | 1 | — |
-| 299 | Don't Cry SOLO Guns | 1 | — |
+| 299 | Don't Cry SOLO Guns | 1 | ✅ 1 |
 | 300 | Queens Of Stone Age | 1 | — |
 | 301 | Neoclassical Shred | 1 | — |
 | 302 | Blues Shuffle Riff in | 1 | — |

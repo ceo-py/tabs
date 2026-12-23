@@ -23,7 +23,7 @@
 | 15 | [Dream Theater - Barstool Warrior Guitar Solo Lesson With Guitar Tab](https://www.youtube.com/watch?v=B9nTWEl8roc) | TAB METAL COVER | — |
 | 16 | [6 Legato Guitar Exercises For Speed and Accuracy \| Shred Guitar Lesson With Tabs](https://www.youtube.com/watch?v=asqPdbMNv_c) | TAB COVER | — |
 | 17 | [Pehli Nazar Mein - Fingerstyle Guitar Cover \| Atif Aslam \| Race](https://www.youtube.com/watch?v=53qmi2v7GbU) | COVER | — |
-| 18 | [Guns N' Roses - Don't Cry Guitar Instrumental Lesson With Guitar Tab](https://www.youtube.com/watch?v=9d4U2dr4snE) | TAB COVER | — |
+| 18 | [Guns N' Roses - Don't Cry Guitar Instrumental Lesson With Guitar Tab](https://www.youtube.com/watch?v=9d4U2dr4snE) | TAB COVER | ✅ Guns N' Roses — Don't Cry |
 | 19 | [John Denver - Take Me Home, Country Roads Guitar Instrumental Lesson With Guitar Tab](https://www.youtube.com/watch?v=CfdYIgaUI6c) | TAB COVER | ✅ John Denver — Take Me Home Country Roads |
 | 20 | [Scorpions - Wind Of Change Guitar Instrumental Lesson With Guitar Tab](https://www.youtube.com/watch?v=lzUDgEhZYwY) | TAB METAL COVER | — |
 | 21 | [Elliot James Reay - I Think They Call This Love Guitar Instrumental Lesson With Guitar Tab](https://www.youtube.com/watch?v=ElQdVT5ZUuY) | TAB COVER | — |
@@ -70,7 +70,7 @@
 | 62 | [Queen - Bohemian Rhapsody Guitar Solo Lesson With Guitar Tab](https://www.youtube.com/watch?v=2RNvSpa5Pvk) | TAB CLASSIC COVER | ✅ Queen — Bohemian Rhapsody |
 | 63 | [Eagles - Hotel California Guitar Solo Lesson With Guitar Tab](https://www.youtube.com/watch?v=QdRSlfA7WR0) | TAB CLASSIC COVER | ✅ The Eagles — Hotel California |
 | 64 | [Shawn Mendes, Camila Cabello - Señorita Guitar Instrumental Cover](https://www.youtube.com/watch?v=q8JmK4GcXDo) | COVER | — |
-| 65 | [Guns N' Roses - Don't Cry Guitar Solo Lesson With Guitar Tab](https://www.youtube.com/watch?v=s2vxfXAtaV0) | TAB COVER | — |
+| 65 | [Guns N' Roses - Don't Cry Guitar Solo Lesson With Guitar Tab](https://www.youtube.com/watch?v=s2vxfXAtaV0) | TAB COVER | ✅ Guns N' Roses — Don't Cry |
 | 66 | [Guns N' Roses - Knockin' On Heaven's Door Guitar Solo Lesson With Guitar Tab \| 1st Solo + 2nd Solo](https://www.youtube.com/watch?v=cgRTeMHUuT8) | TAB COVER | — |
 | 67 | [Ahsan Tera Hoga Mujh Par \| Instrumental Electric Guitar Cover \| Junglee \| Mohammed Rafi](https://www.youtube.com/watch?v=03GEAjC85dU) | COVER | — |
 | 68 | [Tere Naam Humne Kiya Hai Guitar Cover Instrumental & Lesson With Guitar Tabs](https://www.youtube.com/watch?v=mmeAHhqAaGQ) | TAB COVER | — |

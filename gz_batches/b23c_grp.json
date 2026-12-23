@@ -1,0 +1,47 @@
+[
+ {
+  "id": "hxE5Yo5R6aI",
+  "artist": "Justin Bieber",
+  "song": "As Long As You Love Me",
+  "tag": "Chords + Tabs",
+  "rock": false,
+  "out": "out_gz/Justin-Bieber-As-Long-As-You-Love-Me.png",
+  "url": "https://www.youtube.com/watch?v=hxE5Yo5R6aI"
+ },
+ {
+  "id": "-_QZvUqY7t0",
+  "artist": "Justin Bieber",
+  "song": "Lonely",
+  "tag": "Tabs + Chords",
+  "rock": false,
+  "out": "out_gz/Justin-Bieber-Lonely.png",
+  "url": "https://www.youtube.com/watch?v=-_QZvUqY7t0"
+ },
+ {
+  "id": "IfLcj0S_-IM",
+  "artist": "Keith Urban",
+  "song": "Blue Ain't Your Color",
+  "tag": "Tabs + Chords",
+  "rock": false,
+  "out": "out_gz/Keith-Urban-Blue-Aint-Your-Color.png",
+  "url": "https://www.youtube.com/watch?v=IfLcj0S_-IM"
+ },
+ {
+  "id": "FSm62X5wLIQ",
+  "artist": "Kodaline",
+  "song": "High Hopes",
+  "tag": "Tabs + Chords",
+  "rock": false,
+  "out": "out_gz/Kodaline-High-Hopes.png",
+  "url": "https://www.youtube.com/watch?v=FSm62X5wLIQ"
+ },
+ {
+  "id": "XLpnKdqSkj8",
+  "artist": "Lewis Capaldi",
+  "song": "Forget Me",
+  "tag": "Tabs + Chords",
+  "rock": false,
+  "out": "out_gz/Lewis-Capaldi-Forget-Me.png",
+  "url": "https://www.youtube.com/watch?v=XLpnKdqSkj8"
+ }
+]

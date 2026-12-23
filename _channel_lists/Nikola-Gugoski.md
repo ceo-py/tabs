@@ -556,7 +556,7 @@
 | 548 | [Jimi Hendrix - All along the watchtower solos (Guitar lesson with TAB)](https://www.youtube.com/watch?v=LCU3R8s77fQ) | TAB CLASSIC COVER | — |
 | 549 | [RHCP - Higher ground (Guitar lesson with TAB)](https://www.youtube.com/watch?v=SxUXyHkDPxQ) | TAB ALT COVER | — |
 | 550 | [RHCP - The Zephyr Song solos Live at Slane Caslte (cover)](https://www.youtube.com/watch?v=uwACukskZPI) | ALT COVER | — |
-| 551 | [Guns N' Roses - Don't cry solo (slow + Play Along Tab)](https://www.youtube.com/watch?v=m9zuBvkoLXE) | TAB COVER | — |
+| 551 | [Guns N' Roses - Don't cry solo (slow + Play Along Tab)](https://www.youtube.com/watch?v=m9zuBvkoLXE) | TAB COVER | ✅ Guns N' Roses — Don't Cry |
 | 552 | [John Frusciante - Anne (lesson w/ Play Along Tab)](https://www.youtube.com/watch?v=I9dD8ziGiYA) | TAB COVER | — |
 | 553 | [GUITAR RIFFS YOU CAN PLAY ON ONE STRING (WITH PLAY ALONG TAB)](https://www.youtube.com/watch?v=1KSO3qZ7V6M) | TAB COVER | — |
 | 554 | [John Frusciante - Going inside (lesson w/ Play Along Tab)](https://www.youtube.com/watch?v=Yw7nldp2sBw) | TAB COVER | — |

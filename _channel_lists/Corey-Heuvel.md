@@ -164,7 +164,7 @@
 | 156 | [If I Had a Boat - Lyle Lovett (acoustic cover)](https://www.youtube.com/watch?v=NJWs4lQKIg0) | COVER | — |
 | 157 | [Kiss From a Rose \| Seal (acoustic cover)](https://www.youtube.com/watch?v=AcDTk6Zf4CY) | METAL COVER | — |
 | 158 | [Do It Again \| Steely Dan (acoustic cover)](https://www.youtube.com/watch?v=sxd_KtgTBK4) | COVER | — |
-| 159 | [Dust in the Wind \| Kansas (cover)](https://www.youtube.com/watch?v=S3_G-qOPoGY) | CLASSIC COVER | — |
+| 159 | [Dust in the Wind \| Kansas (cover)](https://www.youtube.com/watch?v=S3_G-qOPoGY) | CLASSIC COVER | ✅ Kansas — Dust In The Wind |
 | 160 | ['Ordinary Girl' - Corey Heuvel](https://www.youtube.com/watch?v=n-n5iwEfpOQ) |  | — |
 | 161 | [Dont You Worry 'Bout A Thing - Stevie Wonder (acoustic cover) ft. Kylie Jane](https://www.youtube.com/watch?v=Pjvmv5vQsy4) | COVER | — |
 | 162 | [Money - Pink Floyd (acoustic) \| Tutorial](https://www.youtube.com/watch?v=28y-ycBFD44) | CLASSIC COVER | — |

@@ -112,7 +112,7 @@
 | 106 | Every Breath You Take | 1 | ✅ 1 |
 | 107 | Lynyrd Skynyrd | 1 | — |
 | 108 | What A Wonderful World | 1 | — |
-| 109 | True Colors | 1 | — |
+| 109 | True Colors | 1 | ✅ 1 |
 | 110 | Future Days | 1 | ✅ 1 |
 | 111 | Take On Me | 1 | ✅ 1 |
 | 112 | Fall At Your Feet | 1 | ✅ 1 |
@@ -130,7 +130,7 @@
 | 124 | Ain't No Sunshine | 1 | ✅ 1 |
 | 125 | Jesus Christ 2005 God | 1 | — |
 | 126 | Lay Your Head On | 1 | — |
-| 127 | Kansas | 1 | — |
+| 127 | Kansas | 1 | ✅ 1 |
 | 128 | Black & White | 1 | — |
 | 129 | No Judgement | 1 | — |
 | 130 | Paint It Black | 1 | ✅ 1 |
@@ -149,7 +149,7 @@
 | 143 | All Is Found | 1 | — |
 | 144 | Johnny B Goode | 1 | ✅ 1 |
 | 145 | Tongue Tied | 1 | — |
-| 146 | Before You Go | 1 | — |
+| 146 | Before You Go | 1 | ✅ 1 |
 | 147 | Everything I Wanted | 1 | ✅ 1 |
 | 148 | I Want It That | 1 | — |
 | 149 | We Made It | 1 | — |
@@ -177,7 +177,7 @@
 | 171 | Waves | 1 | — |
 | 172 | In Your Atmosphere | 1 | ✅ 1 |
 | 173 | I Love You | 1 | ✅ 1 |
-| 174 | Someone You Loved | 1 | — |
+| 174 | Someone You Loved | 1 | ✅ 1 |
 | 175 | Outta My Head | 1 | — |
 | 176 | Stay Awake | 1 | ✅ 1 |
 | 177 | Cool | 1 | ✅ 1 |
@@ -201,7 +201,7 @@
 | 195 | Youth | 1 | — |
 | 196 | Ferrari | 1 | — |
 | 197 | 2002 | 1 | ✅ 1 |
-| 198 | Use Somebody | 1 | — |
+| 198 | Use Somebody | 1 | ✅ 1 |
 | 199 | Far Away | 1 | — |
 | 200 | You Owe Me | 1 | — |
 | 201 | So Far Away | 1 | — |
@@ -209,14 +209,14 @@
 | 203 | Bloom | 1 | — |
 | 204 | Long | 1 | ✅ 1 |
 | 205 | Decode | 1 | — |
-| 206 | Boyfriend | 1 | — |
+| 206 | Boyfriend | 1 | ✅ 1 |
 | 207 | Friends | 1 | — |
 | 208 | Teenage Dirtbag | 1 | ✅ 1 |
 | 209 | Slipknot | 1 | ✅ 1 |
-| 210 | Justin Bieber 🎸 \| + | 1 | — |
+| 210 | Justin Bieber 🎸 \| + | 1 | ✅ 1 |
 | 211 | When You Say Nothing At All | 1 | — |
 | 212 | John Mayer 🎸 \| + + | 1 | ✅ 1 |
-| 213 | All I Want | 1 | — |
+| 213 | All I Want | 1 | ✅ 1 |
 | 214 | Despacito | 1 | — |
 | 215 | Ghost | 1 | ✅ 1 |
 | 216 | Attention | 1 | ✅ 1 |

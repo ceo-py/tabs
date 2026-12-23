@@ -910,7 +910,7 @@
 | 902 | [Anees - Sun and Moon (Guitar Tab Tutorial)](https://www.youtube.com/watch?v=XN8f5RewUUc) | TAB COVER | — |
 | 903 | [Sia - Unstoppable Guitar Tab Tutorial](https://www.youtube.com/watch?v=JoOB8bv2a4o) | TAB COVER | — |
 | 904 | [Thor - Love & Thunder - Trailer Music (EASY guitar tutorial tab)](https://www.youtube.com/watch?v=TDpXFARI5lE) | TAB COVER | — |
-| 905 | [Justin Bieber - Ghost (EASY guitar tutorial tab)](https://www.youtube.com/watch?v=daq4A4HD7kw) | TAB METAL COVER | — |
+| 905 | [Justin Bieber - Ghost (EASY guitar tutorial tab)](https://www.youtube.com/watch?v=daq4A4HD7kw) | TAB METAL COVER | ✅ Justin Bieber — Ghost |
 | 906 | [Naruto - Sadness & Sorrow (EASY guitar tutorial tab)](https://www.youtube.com/watch?v=zj_pmvPtO7s) | TAB COVER | — |
 | 907 | [Harry Styles - As It Was (Easy Guitar Tabs Tutorial)](https://www.youtube.com/watch?v=o4m2cURAapA) | TAB COVER | ✅ Harry Styles — As It Was |
 | 908 | [The Weeknd - Out of Time (Easy Guitar Tabs Tutorial)](https://www.youtube.com/watch?v=PzrCPjIkINM) | TAB COVER | — |
@@ -955,7 +955,7 @@
 | 947 | [BTS - Black Swan (Easy Guitar Tabs Tutorial)](https://www.youtube.com/watch?v=X4tKgD6mg9M) | TAB POP COVER | — |
 | 948 | [Arctic Monkeys - Do I Wanna Know? (Easy Guitar Tabs Tutorial)](https://www.youtube.com/watch?v=eGyP6GctuKM) | TAB ALT COVER | — |
 | 949 | [The Chainsmokers - iPAD (Easy Guitar Tabs Tutorial)](https://www.youtube.com/watch?v=DNkbFwcjZXU) | TAB COVER | — |
-| 950 | [Justin Bieber, Benny Blanco - Lonely (Easy Guitar Tabs Tutorial)](https://www.youtube.com/watch?v=-MMnlT1UZfk) | TAB COVER | — |
+| 950 | [Justin Bieber, Benny Blanco - Lonely (Easy Guitar Tabs Tutorial)](https://www.youtube.com/watch?v=-MMnlT1UZfk) | TAB COVER | ✅ Justin Bieber — Lonely |
 | 951 | [Alexander Rybak - Fairytale (Easy Guitar Tabs Tutorial)](https://www.youtube.com/watch?v=80Pbsjr2MyQ) | TAB COVER | — |
 | 952 | [Aurora - Runaway (Easy Guitar Tabs Tutorial)](https://www.youtube.com/watch?v=Id7-SdJMymg) | TAB COVER | — |
 | 953 | [Alan Walker - Faded (Easy Guitar Tabs Tutorial)](https://www.youtube.com/watch?v=v7_7WA3UQ-o) | TAB COVER | — |
@@ -973,7 +973,7 @@
 | 965 | [Taylor Swift - Blank Space (Easy Guitar Tabs Tutorial)](https://www.youtube.com/watch?v=yXv7t2nZCYk) | TAB POP COVER | — |
 | 966 | [Jihyo (TWICE) - Stardust Love Song (Easy Guitar Tabs Tutorial)](https://www.youtube.com/watch?v=TKYCLR2icrg) | TAB COVER | — |
 | 967 | [LISA - LALISA (Easy Guitar Tabs Tutorial)](https://www.youtube.com/watch?v=RcTX5VYlW7o) | TAB COVER | — |
-| 968 | [Justin Bieber - Ghost (Easy Guitar Tabs Tutorial)](https://www.youtube.com/watch?v=OetcpYZF7Hw) | TAB METAL COVER | — |
+| 968 | [Justin Bieber - Ghost (Easy Guitar Tabs Tutorial)](https://www.youtube.com/watch?v=OetcpYZF7Hw) | TAB METAL COVER | ✅ Justin Bieber — Ghost |
 | 969 | [STAYC - RUN2U (Easy Guitar Tabs Tutorial)](https://www.youtube.com/watch?v=AP1ek83Y1-U) | TAB COVER | — |
 | 970 | [TREASURE - Gonna Be Fine (Easy Guitar Tabs Tutorial)](https://www.youtube.com/watch?v=NUURUybieGc) | TAB COVER | — |
 | 971 | [Alan Walker & Torine - Hello World (Easy Guitar Tabs Tutorial)](https://www.youtube.com/watch?v=CgdCoHb2Ci8) | TAB COVER | — |
@@ -1126,7 +1126,7 @@
 | 1118 | [Melanie Martinez - Play Date - Guitar Tab (Melody/Easy)](https://www.youtube.com/watch?v=-xbQ88lPcnU) | TAB | — |
 | 1119 | [(BTS Jimin) - Filter - Guitar Tab Tutorial - Melody/Easy](https://www.youtube.com/watch?v=RXlf2OzLPPg) | TAB POP COVER | — |
 | 1120 | [(BTS - Jimin, V) - Friends - Guitar Cover / Tab / Melody](https://www.youtube.com/watch?v=QWI0juAUpAI) | TAB POP COVER | — |
-| 1121 | [(Lewis Capaldi) someone you loved - guitar tab / cover / melody](https://www.youtube.com/watch?v=E2Bp28PDSEE) | TAB COVER | — |
+| 1121 | [(Lewis Capaldi) someone you loved - guitar tab / cover / melody](https://www.youtube.com/watch?v=E2Bp28PDSEE) | TAB COVER | ✅ Lewis Capaldi — Someone You Loved |
 | 1122 | [(Arizona Zervas) Roxanne - Guitar Cover - Tab (Melody)](https://www.youtube.com/watch?v=h-byMFtNT2Q) | TAB COVER | — |
 | 1123 | [Falling - Guitar Cover \| Tab \| Melody (Trevor Daniel)](https://www.youtube.com/watch?v=AM2IwltH1AQ) | TAB COVER | — |
 | 1124 | [Kina - Can We Kiss Forever - Guitar Cover - Tab (Melody)](https://www.youtube.com/watch?v=u3pAHlQP9uc) | TAB METAL COVER | — |

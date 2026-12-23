@@ -1,0 +1,16 @@
+{
+  "title": "BEFORE YOU GO",
+  "subtitle": "Lewis Capaldi  ·  Guitar Cover  ·  Tabs + Chords  ·  GuitarZero2HeroExpress",
+  "out": "out_gz/Lewis-Capaldi-Before-You-Go.png",
+  "panels": [
+    {"label": "TAB  ·  VERSE PICKED", "t": 20, "bbox": [248, 560, 1672, 516], "png": "frames/b23b_s949Lv3agb8/p_versepicked.png"},
+    {"label": "TAB  ·  CHORUS PICKED", "t": 60, "bbox": [248, 560, 1672, 516], "png": "frames/b23b_s949Lv3agb8/p_choruspicked.png"},
+    {"label": "TAB  ·  BREAK", "t": 80, "bbox": [248, 560, 1672, 516], "png": "frames/b23b_s949Lv3agb8/p_break.png"},
+    {"label": "CHORD PATTERN & STRUMMING  ·  VERSE STRUMMED", "t": 100, "bbox": [248, 560, 1672, 516], "png": "frames/b23b_s949Lv3agb8/p_versestrummed.png"},
+    {"label": "CHORD PATTERN & STRUMMING  ·  CHORUS STRUMMED", "t": 130, "bbox": [248, 560, 1672, 516], "png": "frames/b23b_s949Lv3agb8/p_chorusstrummed.png"},
+    {"label": "CHORD PATTERN & STRUMMING  ·  BRIDGE", "t": 160, "bbox": [248, 560, 1672, 516], "png": "frames/b23b_s949Lv3agb8/p_bridge.png"},
+    {"label": "CHORD PATTERN & STRUMMING  ·  FINAL CHORUS", "t": 200, "bbox": [248, 560, 1672, 516], "png": "frames/b23b_s949Lv3agb8/p_finalchorus.png"}
+  ],
+  "note": "Chords: Verse Picked C Am F Gadd11 G   Chorus Picked C Gadd11 Am Fmaj7   Break C   Verse Strummed C Am F G   Chorus Strummed C G Am F x2 + G   Bridge Am F C G / Am F G G   Final Chorus C G Am F   Strumming: D-DUDU (every strummed section)",
+  "diagram": "LETTERS"
+}

@@ -202,6 +202,8 @@ def main():
         'Wayne R Guitar': 'https://www.youtube.com/channel/UCwTczAeQtEqoSqOc5ouSqwQ',
         'Fretboard Fundamentals': 'https://www.youtube.com/channel/UCFcJJp4uBTXN3_j5kBjNzIw',
         'Top Guitar Players': 'https://www.youtube.com/channel/UCpMKt1zAnRPjwpk3RLr439g',
+        # batch 22 - the SAW channel ships the Guns N' Roses lesson
+        'SAW': 'https://www.youtube.com/channel/UCpoE9dIyuddiKUXoYYEFGpw',
     }
     used_channels = []
     for s in songs:

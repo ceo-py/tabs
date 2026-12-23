@@ -740,9 +740,9 @@
 | 732 | [HAPPIER Marshmello ft. Bastille - Guitar Tutorial TABS \| Cover Guitarra Christianvib](https://www.youtube.com/watch?v=j6uJBCZ3UOs) | TAB COVER | — |
 | 733 | [Como Hice Dinero Solo Con Mi Guitarra \| Aprende a Hacer Dinero Con Tu Música \| Christianvib](https://www.youtube.com/watch?v=u1wHB8ghhz4) |  | — |
 | 734 | [Almohada JOSÉ JOSÉ \| Homenaje Cover](https://www.youtube.com/watch?v=UMJTv7_6Y1c) | COVER | — |
-| 735 | [Someone You Loved - Lewis Capaldi PIANO SUPER FACIL \| Christianvib Clases de Piano](https://www.youtube.com/watch?v=XaFvC4o-SBs) |  | — |
+| 735 | [Someone You Loved - Lewis Capaldi PIANO SUPER FACIL \| Christianvib Clases de Piano](https://www.youtube.com/watch?v=XaFvC4o-SBs) |  | ✅ Lewis Capaldi — Someone You Loved |
 | 736 | [Piano Exercises \| SPEED AND INDEPENDENCE \| Piano Lessons](https://www.youtube.com/watch?v=MGBaYDdx3r8) | COVER | — |
-| 737 | [Someone You Loved - Lewis Capaldi 🎸 TABS + CHORDS \| Christianvib Guitarra Cover](https://www.youtube.com/watch?v=veGZeO0o2s8) | TAB COVER | — |
+| 737 | [Someone You Loved - Lewis Capaldi 🎸 TABS + CHORDS \| Christianvib Guitarra Cover](https://www.youtube.com/watch?v=veGZeO0o2s8) | TAB COVER | ✅ Lewis Capaldi — Someone You Loved |
 | 738 | [You've Got a Friend in Me TOY STORY Tutorial Guitar TAB \| Yo Soy Tu Amigo Fiel Christianvib](https://www.youtube.com/watch?v=-uFr-WbeKr8) | TAB COVER | — |
 | 739 | [Hallelujah (Versión en Español) Letra/Llyric \| Christianvib](https://www.youtube.com/watch?v=6Yr3_G15bJs) |  | — |
 | 740 | [BELLA CIAO - BACKING TRACK Guitar Tutorial TABS \| Guitarra Cover Christianvib](https://www.youtube.com/watch?v=z7HJ4keASfY) | TAB COVER | — |
@@ -953,7 +953,7 @@
 | 945 | [Californication Solo \| RHCP \| Acustico Guitarra Cover Tutorial](https://www.youtube.com/watch?v=EuyYJNk_v7U) | ALT COVER | — |
 | 946 | [How to play El Chavo del 8 on Piano \| Musical Notes \| Tutorial](https://www.youtube.com/watch?v=K8jCjuPvzxg) | COVER | — |
 | 947 | [El Arpegio mas triste en Guitarra \| Naruto Sadness and Sorrow TABS \| Christianvib Tutorial](https://www.youtube.com/watch?v=0ELOZ_lLszo) | TAB COVER | — |
-| 948 | [Don't Cry Solo \| Guns 'N Roses \| Acustico Guitarra Cover Tutorial](https://www.youtube.com/watch?v=0vTF0S0XZyQ) | COVER | — |
+| 948 | [Don't Cry Solo \| Guns 'N Roses \| Acustico Guitarra Cover Tutorial](https://www.youtube.com/watch?v=0vTF0S0XZyQ) | COVER | ✅ Guns N' Roses — Don't Cry |
 | 949 | [Naruto Sadness and Sorrow \| Piano / Guitarra Cover \| Christianvib Ft. Christopher Alva](https://www.youtube.com/watch?v=k_C94JdEULI) | COVER | — |
 | 950 | [Dejala Que Vuelva PISO 21 \| Cover Acustico \| Christianvib Guitarra Ukulele](https://www.youtube.com/watch?v=QoY1xGtRd7I) | COVER | — |
 | 951 | [Hakuna Matata EL REY LEON \| Piano Tutorial \| Notas Musicales](https://www.youtube.com/watch?v=uYk-Bmm0fcM) | COVER | — |
@@ -995,7 +995,7 @@
 | 987 | [TAPION's Ocarina \| Piano Tutorial \| Musical Notes Christianvib](https://www.youtube.com/watch?v=Z1jomzetAT8) | POP COVER | — |
 | 988 | [Eres SOY LUNA \| Christianvib Ft. Gret Rocha \| Cover](https://www.youtube.com/watch?v=dkLmv1cuZ9g) | COVER | — |
 | 989 | [El Sacrificio de Vegeta DRAGON BALL Z Guitarra Tutorial \| Punteo Christianvib](https://www.youtube.com/watch?v=_D3lY4fWoTU) | COVER | — |
-| 990 | [Don't Cry GUNS N ROSES \| Christianvib Cover Guitarra SOLO](https://www.youtube.com/watch?v=H0n9QOg-aKw) | METAL COVER | — |
+| 990 | [Don't Cry GUNS N ROSES \| Christianvib Cover Guitarra SOLO](https://www.youtube.com/watch?v=H0n9QOg-aKw) | METAL COVER | ✅ Guns N' Roses — Don't Cry |
 | 991 | [El Sacrificio de Vegeta DRAGON BALL Z \| Cover guitarra \| Christianvib](https://www.youtube.com/watch?v=PRcOr9ThYTQ) | COVER | — |
 | 992 | [Parecemos Tontos BUNBURY \| Cover \| Christianvib Ft Niño Rock \| Guitarra](https://www.youtube.com/watch?v=G1d8Xkf5ob4) | COVER | — |
 | 993 | [Como tocar Tapion DRAGON BALL Z en Guitarra \| Tutorial Guitarra](https://www.youtube.com/watch?v=Lo3RNTnvfZo) | COVER | — |
@@ -1213,8 +1213,8 @@
 | 1205 | [Como tocar History ONE DIRECTION en Guitarra Acustica \| Version Original](https://www.youtube.com/watch?v=FmWYU2OU62M) |  | — |
 | 1206 | [How to play Hasta la Piel by CARLA MORRISON \| Acoustic Guitar Chords Christianvib](https://www.youtube.com/watch?v=fPEgoy43ti4) | COVER | — |
 | 1207 | [Como tocar Clint Eastwood GORILLAZ en Guitarra Acustica \| SUPER FACIL Principiantes](https://www.youtube.com/watch?v=4xnRVtZBiLk) |  | — |
-| 1208 | [Love Yourself Justin Bieber Guitar Lesson Tutorial Chords \| Demo Christianvib](https://www.youtube.com/watch?v=fGxM4WPIViI) | COVER | — |
-| 1209 | [Como tocar LOVE YOURSELF en Guitarra \| Justin Bieber VERSION ORIGINAL](https://www.youtube.com/watch?v=QzK8oflkG-Q) |  | — |
+| 1208 | [Love Yourself Justin Bieber Guitar Lesson Tutorial Chords \| Demo Christianvib](https://www.youtube.com/watch?v=fGxM4WPIViI) | COVER | ✅ Justin Bieber — Love Yourself |
+| 1209 | [Como tocar LOVE YOURSELF en Guitarra \| Justin Bieber VERSION ORIGINAL](https://www.youtube.com/watch?v=QzK8oflkG-Q) |  | ✅ Justin Bieber — Love Yourself |
 | 1210 | [Como tocar STAR WARS en guitarra Acustica \| Facil Principiantes MARCHA IMPERIAL](https://www.youtube.com/watch?v=c0PK9n3rixk) |  | — |
 | 1211 | [Te Regalo Mi UKULELE =D](https://www.youtube.com/watch?v=fEcwH4XIM2E) |  | — |
 | 1212 | [Como tocar La Mejor De Todas en Guitarra \| Banda el Recodo Tutorial Acordes Christianvib](https://www.youtube.com/watch?v=-3GsMfOpuRM) | COVER | — |
@@ -1411,7 +1411,7 @@
 | 1403 | [Cómo tocar "The Wind Cries Mary" de Jimi Hendrix en Guitarra (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=TgJs1VkWfM4) | CLASSIC COVER | — |
 | 1404 | [Cómo tocar "Color Esperanza" de Diego Torres en guitarra Acústica (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=lbvB3Vc4WsA) | COVER | — |
 | 1405 | [How to play "Acá Entre Nos" by Vicente Fernández on acoustic guitar (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=TVsrJdjqT_Q) | COVER | — |
-| 1406 | [Cómo tocar "Don't Cry" de Guns N' Roses en Guitarra Eléctrica (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=AorRwdMexsc) | COVER | — |
+| 1406 | [Cómo tocar "Don't Cry" de Guns N' Roses en Guitarra Eléctrica (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=AorRwdMexsc) | COVER | ✅ Guns N' Roses — Don't Cry |
 | 1407 | [Cómo tocar "Lady Blue"de Enrique Bunbury en guitarra acústica (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=tsyqyyAlprQ) | COVER | — |
 | 1408 | [Cómo tocar "Nothing Else Matters" de Metallica en Guitarra Eléctrica SOLO (HD) Christianvib](https://www.youtube.com/watch?v=av4rmpd-w5o) | METAL | ✅ Metallica — Nothing Else Matters |
 | 1409 | [How to play "Beat It" by Michael Jackson on acoustic guitar BEGINNERS (HD) - Christianvib](https://www.youtube.com/watch?v=UNTqTsN6bN0) | POP COVER | — |
@@ -1664,7 +1664,7 @@
 | 1656 | [Cómo tocar "Highway to Hell" de AC/DC en Guitarra Acústica (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=rW8d3Bux1Pg) | CLASSIC COVER | — |
 | 1657 | [Cómo tocar "Yesterday" de The Beatles en Guitarra (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=5oIB0WqyWt4) | COVER | — |
 | 1658 | [Cover de "Yesterday" de The Beatles - Christianvib](https://www.youtube.com/watch?v=dOtuQ77g594) | COVER | — |
-| 1659 | [Cómo tocar "Don't Cry" de Guns N' Roses en Guitarra Acústica (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=h7HlBpzfUqw) | COVER | — |
+| 1659 | [Cómo tocar "Don't Cry" de Guns N' Roses en Guitarra Acústica (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=h7HlBpzfUqw) | COVER | ✅ Guns N' Roses — Don't Cry |
 | 1660 | [Cómo tocar "When I was Your Man" de Bruno Mars en Guitarra (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=pX4BMCr50P0) | POP COVER | — |
 | 1661 | [Cómo tocar "Yo Quisiera" de Reik en Guitarra (HD) Tutorial Acordes - Christianvib](https://www.youtube.com/watch?v=mlQjtQCECfE) | COVER | — |
 | 1662 | [Cómo tocar "Dragon Ball Z" en Guitarra (HD) Tutorial Acordes - Christianvib](https://www.youtube.com/watch?v=Lx4wzBk4zrI) | COVER | — |

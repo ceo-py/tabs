@@ -1,0 +1,47 @@
+[
+ {
+  "id": "9jSH73ybO58",
+  "artist": "Justin Bieber",
+  "song": "Boyfriend",
+  "tag": "Tabs + Chords",
+  "rock": false,
+  "out": "out_gz/Justin-Bieber-Boyfriend.png",
+  "url": "https://www.youtube.com/watch?v=9jSH73ybO58"
+ },
+ {
+  "id": "yASMXbB2a6Y",
+  "artist": "Justin Bieber",
+  "song": "Love Yourself",
+  "tag": "Tabs + Chords",
+  "rock": false,
+  "out": "out_gz/Justin-Bieber-Love-Yourself.png",
+  "url": "https://www.youtube.com/watch?v=yASMXbB2a6Y"
+ },
+ {
+  "id": "KXmVvZYUQfw",
+  "artist": "Kings Of Leon",
+  "song": "Use Somebody",
+  "tag": "Tabs + Chords",
+  "rock": true,
+  "out": "out_gz/Kings-Of-Leon-Use-Somebody.png",
+  "url": "https://www.youtube.com/watch?v=KXmVvZYUQfw"
+ },
+ {
+  "id": "bGx6fTiOLo4",
+  "artist": "Lauren Jauregui",
+  "song": "Expectations",
+  "tag": "Solo + Tabs + Chords",
+  "rock": false,
+  "out": "out_gz/Lauren-Jauregui-Expectations.png",
+  "url": "https://www.youtube.com/watch?v=bGx6fTiOLo4"
+ },
+ {
+  "id": "-s5TXyaTyBQ",
+  "artist": "Lewis Capaldi",
+  "song": "Pointless",
+  "tag": "Tabs + Chords",
+  "rock": false,
+  "out": "out_gz/Lewis-Capaldi-Pointless.png",
+  "url": "https://www.youtube.com/watch?v=-s5TXyaTyBQ"
+ }
+]

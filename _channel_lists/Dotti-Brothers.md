@@ -34,7 +34,7 @@
 | 26 | [【OZZY OSBOURNE】[ Crazy Train ] cover by Dotti Brothers\| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=bY0BGo-G3nM) | TAB METAL COVER | — |
 | 27 | [【BON JOVI】[ Livin' on a Prayer ] cover by Dotti Brothers\| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=1XbOkCkO4zc) | TAB METAL CLASSIC COVER | — |
 | 28 | [【KISS】[ Detroit Rock City ] cover by Dotti Brothers\| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=yn91SNZZuzY) | TAB METAL COVER | — |
-| 29 | [【GUNS N' ROSES】[ Don't Cry ] cover Dotti Brothers \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=tFXfLY2_OfU) | TAB COVER | — |
+| 29 | [【GUNS N' ROSES】[ Don't Cry ] cover Dotti Brothers \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=tFXfLY2_OfU) | TAB COVER | ✅ Guns N' Roses — Don't Cry |
 | 30 | [【GUNS N' ROSES】[ Welcome To The Jungle ] cover by Dotti Brothers \| GUITAR LESSON](https://www.youtube.com/watch?v=Iwoxc-rgrMk) | COVER | — |
 | 31 | [【GUNS N' ROSES】[ You Could Be Mine ] cover by Dotti Brothers \| GUITAR LESSON](https://www.youtube.com/watch?v=8k6cpyKwC2w) | COVER | — |
 | 32 | [【GUNS N' ROSES】[ November Rain ] cover by Dotti Brothers \| GUITAR LESSON](https://www.youtube.com/watch?v=VdMY84Ls1rU) | COVER | — |
@@ -292,7 +292,7 @@
 | 284 | [【RED HOT CHILI PEPPERS】[ Californication ] cover Dotti Brothers \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=dj71bXmvgcM) | TAB ALT COVER | ✅ Red Hot Chili Peppers — Californication |
 | 285 | [Iron Maiden - The Number Of The Beast【 GUITAR SOLO LESSON 】](https://www.youtube.com/watch?v=lsbzvCrF75Y) | METAL COVER | — |
 | 286 | [【KANSAS】[ Carry on Wayward Son ] cover by Dotti Brothers \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=RwNEnHzqznE) | TAB CLASSIC BASS COVER | — |
-| 287 | [How to Play “Don’t Cry” – Guns N’ Roses (Guitar Lesson + Tabs)](https://www.youtube.com/watch?v=JEhPMywtGGU) | TAB COVER | — |
+| 287 | [How to Play “Don’t Cry” – Guns N’ Roses (Guitar Lesson + Tabs)](https://www.youtube.com/watch?v=JEhPMywtGGU) | TAB COVER | ✅ Guns N' Roses — Don't Cry |
 | 288 | [Rage Against the Machine - Killing in the Name【BASS RIFFS \| TABS】](https://www.youtube.com/watch?v=kdTySV-AFdE) | TAB BASS | ✅ Rage Against The Machine — Killing In The Name |
 | 289 | [【THE OFFSPRING】[ Pretty Fly (for a White Guy) ] cover by Dotti Brothers \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=ITzFnPbGXrw) | TAB PUNK BASS COVER | — |
 | 290 | [【RED HOT CHILI PEPPERS】[ Can't Stop ] cover Dotti Brothers \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=JHkiEFPZrM4) | TAB ALT COVER | ✅ Red Hot Chili Peppers — Can't Stop |
@@ -336,7 +336,7 @@
 | 328 | [【SKILLET】[ Awake And Alive ] cover Dotti Brothers \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=0Rcg7mLeD2I) | TAB COVER | — |
 | 329 | [Muse - Hysteria【BASS RIFFS \| TABS】](https://www.youtube.com/watch?v=4HPFPsL3Yrw) | TAB ALT BASS | — |
 | 330 | [【PINK FLOYD】[ Breathe ] cover by Dotti Brothers \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=khQ3gc3mSoE) | TAB CLASSIC BASS COVER | — |
-| 331 | [【KANSAS】[ Dust In The Wind ] cover Dotti Brothers \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=RyWtJLJSoXI) | TAB CLASSIC COVER | — |
+| 331 | [【KANSAS】[ Dust In The Wind ] cover Dotti Brothers \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=RyWtJLJSoXI) | TAB CLASSIC COVER | ✅ Kansas — Dust In The Wind |
 | 332 | [Iron Maiden - The Trooper【 GUITAR SOLO LESSON 】](https://www.youtube.com/watch?v=me8RM7lh9ks) | METAL COVER | — |
 | 333 | [【THE OFFSPRING】[ The Kids Aren't Alright ] cover by Dotti Brothers \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=73CHQTvIZnQ) | TAB PUNK BASS COVER | — |
 | 334 | [【MR. BIG】[ Green Tinted Sixties Mind ] cover Dotti Brothers \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=qKaMZi5dVw4) | TAB COVER | — |

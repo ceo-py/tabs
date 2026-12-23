@@ -27,7 +27,7 @@
 | 19 | [Paint It Black \| Guitar Cover Tab \| Solo Lesson \| Backing Track with Vocals 🎸 THE ROLLING STONES](https://www.youtube.com/watch?v=jnt_7546Jm4) | TAB COVER | ✅ The Rolling Stones — Paint It Black |
 | 20 | [Overkill \| Guitar Cover Tab \| Guitar Solo Lesson \| Backing Track with Vocals 🎸 MEN AT WORK](https://www.youtube.com/watch?v=DrRXPRVTjxc) | TAB COVER | — |
 | 21 | [Purple Rain \| Guitar Cover Tab \| Guitar Solo Lesson \| Backing Track with Vocals 🎸 PRINCE](https://www.youtube.com/watch?v=1cGQP2q7o0M) | TAB COVER | — |
-| 22 | [Don't Cry \| Guitar Cover Tab \| Guitar Solo Lesson \| Backing Track with Vocals 🎸 GUNS N' ROSES](https://www.youtube.com/watch?v=sCltrQ_-XyM) | TAB COVER | — |
+| 22 | [Don't Cry \| Guitar Cover Tab \| Guitar Solo Lesson \| Backing Track with Vocals 🎸 GUNS N' ROSES](https://www.youtube.com/watch?v=sCltrQ_-XyM) | TAB COVER | ✅ Guns N' Roses — Don't Cry |
 | 23 | [Boys Don't Cry \| Guitar Cover 🔸 THE CURE](https://www.youtube.com/watch?v=3rO5t_0vbgo) | COVER | — |
 | 24 | [Californication \| Guitar Cover Tab \| Solo Lesson \| Backing Track with Vocals 🎸 RED HOT CHILI PEPPERS](https://www.youtube.com/watch?v=u1otnPHbtO8) | TAB ALT COVER | ✅ Red Hot Chili Peppers — Californication |
 | 25 | [Hold the Line \| Guitar Cover Tab \| Guitar Solo Lesson \| Backing Track with Vocals 🎸 TOTO](https://www.youtube.com/watch?v=Vdy7U2jKEUE) | TAB COVER | — |
@@ -173,7 +173,7 @@
 | 165 | [Kashmir \| Guitar Cover Tab \| Chords Lesson \| Original Tuning \| Backing Track w/ Vocals🎸 LED ZEPPELIN](https://www.youtube.com/watch?v=pF1jWf-ra5w) | TAB METAL COVER | — |
 | 166 | [Everlong \| Guitar Cover Tab \| Guitar Chords Lesson \| Backing Track with Vocals 🎸 FOO FIGHTERS](https://www.youtube.com/watch?v=k4LXfqOkEA4) | TAB ALT COVER | ✅ Foo Fighters — Everlong |
 | 167 | [Start Me Up \| Guitar Cover Tab \| Chords Lesson \| Original Tuning \| BT w/ Vocals 🎸 THE ROLLING STONES](https://www.youtube.com/watch?v=_RiOZNJ0TSE) | TAB COVER | — |
-| 168 | [Don't Cry \| Guitar Solo Lesson \| Guitar Cover Tab 🎸 GUNS N' ROSES](https://www.youtube.com/watch?v=YPmFMDuLY9I) | TAB COVER | — |
+| 168 | [Don't Cry \| Guitar Solo Lesson \| Guitar Cover Tab 🎸 GUNS N' ROSES](https://www.youtube.com/watch?v=YPmFMDuLY9I) | TAB COVER | ✅ Guns N' Roses — Don't Cry |
 | 169 | [Alive \| Guitar Cover Tab \| Guitar Riff Lesson \| Backing Track with Vocals 🎸 PEARL JAM](https://www.youtube.com/watch?v=wP7dp3WDr-4) | TAB GRUNGE ALT COVER | — |
 | 170 | [Rocky Theme / Gonna Fly Now \| Guitar Solo Cover \| Rocky Balboa Tribute](https://www.youtube.com/watch?v=gvgJwfPjluU) | COVER | — |
 | 171 | [Despacito \| Rock Guitar Instrumental Solo Cover](https://www.youtube.com/watch?v=6YIIkgrTsBE) | COVER | — |

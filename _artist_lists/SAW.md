@@ -13,7 +13,7 @@
 | 7 | Bon Jovi | 13 | — |
 | 8 | Ed Sheeran | 13 | ✅ 6 |
 | 9 | Gary Moore | 12 | — |
-| 10 | Guns N' Roses | 12 | — |
+| 10 | Guns N' Roses | 12 | ✅ 3 |
 | 11 | John Denver \| EASY Lessons | 12 | ✅ 1 |
 | 12 | Metallica | 10 | ✅ 6 |
 | 13 | Journey | 10 | — |
@@ -200,7 +200,7 @@
 | 194 | Say You Won't Let Go | 2 | — |
 | 195 | All For Love | 2 | — |
 | 196 | Date | 2 | — |
-| 197 | Someone You Loved | 2 | — |
+| 197 | Someone You Loved | 2 | ✅ 2 |
 | 198 | Corinna, Corinna | 2 | — |
 | 199 | GREEN GRASS OF HOME | 2 | — |
 | 200 | Backing track | 2 | — |
@@ -243,7 +243,7 @@
 | 237 | Slow Tempo ‼️ Casablanca ~ Bertie Higgins \| EASY Lessons | 1 | — |
 | 238 | Bread Easy Fingerstyle | 1 | — |
 | 239 | Backing Track Endless Love | 1 | — |
-| 240 | Slow Tempo ‼️ Use | 1 | — |
+| 240 | Slow Tempo ‼️ Use | 1 | ✅ 1 |
 | 241 | Slow Tempo ‼️ I'd | 1 | — |
 | 242 | Slow Tempo ‼️ Nothing's | 1 | — |
 | 243 | Slow Tempo ‼️ Wagon Wheel | 1 | ✅ 1 |
@@ -374,9 +374,9 @@
 | 368 | Backing Track ~ What | 1 | — |
 | 369 | Melody ~ What Matters | 1 | — |
 | 370 | What Matters Most ~ | 1 | — |
-| 371 | Backing Track ~ Use | 1 | — |
-| 372 | Melody ~ Use Somebody | 1 | — |
-| 373 | Use Somebody ~ Kings | 1 | — |
+| 371 | Backing Track ~ Use | 1 | ✅ 1 |
+| 372 | Melody ~ Use Somebody | 1 | ✅ 1 |
+| 373 | Use Somebody ~ Kings | 1 | ✅ 1 |
 | 374 | Backing Track ~ Mississippi | 1 | — |
 | 375 | Melody ~ Mississippi Delta | 1 | — |
 | 376 | Mississippi Delta blues ~ | 1 | — |

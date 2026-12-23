@@ -18,7 +18,7 @@
 | 12 | 7 Years \| Lukas | 1 | — |
 | 13 | Steal My Girl \| | 1 | — |
 | 14 | Stitches \| Shawn Mendes | 1 | — |
-| 15 | Love Yourself \| Justin | 1 | — |
+| 15 | Love Yourself \| Justin | 1 | ✅ 1 |
 | 16 | Angels \| Robbie Williams | 1 | — |
 | 17 | Adele | 1 | — |
 | 18 | Can You Feel Love | 1 | — |

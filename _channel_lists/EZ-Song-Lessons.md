@@ -218,7 +218,7 @@
 | 210 | [Can't Help Falling in Love [UKULELE Melody Cover/Lesson with TABs/Scores]](https://www.youtube.com/watch?v=BV319ZV9ggo) | TAB COVER | — |
 | 211 | [Can't Help Falling in Love - Elvis Presley [UKULELE Duet & Karaoke]](https://www.youtube.com/watch?v=3vEOTL-7WiM) |  | ✅ Elvis Presley — Can't Help Falling In Love |
 | 212 | [Can't Help Falling In Love - Elvis Presley [Acoustic Cover/Lesson With TABs/Scores]](https://www.youtube.com/watch?v=gWnwbdj7yns) | TAB COVER | ✅ Elvis Presley — Can't Help Falling In Love |
-| 213 | [Use Somebody - Kings of Leon [UKULELE Rhythm/Chords Cover/Lesson/Arrangement with TABs/Scores]](https://www.youtube.com/watch?v=fxho8NYUeHI) | TAB COVER | — |
+| 213 | [Use Somebody - Kings of Leon [UKULELE Rhythm/Chords Cover/Lesson/Arrangement with TABs/Scores]](https://www.youtube.com/watch?v=fxho8NYUeHI) | TAB COVER | ✅ Kings Of Leon — Use Somebody |
 | 214 | [Heathens - Twenty One Pilots [Ukulele RHYTHM (Chords) Cover/Lesson/Arrangement with TABs/Scores]](https://www.youtube.com/watch?v=VjCoCrJNROs) | TAB COVER | — |
 | 215 | [Find Me - Kings of Leon [RHYTHM Cover/Lesson With TAB/Score]](https://www.youtube.com/watch?v=R-Crhg4Zbvs) | TAB COVER | — |
 | 216 | [Μάντισσα - Μαρίνα Σάττι / Mantissa - Marina Satti [Almost Acoustic Intrumental Arrangement]](https://www.youtube.com/watch?v=WNpLA6ePFjQ) |  | — |
@@ -226,9 +226,9 @@
 | 218 | [Find Me - Kings of Leon [DRUMS Cover/Lesson With TAB/Score]](https://www.youtube.com/watch?v=oWA3yxk6tw8) | TAB COVER | — |
 | 219 | [Find Me - Kings of Leon [LEAD Guitar Cover/Arrangement/Lesson with TABs/Scores]](https://www.youtube.com/watch?v=3JT3NCdoWqI) | TAB COVER | — |
 | 220 | [Find Me - Kings of Leon [Band Cover/Arrangement]](https://www.youtube.com/watch?v=1TMKDTcRqf4) | COVER | — |
-| 221 | [Use Somebody - Kings of Leon [UKULELE Melody Cover/Lesson/Arrangement with TABs/Scores]](https://www.youtube.com/watch?v=I1v4iCE3lhg) | TAB COVER | — |
+| 221 | [Use Somebody - Kings of Leon [UKULELE Melody Cover/Lesson/Arrangement with TABs/Scores]](https://www.youtube.com/watch?v=I1v4iCE3lhg) | TAB COVER | ✅ Kings Of Leon — Use Somebody |
 | 222 | [Pyro - Kings of Leon [BASS cover/playthrough/lesson with TAB/Score]](https://www.youtube.com/watch?v=yLpOE3JrZfQ) | TAB BASS COVER | — |
-| 223 | [Use Somebody - Kings of Leon [UKULELE DUET & karaoke]](https://www.youtube.com/watch?v=ywsciq9QULM) |  | — |
+| 223 | [Use Somebody - Kings of Leon [UKULELE DUET & karaoke]](https://www.youtube.com/watch?v=ywsciq9QULM) |  | ✅ Kings Of Leon — Use Somebody |
 | 224 | [Shape of You - Ed Sheeran [UKULELE Chords/Rhythm Cover/Lesson with TABs/Scores]](https://www.youtube.com/watch?v=KCd7grX34rk) | TAB POP COVER | — |
 | 225 | [Heathens - Twenty One Pilots [Ukulele MELODY Cover/Lesson/Arrangement with TABs/Scores]](https://www.youtube.com/watch?v=MWPVfKmI4t8) | TAB COVER | — |
 | 226 | [Let's Hurt Tonight - OneRepublic [UKULELE Cover/Lesson With TABs/ Scores]](https://www.youtube.com/watch?v=bnvKahZ14D8) | TAB COVER | — |
@@ -391,8 +391,8 @@
 | 383 | [Zafeiriou meets Metal [Electric Guitar 2 SOLO with TAB/Score]](https://www.youtube.com/watch?v=k-33ZKCk9fg) | TAB | — |
 | 384 | [EZ Song Lessons Channel Showreel](https://www.youtube.com/watch?v=elB5AGztXNk) | COVER | — |
 | 385 | [Zafeiriou meets Metal [Electric Guitar SOLO with TAB & Score]](https://www.youtube.com/watch?v=zvOY_7TdkFk) | TAB | — |
-| 386 | [Love Yourself - Justin Bieber [Melody/Vocal line - All Bass Cover with Score/TAB]](https://www.youtube.com/watch?v=K1E15YlN_P0) | TAB BASS COVER | — |
-| 387 | [Love Yourself - Justin Bieber [All Bass Cover with Score/TAB]](https://www.youtube.com/watch?v=HATjLy6SYeg) | TAB BASS COVER | — |
+| 386 | [Love Yourself - Justin Bieber [Melody/Vocal line - All Bass Cover with Score/TAB]](https://www.youtube.com/watch?v=K1E15YlN_P0) | TAB BASS COVER | ✅ Justin Bieber — Love Yourself |
+| 387 | [Love Yourself - Justin Bieber [All Bass Cover with Score/TAB]](https://www.youtube.com/watch?v=HATjLy6SYeg) | TAB BASS COVER | ✅ Justin Bieber — Love Yourself |
 | 388 | [E minor Lick, Electric Guitar Exercise 170 bpm [with TAB/Score]](https://www.youtube.com/watch?v=DSTzfSqwjio) | TAB | — |
 | 389 | [E minor Passage, Electric Guitar Exercise 120 bpm [with TAB/Score]](https://www.youtube.com/watch?v=4Ia3wcB9yRg) | TAB | — |
 | 390 | [#Solocontest2016 - Pantelis Kountourakis [EZ Song Lessons]](https://www.youtube.com/watch?v=weMjN7M-mRc) | COVER | — |

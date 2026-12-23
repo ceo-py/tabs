@@ -19,7 +19,7 @@
 | 13 | Lit | 5 | ✅ 4 |
 | 14 | Nirvana | 5 | ✅ 5 |
 | 15 | yes | 5 | ✅ 3 |
-| 16 | Ghost | 5 | ✅ 2 |
+| 16 | Ghost | 5 | ✅ 3 |
 | 17 | Shawn Mendes 🎸 \| + | 5 | — |
 | 18 | Bruno Mars | 4 | ✅ 4 |
 | 19 | Creed | 4 | ✅ 4 |
@@ -38,7 +38,7 @@
 | 32 | John Mayer 🎸 \| + | 3 | ✅ 3 |
 | 33 | OneRepublic | 3 | — |
 | 34 | Niall Horan 🎸 \| + | 3 | — |
-| 35 | Kodaline 🎸 \| + | 3 | — |
+| 35 | Kodaline 🎸 \| + | 3 | ✅ 3 |
 | 36 | Dire Straits | 2 | — |
 | 37 | Incubus | 2 | ✅ 2 |
 | 38 | Bon Jovi | 2 | ✅ 2 |
@@ -94,7 +94,7 @@
 | 88 | My Girl | 1 | — |
 | 89 | Matchbox Twenty | 1 | — |
 | 90 | I Can't Get No | 1 | ✅ 1 |
-| 91 | DAISIES | 1 | — |
+| 91 | DAISIES | 1 | ✅ 1 |
 | 92 | Cigarette Daydreams | 1 | ✅ 1 |
 | 93 | God Only Knows | 1 | — |
 | 94 | Complicated | 1 | ✅ 1 |
@@ -147,7 +147,7 @@
 | 141 | Banana Pancakes | 1 | ✅ 1 |
 | 142 | A Horse With No | 1 | ✅ 1 |
 | 143 | Stick Season | 1 | — |
-| 144 | From Start | 1 | — |
+| 144 | From Start | 1 | ✅ 1 |
 | 145 | Lovely | 1 | ✅ 1 |
 | 146 | Take Me Out | 1 | ✅ 1 |
 | 147 | I Remember Everything | 1 | — |
@@ -181,8 +181,8 @@
 | 175 | Bones | 1 | — |
 | 176 | Papa Roach | 1 | — |
 | 177 | Night Changes | 1 | — |
-| 178 | Forget Me | 1 | — |
-| 179 | Pointless | 1 | — |
+| 178 | Forget Me | 1 | ✅ 1 |
+| 179 | Pointless | 1 | ✅ 1 |
 | 180 | Feliz Navidad | 1 | ✅ 1 |
 | 181 | Something In Orange | 1 | — |
 | 182 | Another Love | 1 | — |
@@ -206,7 +206,7 @@
 | 200 | Better Together | 1 | ✅ 1 |
 | 201 | Vincent Starry Starry Night | 1 | ✅ 1 |
 | 202 | Neon | 1 | ✅ 1 |
-| 203 | Love Yourself | 1 | — |
+| 203 | Love Yourself | 1 | ✅ 1 |
 | 204 | My Universe | 1 | ✅ 1 |
 | 205 | Why You No Love | 1 | ✅ 1 |
 | 206 | House Of Rising Sun | 1 | — |
@@ -228,13 +228,13 @@
 | 222 | Save Your Tears Fingerstyle | 1 | — |
 | 223 | Enough For You | 1 | — |
 | 224 | Favorite Crime | 1 | — |
-| 225 | Say Something | 1 | — |
+| 225 | Say Something | 1 | ✅ 1 |
 | 226 | Edge Of Desire Acoustic | 1 | ✅ 1 |
 | 227 | Edge Of Desire | 1 | ✅ 1 |
 | 228 | Astronomy | 1 | ✅ 1 |
 | 229 | Save Your Tears | 1 | — |
 | 230 | Your Power | 1 | ✅ 1 |
-| 231 | Off My Face | 1 | — |
+| 231 | Off My Face | 1 | ✅ 1 |
 | 232 | Torn | 1 | — |
 | 233 | Landslide | 1 | ✅ 1 |
 | 234 | Internet Killed Rockstar | 1 | — |
@@ -265,24 +265,24 @@
 | 259 | Without You | 1 | — |
 | 260 | O Holy Night | 1 | ✅ 1 |
 | 261 | Lips Of An Angel | 1 | ✅ 1 |
-| 262 | Keane | 1 | — |
+| 262 | Keane | 1 | ✅ 1 |
 | 263 | Shrike | 1 | ✅ 1 |
 | 264 | Time After Time | 1 | ✅ 1 |
 | 265 | Dreams | 1 | ✅ 1 |
-| 266 | Lonely | 1 | — |
+| 266 | Lonely | 1 | ✅ 1 |
 | 267 | Wonder | 1 | — |
 | 268 | Say | 1 | ✅ 1 |
 | 269 | My Future | 1 | ✅ 1 |
 | 270 | I Took A Pill | 1 | — |
 | 271 | Heather | 1 | ✅ 1 |
 | 272 | Everything | 1 | — |
-| 273 | Blue Ain't Your Color | 1 | — |
+| 273 | Blue Ain't Your Color | 1 | ✅ 1 |
 | 274 | Seether | 1 | — |
 | 275 | Hoobastank | 1 | ✅ 1 |
 | 276 | Best | 1 | ✅ 1 |
 | 277 | What A Wonderful World | 1 | — |
 | 278 | You & Me | 1 | — |
-| 279 | True Colors | 1 | — |
+| 279 | True Colors | 1 | ✅ 1 |
 | 280 | Rainbow | 1 | ✅ 1 |
 | 281 | Lynyrd Skynyrd | 1 | — |
 | 282 | Roller Coaster | 1 | ✅ 1 |
@@ -304,7 +304,7 @@
 | 298 | Paint It Black | 1 | ✅ 1 |
 | 299 | Lay Your Head On | 1 | — |
 | 300 | Jesus Christ 2005 God | 1 | — |
-| 301 | Kansas | 1 | — |
+| 301 | Kansas | 1 | ✅ 1 |
 | 302 | Careless Whisper | 1 | ✅ 1 |
 | 303 | Black & White | 1 | — |
 | 304 | Tequila | 1 | ✅ 1 |
@@ -312,7 +312,7 @@
 | 306 | July | 1 | — |
 | 307 | Falling | 1 | ✅ 1 |
 | 308 | Sweet Creature | 1 | ✅ 1 |
-| 309 | If World Was Ending | 1 | — |
+| 309 | If World Was Ending | 1 | ✅ 1 |
 | 310 | Hole | 1 | — |
 | 311 | Better Be Home Soon | 1 | ✅ 1 |
 | 312 | No Time Die | 1 | ✅ 1 |
@@ -322,7 +322,7 @@
 | 316 | All I Want For | 1 | — |
 | 317 | Happy Xmas | 1 | — |
 | 318 | Johnny B. Goode | 1 | ✅ 1 |
-| 319 | Before You Go | 1 | — |
+| 319 | Before You Go | 1 | ✅ 1 |
 | 320 | Tongue Tied | 1 | — |
 | 321 | Beautiful Soul | 1 | ✅ 1 |
 | 322 | Everything I Wanted | 1 | ✅ 1 |
@@ -351,7 +351,7 @@
 | 345 | If I Can't Have | 1 | — |
 | 346 | In Your Atmosphere | 1 | ✅ 1 |
 | 347 | I Love You | 1 | ✅ 1 |
-| 348 | Someone You Loved | 1 | — |
+| 348 | Someone You Loved | 1 | ✅ 1 |
 | 349 | Stay Awake | 1 | ✅ 1 |
 | 350 | Outta My Head | 1 | ✅ 1 |
 | 351 | Cool | 1 | ✅ 1 |
@@ -369,7 +369,7 @@
 | 363 | INXS 🎸 \| + | 1 | ✅ 1 |
 | 364 | MAX 🎸 \| + | 1 | — |
 | 365 | James Arthur 🎸 \| + | 1 | ✅ 1 |
-| 366 | Expectations | 1 | — |
+| 366 | Expectations | 1 | ✅ 1 |
 | 367 | Happier | 1 | — |
 | 368 | Bradley Cooper 🎸 \| + | 1 | ✅ 1 |
 | 369 | Shallow | 1 | ✅ 1 |
@@ -380,7 +380,7 @@
 | 374 | Calum Scott 🎸 \| + | 1 | ✅ 1 |
 | 375 | Ariana Grande 🎸 \| + | 1 | ✅ 1 |
 | 376 | Avicii 🎸 \| + | 1 | ✅ 1 |
-| 377 | Kings Of Leon 🎸 \| + | 1 | — |
+| 377 | Kings Of Leon 🎸 \| + | 1 | ✅ 1 |
 | 378 | Us Acoustic | 1 | ✅ 1 |
 | 379 | Iron & Wine 🎸 \| + | 1 | ✅ 1 |
 | 380 | Nickelback 🎸 \| + | 1 | — |
@@ -392,7 +392,7 @@
 | 386 | Long Acoustic | 1 | ✅ 1 |
 | 387 | Zayn Feat Sia 🎸 \| + | 1 | — |
 | 388 | Decode | 1 | — |
-| 389 | Boyfriend Acoustic | 1 | — |
+| 389 | Boyfriend Acoustic | 1 | ✅ 1 |
 | 390 | 1-800-273-8255 Acoustic | 1 | — |
 | 391 | James Blunt 🎸 \| + | 1 | ✅ 1 |
 | 392 | Ronan Keating 🎸 \| + | 1 | — |
@@ -405,7 +405,7 @@
 | 399 | Lucky Acoustic | 1 | ✅ 1 |
 | 400 | Audioslave | 1 | ✅ 1 |
 | 401 | Isaiah 🎸 \| + | 1 | ✅ 1 |
-| 402 | Issues Acoustic | 1 | — |
+| 402 | Issues Acoustic | 1 | ✅ 1 |
 | 403 | Train 🎸 \| + | 1 | — |
 | 404 | Despacito Acoustic | 1 | — |
 | 405 | Attention Acoustic | 1 | ✅ 1 |
@@ -413,7 +413,7 @@
 | 407 | Westworld Theme | 1 | ✅ 1 |
 | 408 | Paramore 🎸 \| + | 1 | — |
 | 409 | Alanis Morissette | 1 | ✅ 1 |
-| 410 | Hallelujah Acoustic | 1 | — |
+| 410 | Hallelujah Acoustic | 1 | ✅ 1 |
 | 411 | Snow Patrol 🎸 \| + | 1 | — |
 | 412 | Bon Iver 🎸 \| + | 1 | ✅ 1 |
 | 413 | Alicia Keys 🎸 \| + | 1 | ✅ 1 |
@@ -421,4 +421,4 @@
 | 415 | Harry Potter Theme | 1 | ✅ 1 |
 | 416 | Gotye Feat Kimbra 🎸 \| + | 1 | ✅ 1 |
 | 417 | Meghan Trainor 🎸 \| + | 1 | — |
-| 418 | 🎸 Justin Bieber \| + | 1 | — |
+| 418 | 🎸 Justin Bieber \| + | 1 | ✅ 1 |

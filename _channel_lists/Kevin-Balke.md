@@ -274,7 +274,7 @@
 | 266 | [Ghost - Dance Macabre \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=YL9A2Jlk7vU) | TAB METAL COVER | — |
 | 267 | [10 Iconic blink-182 Riffs \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=aUh95RLAQcA) | TAB ALT COVER | — |
 | 268 | [The Cure - Friday I'm In Love \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=a57und3soOc) | TAB COVER | — |
-| 269 | [Kings of Leon - Use Somebody \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=A-h11rGGCqw) | TAB COVER | — |
+| 269 | [Kings of Leon - Use Somebody \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=A-h11rGGCqw) | TAB COVER | ✅ Kings Of Leon — Use Somebody |
 | 270 | [The White Stripes - Seven Nation Army Bassline \| Bass Tutorial + Tabs](https://www.youtube.com/watch?v=080NaD40pqQ) | TAB ALT BASS COVER | — |
 | 271 | [MC Hammer - U Can't Touch This Bassline \| Bass Tutorial + Tabs](https://www.youtube.com/watch?v=rAT-OVySNfM) | TAB BASS COVER | — |
 | 272 | [Michael Jackson - Billie Jean Bassline \| Bass Tutorial + Tabs](https://www.youtube.com/watch?v=KAj1ndorGzQ) | TAB POP BASS COVER | — |

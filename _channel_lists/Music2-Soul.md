@@ -156,7 +156,7 @@
 | 148 | [Fernando by ABBA - Guitar Chords and Lyrics](https://www.youtube.com/watch?v=zcuOXlzSkXE) |  | — |
 | 149 | [Cheap Wine By Cold Chisel - Easy Guitar Chords And Lyrics](https://www.youtube.com/watch?v=DKGzBM60Nz8) |  | — |
 | 150 | [Khe Sanh by Cold Chisel - Guitar Chords and Lyrics](https://www.youtube.com/watch?v=zLgda1mXw10) |  | — |
-| 151 | [All I Want by Kodaline - Guitar Chords and Lyrics](https://www.youtube.com/watch?v=A4duqPGzrlg) |  | — |
+| 151 | [All I Want by Kodaline - Guitar Chords and Lyrics](https://www.youtube.com/watch?v=A4duqPGzrlg) |  | ✅ Kodaline — All I Want |
 | 152 | [Come Monday by Jimmy Buffett - Guitar Chords and Lyrics (Capo on 2nd fret)](https://www.youtube.com/watch?v=H-jR1pb6SAk) |  | — |
 | 153 | [My Baby by Cold Chisel - Guitar Chords and Lyrics](https://www.youtube.com/watch?v=2GfMtyTu_mU) |  | — |
 | 154 | [Me And Julio Down By The Schoolyard by Paul Simon - Guitar Chords and Lyrics](https://www.youtube.com/watch?v=WeEE6_D6MZA) |  | — |
@@ -183,7 +183,7 @@
 | 175 | [Don't Talk by MASN - EASY Guitar Chords and Lyrics](https://www.youtube.com/watch?v=-RMC05l9LB8) |  | — |
 | 176 | [Garden Party by Ricky Nelson - EASY Guitar Chords and Lyrics ~ Capo on 2nd Fret ~](https://www.youtube.com/watch?v=BRGfk-EEKRE) |  | — |
 | 177 | [A World Of Our Own by The Seekers - Easy Guitar Chords and Lyrics ~ Capo on 3rd fret ~](https://www.youtube.com/watch?v=qdb5t2peca4) |  | — |
-| 178 | [Issues by Julia Michaels - Easy Guitar Chords and Lyrics ~ Capo on 1st fret ~](https://www.youtube.com/watch?v=PV2zLTPDfeo) |  | — |
+| 178 | [Issues by Julia Michaels - Easy Guitar Chords and Lyrics ~ Capo on 1st fret ~](https://www.youtube.com/watch?v=PV2zLTPDfeo) |  | ✅ Julia Michaels — Issues |
 | 179 | [Never Ending Song Of Love by The New Seekers - EASY Guitar Chords and Lyrics](https://www.youtube.com/watch?v=tlcyoU7qqWw) |  | — |
 | 180 | [Patience by Guns N Roses - Easy Guitar Chords and Lyrics - Note: The song pitch is altered *](https://www.youtube.com/watch?v=qszPCCzOtzg) | METAL | — |
 | 181 | [Killing Me Softly by Roberta Flack - Easy Guitar Chords and Lyrics](https://www.youtube.com/watch?v=L4Ps1AZJito) |  | — |
@@ -203,7 +203,7 @@
 | 195 | [Sugar Sugar by The Archies - Guitar Chords and Lyrics](https://www.youtube.com/watch?v=rzydxkg94SA) |  | — |
 | 196 | [The Pushbike Song by The Mixtures - EASY Guitar Chords and Lyrics](https://www.youtube.com/watch?v=EwwXJ4a4zho) |  | — |
 | 197 | [Surfin USA by The Beach Boys - Guitar Chords and Lyrics](https://www.youtube.com/watch?v=lqS9w6OJOtI) |  | — |
-| 198 | [Someone You Loved by Lewis Capaldi - Guitar Chords and Lyrics](https://www.youtube.com/watch?v=xg0YqGCZfHA) |  | — |
+| 198 | [Someone You Loved by Lewis Capaldi - Guitar Chords and Lyrics](https://www.youtube.com/watch?v=xg0YqGCZfHA) |  | ✅ Lewis Capaldi — Someone You Loved |
 | 199 | [Your Power by Billie Eilish - Guitar Chords and Lyrics](https://www.youtube.com/watch?v=v6VAk8B_hgo) |  | ✅ Billie Eilish — Your Power |
 | 200 | [Bridal Train by The Waifs - Guitar Chords and Lyrics](https://www.youtube.com/watch?v=6V98wRQyIbc) |  | — |
 | 201 | [Galileo by Indigo Girls - Guitar Chords and Lyrics](https://www.youtube.com/watch?v=5vNpDN5CYnY) |  | — |

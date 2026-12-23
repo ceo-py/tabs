@@ -1,0 +1,14 @@
+{
+ "title": "IF THE WORLD WAS ENDING",
+ "subtitle": "JP Saxe Julia Michaels  ·  Guitar Cover  ·  Tabs + Chords  ·  GuitarZero2HeroExpress",
+ "out": "out_gz/JP-Saxe-Julia-Michaels-If-The-World-Was-Ending.png",
+ "panels": [
+  {"label": "TAB  ·  INTRO", "t": 4, "bbox": [248, 560, 1672, 520], "png": "frames/b23a_iHtNIMJmDiQ/p_intro.png"},
+  {"label": "TAB  ·  VERSE", "t": 16, "bbox": [248, 560, 1672, 520], "png": "frames/b23a_iHtNIMJmDiQ/p_verse.png"},
+  {"label": "TAB  ·  PRECHORUS", "t": 32, "bbox": [248, 560, 1672, 520], "png": "frames/b23a_iHtNIMJmDiQ/p_prechorus.png"},
+  {"label": "TAB  ·  CHORUS 1", "t": 56, "bbox": [248, 560, 1672, 520], "png": "frames/b23a_iHtNIMJmDiQ/p_chorus1.png"},
+  {"label": "TAB  ·  CHORUS", "t": 124, "bbox": [248, 560, 1672, 520], "png": "frames/b23a_iHtNIMJmDiQ/p_chorus.png"}
+ ],
+ "note": "Chords: Verse C Am F G C Am   ·   Prechorus Am G/B C Em7 F   ·   Chorus F G C Am Asus2   ·   Strumming: D-D-D-D-D-D-D-D- (8 downstrokes, the bold stroke is a moving playback marker)",
+ "diagram": "LETTERS"
+}

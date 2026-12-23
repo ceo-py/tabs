@@ -10,7 +10,7 @@
 | 4 | Pink Floyd | 6 | ✅ 1 |
 | 5 | Beatles | 5 | — |
 | 6 | Heart | 4 | — |
-| 7 | Guns N' Roses | 4 | — |
+| 7 | Guns N' Roses | 4 | ✅ 1 |
 | 8 | Nirvana | 3 | ✅ 1 |
 | 9 | Children Robert Miles - | 3 | — |
 | 10 | Yoni + | 3 | ✅ 2 |

@@ -53,6 +53,8 @@ CHORD_TOKEN = re.compile(
     r'^(?P<root>[A-G][#b]?)'
     r'(?P<qual>' + QUAL + r'\d*)?'
     r'(?P<num>[0-9]{1,2})?'
+    # a quality word may also follow the number: A7sus4, Bb6add9, Am7add11 ...
+    r'(?P<qual2>' + QUAL + r'\d*)?'
     r'(?:\((?P<paren>[^)]*)\))?'
     r'(?P<slash>/[A-G][#b]?(?:' + QUAL + r')?\d*)?'
     r'\*?$')
@@ -76,7 +78,8 @@ def expand_token(tok):
     m = CHORD_TOKEN.match(tok)
     if not m or m.end() != len(tok):
         return []
-    base = m.group('root') + (m.group('qual') or '') + (m.group('num') or '')
+    base = (m.group('root') + (m.group('qual') or '') + (m.group('num') or '')
+            + (m.group('qual2') or ''))
     slash = m.group('slash') or ''
     paren = m.group('paren')
     if paren is None:

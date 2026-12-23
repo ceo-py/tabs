@@ -77,7 +77,7 @@
 | 69 | [November Rain (Guns N' Roses)- Acoustic Cover (+Tutorial & Tabs)](https://www.youtube.com/watch?v=K5OjzPE2P5g) | TAB COVER | — |
 | 70 | [Movin' Out (Anthony's Song) -Billy Joel - Acoustic Cover (+Tutorial )](https://www.youtube.com/watch?v=-3faGlKVQoU) | COVER | — |
 | 71 | [Halfway Home - Tommy Emmanuel Fingerstyle Cover (With Alternative PIcking)](https://www.youtube.com/watch?v=1MKgKxgCUUE) | COVER | — |
-| 72 | [Don't Cry (Guns N' Roses)- Acoustic Cover (+ Tutorial & Tabs)](https://www.youtube.com/watch?v=x4PtZ40mZwM) | TAB COVER | — |
+| 72 | [Don't Cry (Guns N' Roses)- Acoustic Cover (+ Tutorial & Tabs)](https://www.youtube.com/watch?v=x4PtZ40mZwM) | TAB COVER | ✅ Guns N' Roses — Don't Cry |
 | 73 | [Romeo And Juliet (Dire Straits)- Acoustic Cover (+Tutorial & Tabs)](https://www.youtube.com/watch?v=iMZzBRYVnU4) | TAB CLASSIC COVER | — |
 | 74 | [לא ידעתי שתלכי ממני (מתי כספי)- קאבר (+שיעור)](https://www.youtube.com/watch?v=2sqdilkaI3E) |  | — |
 | 75 | [Basket Case (Green Day)- Acoustic Cover (+Tutorial)](https://www.youtube.com/watch?v=TFY-LrjdGa4) | PUNK COVER | — |

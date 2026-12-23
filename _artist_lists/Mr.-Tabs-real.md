@@ -5,7 +5,7 @@
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
 | 1 | Metallica | 21 | ✅ 3 |
-| 2 | Guns N' Roses | 15 | ✅ 1 |
+| 2 | Guns N' Roses | 15 | ✅ 2 |
 | 3 | Ozzy Osbourne | 14 | — |
 | 4 | AC/DC | 12 | ✅ 1 |
 | 5 | Led Zeppelin | 11 | — |
@@ -41,7 +41,7 @@
 | 35 | Collective Soul | 2 | — |
 | 36 | White Stripes | 2 | — |
 | 37 | Beck | 2 | — |
-| 38 | Kansas | 2 | — |
+| 38 | Kansas | 2 | ✅ 1 |
 | 39 | Black Magic Woman | 2 | ✅ 2 |
 | 40 | Motley Crue | 2 | — |
 | 41 | Rage Against Machine | 2 | ✅ 1 |

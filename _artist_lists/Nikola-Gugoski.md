@@ -47,7 +47,7 @@
 | 41 | Rolling Stones | 2 | ✅ 1 |
 | 42 | Every Main Riff | 2 | — |
 | 43 | Lit | 2 | — |
-| 44 | Guns N' Roses | 2 | — |
+| 44 | Guns N' Roses | 2 | ✅ 1 |
 | 45 | 10 EASY BEGINNER | 2 | — |
 | 46 | Nikola Gugoski | 2 | — |
 | 47 | Californication Solo Live | 2 | — |

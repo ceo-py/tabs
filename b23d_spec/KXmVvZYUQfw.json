@@ -1,0 +1,86 @@
+{
+ "title": "USE SOMEBODY",
+ "subtitle": "Kings Of Leon  ·  Guitar Cover  ·  Tabs + Chords  ·  GuitarZero2HeroExpress",
+ "out": "out_gz/Kings-Of-Leon-Use-Somebody.png",
+ "panels": [
+  {
+   "label": "TAB  ·  INTRO",
+   "t": 12,
+   "bbox": [
+    572,
+    0,
+    1256,
+    330
+   ],
+   "png": "frames/b23d_KXmVvZYUQfw/p_intro.png"
+  },
+  {
+   "label": "TAB  ·  CHORUS",
+   "t": 96,
+   "bbox": [
+    572,
+    0,
+    1256,
+    486
+   ],
+   "png": "frames/b23d_KXmVvZYUQfw/p_chorus.png"
+  },
+  {
+   "label": "TAB  ·  SOLO",
+   "t": 190,
+   "bbox": [
+    736,
+    158,
+    1092,
+    332
+   ],
+   "png": "frames/b23d_KXmVvZYUQfw/p_solo.png"
+  },
+  {
+   "label": "CHORD PATTERN  ·  INTRO/VERSE/CHORUS",
+   "t": 12,
+   "bbox": [
+    84,
+    350,
+    436,
+    146
+   ],
+   "png": "frames/b23d_KXmVvZYUQfw/p_chordpattern.png"
+  },
+  {
+   "label": "STRUMMING PATTERN",
+   "t": 12,
+   "bbox": [
+    110,
+    6,
+    350,
+    92
+   ],
+   "png": "frames/b23d_KXmVvZYUQfw/p_strumming.png"
+  },
+  {
+   "label": "CHORD PATTERN  ·  BRIDGE",
+   "t": 176,
+   "bbox": [
+    1200,
+    110,
+    640,
+    114
+   ],
+   "png": "frames/b23d_KXmVvZYUQfw/p_bridge.png"
+  },
+  {
+   "label": "CHORD PATTERN  ·  SOLO RHYTHM",
+   "t": 190,
+   "bbox": [
+    84,
+    350,
+    436,
+    146
+   ],
+   "png": "frames/b23d_KXmVvZYUQfw/p_solorhythm.png"
+  }
+ ],
+ "note": "Chords: INTRO/VERSE/CHORUS C C/E F F (x2) and Am C F F (x2); BRIDGE D D F# F# (x2); SOLO RHYTHM C C/E F F (x1) and Am C F F (x4)   Strumming: DDDDDDDDD - nine downstrokes with the 1st, 4th and 7th accented",
+ "diagram": "LETTERS"
+}

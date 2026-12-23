@@ -2404,7 +2404,7 @@
 | 8 | Bon Jovi | 13 | — |
 | 9 | Ed Sheeran | 13 | ✅ 6 |
 | 10 | Gary Moore | 12 | — |
-| 11 | Guns N' Roses | 12 | — |
+| 11 | Guns N' Roses | 12 | ✅ 3 |
 | 12 | John Denver \| EASY Lessons | 12 | ✅ 1 |
 | 13 | Metallica | 10 | ✅ 6 |
 | 14 | Lit | 10 | ✅ 4 |
@@ -2589,7 +2589,7 @@
 | 193 | Say You Won't Let Go | 2 | — |
 | 194 | All For Love | 2 | — |
 | 195 | Date | 2 | — |
-| 196 | Someone You Loved | 2 | — |
+| 196 | Someone You Loved | 2 | ✅ 2 |
 | 197 | Corinna, Corinna | 2 | — |
 | 198 | GREEN GRASS OF HOME | 2 | — |
 | 199 | Always Remember Us This Way | 2 | ✅ 2 |
@@ -2630,7 +2630,7 @@
 | 234 | Slow Tempo ‼️ Casablanca ~ Bertie Higgins \| EASY Lessons | 1 | — |
 | 235 | Bread Easy Fingerstyle | 1 | — |
 | 236 | Backing Track Endless Love | 1 | — |
-| 237 | Slow Tempo ‼️ Use | 1 | — |
+| 237 | Slow Tempo ‼️ Use | 1 | ✅ 1 |
 | 238 | Slow Tempo ‼️ I'd | 1 | — |
 | 239 | Slow Tempo ‼️ Nothing's | 1 | — |
 | 240 | Slow Tempo ‼️ Wagon Wheel | 1 | ✅ 1 |
@@ -2760,9 +2760,9 @@
 | 364 | Backing Track ~ What | 1 | — |
 | 365 | Melody ~ What Matters | 1 | — |
 | 366 | What Matters Most ~ | 1 | — |
-| 367 | Backing Track ~ Use | 1 | — |
-| 368 | Melody ~ Use Somebody | 1 | — |
-| 369 | Use Somebody ~ Kings | 1 | — |
+| 367 | Backing Track ~ Use | 1 | ✅ 1 |
+| 368 | Melody ~ Use Somebody | 1 | ✅ 1 |
+| 369 | Use Somebody ~ Kings | 1 | ✅ 1 |
 | 370 | Backing Track ~ Mississippi | 1 | — |
 | 371 | Melody ~ Mississippi Delta | 1 | — |
 | 372 | Mississippi Delta blues ~ | 1 | — |
@@ -3615,7 +3615,7 @@
 | 36 | Cold | 2 | — |
 | 37 | Fray | 2 | — |
 | 38 | Travis | 2 | — |
-| 39 | Ghost | 2 | — |
+| 39 | Ghost | 2 | ✅ 1 |
 | 40 | Kung Wala Ka | 2 | — |
 | 41 | I Need You | 2 | — |
 | 42 | tad | 2 | — |
@@ -3747,7 +3747,7 @@
 | 168 | YUKON \| with | 1 | — |
 | 169 | What if I | 1 | — |
 | 170 | Lil Kasalanan Shortie | 1 | — |
-| 171 | Love Yourself \| | 1 | — |
+| 171 | Love Yourself \| | 1 | ✅ 1 |
 | 172 | Magnolia \| with | 1 | — |
 | 173 | Halik Sobrang Diin | 1 | — |
 | 174 | Oops!... I Did | 1 | — |
@@ -3757,14 +3757,14 @@
 | 178 | Your Love \| | 1 | — |
 | 179 | Visitor \| with | 1 | — |
 | 180 | Made In Japan | 1 | — |
-| 181 | One Less Lonely | 1 | — |
+| 181 | One Less Lonely | 1 | ✅ 1 |
 | 182 | Torete \| with | 1 | — |
 | 183 | Heat Waves \| | 1 | — |
 | 184 | Magkabilang Mundo \| | 1 | — |
 | 185 | Bakit Nga Ba | 1 | — |
 | 186 | New Thang \| | 1 | — |
 | 187 | Levitating \| with | 1 | — |
-| 188 | From Start \| | 1 | — |
+| 188 | From Start \| | 1 | ✅ 1 |
 | 189 | Saranggola \| with | 1 | — |
 | 190 | Babydoll \| with | 1 | — |
 | 191 | Almost Is Never | 1 | — |
@@ -3918,7 +3918,7 @@
 | 339 | Sunflower \|©Rex Orange | 1 | — |
 | 340 | Beautiful \|©Bazzi feat. | 1 | — |
 | 341 | Hayaan \|©Cup of | 1 | — |
-| 342 | DAISIES \|©Justin Bieber | 1 | — |
+| 342 | DAISIES \|©Justin Bieber | 1 | ✅ 1 |
 | 343 | Lia \|©Zild \| | 1 | — |
 | 344 | FORBIDDEN FRUIT \|©Tommee | 1 | — |
 | 345 | What It Sounds | 1 | — |
@@ -4244,7 +4244,7 @@
 | 665 | intro end of | 1 | — |
 | 666 | Fly Me Moon | 1 | ✅ 1 |
 | 667 | Saturn \|©SZA \| | 1 | — |
-| 668 | From Start \|©Laufey | 1 | — |
+| 668 | From Start \|©Laufey | 1 | ✅ 1 |
 | 669 | Binibini \|©Brownman Revival | 1 | — |
 | 670 | 14 \|©Silent Sanctuary | 1 | — |
 | 671 | Unti unti \|©Up | 1 | — |
@@ -4519,7 +4519,7 @@
 | 940 | Ligaya \| ©mrld | 1 | — |
 | 941 | Man Who Can't | 1 | — |
 | 942 | Breakeven \| © | 1 | — |
-| 943 | Keane | 1 | — |
+| 943 | Keane | 1 | ✅ 1 |
 | 944 | Stay \| ©Cueshé | 1 | — |
 | 945 | IKAW LANG \| | 1 | — |
 | 946 | Love \| ©Keyshia | 1 | — |
@@ -4580,7 +4580,7 @@
 | 26 | Lisa | 4 | — |
 | 27 | Alex Warren | 4 | — |
 | 28 | ash | 4 | — |
-| 29 | Ghost | 4 | — |
+| 29 | Ghost | 4 | ✅ 2 |
 | 30 | Chainsaw Man | 4 | — |
 | 31 | Kevin Kaarl | 4 | — |
 | 32 | Harry Styles | 4 | ✅ 3 |
@@ -5273,7 +5273,7 @@
 | 719 | Haechan NCT | 1 | — |
 | 720 | Rodrigo Amarante | 1 | — |
 | 721 | iPAD Easy | 1 | — |
-| 722 | Lonely Easy | 1 | — |
+| 722 | Lonely Easy | 1 | ✅ 1 |
 | 723 | Fairytale Easy | 1 | — |
 | 724 | Aurora | 1 | — |
 | 725 | Jaymes Young | 1 | — |
@@ -5365,7 +5365,7 @@
 | 811 | Date | 1 | — |
 | 812 | Filter | 1 | — |
 | 813 | Jimin, V | 1 | — |
-| 814 | / / melody | 1 | — |
+| 814 | / / melody | 1 | ✅ 1 |
 | 815 | Arizona Zervas Roxanne | 1 | — |
 | 816 | Falling | 1 | — |
 | 817 | Rockstar | 1 | — |
@@ -5400,7 +5400,7 @@
 | 23 | Hillsong | 6 | — |
 | 24 | Post Malone | 6 | — |
 | 25 | Hymn | 6 | — |
-| 26 | Lewis Capaldi | 6 | — |
+| 26 | Lewis Capaldi | 6 | ✅ 4 |
 | 27 | Sum | 6 | — |
 | 28 | Shawn Mendes | 6 | — |
 | 29 | Jewish Folk | 6 | — |
@@ -5507,12 +5507,12 @@
 | 130 | train your Dragon | 2 | — |
 | 131 | March | 2 | — |
 | 132 | Irving Berlin | 2 | — |
-| 133 | Keane | 2 | — |
+| 133 | Keane | 2 | ✅ 2 |
 | 134 | John Lewis Christmas Advert 2019 | 2 | — |
 | 135 | Luke Combs | 2 | — |
 | 136 | Magic Flute | 2 | — |
 | 137 | Jewish Chassidic Melody | 2 | — |
-| 138 | Kansas | 2 | — |
+| 138 | Kansas | 2 | ✅ 2 |
 | 139 | Maurice Ravel | 2 | — |
 | 140 | Frank Sinatra | 2 | ✅ 2 |
 | 141 | Van Morrison | 2 | — |
@@ -5609,7 +5609,7 @@
 | 232 | ft Selena Gómez | 2 | — |
 | 233 | One Direction | 2 | — |
 | 234 | K-391 | 2 | — |
-| 235 | Timberlake | 2 | — |
+| 235 | Timberlake | 2 | ✅ 2 |
 | 236 | John Legend | 2 | — |
 | 237 | U2 | 2 | — |
 | 238 | Camila Cabello ft Young Thug | 2 | — |
@@ -6034,7 +6034,7 @@
 | 14 | Megadeth | 12 | — |
 | 15 | Muse | 12 | — |
 | 16 | Red Hot Chili Peppers | 11 | ✅ 5 |
-| 17 | Guns N' Roses | 10 | ✅ 2 |
+| 17 | Guns N' Roses | 10 | ✅ 3 |
 | 18 | Limp Bizkit | 8 | — |
 | 19 | Rammstein | 8 | — |
 | 20 | Ozzy Osbourne | 7 | — |
@@ -6059,7 +6059,7 @@
 | 39 | Tame Impala | 3 | — |
 | 40 | Disturbed | 3 | — |
 | 41 | Stone Temple Pilots | 3 | — |
-| 42 | Kansas | 3 | — |
+| 42 | Kansas | 3 | ✅ 1 |
 | 43 | Silverchair | 3 | — |
 | 44 | Skillet | 3 | — |
 | 45 | Blink 182 | 3 | ✅ 2 |
@@ -6101,7 +6101,7 @@
 | 81 | : Billy Idol | 1 | — |
 | 82 | Clash | 1 | — |
 | 83 | KINGS OF LEON | 1 | — |
-| 84 | “Don’t Cry” – | 1 | — |
+| 84 | “Don’t Cry” – | 1 | ✅ 1 |
 | 85 | PERIPHERY | 1 | — |
 | 86 | Alien Ant Farm | 1 | — |
 | 87 | MR. BIG | 1 | — |
@@ -6439,7 +6439,7 @@
 | 276 | HALL OF MOUNTAIN KING | 1 | — |
 | 277 | DIAMONDS \| RIHANNA \| | 1 | — |
 | 278 | HM \| THOMAS FRIEDT | 1 | — |
-| 279 | HALLELUJAH \| LEONARD COHEN | 1 | — |
+| 279 | HALLELUJAH \| LEONARD COHEN | 1 | ✅ 1 |
 | 280 | IN AIR TONIGHT \| | 1 | — |
 | 281 | JUST TWO OF US | 1 | — |
 | 282 | WAYFARING STRANGER \| , | 1 | — |
@@ -6502,7 +6502,7 @@
 | 13 | Blink-182 | 5 | ✅ 5 |
 | 14 | Lit | 5 | ✅ 4 |
 | 15 | Nirvana | 5 | ✅ 5 |
-| 16 | Ghost | 5 | ✅ 2 |
+| 16 | Ghost | 5 | ✅ 3 |
 | 17 | Shawn Mendes 🎸 \| + | 5 | — |
 | 18 | Bruno Mars | 4 | ✅ 4 |
 | 19 | Creed | 4 | ✅ 4 |
@@ -6522,7 +6522,7 @@
 | 33 | John Mayer 🎸 \| + | 3 | ✅ 3 |
 | 34 | OneRepublic | 3 | — |
 | 35 | Niall Horan 🎸 \| + | 3 | — |
-| 36 | Kodaline 🎸 \| + | 3 | — |
+| 36 | Kodaline 🎸 \| + | 3 | ✅ 3 |
 | 37 | Dire Straits | 2 | — |
 | 38 | Incubus | 2 | ✅ 2 |
 | 39 | Bon Jovi | 2 | ✅ 2 |
@@ -6577,7 +6577,7 @@
 | 88 | My Girl | 1 | — |
 | 89 | Matchbox Twenty | 1 | — |
 | 90 | I Can't Get No | 1 | ✅ 1 |
-| 91 | DAISIES | 1 | — |
+| 91 | DAISIES | 1 | ✅ 1 |
 | 92 | Cigarette Daydreams | 1 | ✅ 1 |
 | 93 | God Only Knows | 1 | — |
 | 94 | Complicated | 1 | ✅ 1 |
@@ -6630,7 +6630,7 @@
 | 141 | Banana Pancakes | 1 | ✅ 1 |
 | 142 | A Horse With No | 1 | ✅ 1 |
 | 143 | Stick Season | 1 | — |
-| 144 | From Start | 1 | — |
+| 144 | From Start | 1 | ✅ 1 |
 | 145 | Lovely | 1 | ✅ 1 |
 | 146 | Take Me Out | 1 | ✅ 1 |
 | 147 | I Remember Everything | 1 | — |
@@ -6664,8 +6664,8 @@
 | 175 | Bones | 1 | — |
 | 176 | Papa Roach | 1 | — |
 | 177 | Night Changes | 1 | — |
-| 178 | Forget Me | 1 | — |
-| 179 | Pointless | 1 | — |
+| 178 | Forget Me | 1 | ✅ 1 |
+| 179 | Pointless | 1 | ✅ 1 |
 | 180 | Feliz Navidad | 1 | ✅ 1 |
 | 181 | Something In Orange | 1 | — |
 | 182 | Another Love | 1 | — |
@@ -6689,7 +6689,7 @@
 | 200 | Better Together | 1 | ✅ 1 |
 | 201 | Vincent Starry Starry Night | 1 | ✅ 1 |
 | 202 | Neon | 1 | ✅ 1 |
-| 203 | Love Yourself | 1 | — |
+| 203 | Love Yourself | 1 | ✅ 1 |
 | 204 | My Universe | 1 | ✅ 1 |
 | 205 | Why You No Love | 1 | ✅ 1 |
 | 206 | HOUSE OF RISING SUN | 1 | — |
@@ -6711,13 +6711,13 @@
 | 222 | Save Your Tears Fingerstyle | 1 | — |
 | 223 | Enough For You | 1 | — |
 | 224 | Favorite Crime | 1 | — |
-| 225 | Say Something | 1 | — |
+| 225 | Say Something | 1 | ✅ 1 |
 | 226 | Edge Of Desire Acoustic | 1 | ✅ 1 |
 | 227 | Edge Of Desire | 1 | ✅ 1 |
 | 228 | Astronomy | 1 | ✅ 1 |
 | 229 | Save Your Tears | 1 | — |
 | 230 | Your Power | 1 | ✅ 1 |
-| 231 | Off My Face | 1 | — |
+| 231 | Off My Face | 1 | ✅ 1 |
 | 232 | Torn | 1 | — |
 | 233 | Landslide | 1 | ✅ 1 |
 | 234 | Internet Killed Rockstar | 1 | — |
@@ -6748,24 +6748,24 @@
 | 259 | Without You | 1 | — |
 | 260 | O Holy Night | 1 | ✅ 1 |
 | 261 | Lips Of An Angel | 1 | ✅ 1 |
-| 262 | Keane | 1 | — |
+| 262 | Keane | 1 | ✅ 1 |
 | 263 | Shrike | 1 | ✅ 1 |
 | 264 | Time After Time | 1 | ✅ 1 |
 | 265 | Dreams | 1 | ✅ 1 |
-| 266 | Lonely | 1 | — |
+| 266 | Lonely | 1 | ✅ 1 |
 | 267 | Wonder | 1 | — |
 | 268 | Say | 1 | ✅ 1 |
 | 269 | My Future | 1 | ✅ 1 |
 | 270 | I Took A Pill | 1 | — |
 | 271 | Heather | 1 | ✅ 1 |
 | 272 | Everything | 1 | — |
-| 273 | Blue Ain't Your Color | 1 | — |
+| 273 | Blue Ain't Your Color | 1 | ✅ 1 |
 | 274 | Seether | 1 | — |
 | 275 | Hoobastank | 1 | ✅ 1 |
 | 276 | Best | 1 | ✅ 1 |
 | 277 | What A Wonderful World | 1 | — |
 | 278 | You & Me | 1 | — |
-| 279 | True Colors | 1 | — |
+| 279 | True Colors | 1 | ✅ 1 |
 | 280 | Rainbow | 1 | ✅ 1 |
 | 281 | Lynyrd Skynyrd | 1 | — |
 | 282 | Roller Coaster | 1 | ✅ 1 |
@@ -6787,7 +6787,7 @@
 | 298 | Paint It Black | 1 | ✅ 1 |
 | 299 | Lay Your Head On | 1 | — |
 | 300 | Jesus Christ 2005 God | 1 | — |
-| 301 | Kansas | 1 | — |
+| 301 | Kansas | 1 | ✅ 1 |
 | 302 | Careless Whisper | 1 | ✅ 1 |
 | 303 | Black & White | 1 | — |
 | 304 | Tequila | 1 | ✅ 1 |
@@ -6795,7 +6795,7 @@
 | 306 | July | 1 | — |
 | 307 | Falling | 1 | ✅ 1 |
 | 308 | Sweet Creature | 1 | ✅ 1 |
-| 309 | If World Was Ending | 1 | — |
+| 309 | If World Was Ending | 1 | ✅ 1 |
 | 310 | Better Be Home Soon | 1 | ✅ 1 |
 | 311 | No Time Die | 1 | ✅ 1 |
 | 312 | Dancing On My Own | 1 | ✅ 1 |
@@ -6804,7 +6804,7 @@
 | 315 | All I Want For | 1 | — |
 | 316 | Happy Xmas | 1 | — |
 | 317 | Johnny B. Goode | 1 | ✅ 1 |
-| 318 | Before You Go | 1 | — |
+| 318 | Before You Go | 1 | ✅ 1 |
 | 319 | Tongue Tied | 1 | — |
 | 320 | Beautiful Soul | 1 | ✅ 1 |
 | 321 | Everything I Wanted | 1 | ✅ 1 |
@@ -6832,7 +6832,7 @@
 | 343 | If I Can't Have | 1 | — |
 | 344 | In Your Atmosphere | 1 | ✅ 1 |
 | 345 | I Love You | 1 | ✅ 1 |
-| 346 | Someone You Loved | 1 | — |
+| 346 | Someone You Loved | 1 | ✅ 1 |
 | 347 | Stay Awake | 1 | ✅ 1 |
 | 348 | Outta My Head | 1 | ✅ 1 |
 | 349 | Cool | 1 | ✅ 1 |
@@ -6850,7 +6850,7 @@
 | 361 | INXS 🎸 \| + | 1 | ✅ 1 |
 | 362 | MAX 🎸 \| + | 1 | — |
 | 363 | James Arthur 🎸 \| + | 1 | ✅ 1 |
-| 364 | Expectations | 1 | — |
+| 364 | Expectations | 1 | ✅ 1 |
 | 365 | Happier | 1 | — |
 | 366 | Bradley Cooper 🎸 \| + | 1 | ✅ 1 |
 | 367 | Shallow | 1 | ✅ 1 |
@@ -6861,7 +6861,7 @@
 | 372 | Calum Scott 🎸 \| + | 1 | ✅ 1 |
 | 373 | Ariana Grande 🎸 \| + | 1 | ✅ 1 |
 | 374 | Avicii 🎸 \| + | 1 | ✅ 1 |
-| 375 | Kings Of Leon 🎸 \| + | 1 | — |
+| 375 | Kings Of Leon 🎸 \| + | 1 | ✅ 1 |
 | 376 | Us Acoustic | 1 | ✅ 1 |
 | 377 | Iron & Wine 🎸 \| + | 1 | ✅ 1 |
 | 378 | Nickelback 🎸 \| + | 1 | — |
@@ -6873,7 +6873,7 @@
 | 384 | Long Acoustic | 1 | ✅ 1 |
 | 385 | Zayn Feat Sia 🎸 \| + | 1 | — |
 | 386 | Decode | 1 | — |
-| 387 | Boyfriend Acoustic | 1 | — |
+| 387 | Boyfriend Acoustic | 1 | ✅ 1 |
 | 388 | 1-800-273-8255 Acoustic | 1 | — |
 | 389 | James Blunt 🎸 \| + | 1 | ✅ 1 |
 | 390 | Ronan Keating 🎸 \| + | 1 | — |
@@ -6886,7 +6886,7 @@
 | 397 | Lucky Acoustic | 1 | ✅ 1 |
 | 398 | Audioslave | 1 | ✅ 1 |
 | 399 | Isaiah 🎸 \| + | 1 | ✅ 1 |
-| 400 | Issues Acoustic | 1 | — |
+| 400 | Issues Acoustic | 1 | ✅ 1 |
 | 401 | Train 🎸 \| + | 1 | — |
 | 402 | Despacito Acoustic | 1 | — |
 | 403 | Attention Acoustic | 1 | ✅ 1 |
@@ -6894,7 +6894,7 @@
 | 405 | Westworld Theme | 1 | ✅ 1 |
 | 406 | Paramore 🎸 \| + | 1 | — |
 | 407 | Alanis Morissette | 1 | ✅ 1 |
-| 408 | Hallelujah Acoustic | 1 | — |
+| 408 | Hallelujah Acoustic | 1 | ✅ 1 |
 | 409 | Snow Patrol 🎸 \| + | 1 | — |
 | 410 | Bon Iver 🎸 \| + | 1 | ✅ 1 |
 | 411 | Alicia Keys 🎸 \| + | 1 | ✅ 1 |
@@ -6902,7 +6902,7 @@
 | 413 | Harry Potter Theme | 1 | ✅ 1 |
 | 414 | Gotye Feat Kimbra 🎸 \| + | 1 | ✅ 1 |
 | 415 | Meghan Trainor 🎸 \| + | 1 | — |
-| 416 | 🎸 Justin Bieber \| + | 1 | — |
+| 416 | 🎸 Justin Bieber \| + | 1 | ✅ 1 |
 
 ## Nikola Gugoski — 514 видеа с tab, 124 различни артисти
 
@@ -6950,7 +6950,7 @@
 | 40 | RUSH | 2 | — |
 | 41 | Rolling Stones | 2 | ✅ 1 |
 | 42 | Every Main Riff | 2 | — |
-| 43 | Guns N' Roses | 2 | — |
+| 43 | Guns N' Roses | 2 | ✅ 1 |
 | 44 | 10 EASY BEGINNER | 2 | — |
 | 45 | Nikola Gugoski | 2 | — |
 | 46 | Californication Solo Live | 2 | — |
@@ -7790,7 +7790,7 @@
 | 57 | Benny Hill Theme | 2 | — |
 | 58 | Μοιάζεις κι εσύ σαν θάλασσα | 2 | — |
 | 59 | Can't Help Falling | 2 | — |
-| 60 | Use Somebody | 2 | — |
+| 60 | Use Somebody | 2 | ✅ 2 |
 | 61 | Heathens | 2 | — |
 | 62 | Find Me | 2 | — |
 | 63 | Linkin Park | 2 | ✅ 1 |
@@ -7877,8 +7877,8 @@
 | 144 | Electric 1 SOLO with /Score | 1 | — |
 | 145 | Electric 2 SOLO with /Score | 1 | — |
 | 146 | Electric SOLO with & Score | 1 | — |
-| 147 | Justin Bieber Melody/Vocal line | 1 | — |
-| 148 | All with Score/ | 1 | — |
+| 147 | Justin Bieber Melody/Vocal line | 1 | ✅ 1 |
+| 148 | All with Score/ | 1 | ✅ 1 |
 | 149 | Let it Go | 1 | — |
 | 150 | Desolate Ways | 1 | — |
 | 151 | Chocolate | 1 | — |
@@ -8347,7 +8347,7 @@
 | 234 | Blues with | 1 | — |
 | 235 | Country with | 1 | — |
 | 236 | Beginner Rock | 1 | — |
-| 237 | Kansas | 1 | — |
+| 237 | Kansas | 1 | ✅ 1 |
 | 238 | Darkthrone | 1 | — |
 | 239 | Easy Fingerstyle | 1 | — |
 | 240 | Ramones | 1 | — |
@@ -8380,7 +8380,7 @@
 | 267 | Slash | 1 | — |
 | 268 | Pentatonic Sequences Alternate Picking | 1 | — |
 | 269 | Sweep Picking Arpeggios Sequence | 1 | — |
-| 270 | Don't Cry SOLO Guns | 1 | — |
+| 270 | Don't Cry SOLO Guns | 1 | ✅ 1 |
 | 271 | Neoclassical Shred | 1 | — |
 | 272 | Blues Shuffle Riff in | 1 | — |
 | 273 | Blues Shuffle Rhythm for | 1 | — |
@@ -8392,7 +8392,7 @@
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
 | 1 | Metallica | 21 | ✅ 3 |
-| 2 | Guns N' Roses | 15 | ✅ 1 |
+| 2 | Guns N' Roses | 15 | ✅ 2 |
 | 3 | Ozzy Osbourne | 14 | — |
 | 4 | AC/DC | 12 | ✅ 1 |
 | 5 | Led Zeppelin | 11 | — |
@@ -8429,7 +8429,7 @@
 | 36 | Collective Soul | 2 | — |
 | 37 | White Stripes | 2 | — |
 | 38 | Beck | 2 | — |
-| 39 | Kansas | 2 | — |
+| 39 | Kansas | 2 | ✅ 1 |
 | 40 | Black Magic Woman | 2 | ✅ 2 |
 | 41 | Motley Crue | 2 | — |
 | 42 | Rage Against Machine | 2 | ✅ 1 |
@@ -8644,7 +8644,7 @@
 | 106 | Every Breath You Take | 1 | ✅ 1 |
 | 107 | Lynyrd Skynyrd | 1 | — |
 | 108 | What A Wonderful World | 1 | — |
-| 109 | True Colors | 1 | — |
+| 109 | True Colors | 1 | ✅ 1 |
 | 110 | Future Days | 1 | ✅ 1 |
 | 111 | Take On Me | 1 | ✅ 1 |
 | 112 | Fall At Your Feet | 1 | ✅ 1 |
@@ -8662,7 +8662,7 @@
 | 124 | Ain't No Sunshine | 1 | ✅ 1 |
 | 125 | Jesus Christ 2005 God | 1 | — |
 | 126 | Lay Your Head On | 1 | — |
-| 127 | Kansas | 1 | — |
+| 127 | Kansas | 1 | ✅ 1 |
 | 128 | Black & White | 1 | — |
 | 129 | No Judgement | 1 | — |
 | 130 | Paint It Black | 1 | ✅ 1 |
@@ -8680,7 +8680,7 @@
 | 142 | All Is Found | 1 | — |
 | 143 | Johnny B Goode | 1 | ✅ 1 |
 | 144 | Tongue Tied | 1 | — |
-| 145 | Before You Go | 1 | — |
+| 145 | Before You Go | 1 | ✅ 1 |
 | 146 | Everything I Wanted | 1 | ✅ 1 |
 | 147 | I Want It That | 1 | — |
 | 148 | We Made It | 1 | — |
@@ -8708,7 +8708,7 @@
 | 170 | Waves | 1 | — |
 | 171 | In Your Atmosphere | 1 | ✅ 1 |
 | 172 | I Love You | 1 | ✅ 1 |
-| 173 | Someone You Loved | 1 | — |
+| 173 | Someone You Loved | 1 | ✅ 1 |
 | 174 | Outta My Head | 1 | — |
 | 175 | Stay Awake | 1 | ✅ 1 |
 | 176 | Cool | 1 | ✅ 1 |
@@ -8732,7 +8732,7 @@
 | 194 | Youth | 1 | — |
 | 195 | Ferrari | 1 | — |
 | 196 | 2002 | 1 | ✅ 1 |
-| 197 | Use Somebody | 1 | — |
+| 197 | Use Somebody | 1 | ✅ 1 |
 | 198 | Far Away | 1 | — |
 | 199 | You Owe Me | 1 | — |
 | 200 | So Far Away | 1 | — |
@@ -8740,14 +8740,14 @@
 | 202 | Bloom | 1 | — |
 | 203 | Long | 1 | ✅ 1 |
 | 204 | Decode | 1 | — |
-| 205 | Boyfriend | 1 | — |
+| 205 | Boyfriend | 1 | ✅ 1 |
 | 206 | Friends | 1 | — |
 | 207 | Teenage Dirtbag | 1 | ✅ 1 |
 | 208 | SLIPKNOT | 1 | ✅ 1 |
-| 209 | Justin Bieber 🎸 \| + | 1 | — |
+| 209 | Justin Bieber 🎸 \| + | 1 | ✅ 1 |
 | 210 | When You Say Nothing At All | 1 | — |
 | 211 | John Mayer 🎸 \| + + | 1 | ✅ 1 |
-| 212 | All I Want | 1 | — |
+| 212 | All I Want | 1 | ✅ 1 |
 | 213 | Despacito | 1 | — |
 | 214 | Ghost | 1 | ✅ 1 |
 | 215 | Attention | 1 | ✅ 1 |
@@ -8918,7 +8918,7 @@
 | 129 | Minecraft | 1 | — |
 | 130 | Coffin Dance Meme | 1 | — |
 | 131 | Pennywise | 1 | — |
-| 132 | Use Somebody | 1 | — |
+| 132 | Use Somebody | 1 | ✅ 1 |
 | 133 | MC Hammer | 1 | — |
 | 134 | Queen | 1 | — |
 | 135 | Roy Orbison | 1 | — |
@@ -9762,7 +9762,7 @@
 | 104 | EL PADRINO Guitarra \| | 1 | — |
 | 105 | MINECRAFT Sweden C418 | 1 | — |
 | 106 | Guitarra Christianvib | 1 | — |
-| 107 | Someone You Loved | 1 | — |
+| 107 | Someone You Loved | 1 | ✅ 1 |
 | 108 | You've Got a Friend | 1 | — |
 | 109 | Idontwannabeyouanymore | 1 | — |
 | 110 | Feel Good Inc GORILLAZ | 1 | — |
@@ -10125,7 +10125,7 @@
 | 5 | Beatles | 5 | — |
 | 6 | Heart | 4 | — |
 | 7 | Children Robert Miles - | 4 | — |
-| 8 | Guns N' Roses | 4 | — |
+| 8 | Guns N' Roses | 4 | ✅ 1 |
 | 9 | Nirvana | 3 | ✅ 1 |
 | 10 | Yoni + | 3 | ✅ 2 |
 | 11 | Africa Toto | 3 | — |
@@ -10425,7 +10425,7 @@
 | 1 | Queen | 11 | ✅ 1 |
 | 2 | Pink Floyd | 6 | ✅ 1 |
 | 3 | Beatles | 5 | — |
-| 4 | Guns N' Roses | 5 | ✅ 1 |
+| 4 | Guns N' Roses | 5 | ✅ 3 |
 | 5 | Metallica | 4 | ✅ 3 |
 | 6 | Deep Purple | 3 | — |
 | 7 | Dire Straits | 3 | — |
@@ -11245,7 +11245,7 @@
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
 | 1 | Metallica | 8 | ✅ 2 |
-| 2 | Guns N' Roses | 7 | ✅ 1 |
+| 2 | Guns N' Roses | 7 | ✅ 3 |
 | 3 | Dream Theater | 3 | — |
 | 4 | Scorpions | 3 | — |
 | 5 | Steve Vai | 3 | — |
@@ -11497,7 +11497,7 @@
 | 12 | 7 Years \| Lukas | 1 | — |
 | 13 | Steal My Girl \| | 1 | — |
 | 14 | Stitches \| Shawn Mendes | 1 | — |
-| 15 | Love Yourself \| Justin | 1 | — |
+| 15 | Love Yourself \| Justin | 1 | ✅ 1 |
 | 16 | Angels \| Robbie Williams | 1 | — |
 | 17 | Adele | 1 | — |
 | 18 | CAN YOU FEEL LOVE | 1 | — |

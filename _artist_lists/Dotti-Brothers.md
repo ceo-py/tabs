@@ -25,7 +25,7 @@
 | 19 | LIMP BIZKIT | 7 | — |
 | 20 | MARILYN MANSON | 7 | — |
 | 21 | OZZY OSBOURNE | 6 | — |
-| 22 | GUNS N' ROSES | 6 | ✅ 1 |
+| 22 | GUNS N' ROSES | 6 | ✅ 2 |
 | 23 | PINK FLOYD | 6 | — |
 | 24 | SCORPIONS | 5 | — |
 | 25 | QUEENS OF STONE AGE | 5 | — |
@@ -57,7 +57,7 @@
 | 51 | Green Day | 2 | ✅ 1 |
 | 52 | System Of A Down | 2 | — |
 | 53 | QUEEN | 2 | — |
-| 54 | KANSAS | 2 | — |
+| 54 | KANSAS | 2 | ✅ 1 |
 | 55 | PEARL JAM | 2 | — |
 | 56 | BLUR | 2 | — |
 | 57 | JUDAS PRIEST | 2 | — |
@@ -105,7 +105,7 @@
 | 99 | Rammstein | 1 | — |
 | 100 | CLASH | 1 | — |
 | 101 | KINGS OF LEON | 1 | — |
-| 102 | “Don’t Cry” – | 1 | — |
+| 102 | “Don’t Cry” – | 1 | ✅ 1 |
 | 103 | Rage Against Machine | 1 | ✅ 1 |
 | 104 | Nirvana | 1 | — |
 | 105 | PERIPHERY | 1 | — |
