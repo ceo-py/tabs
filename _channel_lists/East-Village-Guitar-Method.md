@@ -79,7 +79,7 @@
 | 71 | [Television - Venus (Playthrough with TAB)](https://www.youtube.com/watch?v=YDdxxUaRN6o) | TAB | — |
 | 72 | [How To Play Nirvana - “Serve the Servants” The RIGHT Way (with Guitar Tab)](https://www.youtube.com/watch?v=-yOk8kKo2Yg) | TAB GRUNGE ALT COVER | ✅ Nirvana — Serve the Servants |
 | 73 | [How To Play David Bowie's "The Man Who Sold The World" (with Guitar Tab!)](https://www.youtube.com/watch?v=Xdjr2ydwXRw) | TAB COVER | — |
-| 74 | [How to Play Green Day's "Welcome To Paradise" CORRECTLY (with Guitar Tab)](https://www.youtube.com/watch?v=0CwDjerxYBQ) | TAB PUNK COVER | — |
+| 74 | [How to Play Green Day's "Welcome To Paradise" CORRECTLY (with Guitar Tab)](https://www.youtube.com/watch?v=0CwDjerxYBQ) | TAB PUNK COVER | ✅ Green Day — Welcome To Paradise |
 | 75 | [Follow These 5 Steps to Elevate Your Blues Solos (with Guitar Tab)](https://www.youtube.com/watch?v=B--JoWExJZg) | TAB | — |
 | 76 | [East Village Groove: Unraveling the 12 Bar Blues in A](https://www.youtube.com/watch?v=ATJB3I3hb0Q) |  | — |
 | 77 | [Play-Along Legato Challenge (100-250 BPM) - How Far Can You Go?](https://www.youtube.com/watch?v=ssLbQuyQWzA) |  | — |

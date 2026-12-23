@@ -6,6 +6,13 @@
   "card_artist": "Gigi Perez",
   "card_title": "Sailor Song"
  },
+ "https://www.youtube.com/watch?v=A3rGC9lg2RM": {
+  "channel": "CWZ Guitar",
+  "title": "Anthony Green She Loves Me So Guitar Lesson / Guitar Tab / Guitar Tabs / Guitar Chords / Cover",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "She"
+ },
  "https://www.youtube.com/watch?v=ajO4rsfS8VU": {
   "channel": "CWZ Guitar",
   "title": "Elton John Tiny Dancer Guitar Tab Lesson & Chords aka Hold Me Closer",
@@ -47,6 +54,13 @@
   "match": "exact",
   "card_artist": "Slipknot",
   "card_title": "Snuff"
+ },
+ "https://www.youtube.com/watch?v=1vCaTqZSvvk": {
+  "channel": "CWZ Guitar",
+  "title": "Green Day Jesus Of Suburbia Guitar Lesson / Guitar Tabs / Guitar Tutorial / Guitar Chords / Cover",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Jesus Of Suburbia"
  },
  "https://www.youtube.com/watch?v=GRQOxPBTjSU": {
   "channel": "CWZ Guitar",
@@ -103,6 +117,13 @@
   "match": "exact",
   "card_artist": "Dave Matthews Band",
   "card_title": "Crash Into Me"
+ },
+ "https://www.youtube.com/watch?v=KqPy8QvpE7g": {
+  "channel": "CWZ Guitar",
+  "title": "Green Day Longview Guitar Chords Lesson & Tab Tutorial + Bass",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Longview"
  },
  "https://www.youtube.com/watch?v=syu8zhNf2w8": {
   "channel": "CWZ Guitar",
@@ -608,12 +629,40 @@
   "card_artist": "Nirvana",
   "card_title": "Come As You Are"
  },
+ "https://www.youtube.com/watch?v=v23MAMsikAU": {
+  "channel": "Schmuck's Punk Tabs",
+  "title": "Green Day - Basket Case - Guitar Cover (guitar tab in description!)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
+ },
  "https://www.youtube.com/watch?v=mBKMk04e3xU": {
   "channel": "Schmuck's Punk Tabs",
   "title": "Blink 182 - EDGING - Guitar Cover (guitar tab in description!)",
   "match": "exact",
   "card_artist": "Blink-182",
   "card_title": "Edging"
+ },
+ "https://www.youtube.com/watch?v=vhSZTs1uoZ8": {
+  "channel": "Schmuck's Punk Tabs",
+  "title": "Green Day - Burnout - Guitar Cover (Tab in description!)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Burnout"
+ },
+ "https://www.youtube.com/watch?v=BdcGp-T3m-Q": {
+  "channel": "Schmuck's Punk Tabs",
+  "title": "Green Day - 2000 Light Years Away - Punk Guitar Cover (guitar tab in description!)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "2000 Light Years Away"
+ },
+ "https://www.youtube.com/watch?v=RE-aTMZ8l4M": {
+  "channel": "Schmuck's Punk Tabs",
+  "title": "Green Day - Having A Blast - Guitar Cover (Tab in description!)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Having a Blast"
  },
  "https://www.youtube.com/watch?v=Lzi3PTdgRRc": {
   "channel": "Schmuck's Punk Tabs",
@@ -628,6 +677,20 @@
   "match": "exact",
   "card_artist": "Green Day",
   "card_title": "Holiday"
+ },
+ "https://www.youtube.com/watch?v=3BmmvNvhaPs": {
+  "channel": "Schmuck's Punk Tabs",
+  "title": "Green Day - She (Guitar Tab + Cover)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "She"
+ },
+ "https://www.youtube.com/watch?v=bnW4nB_-_uY": {
+  "channel": "Schmuck's Punk Tabs",
+  "title": "Green Day - Hitchin' A Ride (Guitar Tab + Cover)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Hitchin' A Ride"
  },
  "https://www.youtube.com/watch?v=kn4F3bxMZpg": {
   "channel": "CoverSolutions",
@@ -929,6 +992,20 @@
   "match": "exact",
   "card_artist": "Bill Withers",
   "card_title": "Ain't No Sunshine"
+ },
+ "https://www.youtube.com/watch?v=H8vRAhUu8so": {
+  "channel": "CoverSolutions",
+  "title": "Green Day - She (Bass Only) (Play Along Tabs In Video)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "She"
+ },
+ "https://www.youtube.com/watch?v=zXckOwKNpBM": {
+  "channel": "CoverSolutions",
+  "title": "Green Day - She (Bass Cover) (Play Along Tabs In Video)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "She"
  },
  "https://www.youtube.com/watch?v=4CnlRyYctk8": {
   "channel": "CoverSolutions",
@@ -1273,6 +1350,13 @@
   "card_artist": "Bon Jovi",
   "card_title": "You Give Love A Bad Name"
  },
+ "https://www.youtube.com/watch?v=udNc1ggODqg": {
+  "channel": "Dotti Brothers",
+  "title": "【GREEN DAY】[ Brain Stew ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Brain Stew"
+ },
  "https://www.youtube.com/watch?v=QXnlaw_3Mts": {
   "channel": "Dotti Brothers",
   "title": "【NIRVANA】[ Come As You Are ] cover by Masuka | LESSON | GUITAR TAB",
@@ -1315,6 +1399,13 @@
   "card_artist": "Green Day",
   "card_title": "American Idiot"
  },
+ "https://www.youtube.com/watch?v=K_OmbNNtNKc": {
+  "channel": "Dotti Brothers",
+  "title": "Green Day - Bobby Sox | Bass Cover (+ Tab) | Dotti Brothers #basscover #bassplayer",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Bobby Sox"
+ },
  "https://www.youtube.com/watch?v=ON1sdc38nJ4": {
   "channel": "Dotti Brothers",
   "title": "Guns N' Roses - Sweet Child O' Mine GUITAR SOLO W/TAB",
@@ -1349,6 +1440,13 @@
   "match": "exact",
   "card_artist": "Linkin Park",
   "card_title": "Crawling"
+ },
+ "https://www.youtube.com/watch?v=ZaDIbQglXUo": {
+  "channel": "Dotti Brothers",
+  "title": "【GREEN DAY】[ She ] Bass Cover | LESSON | BASS TAB",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "She"
  },
  "https://www.youtube.com/watch?v=BL4K7n2JVKM": {
   "channel": "Dotti Brothers",
@@ -1581,6 +1679,13 @@
   "card_artist": "Guns N' Roses",
   "card_title": "Sweet Child O' Mine"
  },
+ "https://www.youtube.com/watch?v=NB7QGmuaf8s": {
+  "channel": "Dotti Brothers",
+  "title": "【GREEN DAY】[ Welcome To Paradise ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Welcome To Paradise"
+ },
  "https://www.youtube.com/watch?v=0ESwHgrqPYg": {
   "channel": "Dotti Brothers",
   "title": "【METALLICA】[ The Unforgiven ] cover by Masuka | LESSON | GUITAR TAB",
@@ -1616,6 +1721,13 @@
   "card_artist": "Foo Fighters",
   "card_title": "Everlong"
  },
+ "https://www.youtube.com/watch?v=MRjvLWPL9TE": {
+  "channel": "Dotti Brothers",
+  "title": "【GREEN DAY】[ She ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "She"
+ },
  "https://www.youtube.com/watch?v=qhvfvyYrLl4": {
   "channel": "Dotti Brothers",
   "title": "【THE POLICE】[ Every Breath You Take ] cover by Masuka | LESSON | GUITAR TAB",
@@ -1644,12 +1756,33 @@
   "card_artist": "Blink-182",
   "card_title": "What's My Age Again"
  },
+ "https://www.youtube.com/watch?v=mbznznFUax4": {
+  "channel": "Dotti Brothers",
+  "title": "【GREEN DAY】[ Basket Case ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
+ },
  "https://www.youtube.com/watch?v=iyupO4Oa8c8": {
   "channel": "Dotti Brothers",
   "title": "【FALL OUT BOY】[ Dance, Dance ] cover by Masuka | LESSON | GUITAR TAB",
   "match": "exact",
   "card_artist": "Fall Out Boy",
   "card_title": "Dance Dance"
+ },
+ "https://www.youtube.com/watch?v=OUnDtlZ2IQQ": {
+  "channel": "Dotti Brothers",
+  "title": "【GREEN DAY】[ Father Of All ... ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Father Of All"
+ },
+ "https://www.youtube.com/watch?v=wrhGKj2Gzf0": {
+  "channel": "Dotti Brothers",
+  "title": "【GREEN DAY】[ Fire, Ready, Aim ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Fire, Ready, Aim"
  },
  "https://www.youtube.com/watch?v=trpMZfgBPSE": {
   "channel": "Dotti Brothers",
@@ -1699,6 +1832,13 @@
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Rape Me"
+ },
+ "https://www.youtube.com/watch?v=5g9jPstmRVA": {
+  "channel": "Dotti Brothers",
+  "title": "【GREEN DAY】[ She ] cover by Cesar | LESSON | BASS TAB",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "She"
  },
  "https://www.youtube.com/watch?v=q9N7UVwGXLg": {
   "channel": "Dotti Brothers",
@@ -2330,6 +2470,13 @@
   "card_artist": "Nirvana",
   "card_title": "Smells Like Teen Spirit"
  },
+ "https://www.youtube.com/watch?v=Y17wx3K2gu0": {
+  "channel": "guitar cover with tabs & chords",
+  "title": "Green Day - Basket Case (guitar cover with tabs & chords)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
+ },
  "https://www.youtube.com/watch?v=M9KZ4URoYXI": {
   "channel": "guitar cover with tabs & chords",
   "title": "Guns N' Roses - Sweet Child O' Mine (guitar cover with tabs & chords)",
@@ -2428,12 +2575,47 @@
   "card_artist": "Red Hot Chili Peppers",
   "card_title": "Can't Stop"
  },
+ "https://www.youtube.com/watch?v=jgifyoRYFzw": {
+  "channel": "Steven Perrone",
+  "title": "Learn Green Day's \"Having a Blast\" on Guitar! (Tab Included)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Having a Blast"
+ },
+ "https://www.youtube.com/watch?v=9jzMvV-hrNY": {
+  "channel": "Steven Perrone",
+  "title": "Green Day - Welcome to Paradise (Guitar Cover) | Easy TAB Tutorial!",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Welcome To Paradise"
+ },
+ "https://www.youtube.com/watch?v=3OoGVyf9kio": {
+  "channel": "Steven Perrone",
+  "title": "Green Day - Brain Stew |Guitar Cover| |Tab|",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Brain Stew"
+ },
+ "https://www.youtube.com/watch?v=JFPhk1xDn7o": {
+  "channel": "Steven Perrone",
+  "title": "Green Day - Waiting |Guitar Cover| |Tab|",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Waiting"
+ },
  "https://www.youtube.com/watch?v=cQnaqWIkFgU": {
   "channel": "Steven Perrone",
   "title": "Linkin Park - Crawling |Guitar Cover| |Tab|",
   "match": "exact",
   "card_artist": "Linkin Park",
   "card_title": "Crawling"
+ },
+ "https://www.youtube.com/watch?v=i1rg72EAazc": {
+  "channel": "Steven Perrone",
+  "title": "Green Day - Nice Guys Finish Last |Guitar Cover| |Tab|",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Nice Guys Finish Last"
  },
  "https://www.youtube.com/watch?v=vlrZJ4dr-XA": {
   "channel": "Steven Perrone",
@@ -2455,6 +2637,13 @@
   "match": "exact",
   "card_artist": "Linkin Park",
   "card_title": "Numb"
+ },
+ "https://www.youtube.com/watch?v=z22tDuAbAc0": {
+  "channel": "Steven Perrone",
+  "title": "Green Day - Letterbomb |Guitar Cover| |Tab|",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Letterbomb"
  },
  "https://www.youtube.com/watch?v=29OlYGlhdAk": {
   "channel": "Steven Perrone",
@@ -2588,6 +2777,20 @@
   "match": "exact",
   "card_artist": "R.E.M.",
   "card_title": "Losing My Religion"
+ },
+ "https://www.youtube.com/watch?v=W5nU_qeFNbM": {
+  "channel": "Godderdy Tabs",
+  "title": "Green Day - Basket Case BASS TABS | Cover | Tutorial | Lesson",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
+ },
+ "https://www.youtube.com/watch?v=0bvnN6YJtu0": {
+  "channel": "Godderdy Tabs",
+  "title": "Green Day - Basket Case GUITAR TABS | Cover | Tutorial | Lesson",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
  },
  "https://www.youtube.com/watch?v=Tob-kBCap2g": {
   "channel": "Godderdy Tabs",
@@ -2736,6 +2939,13 @@
   "card_artist": "Bon Jovi",
   "card_title": "Wanted Dead or Alive"
  },
+ "https://www.youtube.com/watch?v=48TpkMoBKrQ": {
+  "channel": "Matt Ten",
+  "title": "GREEN DAY Basket Case BASS TAB COVER | Lesson | Tutorial | How To Play",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
+ },
  "https://www.youtube.com/watch?v=FVfboW8ZPjk": {
   "channel": "Matt Ten",
   "title": "Enter Sandman BASS COVER TAB Metallica | Lesson | Tutorial | How To Play | Jason Newsted",
@@ -2798,6 +3008,13 @@
   "match": "exact",
   "card_artist": "Kansas",
   "card_title": "Dust In The Wind"
+ },
+ "https://www.youtube.com/watch?v=GoaJD_Xyr1w": {
+  "channel": "Matt Ten",
+  "title": "BRAIN STEW Green Day GUITAR TAB & CHORDS | Easy ROCK GUITAR SONG Power Chords",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Brain Stew"
  },
  "https://www.youtube.com/watch?v=aeLhUNTfpCY": {
   "channel": "Matt Ten",
@@ -5865,6 +6082,13 @@
   "card_artist": "Justin Bieber",
   "card_title": "As Long As You Love Me"
  },
+ "https://www.youtube.com/watch?v=aDkVvf9q-70": {
+  "channel": "Lex Guitar Tabs",
+  "title": "Basket Case - Green Day | Tabs | Guitar Lesson | Cover | Tutorial | All Guitar Parts",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
+ },
  "https://www.youtube.com/watch?v=ylvAxsx9JQc": {
   "channel": "Lex Guitar Tabs",
   "title": "Wonderwall - Oasis | Tabs + Chords | Guitar Lesson | Cover | Tutorial | All Guitar Parts",
@@ -8847,6 +9071,13 @@
   "card_artist": "Bon Iver",
   "card_title": "Skinny Love"
  },
+ "https://www.youtube.com/watch?v=jBqMVslqNVE": {
+  "channel": "GuitarZero2Hero",
+  "title": "Bang Bang Guitar Tutorial Green Day Guitar Lesson |Greenday Tabs + Guitar Cover|",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Bang Bang"
+ },
  "https://www.youtube.com/watch?v=pSpOyv-oEZs": {
   "channel": "GuitarZero2Hero",
   "title": "Tenerife Sea Ed Sheeran Guitar Tutorial Lesson |Tabs + Chords + Studio/Easy Version + Cover|",
@@ -8959,6 +9190,13 @@
   "card_artist": "Blink-182",
   "card_title": "What's My Age Again"
  },
+ "https://www.youtube.com/watch?v=nlIxNF4PgaU": {
+  "channel": "Rockin Tabs",
+  "title": "Green Day - Dilemma - Guitar and Bass Cover",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Dilemma"
+ },
  "https://www.youtube.com/watch?v=JIUH8SyfZqs": {
   "channel": "Rockin Tabs",
   "title": "Foo Fighters - Everlong - Guitar and Bass Cover",
@@ -8966,12 +9204,33 @@
   "card_artist": "Foo Fighters",
   "card_title": "Everlong"
  },
+ "https://www.youtube.com/watch?v=SxIcMorMolI": {
+  "channel": "Rockin Tabs",
+  "title": "Green Day -  Bobby Sox - Guitar and Bass Cover",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Bobby Sox"
+ },
  "https://www.youtube.com/watch?v=VbzxTI6XNzA": {
   "channel": "Rockin Tabs",
   "title": "Foo Fighters - Everlong - Bass Tab | Lesson | Cover | Tutorial",
   "match": "exact",
   "card_artist": "Foo Fighters",
   "card_title": "Everlong"
+ },
+ "https://www.youtube.com/watch?v=pm8Weo9qF1k": {
+  "channel": "Rockin Tabs",
+  "title": "Green Day - Dilemma - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Dilemma"
+ },
+ "https://www.youtube.com/watch?v=M3Iu2MxdDSA": {
+  "channel": "Rockin Tabs",
+  "title": "Green Day - Bobby Sox - Bass Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Bobby Sox"
  },
  "https://www.youtube.com/watch?v=R2n0bjoh2mw": {
   "channel": "Rockin Tabs",
@@ -8987,6 +9246,27 @@
   "card_artist": "Foo Fighters",
   "card_title": "Everlong"
  },
+ "https://www.youtube.com/watch?v=llCwtPcboTE": {
+  "channel": "Rockin Tabs",
+  "title": "Green Day - Dilemma - Bass Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Dilemma"
+ },
+ "https://www.youtube.com/watch?v=SmVGYXLSxL8": {
+  "channel": "Rockin Tabs",
+  "title": "Green Day - 86 - Guitar and Bass Cover",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "86"
+ },
+ "https://www.youtube.com/watch?v=nS6NK4HttIQ": {
+  "channel": "Rockin Tabs",
+  "title": "Green Day - Bobby Sox - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Bobby Sox"
+ },
  "https://www.youtube.com/watch?v=ncnfw9kb-9c": {
   "channel": "Rockin Tabs",
   "title": "Rage Against the Machine - Killing in the Name - Bass Tab | Lesson | Cover | Tutorial",
@@ -9000,6 +9280,20 @@
   "match": "exact",
   "card_artist": "Rage Against The Machine",
   "card_title": "Killing In The Name"
+ },
+ "https://www.youtube.com/watch?v=4LSFKc0x6Hc": {
+  "channel": "Rockin Tabs",
+  "title": "Green Day - 86 - Bass Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "86"
+ },
+ "https://www.youtube.com/watch?v=-KZThAz9foY": {
+  "channel": "Rockin Tabs",
+  "title": "Green Day - 86 - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "86"
  },
  "https://www.youtube.com/watch?v=x7KFlJUPkI4": {
   "channel": "Sparky Guitar",
@@ -9666,6 +9960,13 @@
   "card_artist": "Nirvana",
   "card_title": "Serve the Servants"
  },
+ "https://www.youtube.com/watch?v=0CwDjerxYBQ": {
+  "channel": "East Village Guitar Method",
+  "title": "How to Play Green Day's \"Welcome To Paradise\" CORRECTLY (with Guitar Tab)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Welcome To Paradise"
+ },
  "https://www.youtube.com/watch?v=OvnJEYSv0tE": {
   "channel": "Cameron Ford Music",
   "title": "How to play 'Hands Down' by Dashboard Confessional | Guitar Lesson",
@@ -10288,6 +10589,13 @@
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Drain You"
+ },
+ "https://www.youtube.com/watch?v=u4Cl7DS6YZg": {
+  "channel": "Marc Sanz Guitar",
+  "title": "Basket Case Green Day Guitar Tab Cover Lesson Tutorial",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
  },
  "https://www.youtube.com/watch?v=bFHu6CDe06U": {
   "channel": "Marc Sanz Guitar",
@@ -11199,6 +11507,13 @@
   "card_artist": "Nirvana",
   "card_title": "Lithium"
  },
+ "https://www.youtube.com/watch?v=ntIV_ELWzTk": {
+  "channel": "Mike Kã",
+  "title": "Basket Case - Green Day - (guitar cover with backing track)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
+ },
  "https://www.youtube.com/watch?v=u09j4xmTwKc": {
   "channel": "Mike Kã",
   "title": "Smells Like Teen Spirit- Nirvana - (voice backing track)",
@@ -11457,6 +11772,20 @@
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Breed"
+ },
+ "https://www.youtube.com/watch?v=OKOPFME-NRQ": {
+  "channel": "Mike Kã",
+  "title": "Green Day - Basket Case - (guitar backing track)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
+ },
+ "https://www.youtube.com/watch?v=RVXjOQdQH94": {
+  "channel": "Mike Kã",
+  "title": "Green Day - Basket Case - (guitar backing track)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
  },
  "https://www.youtube.com/watch?v=rF3fbWgNri0": {
   "channel": "Mike Kã",
@@ -11758,6 +12087,13 @@
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Breed"
+ },
+ "https://www.youtube.com/watch?v=jqFVML-HYvY": {
+  "channel": "Mike Kã",
+  "title": "Basket Case - Green Day - (Backing track)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
  },
  "https://www.youtube.com/watch?v=8Pf3tKdjcJw": {
   "channel": "Mike Kã",
@@ -12438,6 +12774,13 @@
   "card_artist": "Charlie Puth",
   "card_title": "Attention"
  },
+ "https://www.youtube.com/watch?v=Y9j8Vm9VYz8": {
+  "channel": "Mike Atsushi",
+  "title": "Last Night on Earth |©Green Day |【Guitar Cover】with TABS",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Last Night on Earth"
+ },
  "https://www.youtube.com/watch?v=yK3wwuWXBgg": {
   "channel": "Mike Atsushi",
   "title": "Every Breath You Take |©The Police |【Guitar Cover】with TABS",
@@ -12928,6 +13271,13 @@
   "card_artist": "Goo Goo Dolls",
   "card_title": "Slide"
  },
+ "https://www.youtube.com/watch?v=vBuwVbo2z8g": {
+  "channel": "Chevans Music",
+  "title": "Green Day Brain Stew Guitar Tutorial | Beginner Friendly",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Brain Stew"
+ },
  "https://www.youtube.com/watch?v=eQ9DTnpUdj4": {
   "channel": "Chevans Music",
   "title": "Nirvana's Lithium on Guitar - Beginner Friendly Tutorial!",
@@ -13249,6 +13599,13 @@
   "match": "exact",
   "card_artist": "Red Hot Chili Peppers",
   "card_title": "Californication"
+ },
+ "https://www.youtube.com/watch?v=bByCWshbXKk": {
+  "channel": "Play Along Guitar",
+  "title": "Green Day - Basket Case - Play Along Guitar with Vocals",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
  },
  "https://www.youtube.com/watch?v=9kZwArZaGX8": {
   "channel": "Play Along Guitar",
@@ -15049,6 +15406,13 @@
   "card_artist": "John Mayer",
   "card_title": "New Light"
  },
+ "https://www.youtube.com/watch?v=9lejzTuCCIU": {
+  "channel": "JustinGuitar",
+  "title": "Boss Katana Patch: Basket Case by Green Day (Patch, Demo & Tutorial)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
+ },
  "https://www.youtube.com/watch?v=r_EEiHaVGMs": {
   "channel": "JustinGuitar",
   "title": "Boss Katana Patch: Gravity by John Mayer (Patch, Demo & Tutorial)",
@@ -15062,6 +15426,20 @@
   "match": "exact",
   "card_artist": "Bob Marley",
   "card_title": "Three Little Birds"
+ },
+ "https://www.youtube.com/watch?v=PDBL-Vp9JuM": {
+  "channel": "Guitropolis",
+  "title": "How to Play Hitchin' a Ride by Green Day - Guitar Tutorial (Scrolling Tab)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Hitchin' A Ride"
+ },
+ "https://www.youtube.com/watch?v=WPgWUZJCyt0": {
+  "channel": "Guitropolis",
+  "title": "How to Play Hitchin' a Ride by Green Day - Bass Guitar Tutorial (Scrolling Tab)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Hitchin' A Ride"
  },
  "https://www.youtube.com/watch?v=fJ1Fd40Mbn4": {
   "channel": "Guitropolis",
@@ -15797,6 +16175,13 @@
   "match": "exact",
   "card_artist": "Guns N' Roses",
   "card_title": "Don't Cry"
+ },
+ "https://www.youtube.com/watch?v=TFY-LrjdGa4": {
+  "channel": "Yoni Schlesinger",
+  "title": "Basket Case (Green Day)- Acoustic Cover (+Tutorial)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
  },
  "https://www.youtube.com/watch?v=yVQY6z7lyQ8": {
   "channel": "Yoni Schlesinger",
@@ -17954,6 +18339,13 @@
   "card_artist": "Foo Fighters",
   "card_title": "The Pretender"
  },
+ "https://www.youtube.com/watch?v=C2nWJkchG3o": {
+  "channel": "Yuuki Tsujimura",
+  "title": "Green Day - Basket Case | Guitar Cover by Yuuki-T",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
+ },
  "https://www.youtube.com/watch?v=xbjSDSK7f8I": {
   "channel": "Yuuki Tsujimura",
   "title": "Green Day - When I Come Around [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T",
@@ -17982,6 +18374,27 @@
   "card_artist": "Blink-182",
   "card_title": "What's My Age Again"
  },
+ "https://www.youtube.com/watch?v=oUB8mU1mw4Y": {
+  "channel": "Yuuki Tsujimura",
+  "title": "【TAB】Green Day - Hitchin' A Ride [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Hitchin' A Ride"
+ },
+ "https://www.youtube.com/watch?v=s2sio6IxAks": {
+  "channel": "Yuuki Tsujimura",
+  "title": "【TAB】Green Day - Basket Case [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
+ },
+ "https://www.youtube.com/watch?v=IeRbJ8rLn4U": {
+  "channel": "Yuuki Tsujimura",
+  "title": "【TAB】Green Day - Welcome To Paradise [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Welcome To Paradise"
+ },
  "https://www.youtube.com/watch?v=3wCLRuZbnBo": {
   "channel": "Yuuki Tsujimura",
   "title": "【TAB】Green Day - American Idiot [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T",
@@ -17995,6 +18408,20 @@
   "match": "exact",
   "card_artist": "Green Day",
   "card_title": "Holiday"
+ },
+ "https://www.youtube.com/watch?v=lgjDw8CTjTE": {
+  "channel": "Yuuki Tsujimura",
+  "title": "【TAB】Green Day - Nuclear Family [GUITAR COVER] by Yuuki-T",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Nuclear Family"
+ },
+ "https://www.youtube.com/watch?v=WsKNBB22dE8": {
+  "channel": "Yuuki Tsujimura",
+  "title": "Green Day - Basket Case [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
  },
  "https://www.youtube.com/watch?v=oAfG7Z1amXI": {
   "channel": "Yuuki Tsujimura",
@@ -18017,6 +18444,13 @@
   "card_artist": "Guns N' Roses",
   "card_title": "Don't Cry"
  },
+ "https://www.youtube.com/watch?v=dFtD_j66r-o": {
+  "channel": "Yuuki Tsujimura",
+  "title": "Green Day - Welcome To Paradise[GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Welcome To Paradise"
+ },
  "https://www.youtube.com/watch?v=31PykHaZAJQ": {
   "channel": "Guitar Tab Lab",
   "title": "Green Day - American Idiot | Midi Drum Track Cover",
@@ -18031,12 +18465,40 @@
   "card_artist": "Green Day",
   "card_title": "American Idiot"
  },
+ "https://www.youtube.com/watch?v=CMeA6BPh-oY": {
+  "channel": "Guitar Tab Lab",
+  "title": "Green Day - Burnout | Midi Drum Track Cover",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Burnout"
+ },
+ "https://www.youtube.com/watch?v=nAInHZItpgs": {
+  "channel": "Guitar Tab Lab",
+  "title": "Green Day - Burnout | Bass Cover With Tabs in the Video",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Burnout"
+ },
  "https://www.youtube.com/watch?v=6U2CNfI7j14": {
   "channel": "Guitar Tab Lab",
   "title": "Green Day - When I Come Around | Bass Cover With Tabs in the Video  (+Drum Track)",
   "match": "exact",
   "card_artist": "Green Day",
   "card_title": "When I Come Around"
+ },
+ "https://www.youtube.com/watch?v=hlSSijBqTU8": {
+  "channel": "Guitar Tab Lab",
+  "title": "Green Day - Basket Case | Bass Cover With Tabs in the Video",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
+ },
+ "https://www.youtube.com/watch?v=qeIvwET4Ngg": {
+  "channel": "Guitar Tab Lab",
+  "title": "Green Day - She | Bass Cover With Tabs in the Video",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "She"
  },
  "https://www.youtube.com/watch?v=F9IBVFyObXI": {
   "channel": "Guitar Tab Lab",
@@ -18059,12 +18521,89 @@
   "card_artist": "Chuck Berry",
   "card_title": "Johnny B. Goode"
  },
+ "https://www.youtube.com/watch?v=-Vmh3mCxMmg": {
+  "channel": "Eu Toco Punk Assim",
+  "title": "Green Day - Burnout (How To Play / Guitar Lesson)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Burnout"
+ },
  "https://www.youtube.com/watch?v=j_S75f6C4v4": {
   "channel": "Eu Toco Punk Assim",
   "title": "Green Day - When I Come Around (Guitar Cover + TAB on Screen)",
   "match": "exact",
   "card_artist": "Green Day",
   "card_title": "When I Come Around"
+ },
+ "https://www.youtube.com/watch?v=N1PMcQ9S-ts": {
+  "channel": "Eu Toco Punk Assim",
+  "title": "Green Day - She (Guitar Cover + TAB on Screen)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "She"
+ },
+ "https://www.youtube.com/watch?v=IKpN9kPuE8k": {
+  "channel": "Eu Toco Punk Assim",
+  "title": "Green Day - Basket Case (Guitar Cover + TAB on Screen)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
+ },
+ "https://www.youtube.com/watch?v=QNYTN49DaAk": {
+  "channel": "Eu Toco Punk Assim",
+  "title": "Green Day - Pulling Teeth (Guitar Cover + TAB on Screen)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Pulling Teeth"
+ },
+ "https://www.youtube.com/watch?v=lB4gn7RhYTA": {
+  "channel": "Eu Toco Punk Assim",
+  "title": "Green Day - Welcome to Paradise (Guitar Cover + TAB on Screen)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Welcome To Paradise"
+ },
+ "https://www.youtube.com/watch?v=m6Nx9WWehmM": {
+  "channel": "Eu Toco Punk Assim",
+  "title": "Green Day - Longview (Guitar Cover + TAB on Screen)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Longview"
+ },
+ "https://www.youtube.com/watch?v=5qCO3FjlJ0Y": {
+  "channel": "Eu Toco Punk Assim",
+  "title": "Green Day - Having a Blast (Guitar Cover + TAB on Screen)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Having a Blast"
+ },
+ "https://www.youtube.com/watch?v=Mw_jXS2xXRQ": {
+  "channel": "Eu Toco Punk Assim",
+  "title": "Green Day - Burnout (Guitar Cover + TAB on Screen)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Burnout"
+ },
+ "https://www.youtube.com/watch?v=fRww8Vdicm4": {
+  "channel": "Eu Toco Punk Assim",
+  "title": "Green Day - No One Knows (Guitar Cover)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "No One Knows"
+ },
+ "https://www.youtube.com/watch?v=cuPTZ3DJlpU": {
+  "channel": "Eu Toco Punk Assim",
+  "title": "Green Day - Welcome to Paradise (Guitar Cover) (Kerplunk Version)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Welcome To Paradise"
+ },
+ "https://www.youtube.com/watch?v=xe9M4p58_9E": {
+  "channel": "Eu Toco Punk Assim",
+  "title": "Green Day - 2000 Light Years Away (Guitar Cover)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "2000 Light Years Away"
  },
  "https://www.youtube.com/watch?v=YSw3CdC_qRQ": {
   "channel": "Eu Toco Punk Assim",
@@ -18171,6 +18710,13 @@
   "card_artist": "Green Day",
   "card_title": "American Idiot"
  },
+ "https://www.youtube.com/watch?v=RVe_eCGTx74": {
+  "channel": "Rock Factory",
+  "title": "GREEN DAY - Basket case - Full Band Cover [ROCK FACTORY]",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
+ },
  "https://www.youtube.com/watch?v=BBkRH8AJEnM": {
   "channel": "Rock Factory",
   "title": "AVRIL LAVIGNE - Complicated [CHORD PROGRESSION]",
@@ -18240,6 +18786,13 @@
   "match": "exact",
   "card_artist": "Green Day",
   "card_title": "Wake Me Up When September Ends -"
+ },
+ "https://www.youtube.com/watch?v=ho_u96uEIDA": {
+  "channel": "Rock Factory",
+  "title": "GREEN DAY - Basket Case [DRUM TRACK ISOLATED]",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
  },
  "https://www.youtube.com/watch?v=yqG7rwk7xsw": {
   "channel": "Rock Factory",
@@ -18465,6 +19018,13 @@
   "card_artist": "Santana",
   "card_title": "Black Magic Woman"
  },
+ "https://www.youtube.com/watch?v=o0pmyxTFQmM": {
+  "channel": "Rock Factory",
+  "title": "GREEN DAY - Basket Case [GUITAR TUTORIAL]",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
+ },
  "https://www.youtube.com/watch?v=CqhKNwtjeD8": {
   "channel": "Rock Factory",
   "title": "AVRIL LAVIGNE - Complicated [TUTORIAL GUITARRA ESPAÑOL]",
@@ -18654,6 +19214,13 @@
   "card_artist": "Foo Fighters",
   "card_title": "The Pretender"
  },
+ "https://www.youtube.com/watch?v=XoV8_uPeqoM": {
+  "channel": "Rock Factory",
+  "title": "GREEN DAY - Basket Case [GUITARLESS BACKING TRACK + TAB]",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
+ },
  "https://www.youtube.com/watch?v=xcBltc1uZu0": {
   "channel": "Rock Factory",
   "title": "AVRIL LAVIGNE - Complicated [GUITARLESS BACKING TRACK + CHORD PROGRESSION]",
@@ -18674,6 +19241,13 @@
   "match": "exact",
   "card_artist": "Guns N' Roses",
   "card_title": "Sweet Child O' Mine"
+ },
+ "https://www.youtube.com/watch?v=poSLef1O4VI": {
+  "channel": "Rock Factory",
+  "title": "GREEN DAY - Basket Case [GUITAR COVER + TAB]",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
  },
  "https://www.youtube.com/watch?v=enzplPb5Yb0": {
   "channel": "Rock Factory",
@@ -18731,6 +19305,13 @@
   "card_artist": "Foo Fighters",
   "card_title": "Everlong"
  },
+ "https://www.youtube.com/watch?v=MyG0kDDBj7U": {
+  "channel": "SugarpillProductions",
+  "title": "If Green Day's 'Basket Case' Was Written By NOFX",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
+ },
  "https://www.youtube.com/watch?v=NsFhuZUr6vg": {
   "channel": "SugarpillProductions",
   "title": "If +44 Wrote 'Adam's Song' By Blink 182",
@@ -18779,6 +19360,13 @@
   "match": "exact",
   "card_artist": "Green Day",
   "card_title": "Good Riddance (Time Of Your Life)"
+ },
+ "https://www.youtube.com/watch?v=bBeM5ArNrfk": {
+  "channel": "SugarpillProductions",
+  "title": "What If Tom DeLonge Wrote Green Day's Letterbomb? (Full Song)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Letterbomb"
  },
  "https://www.youtube.com/watch?v=4-F0NH6o--Y": {
   "channel": "SugarpillProductions",
@@ -18829,12 +19417,33 @@
   "card_artist": "Green Day",
   "card_title": "Still Breathing"
  },
+ "https://www.youtube.com/watch?v=ZwFddlAZrWM": {
+  "channel": "SugarpillProductions",
+  "title": "Green Day - Bang Bang Guitar / Bass Cover",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Bang Bang"
+ },
+ "https://www.youtube.com/watch?v=da9fHdyF9EA": {
+  "channel": "SugarpillProductions",
+  "title": "Green Day - Basket Case Collaboration Cover (Vocals/Guitar/Bass)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
+ },
  "https://www.youtube.com/watch?v=naNHeMckS50": {
   "channel": "SugarpillProductions",
   "title": "Blink 182 - Stay Together For The Kids Collaboration Cover (Vocals/Guitar)",
   "match": "exact",
   "card_artist": "Blink-182",
   "card_title": "Stay Together For The Kids"
+ },
+ "https://www.youtube.com/watch?v=GRMh2ddl7SI": {
+  "channel": "SugarpillProductions",
+  "title": "Green Day - Hitchin' A Ride Collaboration Cover (Guitar/Bass)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Hitchin' A Ride"
  },
  "https://www.youtube.com/watch?v=pwFcyWbbtQI": {
   "channel": "SugarpillProductions",
@@ -19746,6 +20355,13 @@
   "card_artist": "Linkin Park",
   "card_title": "Numb"
  },
+ "https://www.youtube.com/watch?v=pElQn1gL-Jo": {
+  "channel": "Marty Music",
+  "title": "Green Day Longview Guitar Lesson + Tutorial",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Longview"
+ },
  "https://www.youtube.com/watch?v=s6pUcBHyDz8": {
   "channel": "Marty Music",
   "title": "Linkin Park In The End Guitar Lesson + Tutorial",
@@ -19795,6 +20411,13 @@
   "card_artist": "Lewis Capaldi",
   "card_title": "Someone You Loved"
  },
+ "https://www.youtube.com/watch?v=4B0KwPdZsl0": {
+  "channel": "Marty Music",
+  "title": "Green Day Welcome To Paradise Guitar Lesson + Tutorial",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Welcome To Paradise"
+ },
  "https://www.youtube.com/watch?v=xXdM57bt3u8": {
   "channel": "Marty Music",
   "title": "Red Hot Chili Peppers Snow (DIFFICULT) Guitar Lesson + Tutorial",
@@ -19808,6 +20431,13 @@
   "match": "exact",
   "card_artist": "Incubus",
   "card_title": "Drive"
+ },
+ "https://www.youtube.com/watch?v=FrGp81UBSEQ": {
+  "channel": "Marty Music",
+  "title": "Green Day Father of All Guitar Lesson + Tutorial",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Father Of All"
  },
  "https://www.youtube.com/watch?v=pVnlPaw8Pvk": {
   "channel": "Marty Music",
@@ -20103,6 +20733,13 @@
   "card_artist": "Justin Timberlake Chris Stapleton",
   "card_title": "Say Something"
  },
+ "https://www.youtube.com/watch?v=nCzu2c4MGqc": {
+  "channel": "Marty Music",
+  "title": "How to Play Brain Stew by Green Day Guitar + Tutorial",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Brain Stew"
+ },
  "https://www.youtube.com/watch?v=Cda88AP_hjc": {
   "channel": "Marty Music",
   "title": "How to Play \"Yellow\" by Coldplay on Guitar",
@@ -20228,6 +20865,13 @@
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Lake Of Fire"
+ },
+ "https://www.youtube.com/watch?v=fvpy90-6e2g": {
+  "channel": "Marty Music",
+  "title": "Green Day \"Basket Case\" Guitar Lesson - How to Play Green Day Tutorial",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
  },
  "https://www.youtube.com/watch?v=srljYIyzl5I": {
   "channel": "Marty Music",
@@ -20396,6 +21040,13 @@
   "match": "exact",
   "card_artist": "Red Hot Chili Peppers",
   "card_title": "Soul To Squeeze"
+ },
+ "https://www.youtube.com/watch?v=pGu4sP0OYX4": {
+  "channel": "Marty Music",
+  "title": "Green Day Bang Bang Guitar Lesson + Tutorial",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Bang Bang"
  },
  "https://www.youtube.com/watch?v=conqcPKmgzI": {
   "channel": "Marty Music",
@@ -21321,6 +21972,20 @@
   "card_artist": "Foo Fighters",
   "card_title": "Everlong"
  },
+ "https://www.youtube.com/watch?v=QqcboCWYvWw": {
+  "channel": "Pierote",
+  "title": "Welcome To Paradise (Green Day) | Cover",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Welcome To Paradise"
+ },
+ "https://www.youtube.com/watch?v=qINm9fD3llE": {
+  "channel": "Aileron",
+  "title": "Green Day - Dilemma ( Guitar Cover + Tabs + Lyric)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Dilemma"
+ },
  "https://www.youtube.com/watch?v=ppOyvHpHBnA": {
   "channel": "Anyone Can Play Guitar",
   "title": "Johnny B Goode by Chuck Berry, Part 3: Solo | Guitar Lesson | Accurate and Complete",
@@ -21404,6 +22069,13 @@
   "match": "exact",
   "card_artist": "Blink-182",
   "card_title": "Adam's Song"
+ },
+ "https://www.youtube.com/watch?v=OZueDSeJhZM": {
+  "channel": "Coverine",
+  "title": "Green Day - Hitchin' A Ride Bass Cover (Tabs)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Hitchin' A Ride"
  },
  "https://www.youtube.com/watch?v=XWG4x0aGfv4": {
   "channel": "Coverine",
@@ -21552,6 +22224,13 @@
   "card_artist": "Audioslave",
   "card_title": "Like A Stone"
  },
+ "https://www.youtube.com/watch?v=-_hEvAYmdng": {
+  "channel": "MLC - MidLifeCrisis | Guitars & Stuff",
+  "title": "Green Day - Bobby Sox (Guitar Cover + TABS)",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Bobby Sox"
+ },
  "https://www.youtube.com/watch?v=hI_rgX5_-sc": {
   "channel": "MLC - MidLifeCrisis | Guitars & Stuff",
   "title": "Green Day - Still Breathing (Guitar Cover + TABS)",
@@ -21608,6 +22287,62 @@
   "card_artist": "Green Day",
   "card_title": "When I Come Around"
  },
+ "https://www.youtube.com/watch?v=6K-zcc25Dhg": {
+  "channel": "DadRock TABS",
+  "title": "She - Green Day - Guitar + Bass TABS Lesson ",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "She"
+ },
+ "https://www.youtube.com/watch?v=uESZuxu09Ok": {
+  "channel": "DadRock TABS",
+  "title": "Pulling Teeth - Green Day - Guitar + Bass TABS Lesson ",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Pulling Teeth"
+ },
+ "https://www.youtube.com/watch?v=Nq63Df-nLFc": {
+  "channel": "DadRock TABS",
+  "title": "Welcome To Paradise - Green Day - Guitar + Bass TABS Lesson ",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Welcome To Paradise"
+ },
+ "https://www.youtube.com/watch?v=eNV3F00kelE": {
+  "channel": "DadRock TABS",
+  "title": "Longview - Green Day - Guitar + Bass TABS Lesson ",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Longview"
+ },
+ "https://www.youtube.com/watch?v=oPzLfXwLO3s": {
+  "channel": "DadRock TABS",
+  "title": "Having A Blast - Green Day - Guitar + Bass TABS Lesson ",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Having a Blast"
+ },
+ "https://www.youtube.com/watch?v=USHQGoAuvY0": {
+  "channel": "DadRock TABS",
+  "title": "Burnout - Green Day - Guitar + Bass TABS Lesson ",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Burnout"
+ },
+ "https://www.youtube.com/watch?v=baGFeKn1T1k": {
+  "channel": "DadRock TABS",
+  "title": "No One Knows - Green Day - Guitar + Bass TABS Lesson ",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "No One Knows"
+ },
+ "https://www.youtube.com/watch?v=F7I8l8VK8Ug": {
+  "channel": "DadRock TABS",
+  "title": "2000 Light Years Away - Green Day - Guitar + Bass TABS Lesson ",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "2000 Light Years Away"
+ },
  "https://www.youtube.com/watch?v=o9VOvQFCuPI": {
   "channel": "DadRock TABS",
   "title": "Every Breath You Take - The Police - Guitar + Bass TABS Lesson ",
@@ -21635,6 +22370,20 @@
   "match": "exact",
   "card_artist": "U2",
   "card_title": "With Or Without You"
+ },
+ "https://www.youtube.com/watch?v=2DNZWDVCtCM": {
+  "channel": "DadRock TABS",
+  "title": "Paper Lanterns - Green Day - Guitar + Bass TABS Lesson ",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Paper Lanterns"
+ },
+ "https://www.youtube.com/watch?v=o_LT1xI28fg": {
+  "channel": "DadRock TABS",
+  "title": "Going To Pasalacqua - Green Day - Guitar + Bass TABS Lesson",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Going To Pasalacqua"
  },
  "https://www.youtube.com/watch?v=EA9Jlcrbvhk": {
   "channel": "DadRock TABS",
@@ -22021,6 +22770,13 @@
   "card_artist": "Bon Jovi",
   "card_title": "Wanted Dead or Alive"
  },
+ "https://www.youtube.com/watch?v=p2BbgkM4-lc": {
+  "channel": "DadRock TABS",
+  "title": "Basket Case - Green Day - Guitar + Bass TABS Lesson",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
+ },
  "https://www.youtube.com/watch?v=EpHnxxucscM": {
   "channel": "The Mad Professor of Rock",
   "title": "Linkin Park - In The End | Full Guitar Cover with Tabs in Video",
@@ -22090,6 +22846,13 @@
   "match": "exact",
   "card_artist": "Pearl Jam",
   "card_title": "Last Kiss"
+ },
+ "https://www.youtube.com/watch?v=hUOa3L6KiQk": {
+  "channel": "The Mad Professor of Rock",
+  "title": "Simple Basket Case Guitar Cover l Vocals, Bass and Drums Backing Track - Green Day",
+  "match": "exact",
+  "card_artist": "Green Day",
+  "card_title": "Basket Case"
  },
  "https://www.youtube.com/watch?v=TPVGh5sQXTg": {
   "channel": "Guitar Tab Studio",

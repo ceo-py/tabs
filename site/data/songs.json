@@ -11,6 +11,61 @@
    "url": "https://www.youtube.com/@BernadetteTeachesMusic"
   },
   {
+   "id": "DadRock TABS",
+   "name": "DadRock TABS",
+   "url": "https://www.youtube.com/@DadRockYTOfficial"
+  },
+  {
+   "id": "Rockin Tabs",
+   "name": "Rockin Tabs",
+   "url": "https://www.youtube.com/channel/UCWPEi8ikVnAIu9h2XF8YrrA"
+  },
+  {
+   "id": "GuitarZero2Hero",
+   "name": "GuitarZero2Hero",
+   "url": "https://www.youtube.com/channel/UCasFZzbM8JJ6dqSVEgL9VVg"
+  },
+  {
+   "id": "Rock Factory",
+   "name": "Rock Factory",
+   "url": "https://www.youtube.com/channel/UC-oUFPHUGyIR9Bfdc5INiHA"
+  },
+  {
+   "id": "Matt Ten",
+   "name": "Matt Ten",
+   "url": "https://www.youtube.com/channel/UCciUBcG_bT-SOIS28FNY9-w"
+  },
+  {
+   "id": "Eu Toco Punk Assim",
+   "name": "Eu Toco Punk Assim",
+   "url": "https://www.youtube.com/channel/UCnRUvWL4fAr_KSiPtmlF_iA"
+  },
+  {
+   "id": "Dotti Brothers",
+   "name": "Dotti Brothers",
+   "url": "https://www.youtube.com/channel/UCq5nkfMiOkek7s9j6c_Ao6g"
+  },
+  {
+   "id": "Steven Perrone",
+   "name": "Steven Perrone",
+   "url": "https://www.youtube.com/channel/UCqCAOEhhW6scLqcjbWKlspA"
+  },
+  {
+   "id": "Yuuki Tsujimura",
+   "name": "Yuuki Tsujimura",
+   "url": "https://www.youtube.com/channel/UCqAkm0llwy0WTtOhbZcpaRA"
+  },
+  {
+   "id": "CWZ Guitar",
+   "name": "CWZ Guitar",
+   "url": "https://www.youtube.com/channel/UCSzJagetA7eVNc7ZQwXJVHg"
+  },
+  {
+   "id": "Mike Atsushi",
+   "name": "Mike Atsushi",
+   "url": "https://www.youtube.com/channel/UCcvtZjC7vAcstHP_c7yVjyQ"
+  },
+  {
    "id": "SAW",
    "name": "SAW",
    "url": "https://www.youtube.com/channel/UCpoE9dIyuddiKUXoYYEFGpw"
@@ -24,11 +79,6 @@
    "id": "Nikola Gugoski",
    "name": "Nikola Gugoski",
    "url": "https://www.youtube.com/channel/UCLdCUDlzx4qmwVlyVfUHxdg"
-  },
-  {
-   "id": "CWZ Guitar",
-   "name": "CWZ Guitar",
-   "url": "https://www.youtube.com/channel/UCSzJagetA7eVNc7ZQwXJVHg"
   },
   {
    "id": "GuitarForce.Com",
@@ -51,11 +101,6 @@
    "url": "https://www.youtube.com/@MarcSanzGuitar"
   },
   {
-   "id": "Dotti Brothers",
-   "name": "Dotti Brothers",
-   "url": "https://www.youtube.com/channel/UCq5nkfMiOkek7s9j6c_Ao6g"
-  },
-  {
    "id": "guitar cover with tabs & chords",
    "name": "guitar cover with tabs & chords",
    "url": "https://www.youtube.com/@guitarcoverwithtab"
@@ -74,11 +119,6 @@
    "id": "christianvib",
    "name": "christianvib",
    "url": "https://www.youtube.com/channel/UC2VKCoZND5PENxAXLl8r6Jw"
-  },
-  {
-   "id": "Steven Perrone",
-   "name": "Steven Perrone",
-   "url": "https://www.youtube.com/channel/UCqCAOEhhW6scLqcjbWKlspA"
   },
   {
    "id": "G.S.N. Tabs",
@@ -5083,6 +5123,32 @@
    ]
   },
   {
+   "id": "F7I8l8VK8Ug",
+   "title": "2000 Light Years Away",
+   "artist": "Green Day",
+   "tag": "Bass & Guitar Lesson",
+   "rock": true,
+   "channel": "DadRock TABS",
+   "url": "https://www.youtube.com/watch?v=F7I8l8VK8Ug",
+   "card": "cards/Green-Day-2000-Light-Years-Away.webp?v=2daf5713",
+   "thumb": "thumbs/Green-Day-2000-Light-Years-Away.webp?v=7dadba7a",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 2364,
+   "chords": [
+    "A#5",
+    "G5",
+    "F5",
+    "A5",
+    "Eb",
+    "Bb5",
+    "Bm",
+    "C5",
+    "Gm"
+   ]
+  },
+  {
    "id": "4h6wiKaXnC8",
    "title": "21 Guns",
    "artist": "Green Day",
@@ -5106,6 +5172,22 @@
    ]
   },
   {
+   "id": "-KZThAz9foY",
+   "title": "86",
+   "artist": "Green Day",
+   "tag": "Tabs",
+   "rock": true,
+   "channel": "Rockin Tabs",
+   "url": "https://www.youtube.com/watch?v=-KZThAz9foY",
+   "card": "cards/Green-Day-86.webp?v=2905d829",
+   "thumb": "thumbs/Green-Day-86.webp?v=3cc90443",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 1130,
+   "chords": []
+  },
+  {
    "id": "8mU5W5RxwyA",
    "title": "American Idiot",
    "artist": "Green Day",
@@ -5119,6 +5201,54 @@
    "thumbH": 700,
    "w": 1600,
    "h": 5222,
+   "chords": []
+  },
+  {
+   "id": "jBqMVslqNVE",
+   "title": "Bang Bang",
+   "artist": "Green Day",
+   "tag": "Tabs",
+   "rock": true,
+   "channel": "GuitarZero2Hero",
+   "url": "https://www.youtube.com/watch?v=jBqMVslqNVE",
+   "card": "cards/Green-Day-Bang-Bang.webp?v=6013111f",
+   "thumb": "thumbs/Green-Day-Bang-Bang.webp?v=d45310f1",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1564,
+   "h": 3178,
+   "chords": []
+  },
+  {
+   "id": "poSLef1O4VI",
+   "title": "Basket Case",
+   "artist": "Green Day",
+   "tag": "Tabs",
+   "rock": true,
+   "channel": "Rock Factory",
+   "url": "https://www.youtube.com/watch?v=poSLef1O4VI",
+   "card": "cards/Green-Day-Basket-Case.webp?v=88a3a985",
+   "thumb": "thumbs/Green-Day-Basket-Case.webp?v=89c17277",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1400,
+   "h": 2684,
+   "chords": []
+  },
+  {
+   "id": "nS6NK4HttIQ",
+   "title": "Bobby Sox",
+   "artist": "Green Day",
+   "tag": "Tabs",
+   "rock": true,
+   "channel": "Rockin Tabs",
+   "url": "https://www.youtube.com/watch?v=nS6NK4HttIQ",
+   "card": "cards/Green-Day-Bobby-Sox.webp?v=7f879545",
+   "thumb": "thumbs/Green-Day-Bobby-Sox.webp?v=2b3819eb",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 1001,
    "chords": []
   },
   {
@@ -5164,6 +5294,112 @@
    ]
   },
   {
+   "id": "GoaJD_Xyr1w",
+   "title": "Brain Stew",
+   "artist": "Green Day",
+   "tag": "Tabs + Chords",
+   "rock": true,
+   "channel": "Matt Ten",
+   "url": "https://www.youtube.com/watch?v=GoaJD_Xyr1w",
+   "card": "cards/Green-Day-Brain-Stew.webp?v=10622e6f",
+   "thumb": "thumbs/Green-Day-Brain-Stew.webp?v=a87d0634",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 1560,
+   "chords": [
+    "A5",
+    "G5",
+    "F#5",
+    "F5",
+    "E5"
+   ]
+  },
+  {
+   "id": "Mw_jXS2xXRQ",
+   "title": "Burnout",
+   "artist": "Green Day",
+   "tag": "Tabs",
+   "rock": true,
+   "channel": "Eu Toco Punk Assim",
+   "url": "https://www.youtube.com/watch?v=Mw_jXS2xXRQ",
+   "card": "cards/Green-Day-Burnout.webp?v=a4b1eb5e",
+   "thumb": "thumbs/Green-Day-Burnout.webp?v=a80a9274",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 1543,
+   "chords": []
+  },
+  {
+   "id": "pm8Weo9qF1k",
+   "title": "Dilemma",
+   "artist": "Green Day",
+   "tag": "Tabs",
+   "rock": true,
+   "channel": "Rockin Tabs",
+   "url": "https://www.youtube.com/watch?v=pm8Weo9qF1k",
+   "card": "cards/Green-Day-Dilemma.webp?v=34cdcb4a",
+   "thumb": "thumbs/Green-Day-Dilemma.webp?v=b35de804",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 1386,
+   "chords": []
+  },
+  {
+   "id": "OUnDtlZ2IQQ",
+   "title": "Father Of All",
+   "artist": "Green Day",
+   "tag": "Tabs",
+   "rock": true,
+   "channel": "Dotti Brothers",
+   "url": "https://www.youtube.com/watch?v=OUnDtlZ2IQQ",
+   "card": "cards/Green-Day-Father-Of-All.webp?v=3bf78eb0",
+   "thumb": "thumbs/Green-Day-Father-Of-All.webp?v=a61cd444",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1560,
+   "h": 1130,
+   "chords": []
+  },
+  {
+   "id": "wrhGKj2Gzf0",
+   "title": "Fire, Ready, Aim",
+   "artist": "Green Day",
+   "tag": "Tabs",
+   "rock": true,
+   "channel": "Dotti Brothers",
+   "url": "https://www.youtube.com/watch?v=wrhGKj2Gzf0",
+   "card": "cards/Green-Day-Fire-Ready-Aim.webp?v=a2e73291",
+   "thumb": "thumbs/Green-Day-Fire-Ready-Aim.webp?v=38a834ac",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1560,
+   "h": 1442,
+   "chords": []
+  },
+  {
+   "id": "o_LT1xI28fg",
+   "title": "Going To Pasalacqua",
+   "artist": "Green Day",
+   "tag": "Bass & Guitar Lesson",
+   "rock": true,
+   "channel": "DadRock TABS",
+   "url": "https://www.youtube.com/watch?v=o_LT1xI28fg",
+   "card": "cards/Green-Day-Going-To-Pasalacqua.webp?v=bc1c77e9",
+   "thumb": "thumbs/Green-Day-Going-To-Pasalacqua.webp?v=143028be",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 2161,
+   "chords": [
+    "A",
+    "D",
+    "E"
+   ]
+  },
+  {
    "id": "-PBapVNukdw",
    "title": "Good Riddance (Time Of Your Life)",
    "artist": "Green Day",
@@ -5183,6 +5419,38 @@
     "D",
     "Em"
    ]
+  },
+  {
+   "id": "jgifyoRYFzw",
+   "title": "Having a Blast",
+   "artist": "Green Day",
+   "tag": "Tabs",
+   "rock": true,
+   "channel": "Steven Perrone",
+   "url": "https://www.youtube.com/watch?v=jgifyoRYFzw",
+   "card": "cards/Green-Day-Having-a-Blast.webp?v=cd45583a",
+   "thumb": "thumbs/Green-Day-Having-a-Blast.webp?v=d83f7f4a",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 1580,
+   "chords": []
+  },
+  {
+   "id": "oUB8mU1mw4Y",
+   "title": "Hitchin' A Ride",
+   "artist": "Green Day",
+   "tag": "Tabs",
+   "rock": true,
+   "channel": "Yuuki Tsujimura",
+   "url": "https://www.youtube.com/watch?v=oUB8mU1mw4Y",
+   "card": "cards/Green-Day-Hitchin-A-Ride.webp?v=0537d0f7",
+   "thumb": "thumbs/Green-Day-Hitchin-A-Ride.webp?v=86fa5443",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 1515,
+   "chords": []
   },
   {
    "id": "f_kJIo-o_jk",
@@ -5212,6 +5480,135 @@
    ]
   },
   {
+   "id": "1vCaTqZSvvk",
+   "title": "Jesus Of Suburbia",
+   "artist": "Green Day",
+   "tag": "Tabs + Chords",
+   "rock": true,
+   "channel": "CWZ Guitar",
+   "url": "https://www.youtube.com/watch?v=1vCaTqZSvvk",
+   "card": "cards/Green-Day-Jesus-Of-Suburbia.webp?v=7c97adae",
+   "thumb": "thumbs/Green-Day-Jesus-Of-Suburbia.webp?v=70d67926",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1400,
+   "h": 4294,
+   "chords": [
+    "Db5",
+    "Bbm",
+    "Gb5",
+    "Ab5",
+    "F5",
+    "Bb5",
+    "Db",
+    "Cm",
+    "A5",
+    "G5",
+    "B5",
+    "C5",
+    "D5",
+    "Eb5",
+    "Eb",
+    "Fm"
+   ]
+  },
+  {
+   "id": "Y9j8Vm9VYz8",
+   "title": "Last Night on Earth",
+   "artist": "Green Day",
+   "tag": "Tabs",
+   "rock": true,
+   "channel": "Mike Atsushi",
+   "url": "https://www.youtube.com/watch?v=Y9j8Vm9VYz8",
+   "card": "cards/Green-Day-Last-Night-on-Earth.webp?v=ad982ef1",
+   "thumb": "thumbs/Green-Day-Last-Night-on-Earth.webp?v=c68c3b52",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1560,
+   "h": 1766,
+   "chords": []
+  },
+  {
+   "id": "z22tDuAbAc0",
+   "title": "Letterbomb",
+   "artist": "Green Day",
+   "tag": "Tabs",
+   "rock": true,
+   "channel": "Steven Perrone",
+   "url": "https://www.youtube.com/watch?v=z22tDuAbAc0",
+   "card": "cards/Green-Day-Letterbomb.webp?v=96a4079e",
+   "thumb": "thumbs/Green-Day-Letterbomb.webp?v=cd0163c0",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 1163,
+   "chords": []
+  },
+  {
+   "id": "m6Nx9WWehmM",
+   "title": "Longview",
+   "artist": "Green Day",
+   "tag": "Tabs",
+   "rock": true,
+   "channel": "Eu Toco Punk Assim",
+   "url": "https://www.youtube.com/watch?v=m6Nx9WWehmM",
+   "card": "cards/Green-Day-Longview.webp?v=831cc661",
+   "thumb": "thumbs/Green-Day-Longview.webp?v=429ff48c",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 1249,
+   "chords": []
+  },
+  {
+   "id": "i1rg72EAazc",
+   "title": "Nice Guys Finish Last",
+   "artist": "Green Day",
+   "tag": "Tabs",
+   "rock": true,
+   "channel": "Steven Perrone",
+   "url": "https://www.youtube.com/watch?v=i1rg72EAazc",
+   "card": "cards/Green-Day-Nice-Guys-Finish-Last.webp?v=0511f8ed",
+   "thumb": "thumbs/Green-Day-Nice-Guys-Finish-Last.webp?v=361ce8ad",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 1200,
+   "chords": []
+  },
+  {
+   "id": "baGFeKn1T1k",
+   "title": "No One Knows",
+   "artist": "Green Day",
+   "tag": "Bass & Guitar Lesson",
+   "rock": true,
+   "channel": "DadRock TABS",
+   "url": "https://www.youtube.com/watch?v=baGFeKn1T1k",
+   "card": "cards/Green-Day-No-One-Knows.webp?v=977460a8",
+   "thumb": "thumbs/Green-Day-No-One-Knows.webp?v=591414cf",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 1665,
+   "chords": []
+  },
+  {
+   "id": "lgjDw8CTjTE",
+   "title": "Nuclear Family",
+   "artist": "Green Day",
+   "tag": "Tabs",
+   "rock": true,
+   "channel": "Yuuki Tsujimura",
+   "url": "https://www.youtube.com/watch?v=lgjDw8CTjTE",
+   "card": "cards/Green-Day-Nuclear-Family.webp?v=49ff38c3",
+   "thumb": "thumbs/Green-Day-Nuclear-Family.webp?v=9e5c3d0f",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 1386,
+   "chords": []
+  },
+  {
    "id": "-e6MppN_d-M",
    "title": "Ordinary World",
    "artist": "Green Day",
@@ -5235,6 +5632,54 @@
    ]
   },
   {
+   "id": "2DNZWDVCtCM",
+   "title": "Paper Lanterns",
+   "artist": "Green Day",
+   "tag": "Bass & Guitar Lesson",
+   "rock": true,
+   "channel": "DadRock TABS",
+   "url": "https://www.youtube.com/watch?v=2DNZWDVCtCM",
+   "card": "cards/Green-Day-Paper-Lanterns.webp?v=67dccf56",
+   "thumb": "thumbs/Green-Day-Paper-Lanterns.webp?v=8ef0fe85",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 1930,
+   "chords": []
+  },
+  {
+   "id": "QNYTN49DaAk",
+   "title": "Pulling Teeth",
+   "artist": "Green Day",
+   "tag": "Tabs",
+   "rock": true,
+   "channel": "Eu Toco Punk Assim",
+   "url": "https://www.youtube.com/watch?v=QNYTN49DaAk",
+   "card": "cards/Green-Day-Pulling-Teeth.webp?v=e64180cf",
+   "thumb": "thumbs/Green-Day-Pulling-Teeth.webp?v=86650099",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 1561,
+   "chords": []
+  },
+  {
+   "id": "MRjvLWPL9TE",
+   "title": "She",
+   "artist": "Green Day",
+   "tag": "Tabs",
+   "rock": true,
+   "channel": "Dotti Brothers",
+   "url": "https://www.youtube.com/watch?v=MRjvLWPL9TE",
+   "card": "cards/Green-Day-She.webp?v=1d9709fa",
+   "thumb": "thumbs/Green-Day-She.webp?v=2eb867e4",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1560,
+   "h": 1818,
+   "chords": []
+  },
+  {
    "id": "sEseM-hHezI",
    "title": "Still Breathing",
    "artist": "Green Day",
@@ -5248,6 +5693,22 @@
    "thumbH": 700,
    "w": 1400,
    "h": 2880,
+   "chords": []
+  },
+  {
+   "id": "JFPhk1xDn7o",
+   "title": "Waiting",
+   "artist": "Green Day",
+   "tag": "Tabs",
+   "rock": true,
+   "channel": "Steven Perrone",
+   "url": "https://www.youtube.com/watch?v=JFPhk1xDn7o",
+   "card": "cards/Green-Day-Waiting.webp?v=ef509e61",
+   "thumb": "thumbs/Green-Day-Waiting.webp?v=e6007a73",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 1186,
    "chords": []
   },
   {
@@ -5271,6 +5732,22 @@
     "D/F#",
     "G5"
    ]
+  },
+  {
+   "id": "NB7QGmuaf8s",
+   "title": "Welcome To Paradise",
+   "artist": "Green Day",
+   "tag": "Tabs",
+   "rock": true,
+   "channel": "Dotti Brothers",
+   "url": "https://www.youtube.com/watch?v=NB7QGmuaf8s",
+   "card": "cards/Green-Day-Welcome-To-Paradise.webp?v=8a2d7d3b",
+   "thumb": "thumbs/Green-Day-Welcome-To-Paradise.webp?v=2192b708",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1560,
+   "h": 1536,
+   "chords": []
   },
   {
    "id": "N8eLEq6R8s0",

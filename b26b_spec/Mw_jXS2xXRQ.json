@@ -1,0 +1,15 @@
+{
+ "title": "BURNOUT",
+ "subtitle": "Green Day  ·  Tabs  ·  Eu Toco Punk Assim",
+ "source": "Eu Toco Punk Assim",
+ "tag": "Tabs",
+ "out": "out_gz/Green-Day-Burnout.png",
+ "panels": [
+  {"label": "SONG INFO", "t": 5, "bbox": [1120, 20, 560, 140], "png": "frames/b26b_Mw_jXS2xXRQ/p_info.png", "zoom": 2},
+  {"label": "TAB", "t": 20, "bbox": [0, 960, 960, 120], "png": "frames/b26b_Mw_jXS2xXRQ/p_tab1.png", "zoom": 2},
+  {"label": "TAB (CONT.)", "t": 60, "bbox": [0, 960, 960, 120], "png": "frames/b26b_Mw_jXS2xXRQ/p_tab2.png", "zoom": 2},
+  {"label": "TAB (CONT. 2)", "t": 120, "bbox": [0, 960, 960, 120], "png": "frames/b26b_Mw_jXS2xXRQ/p_tab3.png", "zoom": 2}
+ ],
+ "note": "Chords: not shown in the video - TAB notation only   Strumming: not shown in the video   On screen: the title card reads Band: Green Day, Song: Burnout, Album: Dookie (1994)   Layout: the performance video plays above a TAB sheet scrolling across the bottom of the frame with fret numbers 5, 3, 2, 1, 7, 8 and 0",
+ "diagram": "DIAGRAM"
+}

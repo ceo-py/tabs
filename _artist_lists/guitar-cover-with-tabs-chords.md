@@ -262,7 +262,7 @@
 | 256 | Mikio Fujioka | 1 | — |
 | 257 | Earth Wind And Fire | 1 | — |
 | 258 | Chic | 1 | — |
-| 259 | Green Day | 1 | — |
+| 259 | Green Day | 1 | ✅ 1 |
 | 260 | Cupid with | 1 | — |
 | 261 | Canon Rock with | 1 | — |
 | 262 | Saint Seiya OP | 1 | — |

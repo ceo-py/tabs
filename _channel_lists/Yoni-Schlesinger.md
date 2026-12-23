@@ -80,7 +80,7 @@
 | 72 | [Don't Cry (Guns N' Roses)- Acoustic Cover (+ Tutorial & Tabs)](https://www.youtube.com/watch?v=x4PtZ40mZwM) | TAB COVER | ✅ Guns N' Roses — Don't Cry |
 | 73 | [Romeo And Juliet (Dire Straits)- Acoustic Cover (+Tutorial & Tabs)](https://www.youtube.com/watch?v=iMZzBRYVnU4) | TAB CLASSIC COVER | — |
 | 74 | [לא ידעתי שתלכי ממני (מתי כספי)- קאבר (+שיעור)](https://www.youtube.com/watch?v=2sqdilkaI3E) |  | — |
-| 75 | [Basket Case (Green Day)- Acoustic Cover (+Tutorial)](https://www.youtube.com/watch?v=TFY-LrjdGa4) | PUNK COVER | — |
+| 75 | [Basket Case (Green Day)- Acoustic Cover (+Tutorial)](https://www.youtube.com/watch?v=TFY-LrjdGa4) | PUNK COVER | ✅ Green Day — Basket Case |
 | 76 | [Every Breath You Take (The Police)- Acoustic Cover (+Tabs)](https://www.youtube.com/watch?v=yVQY6z7lyQ8) | TAB COVER | ✅ The Police — Every Breath You Take |
 | 77 | [I Want You (She's So Heavy) - The Beatles Acoustic Cover (+Tutorial)](https://www.youtube.com/watch?v=2QjkeQ_RGDg) | COVER | — |
 | 78 | [California Dreamin' ( The Mamas And The Papas)- Tutorial (+Tabs)](https://www.youtube.com/watch?v=Mh6jWBsbn-E) | TAB COVER | — |

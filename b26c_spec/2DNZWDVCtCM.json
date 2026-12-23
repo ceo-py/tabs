@@ -1,0 +1,29 @@
+{
+ "title": "PAPER LANTERNS",
+ "subtitle": "Green Day  ·  Bass & Guitar Lesson  ·  DadRock TABS",
+ "source": "DadRock TABS",
+ "tag": "Bass & Guitar Lesson",
+ "out": "out_gz/Green-Day-Paper-Lanterns.png",
+ "panels": [
+  {
+   "label": "TAB  ·  GUITAR TAB  ·  MEASURES 13-15",
+   "t": 60,
+   "bbox": [308, 154, 1612, 446],
+   "png": "frames/b26c_2DNZWDVCtCM/p_guitartab_a.png"
+  },
+  {
+   "label": "TAB  ·  GUITAR TAB  ·  MEASURES 53-54",
+   "t": 115,
+   "bbox": [308, 154, 1612, 446],
+   "png": "frames/b26c_2DNZWDVCtCM/p_guitartab_b.png"
+  },
+  {
+   "label": "TAB  ·  GUITAR TAB  ·  MEASURES 86-87",
+   "t": 160,
+   "bbox": [308, 154, 1612, 446],
+   "png": "frames/b26c_2DNZWDVCtCM/p_guitartab_c.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video",
+ "diagram": "DIAGRAM"
+}

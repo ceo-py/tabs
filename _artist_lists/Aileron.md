@@ -9,7 +9,7 @@
 | 3 | Paramore | 5 | — |
 | 4 | Papa Roach | 2 | — |
 | 5 | Blink-182 | 2 | — |
-| 6 | Green Day | 2 | — |
+| 6 | Green Day | 2 | ✅ 1 |
 | 7 | Arctic Monkeys | 1 | — |
 | 8 | One Ok Rock | 1 | — |
 | 9 | Boring Brick | 1 | — |

@@ -14,7 +14,7 @@
 | 8 | Metallica | 10 | — |
 | 9 | Till Lindemann | 9 | — |
 | 10 | Nirvana | 9 | ✅ 8 |
-| 11 | Green Day | 8 | ✅ 1 |
+| 11 | Green Day | 8 | ✅ 7 |
 | 12 | Slipknot | 8 | — |
 | 13 | Limp Bizkit | 7 | — |
 | 14 | Emigrate | 7 | — |

@@ -57,7 +57,7 @@
 | 51 | Heart | 2 | — |
 | 52 | Placebo | 2 | — |
 | 53 | КИНО | 2 | — |
-| 54 | Green Day | 2 | — |
+| 54 | Green Day | 2 | ✅ 1 |
 | 55 | Rasmus | 2 | — |
 | 56 | Staind | 2 | — |
 | 57 | Manowar | 2 | — |

@@ -1,0 +1,15 @@
+{
+ "title": "HAVING A BLAST",
+ "subtitle": "Green Day  ·  Tabs  ·  Steven Perrone",
+ "source": "Steven Perrone",
+ "tag": "Tabs",
+ "out": "out_gz/Green-Day-Having-a-Blast.png",
+ "panels": [
+  {"label": "TUNING  ·  Eb", "t": 2, "bbox": [1240, 672, 670, 134], "png": "frames/b26b_jgifyoRYFzw/p_tuning.png", "zoom": 2},
+  {"label": "TAB", "t": 3, "bbox": [0, 820, 1920, 260], "png": "frames/b26b_jgifyoRYFzw/p_tab1.png"},
+  {"label": "TAB  ·  P.M.", "t": 25, "bbox": [0, 820, 1920, 260], "png": "frames/b26b_jgifyoRYFzw/p_tab2.png"},
+  {"label": "TAB (CONT.)", "t": 50, "bbox": [0, 820, 1920, 260], "png": "frames/b26b_jgifyoRYFzw/p_tab3.png"}
+ ],
+ "note": "Chords: not shown in the video - TAB notation only   Strumming: not shown in the video   Tuning shown on screen: Eb (Eb Ab Db Gb Bb Eb)   On screen: a 6-line TAB sheet scrolls across the bottom of the frame with fret numbers 7, 9, 5, 3, 2 and 0 with P.M. (palm mute) markings",
+ "diagram": "DIAGRAM"
+}

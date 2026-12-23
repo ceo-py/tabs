@@ -1,0 +1,59 @@
+{
+ "title": "JESUS OF SUBURBIA",
+ "subtitle": "Green Day  ·  Tabs + Chords  ·  CWZ Guitar",
+ "source": "CWZ Guitar",
+ "tag": "Tabs + Chords",
+ "out": "out_gz/Green-Day-Jesus-Of-Suburbia.png",
+ "panels": [
+  {
+   "label": "Verse1 x2",
+   "t": 5,
+   "bbox": [900, 762, 772, 310],
+   "png": "frames/b26d_1vCaTqZSvvk/p_v1.png"
+  },
+  {
+   "label": "Drum Break End",
+   "t": 40,
+   "bbox": [864, 726, 956, 318],
+   "png": "frames/b26d_1vCaTqZSvvk/p_v2.png"
+  },
+  {
+   "label": "Acoustic Verse2  ·  Electric",
+   "t": 55,
+   "bbox": [864, 730, 960, 310],
+   "png": "frames/b26d_1vCaTqZSvvk/p_v3.png"
+  },
+  {
+   "label": "Verse 4 Intro (marching)",
+   "t": 122,
+   "bbox": [956, 726, 772, 318],
+   "png": "frames/b26d_1vCaTqZSvvk/p_v4.png"
+  },
+  {
+   "label": "Bridge Intro",
+   "t": 167,
+   "bbox": [860, 720, 964, 330],
+   "png": "frames/b26d_1vCaTqZSvvk/p_v5.png"
+  },
+  {
+   "label": "Bridge Acoustic (bouncy)",
+   "t": 180,
+   "bbox": [708, 714, 1156, 340],
+   "png": "frames/b26d_1vCaTqZSvvk/p_v6.png"
+  },
+  {
+   "label": "Last Verse Part 2 x2",
+   "t": 212,
+   "bbox": [956, 738, 772, 314],
+   "png": "frames/b26d_1vCaTqZSvvk/p_v7.png"
+  },
+  {
+   "label": "Piano Break",
+   "t": 257,
+   "bbox": [864, 714, 960, 352],
+   "png": "frames/b26d_1vCaTqZSvvk/p_v8.png"
+  }
+ ],
+ "note": "Chords: Db5, Bbm, Gb5, Ab5, F5, Bb5, Db, Cm, A5, G5, B5, C5, D5, Eb5, Eb, Fm   Strumming: slash rhythms printed under the chord names - short groups of slashes on Db5 and Bbm and longer runs on Gb5 and Ab5   On screen: section titles Verse1 x2, Drum Break End, Acoustic Verse2, Verse 4 Intro (marching), Bridge Intro, Bridge Acoustic (bouncy), Last Verse Part 2 x2 and Piano Break, each with a TAB staff below the chords",
+ "diagram": "LETTERS"
+}

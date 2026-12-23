@@ -65,7 +65,7 @@
 | 59 | "Fast Car" Tracy Chapman | 1 | ✅ 1 |
 | 60 | Television | 1 | — |
 | 61 | David Bowie's " Man | 1 | — |
-| 62 | Green Day | 1 | — |
+| 62 | Green Day | 1 | ✅ 1 |
 | 63 | Follow These 5 Steps | 1 | — |
 | 64 | Deftones | 1 | — |
 | 65 | 5 Iconic Solos | 1 | — |

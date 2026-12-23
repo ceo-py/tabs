@@ -507,7 +507,7 @@
 | 499 | [Ni Yao De Ai \|©Penny Tai \|【Guitar Cover】with TABS \| Meteor Garden OST](https://www.youtube.com/watch?v=F7Rnc4gn_-Y) | TAB COVER | — |
 | 500 | [IKAW AT AKO \|©TJ Monterde \|【Guitar Cover】with TABS \| LIVE SESSIONS](https://www.youtube.com/watch?v=3N9dep1bVS0) | TAB COVER | — |
 | 501 | [timeless \|©the weeknd & playboi carti \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=N22cGICfc5o) | TAB COVER | — |
-| 502 | [Last Night on Earth \|©Green Day \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=Y9j8Vm9VYz8) | TAB PUNK COVER | — |
+| 502 | [Last Night on Earth \|©Green Day \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=Y9j8Vm9VYz8) | TAB PUNK COVER | ✅ Green Day — Last Night on Earth |
 | 503 | [Feel Special \|©TWICE \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=uwWVq932l-Q) | TAB COVER | — |
 | 504 | [Dalangin \|©Earl Agustin \|【Guitar Solo Cover】with TABS](https://www.youtube.com/watch?v=mRnzgYzyXBk) | TAB COVER | — |
 | 505 | [Diamonds \|©Rihanna \|【Guitar Cover】with TABS](https://www.youtube.com/watch?v=VIwppVjpApc) | TAB POP COVER | — |

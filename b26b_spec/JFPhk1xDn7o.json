@@ -1,0 +1,14 @@
+{
+ "title": "WAITING",
+ "subtitle": "Green Day  ·  Tabs  ·  Steven Perrone",
+ "source": "Steven Perrone",
+ "tag": "Tabs",
+ "out": "out_gz/Green-Day-Waiting.png",
+ "panels": [
+  {"label": "TAB", "t": 25, "bbox": [0, 854, 1920, 226], "png": "frames/b26b_JFPhk1xDn7o/p_tab1.png"},
+  {"label": "TAB (CONT.)", "t": 140, "bbox": [0, 854, 1920, 226], "png": "frames/b26b_JFPhk1xDn7o/p_tab2.png"},
+  {"label": "TAB (CONT. 2)", "t": 180, "bbox": [0, 854, 1920, 226], "png": "frames/b26b_JFPhk1xDn7o/p_tab3.png"}
+ ],
+ "note": "Chords: not shown in the video - TAB notation only   Strumming: not shown in the video   On screen: a 6-line TAB sheet scrolls across the bottom of the frame with fret numbers 6, 4, 8 and 0",
+ "diagram": "DIAGRAM"
+}

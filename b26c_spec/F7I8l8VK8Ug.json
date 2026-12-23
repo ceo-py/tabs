@@ -1,0 +1,41 @@
+{
+ "title": "2000 LIGHT YEARS AWAY",
+ "subtitle": "Green Day  ·  Bass & Guitar Lesson  ·  DadRock TABS",
+ "source": "DadRock TABS",
+ "tag": "Bass & Guitar Lesson",
+ "out": "out_gz/Green-Day-2000-Light-Years-Away.png",
+ "panels": [
+  {
+   "label": "TAB  ·  INTRO  ·  tempo = 187",
+   "t": 40,
+   "bbox": [372, 180, 1548, 276],
+   "png": "frames/b26c_F7I8l8VK8Ug/p_intro.png"
+  },
+  {
+   "label": "TAB  ·  CHORD CHANGES  ·  A5 / A#5",
+   "t": 70,
+   "bbox": [372, 180, 1548, 276],
+   "png": "frames/b26c_F7I8l8VK8Ug/p_a5.png"
+  },
+  {
+   "label": "TAB  ·  CHORD CHANGES  ·  Eb / F5",
+   "t": 115,
+   "bbox": [372, 180, 1548, 276],
+   "png": "frames/b26c_F7I8l8VK8Ug/p_eb.png"
+  },
+  {
+   "label": "TAB  ·  LET FEEDBACK RING OUT  ·  Bb5",
+   "t": 130,
+   "bbox": [372, 180, 1548, 276],
+   "png": "frames/b26c_F7I8l8VK8Ug/p_bb5.png"
+  },
+  {
+   "label": "TAB  ·  CHORUS  ·  Bm / C5 / Gm",
+   "t": 150,
+   "bbox": [372, 180, 1548, 336],
+   "png": "frames/b26c_F7I8l8VK8Ug/p_chorus.png"
+  }
+ ],
+ "note": "Chords: A#5 G5 F5 A5 Eb Bb5 Bm C5 Gm   Strumming: not shown in the video   tempo = 187",
+ "diagram": "LETTERS"
+}

@@ -80,7 +80,7 @@
 | 74 | Siouxsie | 3 | — |
 | 75 | Stevie Ray Vaughan | 3 | — |
 | 76 | Coldplay | 3 | ✅ 1 |
-| 77 | Green Day | 3 | — |
+| 77 | Green Day | 3 | ✅ 2 |
 | 78 | Blink 182 | 3 | ✅ 1 |
 | 79 | Journey | 3 | — |
 | 80 | Smash Mouth | 3 | — |
@@ -243,7 +243,7 @@
 | 237 | Geneva Jacuzzi Do I | 1 | — |
 | 238 | Keluar Ennoea | 1 | — |
 | 239 | TOBACCO Father Sister Berzerker | 1 | — |
-| 240 | Anthony Green She Loves | 1 | — |
+| 240 | Anthony Green She Loves | 1 | ✅ 1 |
 | 241 | M!R!M Survive | 1 | — |
 | 242 | Com Truise VHS | 1 | — |
 | 243 | TR/ST Candy Walls | 1 | — |

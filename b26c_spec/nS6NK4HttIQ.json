@@ -1,0 +1,23 @@
+{
+ "title": "BOBBY SOX",
+ "subtitle": "Green Day  ·  Tabs  ·  Rockin Tabs",
+ "source": "Rockin Tabs",
+ "tag": "Tabs",
+ "out": "out_gz/Green-Day-Bobby-Sox.png",
+ "panels": [
+  {
+   "label": "TAB  ·  CHORUS",
+   "t": 30,
+   "bbox": [0, 758, 1920, 322],
+   "png": "frames/b26c_nS6NK4HttIQ/p_chorus.png"
+  },
+  {
+   "label": "TAB  ·  MEASURES 51-54",
+   "t": 115,
+   "bbox": [0, 758, 1920, 322],
+   "png": "frames/b26c_nS6NK4HttIQ/p_bend.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video",
+ "diagram": "DIAGRAM"
+}

@@ -1,0 +1,29 @@
+{
+ "title": "NICE GUYS FINISH LAST",
+ "subtitle": "Green Day  ·  Tabs  ·  Steven Perrone",
+ "source": "Steven Perrone",
+ "tag": "Tabs",
+ "out": "out_gz/Green-Day-Nice-Guys-Finish-Last.png",
+ "panels": [
+  {
+   "label": "TAB",
+   "t": 25,
+   "bbox": [0, 0, 1920, 232],
+   "png": "frames/b26b_i1rg72EAazc/p_tab1.png"
+  },
+  {
+   "label": "TAB (CONT.)",
+   "t": 60,
+   "bbox": [0, 0, 1920, 232],
+   "png": "frames/b26b_i1rg72EAazc/p_tab2.png"
+  },
+  {
+   "label": "TAB (CONT. 2)",
+   "t": 125,
+   "bbox": [0, 0, 1920, 232],
+   "png": "frames/b26b_i1rg72EAazc/p_tab3.png"
+  }
+ ],
+ "note": "Chords: not shown in the video - TAB notation only   Strumming: not shown in the video   On screen: a 6-line TAB sheet scrolls across the top of the frame with fret numbers 7, 6, 5 and 4 with ghost notes in brackets",
+ "diagram": "DIAGRAM"
+}

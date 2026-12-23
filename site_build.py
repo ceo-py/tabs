@@ -216,6 +216,15 @@ def main():
         'East Village Guitar Method': 'https://www.youtube.com/channel/UCwsWbyUgY6C_HLmxbGj3oWw',
         'Kevin Balke': 'https://www.youtube.com/channel/UCG5rlznCSDMEpbZ0FEdIaKA',
         'Jacopo Stella | Nirvana Legacy': 'https://www.youtube.com/@NirvanaGuitarCovers',
+        # batch 24 - the Green Day top 25 comes from 11 source channels
+        'Rock Factory': 'https://www.youtube.com/channel/UC-oUFPHUGyIR9Bfdc5INiHA',
+        'Mike Atsushi': 'https://www.youtube.com/channel/UCcvtZjC7vAcstHP_c7yVjyQ',
+        'Matt Ten': 'https://www.youtube.com/channel/UCciUBcG_bT-SOIS28FNY9-w',
+        'GuitarZero2Hero': 'https://www.youtube.com/channel/UCasFZzbM8JJ6dqSVEgL9VVg',
+        'Eu Toco Punk Assim': 'https://www.youtube.com/channel/UCnRUvWL4fAr_KSiPtmlF_iA',
+        'Yuuki Tsujimura': 'https://www.youtube.com/channel/UCqAkm0llwy0WTtOhbZcpaRA',
+        'Rockin Tabs': 'https://www.youtube.com/channel/UCWPEi8ikVnAIu9h2XF8YrrA',
+        'DadRock TABS': 'https://www.youtube.com/@DadRockYTOfficial',
     }
     used_channels = []
     for s in songs:

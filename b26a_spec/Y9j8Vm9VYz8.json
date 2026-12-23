@@ -1,0 +1,44 @@
+{
+ "title": "LAST NIGHT ON EARTH",
+ "subtitle": "Green Day  ·  Tabs  ·  Mike Atsushi",
+ "source": "Mike Atsushi",
+ "tag": "Tabs",
+ "out": "out_gz/Green-Day-Last-Night-on-Earth.png",
+ "panels": [
+  {
+   "label": "TAB  ·  e B G D A E  ·  SLIDES & BEND",
+   "t": 5,
+   "bbox": [
+    0,
+    758,
+    1400,
+    322
+   ],
+   "png": "frames/b26a_Y9j8Vm9VYz8/p_a.png"
+  },
+  {
+   "label": "TAB  ·  e B G D A E  ·  BENDS & VIBRATO",
+   "t": 40,
+   "bbox": [
+    0,
+    758,
+    1400,
+    322
+   ],
+   "png": "frames/b26a_Y9j8Vm9VYz8/p_b.png"
+  },
+  {
+   "label": "TAB  ·  e B G D A E  ·  HAMMER-ON & PULL-OFF",
+   "t": 70,
+   "bbox": [
+    0,
+    758,
+    1400,
+    322
+   ],
+   "png": "frames/b26a_Y9j8Vm9VYz8/p_c.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video",
+ "diagram": "DIAGRAM"
+}

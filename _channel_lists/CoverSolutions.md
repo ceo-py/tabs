@@ -765,8 +765,8 @@
 | 757 | [Boy Pablo - Feeling Lonely (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=SoJMuLP5lIM) | TAB BASS COVER | — |
 | 758 | [青蛙乐队 - 小跳蛙 (Leap Frog) (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=eZ43BtU-bxQ) | TAB BASS COVER | — |
 | 759 | [青蛙乐队 - 小跳蛙 (Leap Frog) (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=4yYL0qGvSRA) | TAB BASS COVER | — |
-| 760 | [Green Day - She (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=H8vRAhUu8so) | TAB PUNK BASS COVER | — |
-| 761 | [Green Day - She (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=zXckOwKNpBM) | TAB PUNK BASS COVER | — |
+| 760 | [Green Day - She (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=H8vRAhUu8so) | TAB PUNK BASS COVER | ✅ Green Day — She |
+| 761 | [Green Day - She (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=zXckOwKNpBM) | TAB PUNK BASS COVER | ✅ Green Day — She |
 | 762 | [Nirvana - You Know You're Right (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=4CnlRyYctk8) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — You Know You're Right |
 | 763 | [Nirvana - You Know You're Right (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=2zgtMS6jt_I) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — You Know You're Right |
 | 764 | [Metallica - One (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=KFb4Xn17228) | TAB METAL BASS COVER | — |

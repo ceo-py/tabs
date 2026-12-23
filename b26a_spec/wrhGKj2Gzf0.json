@@ -1,0 +1,44 @@
+{
+ "title": "FIRE, READY, AIM",
+ "subtitle": "Green Day  ·  Tabs  ·  Dotti Brothers",
+ "source": "Dotti Brothers",
+ "tag": "Tabs",
+ "out": "out_gz/Green-Day-Fire-Ready-Aim.png",
+ "panels": [
+  {
+   "label": "TAB  ·  e B G D A E",
+   "t": 30,
+   "bbox": [
+    0,
+    866,
+    1400,
+    214
+   ],
+   "png": "frames/b26a_wrhGKj2Gzf0/p_a.png"
+  },
+  {
+   "label": "TAB  ·  e B G D A E  ·  CONTINUED",
+   "t": 60,
+   "bbox": [
+    0,
+    866,
+    1400,
+    214
+   ],
+   "png": "frames/b26a_wrhGKj2Gzf0/p_b.png"
+  },
+  {
+   "label": "TAB  ·  e B G D A E  ·  BENDS & VIBRATO",
+   "t": 135,
+   "bbox": [
+    0,
+    866,
+    1400,
+    214
+   ],
+   "png": "frames/b26a_wrhGKj2Gzf0/p_c.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video",
+ "diagram": "DIAGRAM"
+}

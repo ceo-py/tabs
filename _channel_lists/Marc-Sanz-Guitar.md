@@ -69,7 +69,7 @@
 | 61 | [The Adults Are Talking The Strokes Guitar Tab Cover Lesson Tutorial](https://www.youtube.com/watch?v=raY9CgGkQ5g) | TAB ALT COVER | — |
 | 62 | [Good Times Bad Times Led Zeppelin Guitar Tab Cover Lesson Tutorial](https://www.youtube.com/watch?v=-BXm8SI-TKc) | TAB METAL COVER | — |
 | 63 | [Drain You Nirvana Guitar Tab Cover Lesson Tutorial](https://www.youtube.com/watch?v=9mNmVtwZtTM) | TAB GRUNGE ALT COVER | ✅ Nirvana — Drain You |
-| 64 | [Basket Case Green Day Guitar Tab Cover Lesson Tutorial](https://www.youtube.com/watch?v=u4Cl7DS6YZg) | TAB PUNK COVER | — |
+| 64 | [Basket Case Green Day Guitar Tab Cover Lesson Tutorial](https://www.youtube.com/watch?v=u4Cl7DS6YZg) | TAB PUNK COVER | ✅ Green Day — Basket Case |
 | 65 | [Last nite The Strokes Guitar Tab Cover Lesson Tutorial](https://www.youtube.com/watch?v=ULDEHl-oStI) | TAB ALT COVER | — |
 | 66 | [Little Wing Jimi Hendrix Guitar Tab Cover Lesson Tutorial](https://www.youtube.com/watch?v=l4FwF8xE-6E) | TAB CLASSIC COVER | — |
 | 67 | [Song 2 Blur Guitar Tab Cover Lesson Tutorial](https://www.youtube.com/watch?v=DldhRQ403iY) | TAB ALT COVER | — |

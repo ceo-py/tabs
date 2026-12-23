@@ -144,7 +144,7 @@
 | 136 | [Paranoid - Black Sabbath - Play Along Guitar Tab](https://www.youtube.com/watch?v=HDEV8zbVntM) | TAB METAL COVER | — |
 | 137 | [Led Zeppelin - Immigrant Song - Play Along Guitar Tab](https://www.youtube.com/watch?v=Dgnz4dPwM48) | TAB METAL COVER | — |
 | 138 | [Jimi Hendrix - Purple Haze - Play Along Guitar Tab](https://www.youtube.com/watch?v=8DsKVbutocI) | TAB CLASSIC COVER | — |
-| 139 | [Green Day - Basket Case - Play Along Guitar with Vocals](https://www.youtube.com/watch?v=bByCWshbXKk) | PUNK COVER | — |
+| 139 | [Green Day - Basket Case - Play Along Guitar with Vocals](https://www.youtube.com/watch?v=bByCWshbXKk) | PUNK COVER | ✅ Green Day — Basket Case |
 | 140 | [Nirvana - Smells Like Teen Spirit - Play Along Guitar with Vocals](https://www.youtube.com/watch?v=9kZwArZaGX8) | GRUNGE ALT COVER | ✅ Nirvana — Smells Like Teen Spirit |
 | 141 | [Cream - Sunshine of Your Love - Play Along Guitar with Vocals](https://www.youtube.com/watch?v=AzwelzPh7iI) | COVER | — |
 | 142 | [Learn to play 'Back in Black' by AC/DC - Backing Track with Auto Scroll Tab](https://www.youtube.com/watch?v=5Pit5p0Tcr8) | TAB CLASSIC | ✅ AC/DC — Back in Black |

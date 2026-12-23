@@ -83,7 +83,7 @@
 | 75 | [Rage Against The Machine - Born of a Broken Man - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=cr57IqLJXHM) | TAB BASS COVER | — |
 | 76 | [Nine Inch Nails - The Hand That Feeds - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=aQ1ymPcM_rk) | TAB METAL ALT COVER | — |
 | 77 | [Incubus - Privilege - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=-AfTQe9Ju-c) | TAB ALT BASS COVER | — |
-| 78 | [Green Day - Dilemma - Guitar and Bass Cover](https://www.youtube.com/watch?v=nlIxNF4PgaU) | PUNK BASS COVER | — |
+| 78 | [Green Day - Dilemma - Guitar and Bass Cover](https://www.youtube.com/watch?v=nlIxNF4PgaU) | PUNK BASS COVER | ✅ Green Day — Dilemma |
 | 79 | [Coheed and Cambria - A Favor House Atlantic - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=BoutubwVMMk) | TAB POSTHC COVER | — |
 | 80 | [Sevendust - Praise - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=hORYsKMxXZ8) | TAB COVER | — |
 | 81 | [Foo Fighters - Everlong - Guitar and Bass Cover](https://www.youtube.com/watch?v=JIUH8SyfZqs) | ALT BASS COVER | ✅ Foo Fighters — Everlong |
@@ -113,7 +113,7 @@
 | 105 | [Benson Boone - Beautiful Things - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=GahXz2wk_kg) | TAB BASS COVER | — |
 | 106 | [TOOL - 7empest - Guitar Tab \| Lesson \| Cover \| Tutorial (Tempest)](https://www.youtube.com/watch?v=vy3jiqtBiM0) | TAB METAL COVER | — |
 | 107 | [Deftones - Around the Fur - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=V1nXof0GJGE) | TAB METAL COVER | — |
-| 108 | [Green Day - Bobby Sox - Guitar and Bass Cover](https://www.youtube.com/watch?v=SxIcMorMolI) | PUNK BASS COVER | — |
+| 108 | [Green Day - Bobby Sox - Guitar and Bass Cover](https://www.youtube.com/watch?v=SxIcMorMolI) | PUNK BASS COVER | ✅ Green Day — Bobby Sox |
 | 109 | [Limp Bizkit - Break Stuff - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=o-z3W16cgIs) | TAB METAL BASS COVER | — |
 | 110 | [Korn - Blind (6-String) - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=9UfJX-M4nyQ) | TAB METAL COVER | — |
 | 111 | [Foo Fighters - Everlong - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=VbzxTI6XNzA) | TAB ALT BASS COVER | ✅ Foo Fighters — Everlong |
@@ -125,7 +125,7 @@
 | 117 | [Papa Roach - Dead Cell - Guitar and Bass Cover](https://www.youtube.com/watch?v=ByHw2u6MT6M) | BASS COVER | — |
 | 118 | [TOOL - Lateralus - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=KjomxiBE-jA) | TAB METAL BASS COVER | — |
 | 119 | [Hawthorne Heights - Ohio is for Lovers - Guitar and Bass Cover](https://www.youtube.com/watch?v=FMaRLOqK7ko) | BASS COVER | — |
-| 120 | [Green Day - Dilemma - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=pm8Weo9qF1k) | TAB PUNK COVER | — |
+| 120 | [Green Day - Dilemma - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=pm8Weo9qF1k) | TAB PUNK COVER | ✅ Green Day — Dilemma |
 | 121 | [System of a Down - Toxicity - Guitar and Bass Cover - S.O.A.D.](https://www.youtube.com/watch?v=w_cpZ6Ssibg) | METAL BASS COVER | — |
 | 122 | [Linkin Park - A Place For My Head - Guitar and Bass Cover](https://www.youtube.com/watch?v=ycxoJIuBsJI) | ALT BASS COVER | — |
 | 123 | [NOFX - Bob - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=p2K3t0bGofo) | TAB PUNK BASS COVER | — |
@@ -133,11 +133,11 @@
 | 125 | [Hawthorne Heights - Ohio is for Lovers - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=j-tf2OIiFow) | TAB BASS COVER | — |
 | 126 | [The Bouncing Souls - Manthem - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=QR55RBCTUbY) | TAB COVER | — |
 | 127 | [Thursday - War All The Time - Guitar and Bass Cover](https://www.youtube.com/watch?v=Usgr1L1Rj_Q) | BASS COVER | — |
-| 128 | [Green Day - Bobby Sox - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=M3Iu2MxdDSA) | TAB PUNK BASS COVER | — |
+| 128 | [Green Day - Bobby Sox - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=M3Iu2MxdDSA) | TAB PUNK BASS COVER | ✅ Green Day — Bobby Sox |
 | 129 | [Rage Against the Machine - Killing in the Name - Guitar and Bass Cover](https://www.youtube.com/watch?v=R2n0bjoh2mw) | BASS COVER | ✅ Rage Against The Machine — Killing In The Name |
 | 130 | [Foo Fighters - Everlong - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=7pjm6blSfQU) | TAB ALT COVER | ✅ Foo Fighters — Everlong |
 | 131 | [P.O.D. - Southtown - Guitar and Bass Cover](https://www.youtube.com/watch?v=JKMht1hg_NU) | BASS COVER | — |
-| 132 | [Green Day - Dilemma - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=llCwtPcboTE) | TAB PUNK BASS COVER | — |
+| 132 | [Green Day - Dilemma - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=llCwtPcboTE) | TAB PUNK BASS COVER | ✅ Green Day — Dilemma |
 | 133 | [TOOL - Stinkfist - Guitar and Bass Cover](https://www.youtube.com/watch?v=M1OfzVM6G1M) | METAL BASS COVER | — |
 | 134 | [System of a Down - Toxicity - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=ijGjhRyCe_E) | TAB METAL COVER | — |
 | 135 | [Local H - Bound for the Floor (Copacetic) - Guitar and Bass Cover](https://www.youtube.com/watch?v=JfkiISfGQ_E) | BASS COVER | — |
@@ -153,7 +153,7 @@
 | 145 | [Hawthorne Heights - Ohio is for Lovers - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=Kllp2MkSR3c) | TAB COVER | — |
 | 146 | [Blink-182 - Enthused - Guitar and Bass Cover](https://www.youtube.com/watch?v=BWPSkeyvuv8) | ALT BASS COVER | — |
 | 147 | [Linkin Park - Given Up - Guitar and Bass Cover](https://www.youtube.com/watch?v=YOPWnzvUWEk) | ALT BASS COVER | — |
-| 148 | [Green Day - 86 - Guitar and Bass Cover](https://www.youtube.com/watch?v=SmVGYXLSxL8) | PUNK BASS COVER | — |
+| 148 | [Green Day - 86 - Guitar and Bass Cover](https://www.youtube.com/watch?v=SmVGYXLSxL8) | PUNK BASS COVER | ✅ Green Day — 86 |
 | 149 | [Paul Russell - Lil Boo Thang - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=AWuBieWsIck) | TAB BASS COVER | — |
 | 150 | [The Bouncing Souls - True Believers - Guitar Cover with Guitar Tabs](https://www.youtube.com/watch?v=zl69gQ8NE5U) | TAB COVER | — |
 | 151 | [Local H - Bound for the Floor (Copacetic) - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=FTcWkhWMpzQ) | TAB COVER | — |
@@ -176,7 +176,7 @@
 | 168 | [Motion City Soundtrack - Everything is Alright - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=Df4nJdFj7ig) | TAB COVER | — |
 | 169 | [Local H - Bound for the Floor (Copacetic) - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=l0OprZl5GqM) | TAB BASS COVER | — |
 | 170 | [TOOL - The Pot - Guitar and Bass Cover](https://www.youtube.com/watch?v=97Plv-bJVo4) | METAL BASS COVER | — |
-| 171 | [Green Day - Bobby Sox - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=nS6NK4HttIQ) | TAB PUNK COVER | — |
+| 171 | [Green Day - Bobby Sox - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=nS6NK4HttIQ) | TAB PUNK COVER | ✅ Green Day — Bobby Sox |
 | 172 | [System of a Down - Sugar - Guitar and Bass Cover - S.O.A.D.](https://www.youtube.com/watch?v=XFBV7K1sW4w) | METAL BASS COVER | — |
 | 173 | [Motion City Soundtrack - Everything is Alright - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=swdP6o74Ye4) | TAB BASS COVER | — |
 | 174 | [Thursday - War All the Time - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=0c0mYWm41IE) | TAB COVER | — |
@@ -197,7 +197,7 @@
 | 189 | [The Bouncing Souls - True Believers - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=88vMVGfo2u8) | TAB COVER | — |
 | 190 | [Arctic Monkeys - Do I Wanna Know? - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=jgEQ3PeDugk) | TAB ALT BASS COVER | — |
 | 191 | [Death Cab For Cutie - Transatlanticism - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=449OkklTgj0) | TAB COVER | — |
-| 192 | [Green Day - 86 - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=4LSFKc0x6Hc) | TAB PUNK BASS COVER | — |
+| 192 | [Green Day - 86 - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=4LSFKc0x6Hc) | TAB PUNK BASS COVER | ✅ Green Day — 86 |
 | 193 | [Blur - Song 2 - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=VXCQun5gCUc) | TAB ALT COVER | — |
 | 194 | [TOOL - Swamp Song - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=_s07w4TpBOA) | TAB METAL BASS COVER | — |
 | 195 | [Muse - Hysteria - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=Mkn1OFQAHFk) | TAB ALT BASS COVER | — |
@@ -215,7 +215,7 @@
 | 207 | [Mudvayne - Happy? - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=EgOfNPMTBnY) | TAB COVER | — |
 | 208 | [Deftones - My Own Summer (Shove It) - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=HuBvBXE35YA) | TAB METAL COVER | — |
 | 209 | [TOOL - The Pot - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=codkMAC0S98) | TAB METAL COVER | — |
-| 210 | [Green Day - 86 - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=-KZThAz9foY) | TAB PUNK COVER | — |
+| 210 | [Green Day - 86 - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=-KZThAz9foY) | TAB PUNK COVER | ✅ Green Day — 86 |
 | 211 | [NOFX - Linoleum - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=e5kEq7d4wEQ) | TAB PUNK BASS COVER | — |
 | 212 | [NOFX - Linoleum - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=-rTljYJge9Q) | TAB PUNK COVER | — |
 | 213 | [Blink-182 - Enthused - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=3thHTjoFV6s) | TAB ALT BASS COVER | — |

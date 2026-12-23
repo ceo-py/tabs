@@ -11,7 +11,7 @@
 | 3 | [Poison - Alice Cooper \| Tabs \| Guitar Lesson \| Cover \| Tutorial \| Solo \| All Guitar Parts](https://www.youtube.com/watch?v=BclJGZCtbpk) | TAB COVER | — |
 | 4 | [Every Rose Has Its Thorn - Poison \| Tabs \| Guitar Lesson \| Cover \| Tutorial \| Solo \|All Guitar Parts](https://www.youtube.com/watch?v=ldWhMRedtgQ) | TAB COVER | — |
 | 5 | [Where Is My Mind? - Pixies \| Tabs \| Guitar Lesson \| Cover \| Tutorial \| Solo \| All Guitar Parts](https://www.youtube.com/watch?v=ScIuyUkjMQM) | TAB COVER | — |
-| 6 | [Basket Case - Green Day \| Tabs \| Guitar Lesson \| Cover \| Tutorial \| All Guitar Parts](https://www.youtube.com/watch?v=aDkVvf9q-70) | TAB PUNK COVER | — |
+| 6 | [Basket Case - Green Day \| Tabs \| Guitar Lesson \| Cover \| Tutorial \| All Guitar Parts](https://www.youtube.com/watch?v=aDkVvf9q-70) | TAB PUNK COVER | ✅ Green Day — Basket Case |
 | 7 | [Young Lust - Pink Floyd \| Tabs \| Guitar Lesson \| Cover \| Tutorial \| Solo \| All Guitar Parts](https://www.youtube.com/watch?v=XnxLbON8S4w) | TAB CLASSIC COVER | — |
 | 8 | [Hypnotize - System Of A Down \| Tabs \| Guitar Lesson \| Cover \| Tutorial \| Solo \| All Guitar Parts](https://www.youtube.com/watch?v=St1vLnvkgPw) | TAB METAL COVER | — |
 | 9 | [Wonderwall - Oasis \| Tabs + Chords \| Guitar Lesson \| Cover \| Tutorial \| All Guitar Parts](https://www.youtube.com/watch?v=ylvAxsx9JQc) | TAB ALT COVER | ✅ Oasis — Wonderwall |

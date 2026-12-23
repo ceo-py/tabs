@@ -1,0 +1,23 @@
+{
+ "title": "86",
+ "subtitle": "Green Day  ·  Tabs  ·  Rockin Tabs",
+ "source": "Rockin Tabs",
+ "tag": "Tabs",
+ "out": "out_gz/Green-Day-86.png",
+ "panels": [
+  {
+   "label": "TAB  ·  MEASURES 5-6",
+   "t": 5,
+   "bbox": [0, 674, 1920, 406],
+   "png": "frames/b26c_-KZThAz9foY/p_a.png"
+  },
+  {
+   "label": "TAB  ·  MEASURES 82-84",
+   "t": 105,
+   "bbox": [0, 674, 1920, 406],
+   "png": "frames/b26c_-KZThAz9foY/p_b.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video",
+ "diagram": "DIAGRAM"
+}

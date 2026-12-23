@@ -6,7 +6,7 @@
 |---|---|---|---|
 | 1 | My Chemical Romance | 6 | — |
 | 2 | Sum 41 | 4 | — |
-| 3 | Green Day | 3 | ✅ 1 |
+| 3 | Green Day | 3 | ✅ 2 |
 | 4 | blink-182 | 3 | — |
 | 5 | A Day Remember | 2 | — |
 | 6 | Hoobastank | 2 | — |

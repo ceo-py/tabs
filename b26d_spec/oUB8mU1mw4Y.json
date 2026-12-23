@@ -1,0 +1,25 @@
+{
+ "title": "HITCHIN' A RIDE",
+ "subtitle": "Green Day  ·  Tabs  ·  Yuuki Tsujimura",
+ "source": "Yuuki Tsujimura",
+ "tag": "Tabs",
+ "out": "out_gz/Green-Day-Hitchin-A-Ride.png",
+ "panels": [
+  {
+   "label": "TAB  ·  P.M.",
+   "t": 20,
+   "bbox": [0, 780, 960, 296],
+   "png": "frames/b26d_oUB8mU1mw4Y/p_tab1.png",
+   "zoom": 2
+  },
+  {
+   "label": "TAB (CONT.)",
+   "t": 115,
+   "bbox": [0, 780, 960, 296],
+   "png": "frames/b26d_oUB8mU1mw4Y/p_tab2.png",
+   "zoom": 2
+  }
+ ],
+ "note": "Chords: not shown in the video - TAB notation only   Strumming: not shown in the video   On screen: palm mute marked P.M., 6-string TAB with fret numbers 3, 4, 5, 6, 7 and 9 in the first part and the higher positions 10, 12, 14 and 16 with slide marks later, rhythm beams under the staff   Layout: the performance video plays in the upper part of the frame, the TAB sheet scrolls across the bottom",
+ "diagram": "DIAGRAM"
+}

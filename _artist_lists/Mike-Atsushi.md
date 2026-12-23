@@ -18,7 +18,7 @@
 | 12 | ash | 4 | ✅ 1 |
 | 13 | Sleep | 4 | — |
 | 14 | Coldplay | 4 | ✅ 2 |
-| 15 | Green Day | 4 | ✅ 3 |
+| 15 | Green Day | 4 | ✅ 4 |
 | 16 | heart | 3 | — |
 | 17 | Queen | 3 | ✅ 1 |
 | 18 | Ed Sheeran | 3 | — |

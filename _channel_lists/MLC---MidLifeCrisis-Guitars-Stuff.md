@@ -31,7 +31,7 @@
 | 23 | [Shinedown - 45 (Guitar Cover + TABS)](https://www.youtube.com/watch?v=LScR_18uCEw) | TAB COVER | — |
 | 24 | [blink-182 - Pretty Little Girl (Guitar Cover + TABS)](https://www.youtube.com/watch?v=wbx_wS5zhiI) | TAB ALT COVER | — |
 | 25 | [Papa Roach - Getting Away With Murder (Guitar Cover + TABS)](https://www.youtube.com/watch?v=dmiBr3nQjds) | TAB COVER | — |
-| 26 | [Green Day - Bobby Sox (Guitar Cover + TABS)](https://www.youtube.com/watch?v=-_hEvAYmdng) | TAB PUNK COVER | — |
+| 26 | [Green Day - Bobby Sox (Guitar Cover + TABS)](https://www.youtube.com/watch?v=-_hEvAYmdng) | TAB PUNK COVER | ✅ Green Day — Bobby Sox |
 | 27 | [My Chemical Romance - Disenchanted (Guitar Cover + TABS)](https://www.youtube.com/watch?v=noaGiDLsCiI) | TAB COVER | — |
 | 28 | [Millencolin - No Cigar (Guitar Cover + TABS)](https://www.youtube.com/watch?v=rmtoT6Mivyc) | TAB COVER | — |
 | 29 | [Fall Out Boy - This Ain't A Scene It's An Arms Race (Guitar Cover + TABS)](https://www.youtube.com/watch?v=Iw-2pSulNWk) | TAB COVER | — |

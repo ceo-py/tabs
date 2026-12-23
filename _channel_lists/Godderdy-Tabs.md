@@ -182,8 +182,8 @@
 | 174 | [The Animals - The House of The Rising Sun GUITAR TABS \| Cover \| Tutorial \| Lesson](https://www.youtube.com/watch?v=IYJtlPPl6Z4) | TAB COVER | — |
 | 175 | [Muse - Hysteria BASS TABS \| Cover \| Tutorial \| Lesson](https://www.youtube.com/watch?v=YuamppfHEPA) | TAB ALT BASS COVER | — |
 | 176 | [Avenged Sevenfold - Unholy Confessions \| Rhythm & Lead GUITAR TABS \| Cover \| Tutorial \| Lesson](https://www.youtube.com/watch?v=t_FTHFIv2eg) | TAB METAL COVER | — |
-| 177 | [Green Day - Basket Case BASS TABS \| Cover \| Tutorial \| Lesson](https://www.youtube.com/watch?v=W5nU_qeFNbM) | TAB PUNK BASS COVER | — |
-| 178 | [Green Day - Basket Case GUITAR TABS \| Cover \| Tutorial \| Lesson](https://www.youtube.com/watch?v=0bvnN6YJtu0) | TAB PUNK COVER | — |
+| 177 | [Green Day - Basket Case BASS TABS \| Cover \| Tutorial \| Lesson](https://www.youtube.com/watch?v=W5nU_qeFNbM) | TAB PUNK BASS COVER | ✅ Green Day — Basket Case |
+| 178 | [Green Day - Basket Case GUITAR TABS \| Cover \| Tutorial \| Lesson](https://www.youtube.com/watch?v=0bvnN6YJtu0) | TAB PUNK COVER | ✅ Green Day — Basket Case |
 | 179 | [DragonForce - Heroes of Our Time BASS TABS \| Cover \| Tutorial \| Lesson](https://www.youtube.com/watch?v=_I9If9l6PD4) | TAB BASS COVER | — |
 | 180 | [Suicide Silence - No Pity For a Coward \| Rhythm & Lead GUITAR TABS \| Cover \| Tutorial \| Lesson](https://www.youtube.com/watch?v=kTgdnWylUNI) | TAB COVER | — |
 | 181 | [Talking Heads - Psycho Killer BASS TABS \| Cover \| Tutorial \| Lesson](https://www.youtube.com/watch?v=yK9_8B5CCPU) | TAB BASS COVER | — |

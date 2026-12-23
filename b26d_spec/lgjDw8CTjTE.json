@@ -1,0 +1,25 @@
+{
+ "title": "NUCLEAR FAMILY",
+ "subtitle": "Green Day  ·  Tabs  ·  Yuuki Tsujimura",
+ "source": "Yuuki Tsujimura",
+ "tag": "Tabs",
+ "out": "out_gz/Green-Day-Nuclear-Family.png",
+ "panels": [
+  {
+   "label": "TAB",
+   "t": 20,
+   "bbox": [0, 810, 960, 270],
+   "png": "frames/b26d_lgjDw8CTjTE/p_tab1.png",
+   "zoom": 2
+  },
+  {
+   "label": "TAB (CONT.)",
+   "t": 105,
+   "bbox": [0, 810, 960, 270],
+   "png": "frames/b26d_lgjDw8CTjTE/p_tab2.png",
+   "zoom": 2
+  }
+ ],
+ "note": "Chords: not shown in the video - TAB notation only   Strumming: not shown in the video   On screen: 6-string TAB with fret numbers 0, 5, 7 and 9, a bend mark next to the 9/9/7 figure and rhythm beams under the staff   Layout: the performance video plays in the upper part of the frame, the TAB sheet scrolls across the bottom",
+ "diagram": "DIAGRAM"
+}

@@ -10,7 +10,7 @@
 | 4 | Misfits | 38 | — |
 | 5 | Descendents | 33 | — |
 | 6 | Pennywise | 29 | — |
-| 7 | Green Day | 24 | ✅ 1 |
+| 7 | Green Day | 24 | ✅ 7 |
 | 8 | Ramones | 23 | — |
 | 9 | Minor Threat | 19 | — |
 | 10 | NOFX | 18 | — |

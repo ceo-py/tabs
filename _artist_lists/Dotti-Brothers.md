@@ -16,7 +16,7 @@
 | 10 | NIRVANA | 19 | ✅ 17 |
 | 11 | AC/DC | 16 | ✅ 2 |
 | 12 | MEGADETH | 12 | — |
-| 13 | GREEN DAY | 12 | ✅ 3 |
+| 13 | GREEN DAY | 12 | ✅ 11 |
 | 14 | Iron Maiden | 12 | — |
 | 15 | BLACK SABBATH | 11 | — |
 | 16 | MUSE | 11 | — |
@@ -54,7 +54,7 @@
 | 48 | INCUBUS | 2 | ✅ 1 |
 | 49 | Ghost | 2 | — |
 | 50 | Foo Fighters | 2 | ✅ 1 |
-| 51 | Green Day | 2 | ✅ 1 |
+| 51 | Green Day | 2 | ✅ 2 |
 | 52 | System Of A Down | 2 | — |
 | 53 | QUEEN | 2 | — |
 | 54 | KANSAS | 2 | ✅ 1 |

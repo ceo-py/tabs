@@ -139,7 +139,7 @@
 | 131 | [Jesus Is Just Alright With Me - The Doobie Brothers - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=9zOnunBsW9E) | TAB BASS COVER | — |
 | 132 | [Little Dreamer - Van Halen - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=n-IfFaP-jqE) | TAB METAL CLASSIC BASS COVER | — |
 | 133 | [Rhiannon - Fleetwood Mac - Guitar + Bass TABS](https://www.youtube.com/watch?v=EnNqBYs3Eqk) | TAB BASS | — |
-| 134 | [She - Green Day - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=6K-zcc25Dhg) | TAB PUNK BASS COVER | — |
+| 134 | [She - Green Day - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=6K-zcc25Dhg) | TAB PUNK BASS COVER | ✅ Green Day — She |
 | 135 | [All You Need Is Rock N Roll - White Lion - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=JO9iGOMr0VM) | TAB BASS COVER | — |
 | 136 | [Babe I'm Gonna Leave You - Led Zeppelin - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=Pa--B0JHqcs) | TAB METAL BASS COVER | — |
 | 137 | [Blunt Force Trauma - Damageplan - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=qvQGH5ry5ro) | TAB BASS COVER | — |
@@ -157,7 +157,7 @@
 | 149 | [Rockin Down The Highway - The Doobie Brothers - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=ZQlEXMTqu5U) | TAB BASS COVER | — |
 | 150 | [Feel Your Love Tonight - Van Halen - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=NOSUBJaNLtg) | TAB METAL CLASSIC BASS COVER | — |
 | 151 | [Blue Letter - Fleetwood Mac - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=BjXq5HQG3YU) | TAB BASS COVER | — |
-| 152 | [Pulling Teeth - Green Day - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=uESZuxu09Ok) | TAB PUNK BASS COVER | — |
+| 152 | [Pulling Teeth - Green Day - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=uESZuxu09Ok) | TAB PUNK BASS COVER | ✅ Green Day — Pulling Teeth |
 | 153 | [Green Eyed Lady - Sugarloaf - Guitar + Bass TABS Lesson (Request)](https://www.youtube.com/watch?v=fYH_K-LU4iQ) | TAB BASS COVER | — |
 | 154 | [Wait - White Lion - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=4LmYlti6W7I) | TAB BASS COVER | — |
 | 155 | [Had Enough - Mr Big - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=h_qOEqkUmWE) | TAB BASS COVER | — |
@@ -177,7 +177,7 @@
 | 169 | [Rock Brigade - Def Leppard - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=zpRGMpDKZ00) | TAB METAL BASS COVER | — |
 | 170 | [Atomic Punk - Van Halen - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=RHxd8VOOJPg) | TAB PUNK METAL CLASSIC BASS COVER | — |
 | 171 | [Monday Morning - Fleetwood Mac - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=Hxzv8-00_b0) | TAB BASS COVER | — |
-| 172 | [Welcome To Paradise - Green Day - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=Nq63Df-nLFc) | TAB PUNK BASS COVER | — |
+| 172 | [Welcome To Paradise - Green Day - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=Nq63Df-nLFc) | TAB PUNK BASS COVER | ✅ Green Day — Welcome To Paradise |
 | 173 | [Lady Of The Valley - White Lion - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=VvXw_XsDipA) | TAB BASS COVER | — |
 | 174 | [Wind Below - Rage Against The Machine - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=FFex5iXMnO4) | TAB BASS COVER | — |
 | 175 | [Merciless - Mr Big - Lead Guitar TABS Lesson](https://www.youtube.com/watch?v=XwdzYkhgrW4) | TAB COVER | — |
@@ -194,7 +194,7 @@
 | 186 | [2112 (COMPLETE) - RUSH - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=dBeXxKIGhvU) | TAB CLASSIC BASS COVER | — |
 | 187 | [Take Me To The Top - Motley Crue - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=Rf0HB0Ajym0) | TAB METAL CLASSIC BASS COVER | — |
 | 188 | [Jamie's Cryin' - Van Halen - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=5_iqKu5qSnQ) | TAB METAL CLASSIC BASS COVER | — |
-| 189 | [Longview - Green Day - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=eNV3F00kelE) | TAB PUNK BASS COVER | — |
+| 189 | [Longview - Green Day - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=eNV3F00kelE) | TAB PUNK BASS COVER | ✅ Green Day — Longview |
 | 190 | [Sweet Little Loving - White Lion - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=9zWS18X88v4) | TAB BASS COVER | — |
 | 191 | [Without A Face - Rage Against The Machine - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=2Io-QRRtwv8) | TAB BASS COVER | — |
 | 192 | [Wind Me Up - Mr Big - Lead Guitar TABS Lesson](https://www.youtube.com/watch?v=NDv2xCDT-as) | TAB COVER | — |
@@ -228,7 +228,7 @@
 | 220 | [The Power Of Equality - Red Hot Chili Peppers - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=8dmwSC2oB9k) | TAB ALT BASS COVER | — |
 | 221 | [Public Enemy #1 - Motley Crue - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=O8pGWoiBu2A) | TAB METAL CLASSIC BASS COVER | — |
 | 222 | [Ain't Talkin Bout Love - Van Halen - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=HivN8fxcOn4) | TAB METAL CLASSIC BASS COVER | — |
-| 223 | [Having A Blast - Green Day - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=oPzLfXwLO3s) | TAB PUNK BASS COVER | — |
+| 223 | [Having A Blast - Green Day - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=oPzLfXwLO3s) | TAB PUNK BASS COVER | ✅ Green Day — Having a Blast |
 | 224 | [Hungry - White Lion - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=3l7q4aRJ2qs) | TAB BASS COVER | — |
 | 225 | [Tire Me - Rage Against The Machine - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=40udhqF85Rg) | TAB BASS COVER | — |
 | 226 | [Time Before The Sun - Racer X - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=gmbPLE7n36o) | TAB METAL BASS COVER | — |
@@ -247,7 +247,7 @@
 | 239 | [Finding My Way - RUSH - Guitar + Bass TABS Lesson (Request)](https://www.youtube.com/watch?v=hC5wrGDLTTo) | TAB CLASSIC BASS COVER | — |
 | 240 | [Come On And Dance - Motley Crue - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=GghvbyI4cJI) | TAB METAL CLASSIC BASS COVER | — |
 | 241 | [You Really Got Me - Van Halen - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=E4_fnDvlOj8) | TAB METAL CLASSIC BASS COVER | — |
-| 242 | [Burnout - Green Day - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=USHQGoAuvY0) | TAB PUNK BASS COVER | — |
+| 242 | [Burnout - Green Day - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=USHQGoAuvY0) | TAB PUNK BASS COVER | ✅ Green Day — Burnout |
 | 243 | [All Burn In Hell - White Lion - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=ZllyTJmQn0E) | TAB BASS COVER | — |
 | 244 | [Snakecharmer - Rage Against The Machine - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=YAnIjvf8CBE) | TAB BASS COVER | — |
 | 245 | [Viking Kong - Racer X - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=hv-3Z0qsrRM) | TAB METAL BASS COVER | — |
@@ -280,7 +280,7 @@
 | 272 | [Poison Angel - Winger - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=akPL7iIh7gc) | TAB BASS COVER | — |
 | 273 | [U2 (w/ B.B. King) - When Love Comes To Town - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=8kz2pAgkt40) | TAB BASS COVER | — |
 | 274 | [Backwoods - Red Hot Chili Peppers - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=DBKn0sN9OwY) | TAB ALT BASS COVER | — |
-| 275 | [No One Knows - Green Day - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=baGFeKn1T1k) | TAB PUNK BASS COVER | — |
+| 275 | [No One Knows - Green Day - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=baGFeKn1T1k) | TAB PUNK BASS COVER | ✅ Green Day — No One Knows |
 | 276 | [Cherokee - White Lion - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=8z9YvbF0TNE) | TAB BASS COVER | — |
 | 277 | [Vietnow - Rage Against The Machine - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=TEnRG1cBEyY) | TAB BASS COVER | — |
 | 278 | [Evil Joe - Racer X - Lead Guitar TABS Lesson](https://www.youtube.com/watch?v=O-kZFxo_FwQ) | TAB METAL COVER | — |
@@ -378,7 +378,7 @@
 | 370 | [Misfire - QUEEN - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=nk0DTzkp_no) | TAB CLASSIC BASS COVER | — |
 | 371 | [Wrapped Around Your Finger - The Police - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=wmayNexGSVk) | TAB BASS COVER | — |
 | 372 | [Bad - U2 - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=5_pzKv4rs0A) | TAB BASS COVER | — |
-| 373 | [2000 Light Years Away - Green Day - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=F7I8l8VK8Ug) | TAB PUNK BASS COVER | — |
+| 373 | [2000 Light Years Away - Green Day - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=F7I8l8VK8Ug) | TAB PUNK BASS COVER | ✅ Green Day — 2000 Light Years Away |
 | 374 | [Get Up And Jump - Red Hot Chili Peppers - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=8RMC5cCu0c0) | TAB ALT BASS COVER | — |
 | 375 | [Mercury Blues - Steve Miller Band - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=3f_wNLy0VBE) | TAB BASS COVER | — |
 | 376 | [Know Your Enemy - Rage Against The Machine - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=8nUu94MMyuw) | TAB BASS COVER | — |
@@ -463,7 +463,7 @@
 | 455 | [The March Of The Black Queen - QUEEN - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=NRlhy5Olv9E) | TAB CLASSIC BASS COVER | — |
 | 456 | [Walking On The Moon - The Police - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=yazviVbsTNc) | TAB BASS COVER | — |
 | 457 | [With Or Without You - U2 - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=JQdBuuycFOM) | TAB BASS COVER | ✅ U2 — With Or Without You |
-| 458 | [Paper Lanterns - Green Day - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=2DNZWDVCtCM) | TAB PUNK BASS COVER | — |
+| 458 | [Paper Lanterns - Green Day - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=2DNZWDVCtCM) | TAB PUNK BASS COVER | ✅ Green Day — Paper Lanterns |
 | 459 | [Charisma - KISS - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=nMxTiEivTq0) | TAB METAL BASS COVER | — |
 | 460 | [Plaster Caster - KISS - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=AmsgRjCR3Cc) | TAB METAL BASS COVER | — |
 | 461 | [One More Time - Lynyrd Skynyrd - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=1xriJzOiJzk) | TAB CLASSIC BASS COVER | — |
@@ -501,7 +501,7 @@
 | 493 | [Born In The 50's - The Poilice - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=otH6LxvpVZI) | TAB BASS COVER | — |
 | 494 | [Twilight - U2 - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=kKuCFa5FkJQ) | TAB BASS COVER | — |
 | 495 | [Searching - Lynyrd Skynyrd - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=zuphoISiSyM) | TAB CLASSIC BASS COVER | — |
-| 496 | [Going To Pasalacqua - Green Day - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=o_LT1xI28fg) | TAB PUNK BASS COVER | — |
+| 496 | [Going To Pasalacqua - Green Day - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=o_LT1xI28fg) | TAB PUNK BASS COVER | ✅ Green Day — Going To Pasalacqua |
 | 497 | [The Red And The Black - Blue Oyster Cult - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=Gq4CEzbgGn0) | TAB CLASSIC BASS COVER | — |
 | 498 | [Would I Lie To You - Whitesnake - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=uSfFeEz0W4Q) | TAB METAL BASS COVER | — |
 | 499 | [Son And Daughter - QUEEN - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=cxL_viY75to) | TAB CLASSIC BASS COVER | — |
@@ -3170,7 +3170,7 @@
 | 3162 | [One Way Or Another - Blondie - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=HV4DD7eeLVU) | TAB BASS COVER | — |
 | 3163 | [Lay It Down - RATT - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=rrTiqlHHH0Q) | TAB METAL BASS COVER | — |
 | 3164 | [Jailbreak - Thin Lizzy - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=qqjqKTgKnMk) | TAB CLASSIC BASS COVER | — |
-| 3165 | [Basket Case - Green Day - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=p2BbgkM4-lc) | TAB PUNK BASS COVER | — |
+| 3165 | [Basket Case - Green Day - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=p2BbgkM4-lc) | TAB PUNK BASS COVER | ✅ Green Day — Basket Case |
 | 3166 | [I'm Insane - RATT - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=hkN2HV42uCI) | TAB METAL BASS COVER | — |
 | 3167 | [Give It All - RATT - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=UVa3RW8hqnk) | TAB METAL BASS COVER | — |
 | 3168 | [Sharp Dressed Man - ZZ Top - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=_lHKjgOZTjI) | TAB CLASSIC BASS COVER | — |

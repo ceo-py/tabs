@@ -1,0 +1,44 @@
+{
+ "title": "SHE",
+ "subtitle": "Green Day  ·  Tabs  ·  Dotti Brothers",
+ "source": "Dotti Brothers",
+ "tag": "Tabs",
+ "out": "out_gz/Green-Day-She.png",
+ "panels": [
+  {
+   "label": "TAB  ·  e B G D A E",
+   "t": 30,
+   "bbox": [
+    0,
+    744,
+    1400,
+    336
+   ],
+   "png": "frames/b26a_MRjvLWPL9TE/p_a.png"
+  },
+  {
+   "label": "TAB  ·  e B G D A E  ·  P.M. RHYTHM",
+   "t": 60,
+   "bbox": [
+    0,
+    734,
+    1400,
+    346
+   ],
+   "png": "frames/b26a_MRjvLWPL9TE/p_b.png"
+  },
+  {
+   "label": "TAB  ·  e B G D A E  ·  CONTINUED",
+   "t": 120,
+   "bbox": [
+    0,
+    744,
+    1400,
+    336
+   ],
+   "png": "frames/b26a_MRjvLWPL9TE/p_c.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video",
+ "diagram": "DIAGRAM"
+}

@@ -283,7 +283,7 @@
 | 275 | [Runnin' Down A Dream Easy Guitar Tutorial!](https://www.youtube.com/watch?v=r9GmLkSYWOU) | COVER | — |
 | 276 | [Learn Hook by Blues Traveler Campfire Guitar](https://www.youtube.com/watch?v=-NvaETfU9yE) |  | — |
 | 277 | [Goo Goo Dolls Slide Easy Acoustic Guitar Tutorial - No Capo!](https://www.youtube.com/watch?v=a1TRdLZVi9w) | COVER | ✅ Goo Goo Dolls — Slide |
-| 278 | [Green Day Brain Stew Guitar Tutorial \| Beginner Friendly](https://www.youtube.com/watch?v=vBuwVbo2z8g) | PUNK COVER | — |
+| 278 | [Green Day Brain Stew Guitar Tutorial \| Beginner Friendly](https://www.youtube.com/watch?v=vBuwVbo2z8g) | PUNK COVER | ✅ Green Day — Brain Stew |
 | 279 | [Ring of Fire Guitar - Only 3 Chords!](https://www.youtube.com/watch?v=vo730ttSOLo) |  | — |
 | 280 | [Perfect by Ed Sheeran Easy Guitar Tutorial!](https://www.youtube.com/watch?v=cs5PltJXrOs) | POP COVER | — |
 | 281 | [Learn Take On Me by A-ha Easy Guitar Tutorial!](https://www.youtube.com/watch?v=PicQExs0S1c) | COVER | — |

@@ -82,7 +82,7 @@
 | 76 | Beck | 4 | — |
 | 77 | Mild High Club | 4 | — |
 | 78 | Ziggy Marley | 4 | — |
-| 79 | Green Day | 4 | — |
+| 79 | Green Day | 4 | ✅ 2 |
 | 80 | Guns N' Roses | 4 | ✅ 1 |
 | 81 | Who | 4 | — |
 | 82 | Hot Water Music | 4 | — |

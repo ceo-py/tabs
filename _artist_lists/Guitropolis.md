@@ -6,7 +6,7 @@
 |---|---|---|---|
 | 1 | Weezer | 4 | — |
 | 2 | Static-X | 4 | — |
-| 3 | Green Day | 4 | ✅ 2 |
+| 3 | Green Day | 4 | ✅ 4 |
 | 4 | Alice In Chains | 4 | — |
 | 5 | Nirvana | 4 | ✅ 4 |
 | 6 | Metallica | 4 | ✅ 2 |

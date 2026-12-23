@@ -154,7 +154,7 @@
 | 146 | [BON JOVI Wanted Dead Or Alive GUITAR SOLO TAB LESSON COVER \| Tutorial \| How To Play](https://www.youtube.com/watch?v=iEytWUSXWw8) | TAB METAL CLASSIC COVER | ✅ Bon Jovi — Wanted Dead or Alive |
 | 147 | [BASS SCALE LICKS FILLS Lesson + TAB - Major / Minor / Pentatonic / Blues - 5 SCALE LICKS](https://www.youtube.com/watch?v=FYqCi-TZFJM) | TAB BASS COVER | — |
 | 148 | [Are You Gonna Be My Girl GUITAR TAB COVER \| Jet \| Lesson Tutorial How To Play](https://www.youtube.com/watch?v=jUINzOF-yOM) | TAB COVER | — |
-| 149 | [GREEN DAY Basket Case BASS TAB COVER \| Lesson \| Tutorial \| How To Play](https://www.youtube.com/watch?v=48TpkMoBKrQ) | TAB PUNK BASS COVER | — |
+| 149 | [GREEN DAY Basket Case BASS TAB COVER \| Lesson \| Tutorial \| How To Play](https://www.youtube.com/watch?v=48TpkMoBKrQ) | TAB PUNK BASS COVER | ✅ Green Day — Basket Case |
 | 150 | [JAZZ GUITAR LESSON + TAB - Guitar WALKING BASS and CHORDS - How To Play Easy Jazz Rhythm Style TABS](https://www.youtube.com/watch?v=xRZJkZlHYMk) | TAB BASS COVER | — |
 | 151 | [Malmsteen GUITAR LICK Lesson \| HARMONIC MINOR \| LESSON + TABS + BACKING TRACK \|](https://www.youtube.com/watch?v=nREHi0hwk14) | TAB COVER | — |
 | 152 | [Enter Sandman BASS COVER TAB Metallica \| Lesson \| Tutorial \| How To Play \| Jason Newsted](https://www.youtube.com/watch?v=FVfboW8ZPjk) | TAB METAL BASS COVER | ✅ Metallica — Enter Sandman |
@@ -352,7 +352,7 @@
 | 344 | [The Extremist RIFF (Joe Satriani) GUITAR LESSON with TAB - Guitar Tutorial TABS](https://www.youtube.com/watch?v=n7yozi-lrkI) | TAB CLASSIC COVER | — |
 | 345 | [GUITAR ARPEGGIOS - 2 String Triad Arpeggios - Shred E Minor Sequence GUITAR LESSON with TAB](https://www.youtube.com/watch?v=nMpjWF4HH9M) | TAB COVER | — |
 | 346 | [THE GODFATHER Fingerstyle / Fingerpicking GUITAR LESSON TUTORIAL + TAB - GODFATHER THEME on GUITAR](https://www.youtube.com/watch?v=08CtxUp-76E) | TAB COVER | — |
-| 347 | [BRAIN STEW Green Day GUITAR TAB & CHORDS \| Easy ROCK GUITAR SONG Power Chords](https://www.youtube.com/watch?v=GoaJD_Xyr1w) | TAB PUNK | — |
+| 347 | [BRAIN STEW Green Day GUITAR TAB & CHORDS \| Easy ROCK GUITAR SONG Power Chords](https://www.youtube.com/watch?v=GoaJD_Xyr1w) | TAB PUNK | ✅ Green Day — Brain Stew |
 | 348 | [FAST GUITAR LICKS in E Minor \| Guitar Lesson + TAB \| Shred Alternate Picking](https://www.youtube.com/watch?v=3lnpqxnX10E) | TAB COVER | — |
 | 349 | [Sweating Bullets GUITAR SOLO (Megadeth) - GUITAR LESSON with TAB](https://www.youtube.com/watch?v=8K5YMNct9zk) | TAB METAL COVER | — |
 | 350 | [Monster (Skillet) GUITAR TAB and CHORDS - EASY ROCK GUITAR SONG - DROP C TUNING](https://www.youtube.com/watch?v=mSRB0YLXqSE) | TAB | — |

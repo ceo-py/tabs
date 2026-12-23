@@ -885,7 +885,7 @@
 | 877 | [Anywhere Guitar Tutorial Passenger Guitar Lesson \|Tabs + Chords + Guitar Cover\|](https://www.youtube.com/watch?v=KEFOT9RKwfE) | TAB COVER | — |
 | 878 | [Mercy Guitar Tutorial Shawn Mendes Guitar Lesson \|Easy Chords + Guitar Cover\|](https://www.youtube.com/watch?v=kj29C104p-Y) | COVER | — |
 | 879 | [I'm Yours Guitar Tutorial Jason Mraz Guitar Lesson \|Easy Chords + Guitar Cover\|](https://www.youtube.com/watch?v=82g8pawBW_w) | COVER | — |
-| 880 | [Bang Bang Guitar Tutorial Green Day Guitar Lesson \|Greenday Tabs + Guitar Cover\|](https://www.youtube.com/watch?v=jBqMVslqNVE) | TAB PUNK COVER | — |
+| 880 | [Bang Bang Guitar Tutorial Green Day Guitar Lesson \|Greenday Tabs + Guitar Cover\|](https://www.youtube.com/watch?v=jBqMVslqNVE) | TAB PUNK COVER | ✅ Green Day — Bang Bang |
 | 881 | [Creep Guitar Tutorial Radiohead Guitar Lesson \|Easy Chords + Guitar Cover\|](https://www.youtube.com/watch?v=dwEyM87SnAw) | ALT COVER | — |
 | 882 | [I Hate U, I Love U Guitar Tutorial Gnash Feat Olivia O'Brien Guitar Lesson \|Easy Chords + Cover\|](https://www.youtube.com/watch?v=JD7c8cljZQ4) | COVER | — |
 | 883 | [Let Me Love You DJ Snake Feat. Justin Bieber Guitar Tutorial Lesson \|Tabs + Easy Chords + Cover\|](https://www.youtube.com/watch?v=3UvnjzbBT4g) | TAB COVER | — |

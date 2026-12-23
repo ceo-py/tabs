@@ -509,7 +509,7 @@
 | 501 | [Chic - Good Times (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=4nRR97lvZJY) | TAB COVER | — |
 | 502 | [Michael Jackson - Beat It (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=nSlde0XHxwQ) | TAB POP COVER | — |
 | 503 | [Nirvana - Smells Like Teen Spirit (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=Pl-nk1ToL9M) | TAB GRUNGE ALT COVER | ✅ Nirvana — Smells Like Teen Spirit |
-| 504 | [Green Day - Basket Case (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=Y17wx3K2gu0) | TAB PUNK COVER | — |
+| 504 | [Green Day - Basket Case (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=Y17wx3K2gu0) | TAB PUNK COVER | ✅ Green Day — Basket Case |
 | 505 | [Mariya Takeuchi - Plastic Love (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=oExsCr4OQ0I) | TAB COVER | — |
 | 506 | [FIFTY FIFTY - Cupid (guitar cover with tab)](https://www.youtube.com/watch?v=U-VIYSa76x4) | TAB COVER | — |
 | 507 | [Måneskin - BABY SAID (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=dvNRhkja2nI) | TAB COVER | — |

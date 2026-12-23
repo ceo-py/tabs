@@ -8,7 +8,7 @@
 |---|---|---|---|
 | 1 | [Guitar getting buried in the mix? How to use post-EQ to keep your favorite distortion](https://www.youtube.com/watch?v=GrcqfwSRNhU) |  | — |
 | 2 | [New Found Glory - All Downhill From Here \| Guitar Cover by Yuuki-T](https://www.youtube.com/watch?v=ZQqJ8zl79SU) | COVER | — |
-| 3 | [Green Day - Basket Case \| Guitar Cover by Yuuki-T](https://www.youtube.com/watch?v=C2nWJkchG3o) | PUNK COVER | — |
+| 3 | [Green Day - Basket Case \| Guitar Cover by Yuuki-T](https://www.youtube.com/watch?v=C2nWJkchG3o) | PUNK COVER | ✅ Green Day — Basket Case |
 | 4 | [【TAB】New Found Glory - All Downhill From Here \| Guitar Cover by Yuuki-T](https://www.youtube.com/watch?v=jjhPypulC8I) | TAB COVER | — |
 | 5 | [Green Day - When I Come Around [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=xbjSDSK7f8I) | PUNK COVER | ✅ Green Day — When I Come Around |
 | 6 | [Bad Religion - Punk Rock Song [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=giejVK65wts) | PUNK COVER | — |
@@ -96,13 +96,13 @@
 | 88 | [Almost Said It — Minimal R&B BeatMaking w/ Breathy Male Vocal \| Logic Pro](https://www.youtube.com/watch?v=Xa1gKYRc2bc) |  | — |
 | 89 | [Waves L4 Ultramaximizer Review! A thorough explanation of the auto-optimizing limiter](https://www.youtube.com/watch?v=4uCK4BXavBU) |  | — |
 | 90 | [Rainy City Nights — Lo-Fi R&B BeatMaking w/ Breathy Male Vocal \| Logic Pro](https://www.youtube.com/watch?v=X3q4Avq19X0) |  | — |
-| 91 | [【TAB】Green Day - Hitchin' A Ride [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=oUB8mU1mw4Y) | TAB PUNK COVER | — |
+| 91 | [【TAB】Green Day - Hitchin' A Ride [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=oUB8mU1mw4Y) | TAB PUNK COVER | ✅ Green Day — Hitchin' A Ride |
 | 92 | [【Logic Pro】Apple Loopsの1ループで“揺れる”チルビート｜ビートメイキング](https://www.youtube.com/watch?v=Pn2NKdhAsSo) |  | — |
 | 93 | [【TAB】MxPx - My Life Story [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=C0xIfSDAf68) | TAB PUNK COVER | — |
 | 94 | [ひとりで音楽を楽しむ僕が7年前の自分とONE OK ROCKのキミシダイ列車を演奏](https://www.youtube.com/watch?v=0j6-iwsfC4I) |  | — |
 | 95 | [【初心者OK】Logic Proでエレピ1ループ→チルビート完成｜Spliceフル活用](https://www.youtube.com/watch?v=88_hYAR4PrQ) |  | — |
 | 96 | [【TAB】Green Day - 99 Revolutions [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=oyHy1mukqTE) | TAB PUNK COVER | — |
-| 97 | [【TAB】Green Day - Basket Case [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=s2sio6IxAks) | TAB PUNK COVER | — |
+| 97 | [【TAB】Green Day - Basket Case [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=s2sio6IxAks) | TAB PUNK COVER | ✅ Green Day — Basket Case |
 | 98 | [[Logic Pro] Beginner friendly! Make retro-style beats with Tape Delay and Bitcrusher](https://www.youtube.com/watch?v=sydrGGLSvnk) |  | — |
 | 99 | [ひとりで音楽を楽しむ僕が8年前の自分とONE OK ROCKのRe:makeを演奏](https://www.youtube.com/watch?v=TH3Qwe-y2ZQ) |  | — |
 | 100 | [【Logic Pro】Session Player×Apple Loopsで沁みるChill R&Bビートメイク](https://www.youtube.com/watch?v=mtWjwgGsNOY) |  | — |
@@ -127,7 +127,7 @@
 | 119 | [ひとりで音楽を楽しむ僕が4年前の自分とGLAYのa Boy～ずっと忘れない～を演奏](https://www.youtube.com/watch?v=drC5kBKC21I) |  | — |
 | 120 | [【Logic Pro】純正ディレイで“映えるボーカル”を作る３大テクニック](https://www.youtube.com/watch?v=FJ6CQ9pQXrI) |  | — |
 | 121 | [【TAB】Sum 41 - In Too Deep [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=NxaOmjfmmac) | TAB ALT COVER | — |
-| 122 | [【TAB】Green Day - Welcome To Paradise [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=IeRbJ8rLn4U) | TAB PUNK COVER | — |
+| 122 | [【TAB】Green Day - Welcome To Paradise [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=IeRbJ8rLn4U) | TAB PUNK COVER | ✅ Green Day — Welcome To Paradise |
 | 123 | [【TAB】Sum 41 - No Reason [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=ZtwtaZUgeZI) | TAB ALT COVER | — |
 | 124 | [【初心者必見】Logic Proの新リバーブQuantec Room Simulatorの使い方と音作り術](https://www.youtube.com/watch?v=jMnT6An2g-8) |  | — |
 | 125 | [【TAB】Sum 41 - Still Waiting [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=mS4ZQl3Orfk) | TAB ALT COVER | — |
@@ -212,7 +212,7 @@
 | 204 | [私が愛用しているBIAS FX 2 Marshall JTM45の魅力と音作りのポイントを解説します](https://www.youtube.com/watch?v=rF8R7rQno4I) |  | — |
 | 205 | [【TAB】Green Day - Holiday [GUITAR COVER] by Yuuki-T](https://www.youtube.com/watch?v=DhdMY3Ef5k8) | TAB PUNK COVER | ✅ Green Day — Holiday |
 | 206 | [美しさと激しさで存在感アップ！Waves Magma BB Tubesの魅力と使いどころを解説します](https://www.youtube.com/watch?v=uDUfZFKWErY) |  | — |
-| 207 | [【TAB】Green Day - Nuclear Family [GUITAR COVER] by Yuuki-T](https://www.youtube.com/watch?v=lgjDw8CTjTE) | TAB PUNK COVER | — |
+| 207 | [【TAB】Green Day - Nuclear Family [GUITAR COVER] by Yuuki-T](https://www.youtube.com/watch?v=lgjDw8CTjTE) | TAB PUNK COVER | ✅ Green Day — Nuclear Family |
 | 208 | [私が愛用しているBIAS FX 2 Matchless DC30の魅力と音作りのポイントを解説します](https://www.youtube.com/watch?v=KlJLB8XAq4I) |  | — |
 | 209 | [驚くほどシンプルなのに音楽的！！WAVES Magma Tube Channel Stripの魅力を解説します](https://www.youtube.com/watch?v=ry7dUrfuLZA) |  | — |
 | 210 | [【TAB】The Offspring - Self Esteem [GUITAR COVER] by Yuuki-T](https://www.youtube.com/watch?v=-crsGKemj9w) | TAB PUNK COVER | — |
@@ -294,7 +294,7 @@
 | 286 | [ギターの音が良くなるWavesプラグイン教えます！](https://www.youtube.com/watch?v=LLvUlxsrWEA) |  | — |
 | 287 | [【BIAS FX 2】JUDY AND MARY - Over Drive風ギターサウンドを鳴らしてみよう](https://www.youtube.com/watch?v=-csfbmgaDgE) |  | — |
 | 288 | [ドラムの音作りやミキシングに役立つWavesプラグイン教えます！](https://www.youtube.com/watch?v=xq-bc2TWZWY) |  | — |
-| 289 | [Green Day - Basket Case [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=WsKNBB22dE8) | PUNK COVER | — |
+| 289 | [Green Day - Basket Case [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=WsKNBB22dE8) | PUNK COVER | ✅ Green Day — Basket Case |
 | 290 | [Green Day - 99 Revolutions [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=28oiEZcpcs0) | PUNK COVER | — |
 | 291 | [誰でも簡単にマスタリングできるWavesプラグイン教えます！](https://www.youtube.com/watch?v=ormwD3nVERM) |  | — |
 | 292 | [【BIAS FX 2】BOOWYギターサウンドを作ってみよう【B BLUE】](https://www.youtube.com/watch?v=6Odtj0-z98s) |  | — |
@@ -455,7 +455,7 @@
 | 447 | [ONE OK ROCK - Nothing Helps[GUITAR COVER] [INSTRUMENTAL COVER] with SOLO by Yuuki-T](https://www.youtube.com/watch?v=tlZLxWfsfGs) | COVER | — |
 | 448 | [SUM 41 - In Too Deep[GUITAR COVER] [INSTRUMENTAL COVER] with SOLO by Yuuki-T](https://www.youtube.com/watch?v=ZcJRskqnrhc) | ALT COVER | — |
 | 449 | [Orianthi - What's It Gonna Be[GUITAR COVER] [INSTRUMENTAL COVER] with SOLO by Yuuki-T](https://www.youtube.com/watch?v=no_VdB8xI3Y) | COVER | — |
-| 450 | [Green Day - Welcome To Paradise[GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=dFtD_j66r-o) | PUNK COVER | — |
+| 450 | [Green Day - Welcome To Paradise[GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=dFtD_j66r-o) | PUNK COVER | ✅ Green Day — Welcome To Paradise |
 | 451 | [Beat Making - Sweet Piano Chord Progression with Komplete Kontrol + Maschine](https://www.youtube.com/watch?v=bBPAb8ZDfmc) |  | — |
 | 452 | [Loop Sample Beat Making from Splice](https://www.youtube.com/watch?v=WM1mshHoi3M) |  | — |
 | 453 | [Buckcherry - Dead Again[GUITAR COVER] [INSTRUMENTAL COVER] with SOLO by Yuuki-T](https://www.youtube.com/watch?v=aZchmRxLdDs) | COVER | — |

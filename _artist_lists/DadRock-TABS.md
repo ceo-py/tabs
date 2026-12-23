@@ -26,7 +26,7 @@
 | 20 | AC/DC | 40 | ✅ 1 |
 | 21 | Slayer | 40 | — |
 | 22 | RATT | 39 | — |
-| 23 | Green Day | 38 | ✅ 2 |
+| 23 | Green Day | 38 | ✅ 13 |
 | 24 | Motorhead | 38 | — |
 | 25 | Heart | 37 | ✅ 1 |
 | 26 | Bon Jovi | 37 | ✅ 5 |

@@ -25,8 +25,8 @@
 | 17 | [How to Play Just Like This by Limp Bizkit - Bass Guitar Tutorial (Scrolling Tab)](https://www.youtube.com/watch?v=RnTrBcS3KWQ) | TAB METAL BASS COVER | — |
 | 18 | [How to Play I'm With Stupid by Static-X - Guitar Tutorial (Scrolling Tab)](https://www.youtube.com/watch?v=y0UMkP0pnxQ) | TAB COVER | — |
 | 19 | [How to Play I'm With Stupid by Static-X - Bass Guitar Tutorial (Scrolling Tab)](https://www.youtube.com/watch?v=8_ALqZmVUsQ) | TAB BASS COVER | — |
-| 20 | [How to Play Hitchin' a Ride by Green Day - Guitar Tutorial (Scrolling Tab)](https://www.youtube.com/watch?v=PDBL-Vp9JuM) | TAB PUNK COVER | — |
-| 21 | [How to Play Hitchin' a Ride by Green Day - Bass Guitar Tutorial (Scrolling Tab)](https://www.youtube.com/watch?v=WPgWUZJCyt0) | TAB PUNK BASS COVER | — |
+| 20 | [How to Play Hitchin' a Ride by Green Day - Guitar Tutorial (Scrolling Tab)](https://www.youtube.com/watch?v=PDBL-Vp9JuM) | TAB PUNK COVER | ✅ Green Day — Hitchin' A Ride |
+| 21 | [How to Play Hitchin' a Ride by Green Day - Bass Guitar Tutorial (Scrolling Tab)](https://www.youtube.com/watch?v=WPgWUZJCyt0) | TAB PUNK BASS COVER | ✅ Green Day — Hitchin' A Ride |
 | 22 | [How to Play No Excuses by Alice In Chains - Guitar Tutorial (Scrolling Tab)](https://www.youtube.com/watch?v=eL2-aVi6lU0) | TAB GRUNGE ALT COVER | — |
 | 23 | [How to Play No Excuses by Alice In Chains - Bass Guitar Tutorial (Scrolling Tab)](https://www.youtube.com/watch?v=85E5u0VleNM) | TAB GRUNGE ALT BASS COVER | — |
 | 24 | [How to Play Hate To Say I Told You So by The Hives - Guitar Tutorial (Scrolling Tab)](https://www.youtube.com/watch?v=nDTPOolU8v0) | TAB COVER | — |

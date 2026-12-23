@@ -20,7 +20,7 @@
 | 14 | Kiss | 4 | ✅ 1 |
 | 15 | Guns N' Roses | 4 | — |
 | 16 | Red Hot Chili Peppers | 4 | ✅ 1 |
-| 17 | Green Day | 3 | ✅ 1 |
+| 17 | Green Day | 3 | ✅ 2 |
 | 18 | Radiohead | 3 | ✅ 1 |
 | 19 | Rage Against Machine | 3 | — |
 | 20 | Deep Purple | 3 | — |

@@ -4,7 +4,7 @@
 
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
-| 1 | Green Day | 14 | ✅ 1 |
+| 1 | Green Day | 14 | ✅ 8 |
 | 2 | Social Distortion | 9 | — |
 | 3 | NOFX | 9 | — |
 | 4 | Pennywise | 8 | — |

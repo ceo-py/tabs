@@ -1,0 +1,68 @@
+[
+ {
+  "song": "Letterbomb",
+  "id": "z22tDuAbAc0",
+  "title": "Green Day - Letterbomb |Guitar Cover| |Tab|",
+  "channel": "Steven Perrone",
+  "views": 51717,
+  "flags": "TAB PUNK COVER",
+  "out": "out_gz/Green-Day-Letterbomb.png",
+  "ns": "b",
+  "spec": "b26b_spec/z22tDuAbAc0.json"
+ },
+ {
+  "song": "Waiting",
+  "id": "JFPhk1xDn7o",
+  "title": "Green Day - Waiting |Guitar Cover| |Tab|",
+  "channel": "Steven Perrone",
+  "views": 43350,
+  "flags": "TAB PUNK COVER",
+  "out": "out_gz/Green-Day-Waiting.png",
+  "ns": "b",
+  "spec": "b26b_spec/JFPhk1xDn7o.json"
+ },
+ {
+  "song": "Nice Guys Finish Last",
+  "id": "i1rg72EAazc",
+  "title": "Green Day - Nice Guys Finish Last |Guitar Cover| |Tab|",
+  "channel": "Steven Perrone",
+  "views": 20182,
+  "flags": "TAB PUNK COVER",
+  "out": "out_gz/Green-Day-Nice-Guys-Finish-Last.png",
+  "ns": "b",
+  "spec": "b26b_spec/i1rg72EAazc.json"
+ },
+ {
+  "song": "Having a Blast",
+  "id": "jgifyoRYFzw",
+  "title": "Learn Green Day's \"Having a Blast\" on Guitar! (Tab Included)",
+  "channel": "Steven Perrone",
+  "views": 9661,
+  "flags": "TAB PUNK",
+  "out": "out_gz/Green-Day-Having-a-Blast.png",
+  "ns": "b",
+  "spec": "b26b_spec/jgifyoRYFzw.json"
+ },
+ {
+  "song": "Burnout",
+  "id": "Mw_jXS2xXRQ",
+  "title": "Green Day - Burnout (Guitar Cover + TAB on Screen)",
+  "channel": "Eu Toco Punk Assim",
+  "views": 12120,
+  "flags": "TAB PUNK COVER",
+  "out": "out_gz/Green-Day-Burnout.png",
+  "ns": "b",
+  "spec": "b26b_spec/Mw_jXS2xXRQ.json"
+ },
+ {
+  "song": "Pulling Teeth",
+  "id": "QNYTN49DaAk",
+  "title": "Green Day - Pulling Teeth (Guitar Cover + TAB on Screen)",
+  "channel": "Eu Toco Punk Assim",
+  "views": 4353,
+  "flags": "TAB PUNK COVER",
+  "out": "out_gz/Green-Day-Pulling-Teeth.png",
+  "ns": "b",
+  "spec": "b26b_spec/QNYTN49DaAk.json"
+ }
+]

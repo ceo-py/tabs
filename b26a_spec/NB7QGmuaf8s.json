@@ -1,0 +1,44 @@
+{
+ "title": "WELCOME TO PARADISE",
+ "subtitle": "Green Day  ·  Tabs  ·  Dotti Brothers",
+ "source": "Dotti Brothers",
+ "tag": "Tabs",
+ "out": "out_gz/Green-Day-Welcome-To-Paradise.png",
+ "panels": [
+  {
+   "label": "TAB  ·  eb Bb Gb Db Ab Eb",
+   "t": 15,
+   "bbox": [
+    0,
+    840,
+    1400,
+    240
+   ],
+   "png": "frames/b26a_NB7QGmuaf8s/p_a.png"
+  },
+  {
+   "label": "TAB  ·  eb Bb Gb Db Ab Eb  ·  CONTINUED",
+   "t": 95,
+   "bbox": [
+    0,
+    840,
+    1400,
+    240
+   ],
+   "png": "frames/b26a_NB7QGmuaf8s/p_b.png"
+  },
+  {
+   "label": "TAB  ·  eb Bb Gb Db Ab Eb  ·  P.M. RHYTHM",
+   "t": 150,
+   "bbox": [
+    0,
+    824,
+    1400,
+    256
+   ],
+   "png": "frames/b26a_NB7QGmuaf8s/p_c.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video",
+ "diagram": "DIAGRAM"
+}

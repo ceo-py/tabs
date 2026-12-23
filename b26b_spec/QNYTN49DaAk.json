@@ -1,0 +1,15 @@
+{
+ "title": "PULLING TEETH",
+ "subtitle": "Green Day  ·  Tabs  ·  Eu Toco Punk Assim",
+ "source": "Eu Toco Punk Assim",
+ "tag": "Tabs",
+ "out": "out_gz/Green-Day-Pulling-Teeth.png",
+ "panels": [
+  {"label": "SONG INFO", "t": 5, "bbox": [1120, 20, 560, 140], "png": "frames/b26b_QNYTN49DaAk/p_info.png", "zoom": 2},
+  {"label": "TAB", "t": 30, "bbox": [0, 956, 960, 124], "png": "frames/b26b_QNYTN49DaAk/p_tab1.png", "zoom": 2},
+  {"label": "TAB (CONT.)", "t": 105, "bbox": [0, 956, 960, 124], "png": "frames/b26b_QNYTN49DaAk/p_tab2.png", "zoom": 2},
+  {"label": "TAB (CONT. 2)", "t": 130, "bbox": [0, 956, 960, 124], "png": "frames/b26b_QNYTN49DaAk/p_tab3.png", "zoom": 2}
+ ],
+ "note": "Chords: not shown in the video - TAB notation only   Strumming: not shown in the video   On screen: the title card reads Band: Green Day, Song: Pulling Teeth, Album: Dookie (1994)   Layout: the performance video plays above a TAB sheet scrolling across the bottom of the frame with fret numbers 4, 5, 6, 2, 1 and 0",
+ "diagram": "DIAGRAM"
+}

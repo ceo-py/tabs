@@ -1,0 +1,33 @@
+{
+ "title": "FATHER OF ALL",
+ "subtitle": "Green Day  ·  Tabs  ·  Dotti Brothers",
+ "source": "Dotti Brothers",
+ "tag": "Tabs",
+ "out": "out_gz/Green-Day-Father-Of-All.png",
+ "panels": [
+  {
+   "label": "TAB  ·  e B G D A E",
+   "t": 65,
+   "bbox": [
+    0,
+    844,
+    1400,
+    236
+   ],
+   "png": "frames/b26a_OUnDtlZ2IQQ/p_a.png"
+  },
+  {
+   "label": "TAB  ·  e B G D A E  ·  CONTINUED",
+   "t": 145,
+   "bbox": [
+    0,
+    844,
+    1400,
+    236
+   ],
+   "png": "frames/b26a_OUnDtlZ2IQQ/p_b.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video",
+ "diagram": "DIAGRAM"
+}

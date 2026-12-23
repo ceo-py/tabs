@@ -1,0 +1,39 @@
+{
+ "title": "BRAIN STEW",
+ "subtitle": "Green Day  ·  Tabs + Chords  ·  Matt Ten",
+ "source": "Matt Ten",
+ "tag": "Tabs + Chords",
+ "out": "out_gz/Green-Day-Brain-Stew.png",
+ "panels": [
+  {
+   "label": "SONG - BRAIN STEW (GREEN DAY)",
+   "t": 10,
+   "bbox": [728, 6, 528, 38],
+   "png": "frames/b26d_GoaJD_Xyr1w/p_title.png",
+   "zoom": 2
+  },
+  {
+   "label": "HALF STEP DOWN Tuning",
+   "t": 10,
+   "bbox": [898, 358, 348, 40],
+   "png": "frames/b26d_GoaJD_Xyr1w/p_tuning.png",
+   "zoom": 2
+  },
+  {
+   "label": "PART 1",
+   "t": 10,
+   "bbox": [200, 400, 1040, 320],
+   "png": "frames/b26d_GoaJD_Xyr1w/p_part1.png",
+   "zoom": 2
+  },
+  {
+   "label": "PART 2",
+   "t": 40,
+   "bbox": [112, 404, 1168, 316],
+   "png": "frames/b26d_GoaJD_Xyr1w/p_part2.png",
+   "zoom": 2
+  }
+ ],
+ "note": "Chords: A5, G5, F#5, F5, E5   Strumming: downstroke and upstroke marks printed under the TAB staff, both stroke types used through the part   On screen: the title SONG - BRAIN STEW (GREEN DAY), the note HALF STEP DOWN Tuning and the section titles PART 1 and PART 2   Layout: standard notation above the TAB staff, both printed over the lesson video",
+ "diagram": "LETTERS"
+}

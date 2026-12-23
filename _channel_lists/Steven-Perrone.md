@@ -103,10 +103,10 @@
 | 95 | [XVive U6 Wireless Mic Review: Tiny Size, BIG Sound! @Xvive](https://www.youtube.com/watch?v=Kw0uuwTYs48) |  | — |
 | 96 | [Learn to Play: Marilyn Manson - Use Your Fist and Not Your Mouth (Guitar Tabs)](https://www.youtube.com/watch?v=LRfkYqNwM-o) | TAB METAL | — |
 | 97 | [This $400 Harley Benton SOUNDS Like a $2000 Metallica Guitar!](https://www.youtube.com/watch?v=eGE6WLsCEVg) | METAL | — |
-| 98 | [Learn Green Day's "Having a Blast" on Guitar! (Tab Included)](https://www.youtube.com/watch?v=jgifyoRYFzw) | TAB PUNK | — |
+| 98 | [Learn Green Day's "Having a Blast" on Guitar! (Tab Included)](https://www.youtube.com/watch?v=jgifyoRYFzw) | TAB PUNK | ✅ Green Day — Having a Blast |
 | 99 | [Lindemann - That's My Heart (Guitar Cover) \| TAB Tutorial](https://www.youtube.com/watch?v=xi8lyNFZkw4) | TAB METAL CLASSIC COVER | — |
 | 100 | [Harley Benton SC-500: The Poor Man’s Les Paul? @Harley Benton@KraftGeek](https://www.youtube.com/watch?v=yWdkDd7nKA4) |  | — |
-| 101 | [Green Day - Welcome to Paradise (Guitar Cover) \| Easy TAB Tutorial!](https://www.youtube.com/watch?v=9jzMvV-hrNY) | TAB PUNK COVER | — |
+| 101 | [Green Day - Welcome to Paradise (Guitar Cover) \| Easy TAB Tutorial!](https://www.youtube.com/watch?v=9jzMvV-hrNY) | TAB PUNK COVER | ✅ Green Day — Welcome To Paradise |
 | 102 | [Daron Malakian - Stoner Hate Guitar Cover \| Scars On Broadway (TAB)](https://www.youtube.com/watch?v=iDPWtjSsp5E) | TAB COVER | — |
 | 103 | [This Guitar Has a SPEAKER?! Enya Sonic Metal Review @enyamusicglobal](https://www.youtube.com/watch?v=FSUgkePRl1s) |  | — |
 | 104 | [System of a Down - Honey \|Guitar Cover\| \|Tab\| DROP C](https://www.youtube.com/watch?v=8z7GSI_kJfs) | TAB METAL COVER | — |
@@ -133,14 +133,14 @@
 | 125 | [Eisbrecher - Zwischen Uns \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=Nt5oZQO5xtk) | TAB COVER | — |
 | 126 | [System of a Down - Radio/Video \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=lzIgs3_n60w) | TAB METAL COVER | — |
 | 127 | [I Tried Metal on a Hollow Body Guitar and Here's What Happened - Ibanez Artcore AS 53 TF Review](https://www.youtube.com/watch?v=ND1wT_fTO1k) |  | — |
-| 128 | [Green Day - Brain Stew \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=3OoGVyf9kio) | TAB PUNK COVER | — |
+| 128 | [Green Day - Brain Stew \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=3OoGVyf9kio) | TAB PUNK COVER | ✅ Green Day — Brain Stew |
 | 129 | [Emigrate - I Have a Dream \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=VpbWMpgFtDw) | TAB METAL COVER | — |
 | 130 | [WARNING Don't Upgrade Your Ibanez Iceman Without THIS! @Guyker](https://www.youtube.com/watch?v=Nxus0Q1gjXY) |  | — |
 | 131 | [Till Lindemann - Lecker \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=QBx60KTN59s) | TAB METAL COVER | — |
 | 132 | [Fozzy - Judas \|Guitar Cover\| \|Tab\| \|Tutorial\|](https://www.youtube.com/watch?v=7wq2DnoPud0) | TAB METAL COVER | — |
 | 133 | [Is This The BEST Budget Guitar of 2024? Ibanez Grg121Sp Review @Ibanez Guitar](https://www.youtube.com/watch?v=6udpUyL7-og) |  | — |
 | 134 | [Limp Bizkit - Take A Look Around \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=pAzY83i9Yts) | TAB METAL COVER | — |
-| 135 | [Green Day - Waiting \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=JFPhk1xDn7o) | TAB PUNK COVER | — |
+| 135 | [Green Day - Waiting \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=JFPhk1xDn7o) | TAB PUNK COVER | ✅ Green Day — Waiting |
 | 136 | [Lindemann - Fat \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=rF_gv8g25hg) | TAB METAL COVER | — |
 | 137 | [Harley Benton Victory Bk Classic Series Review - Top or Flop? @Harley Benton](https://www.youtube.com/watch?v=xiNntnmBSm4) |  | — |
 | 138 | [Misfits - Dig Up Her Bones \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=y20n1bCVRIE) | TAB PUNK COVER | — |
@@ -187,7 +187,7 @@
 | 179 | [Slipknot - Custer \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=O10apWbbGDo) | TAB METAL COVER | — |
 | 180 | [Lindemann - G-Spot Michael \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=RhrSLljzGyg) | TAB METAL COVER | — |
 | 181 | [Nachtblut - Meine Grausamkeit Kennt Keine Grenzen \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=D34F_GKEje4) | TAB COVER | — |
-| 182 | [Green Day - Nice Guys Finish Last \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=i1rg72EAazc) | TAB PUNK COVER | — |
+| 182 | [Green Day - Nice Guys Finish Last \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=i1rg72EAazc) | TAB PUNK COVER | ✅ Green Day — Nice Guys Finish Last |
 | 183 | [Rammstein - Roter Sand \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=hcZz0pzx2V4) | TAB METAL COVER | — |
 | 184 | [System of a Down - Friik \|Guitar Cover\| \|Tab\| Drop C](https://www.youtube.com/watch?v=X2E5Ra5fPe8) | TAB METAL COVER | — |
 | 185 | [Gojira - Stranded \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=pWX2egnMWpE) | TAB COVER | — |
@@ -324,7 +324,7 @@
 | 316 | [System of a Down - Thetawaves \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=TxOaKMIjp60) | TAB METAL COVER | — |
 | 317 | [Rammstein - Amour \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=fVk18i2rXqE) | TAB METAL COVER | — |
 | 318 | [Five Finger Death Punch - Welcome To The Circus \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=oJUCAaeAi5k) | TAB COVER | — |
-| 319 | [Green Day - Letterbomb \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=z22tDuAbAc0) | TAB PUNK COVER | — |
+| 319 | [Green Day - Letterbomb \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=z22tDuAbAc0) | TAB PUNK COVER | ✅ Green Day — Letterbomb |
 | 320 | [Rammstein - Ohne Dich \|Guitar & Bass Cover\| \|Tab\|](https://www.youtube.com/watch?v=hhyiSkyswng) | TAB METAL BASS COVER | — |
 | 321 | [Daron Malakian and Scars on Broadway - Lives \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=2b1FZrh2MHg) | TAB COVER | — |
 | 322 | [Hatebreed - Destroy Everything \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=4AwFITKzoSQ) | TAB METAL COVER | — |

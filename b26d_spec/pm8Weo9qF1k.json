@@ -1,0 +1,25 @@
+{
+ "title": "DILEMMA",
+ "subtitle": "Green Day  ·  Tabs  ·  Rockin Tabs",
+ "source": "Rockin Tabs",
+ "tag": "Tabs",
+ "out": "out_gz/Green-Day-Dilemma.png",
+ "panels": [
+  {
+   "label": "TAB",
+   "t": 25,
+   "bbox": [0, 810, 960, 270],
+   "png": "frames/b26d_pm8Weo9qF1k/p_tab1.png",
+   "zoom": 2
+  },
+  {
+   "label": "TAB (CONT.)",
+   "t": 160,
+   "bbox": [0, 810, 960, 270],
+   "png": "frames/b26d_pm8Weo9qF1k/p_tab2.png",
+   "zoom": 2
+  }
+ ],
+ "note": "Chords: not shown in the video - TAB notation only   Strumming: not shown in the video   On screen: a TAB staff with the notes on the lower three strings, numbered bars 11, 12, 81 and 82, fret numbers 0, 5, 7 and 9 and rhythm stems with beams   Layout: the lesson video plays in the upper part of the frame, the TAB sheet scrolls across the bottom",
+ "diagram": "DIAGRAM"
+}

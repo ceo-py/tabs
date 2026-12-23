@@ -95,7 +95,7 @@
 | 87 | [1973 / Bruno E. l (No Copyrights - Licence Free Music)](https://www.youtube.com/watch?v=Ki9GKbLVuZc) |  | — |
 | 88 | [Love Me Do - Guitar and Bass Cover with Vocals, Drums and Harmonica Backing Track](https://www.youtube.com/watch?v=Pb9NYH76cJE) | BASS COVER | — |
 | 89 | [Young Lust - Pink Floyd l Drum Practice & Solo](https://www.youtube.com/watch?v=Dulyn11MD6s) | CLASSIC | — |
-| 90 | [Simple Basket Case Guitar Cover l Vocals, Bass and Drums Backing Track - Green Day](https://www.youtube.com/watch?v=hUOa3L6KiQk) | PUNK BASS COVER | — |
+| 90 | [Simple Basket Case Guitar Cover l Vocals, Bass and Drums Backing Track - Green Day](https://www.youtube.com/watch?v=hUOa3L6KiQk) | PUNK BASS COVER | ✅ Green Day — Basket Case |
 | 91 | [Let´s Lynch the Landlord Bass and Solo](https://www.youtube.com/watch?v=h5cDRB_LK8U) | BASS | — |
 | 92 | [Californication / RHCP Cover - With Solo](https://www.youtube.com/watch?v=bAfpQRa-nWs) | ALT COVER | — |
 | 93 | [Wicked Things With Enhanced Bass / Quincas Moreira (No Copyrights - Música Sem Direitos Autorais)](https://www.youtube.com/watch?v=fdTPy8N8sEU) | BASS | — |

@@ -1,0 +1,66 @@
+{
+ "title": "BANG BANG",
+ "subtitle": "Green Day  ·  Tabs  ·  GuitarZero2Hero",
+ "source": "GuitarZero2Hero",
+ "tag": "Tabs",
+ "out": "out_gz/Green-Day-Bang-Bang.png",
+ "panels": [
+  {
+   "label": "INTRO",
+   "t": 120,
+   "bbox": [
+    990,
+    172,
+    930,
+    294
+   ],
+   "png": "frames/b26a_jBqMVslqNVE/p_a.png"
+  },
+  {
+   "label": "VERSE 1",
+   "t": 420,
+   "bbox": [
+    516,
+    174,
+    1404,
+    450
+   ],
+   "png": "frames/b26a_jBqMVslqNVE/p_b.png"
+  },
+  {
+   "label": "CHORUS 1",
+   "t": 540,
+   "bbox": [
+    516,
+    174,
+    1404,
+    450
+   ],
+   "png": "frames/b26a_jBqMVslqNVE/p_c.png"
+  },
+  {
+   "label": "BRIDGE PART 1",
+   "t": 900,
+   "bbox": [
+    990,
+    156,
+    930,
+    450
+   ],
+   "png": "frames/b26a_jBqMVslqNVE/p_d.png"
+  },
+  {
+   "label": "BRIDGE PART 2",
+   "t": 1140,
+   "bbox": [
+    542,
+    174,
+    1378,
+    450
+   ],
+   "png": "frames/b26a_jBqMVslqNVE/p_e.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: D DUDUDUDUDU UDU   D D DUDU UD DUDU   DUDUDUDUDUD   D D DUDU   D DUD D",
+ "diagram": "DIAGRAM"
+}

@@ -8,7 +8,7 @@
 | 2 | Ramones | 21 | — |
 | 3 | NOFX | 12 | — |
 | 4 | Interrupters | 8 | — |
-| 5 | Green Day | 7 | ✅ 2 |
+| 5 | Green Day | 7 | ✅ 5 |
 | 6 | Clash | 6 | — |
 | 7 | Operation Ivy | 6 | — |
 | 8 | Descendents | 6 | — |

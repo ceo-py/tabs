@@ -38,7 +38,7 @@
 | 32 | Before You Accuse Me | 1 | — |
 | 33 | dio | 1 | ✅ 1 |
 | 34 | Strange Brew Cream | 1 | — |
-| 35 | Green Day | 1 | — |
+| 35 | Green Day | 1 | ✅ 1 |
 | 36 | Blur | 1 | — |
 | 37 | Can't Stop RHCP | 1 | — |
 | 38 | NOFX | 1 | — |

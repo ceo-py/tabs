@@ -4,9 +4,9 @@
 
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
-| 1 | + | 80 | ✅ 8 |
+| 1 | + | 80 | ✅ 9 |
 | 2 | BASSLESS BACKING TRACK + | 57 | ✅ 7 |
-| 3 | GUITARLESS BACKING TRACK + | 46 | ✅ 6 |
+| 3 | GUITARLESS BACKING TRACK + | 46 | ✅ 7 |
 | 4 | PROGRESSION + | 19 | ✅ 4 |
 | 5 | DRUMLESS BACKING TRACK + | 10 | ✅ 3 |
 | 6 | BACKING TRACK + | 4 | — |

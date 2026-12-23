@@ -1,0 +1,32 @@
+{
+ "title": "LONGVIEW",
+ "subtitle": "Green Day  ·  Tabs  ·  Eu Toco Punk Assim",
+ "source": "Eu Toco Punk Assim",
+ "tag": "Tabs",
+ "out": "out_gz/Green-Day-Longview.png",
+ "panels": [
+  {
+   "label": "SONG INFO",
+   "t": 5,
+   "bbox": [1120, 20, 560, 140],
+   "png": "frames/b26d_m6Nx9WWehmM/p_info.png",
+   "zoom": 2
+  },
+  {
+   "label": "TAB",
+   "t": 60,
+   "bbox": [0, 960, 960, 120],
+   "png": "frames/b26d_m6Nx9WWehmM/p_tab1.png",
+   "zoom": 2
+  },
+  {
+   "label": "TAB (CONT.)",
+   "t": 200,
+   "bbox": [0, 960, 960, 120],
+   "png": "frames/b26d_m6Nx9WWehmM/p_tab2.png",
+   "zoom": 2
+  }
+ ],
+ "note": "Chords: not shown in the video - TAB notation only   Strumming: not shown in the video   On screen: the title card reads Band: Green Day, Song: Longview, Album: Dookie (1994)   Layout: the performance video plays in the upper part of the frame, the 6-string TAB sheet scrolls across the bottom with fret numbers 5, 7 and 9 and ghost notes in brackets",
+ "diagram": "DIAGRAM"
+}

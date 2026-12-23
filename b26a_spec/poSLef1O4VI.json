@@ -1,0 +1,66 @@
+{
+ "title": "BASKET CASE",
+ "subtitle": "Green Day  ·  Tabs  ·  Rock Factory",
+ "source": "Rock Factory",
+ "tag": "Tabs",
+ "out": "out_gz/Green-Day-Basket-Case.png",
+ "panels": [
+  {
+   "label": "Intro - Verse 1",
+   "t": 15,
+   "bbox": [
+    60,
+    760,
+    1040,
+    320
+   ],
+   "png": "frames/b26a_poSLef1O4VI/p_a.png"
+  },
+  {
+   "label": "Chorus",
+   "t": 35,
+   "bbox": [
+    60,
+    760,
+    1040,
+    320
+   ],
+   "png": "frames/b26a_poSLef1O4VI/p_b.png"
+  },
+  {
+   "label": "Verse 2",
+   "t": 60,
+   "bbox": [
+    560,
+    760,
+    1040,
+    320
+   ],
+   "png": "frames/b26a_poSLef1O4VI/p_c.png"
+  },
+  {
+   "label": "Interlude",
+   "t": 115,
+   "bbox": [
+    60,
+    760,
+    1040,
+    320
+   ],
+   "png": "frames/b26a_poSLef1O4VI/p_d.png"
+  },
+  {
+   "label": "Outro",
+   "t": 162,
+   "bbox": [
+    0,
+    760,
+    1040,
+    320
+   ],
+   "png": "frames/b26a_poSLef1O4VI/p_e.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video",
+ "diagram": "DIAGRAM"
+}

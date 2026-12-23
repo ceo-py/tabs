@@ -41,7 +41,7 @@
 | 33 | [The Interrupters - White Noise \| Bass Cover With Tabs in the Video](https://www.youtube.com/watch?v=ZUmXVHD9yoY) | TAB BASS COVER | — |
 | 34 | [Anti-Flag - Bring Out Your Dead \| Bass Cover With Tabs in the Video](https://www.youtube.com/watch?v=uoob6gxMWJ8) | TAB PUNK BASS COVER | — |
 | 35 | [Choking Victim - 500 Channels \| Bass Cover With Tabs in the Video](https://www.youtube.com/watch?v=SGh1hiN2ujw) | TAB BASS COVER | — |
-| 36 | [Green Day - Burnout \| Midi Drum Track Cover](https://www.youtube.com/watch?v=CMeA6BPh-oY) | PUNK COVER | — |
+| 36 | [Green Day - Burnout \| Midi Drum Track Cover](https://www.youtube.com/watch?v=CMeA6BPh-oY) | PUNK COVER | ✅ Green Day — Burnout |
 | 37 | [Rancid - New Dress \| Midi Drum Track Cover](https://www.youtube.com/watch?v=0cllGvFhNU4) | PUNK COVER | — |
 | 38 | [Rancid - New Dress \| Bass Cover With Tabs in the Video](https://www.youtube.com/watch?v=XFrjgaBfFEM) | TAB PUNK BASS COVER | — |
 | 39 | [Green Day - Stuart and the Ave \| Midi Drum Track Cover](https://www.youtube.com/watch?v=qACUOtifJE8) | PUNK COVER | — |
@@ -59,7 +59,7 @@
 | 51 | [The Ramones - We're A Happy Family \| Bass Cover With Tabs in the Video](https://www.youtube.com/watch?v=Nr59d5hcH5U) | TAB PUNK BASS COVER | — |
 | 52 | [The Clash - London Calling \| Bass Cover With Tabs in the Video](https://www.youtube.com/watch?v=vokNsvKV200) | TAB PUNK BASS COVER | — |
 | 53 | [Vampire Weekend - A-Punk \| Bass Cover With Tabs in the Video](https://www.youtube.com/watch?v=Yw0XK9FUt6M) | TAB PUNK BASS COVER | — |
-| 54 | [Green Day - Burnout \| Bass Cover With Tabs in the Video](https://www.youtube.com/watch?v=nAInHZItpgs) | TAB PUNK BASS COVER | — |
+| 54 | [Green Day - Burnout \| Bass Cover With Tabs in the Video](https://www.youtube.com/watch?v=nAInHZItpgs) | TAB PUNK BASS COVER | ✅ Green Day — Burnout |
 | 55 | [Bad Manners - Inner London Violence \| Bass Cover With Tabs in the Video](https://www.youtube.com/watch?v=PHlCbUZD740) | TAB BASS COVER | — |
 | 56 | [Operation Ivy - The Crowd \| Bass Cover With Tabs in the Video](https://www.youtube.com/watch?v=22-E9t6sx3w) | TAB BASS COVER | — |
 | 57 | [Reel Big Fish - Brown Eyed Girl \| Bass Cover With Tabs in the Video](https://www.youtube.com/watch?v=69MK0QtbIsE) | TAB BASS COVER | — |
@@ -70,7 +70,7 @@
 | 62 | [Green Day - When I Come Around \| Bass Cover With Tabs in the Video (+Drum Track)](https://www.youtube.com/watch?v=6U2CNfI7j14) | TAB PUNK BASS COVER | ✅ Green Day — When I Come Around |
 | 63 | [Leftöver Crack - Gang Control \| Bass Cover With Tabs in the Video](https://www.youtube.com/watch?v=tqUgFHVTyq8) | TAB BASS COVER | — |
 | 64 | [Snot - Stoopid \| Bass Cover With Tabs in the Video](https://www.youtube.com/watch?v=5QrJIK9TtZY) | TAB BASS COVER | — |
-| 65 | [Green Day - Basket Case \| Bass Cover With Tabs in the Video](https://www.youtube.com/watch?v=hlSSijBqTU8) | TAB PUNK BASS COVER | — |
+| 65 | [Green Day - Basket Case \| Bass Cover With Tabs in the Video](https://www.youtube.com/watch?v=hlSSijBqTU8) | TAB PUNK BASS COVER | ✅ Green Day — Basket Case |
 | 66 | [Ramones - Pinhead \| Bass Cover With Tabs in the Video](https://www.youtube.com/watch?v=sdHv3_WoEsY) | TAB PUNK BASS COVER | — |
 | 67 | [Fender P Bass & Fender Jazz Bass Sound Comparison](https://www.youtube.com/watch?v=AWDlVwluweM) | BASS | — |
 | 68 | [Voodoo Glow Skulls - Charlie Brown \| Bass Cover With Tabs in the Video](https://www.youtube.com/watch?v=3sCDt_f7QZ4) | TAB BASS COVER | — |
@@ -274,7 +274,7 @@
 | 266 | [Quick Tab #1 \| Kansas - Carry on Wayward Son Bass Cover With Tabs in the Video](https://www.youtube.com/watch?v=ePb023MuKpU) | TAB CLASSIC BASS COVER | — |
 | 267 | [Rancid - Roots Radicals \| Bass Cover With Tabs in the Video](https://www.youtube.com/watch?v=WnmoheF4UdQ) | TAB PUNK BASS COVER | — |
 | 268 | [Iggy Pop - Lust for Life \| Bass Cover With Tabs in the Video](https://www.youtube.com/watch?v=gVBEDSya85c) | TAB BASS COVER | — |
-| 269 | [Green Day - She \| Bass Cover With Tabs in the Video](https://www.youtube.com/watch?v=qeIvwET4Ngg) | TAB PUNK BASS COVER | — |
+| 269 | [Green Day - She \| Bass Cover With Tabs in the Video](https://www.youtube.com/watch?v=qeIvwET4Ngg) | TAB PUNK BASS COVER | ✅ Green Day — She |
 | 270 | [The Rolling Stones - Paint it Black \| Bass Cover With Tabs in the Video](https://www.youtube.com/watch?v=F9IBVFyObXI) | TAB BASS COVER | ✅ The Rolling Stones — Paint It Black |
 | 271 | [The Beatles - I've Just Seen a Face \| Bass Cover With Tabs in the Video](https://www.youtube.com/watch?v=favUtlWIW8g) | TAB BASS COVER | — |
 | 272 | [The Clash - Death or Glory \| Bass Cover With Tabs in the Video](https://www.youtube.com/watch?v=ZNyuy1IjuKM) | TAB PUNK BASS COVER | — |

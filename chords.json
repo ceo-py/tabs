@@ -1610,6 +1610,17 @@
   "C",
   "Csus2"
  ],
+ "out_gz/Green-Day-2000-Light-Years-Away.png": [
+  "A#5",
+  "G5",
+  "F5",
+  "A5",
+  "Eb",
+  "Bb5",
+  "Bm",
+  "C5",
+  "Gm"
+ ],
  "out_gz/Green-Day-21-Guns.png": [
   "F5",
   "C/E",
@@ -1630,6 +1641,18 @@
   "D#",
   "Bb"
  ],
+ "out_gz/Green-Day-Brain-Stew.png": [
+  "A5",
+  "G5",
+  "F#5",
+  "F5",
+  "E5"
+ ],
+ "out_gz/Green-Day-Going-To-Pasalacqua.png": [
+  "A",
+  "D",
+  "E"
+ ],
  "out_gz/Green-Day-Good-Riddance-Time-Of-Your-Life.png": [
   "G",
   "Cadd9",
@@ -1647,6 +1670,24 @@
   "D#5",
   "C5",
   "A#5"
+ ],
+ "out_gz/Green-Day-Jesus-Of-Suburbia.png": [
+  "Db5",
+  "Bbm",
+  "Gb5",
+  "Ab5",
+  "F5",
+  "Bb5",
+  "Db",
+  "Cm",
+  "A5",
+  "G5",
+  "B5",
+  "C5",
+  "D5",
+  "Eb5",
+  "Eb",
+  "Fm"
  ],
  "out_gz/Green-Day-Ordinary-World.png": [
   "C",

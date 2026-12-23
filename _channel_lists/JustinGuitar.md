@@ -366,7 +366,7 @@
 | 358 | [Shape Of You by Ed Sheeran \| Guitar Lesson Tutorial + LOOPER](https://www.youtube.com/watch?v=E2OrsvseNXI) | POP COVER | — |
 | 359 | [Tammy Guitar Lesson 8 - Song Recording Session! JustinGuitar Lesson Tutorial](https://www.youtube.com/watch?v=lpIjtNn6Lxo) | COVER | — |
 | 360 | [Boss Katana Patch: Alive by Pearl Jam (Patch, Demo & Tutorial)](https://www.youtube.com/watch?v=qeIXMxRhgJQ) | GRUNGE ALT COVER | — |
-| 361 | [Boss Katana Patch: Basket Case by Green Day (Patch, Demo & Tutorial)](https://www.youtube.com/watch?v=9lejzTuCCIU) | PUNK COVER | — |
+| 361 | [Boss Katana Patch: Basket Case by Green Day (Patch, Demo & Tutorial)](https://www.youtube.com/watch?v=9lejzTuCCIU) | PUNK COVER | ✅ Green Day — Basket Case |
 | 362 | [Boss Katana Patch: Dirty Deeds by AC/DC (Patch, Demo & Tutorial)](https://www.youtube.com/watch?v=DHtoUqJqcRg) | CLASSIC COVER | — |
 | 363 | [Boss Katana Patch: Get Lucky by Daft Punk Nile Rodgers (Patch, Demo & Tutorial)](https://www.youtube.com/watch?v=GCWl2wQrRe8) | PUNK COVER | — |
 | 364 | [Boss Katana Patch: Gravity by John Mayer (Patch, Demo & Tutorial)](https://www.youtube.com/watch?v=r_EEiHaVGMs) | COVER | ✅ John Mayer — Gravity |

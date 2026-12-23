@@ -5,7 +5,7 @@
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
 | 1 | Ed Sheeran | 15 | ✅ 12 |
-| 2 | Green Day | 8 | ✅ 7 |
+| 2 | Green Day | 8 | ✅ 8 |
 | 3 | Red Hot Chili Peppers | 7 | ✅ 6 |
 | 4 | Beatles | 5 | — |
 | 5 | Queen | 5 | ✅ 5 |

@@ -26,7 +26,7 @@
 | 18 | [Weird Music: Anécdotas Cromatonales](https://www.youtube.com/watch?v=yZhDaHJKKPE) |  | — |
 | 19 | [Bajan (Luis Alberto Spinetta / Pescado Rabioso) \| Cover](https://www.youtube.com/watch?v=HgflsZOZ50w) | COVER | — |
 | 20 | [How to Disappear Completely (Radiohead) \| Strings Transcription](https://www.youtube.com/watch?v=MzkrVU5cPnQ) | ALT | — |
-| 21 | [Welcome To Paradise (Green Day) \| Cover](https://www.youtube.com/watch?v=QqcboCWYvWw) | PUNK COVER | — |
+| 21 | [Welcome To Paradise (Green Day) \| Cover](https://www.youtube.com/watch?v=QqcboCWYvWw) | PUNK COVER | ✅ Green Day — Welcome To Paradise |
 | 22 | [Mario's Disturbing Plea For Help](https://www.youtube.com/watch?v=rQ3_Nwz80aw) | POP | — |
 | 23 | [DPOS - Fukin Funky (Covercito)](https://www.youtube.com/watch?v=E3BQKS15k3g) | COVER | — |
 | 24 | [Blur - No Distance Left To Run (Cover by Pierote)](https://www.youtube.com/watch?v=vDFIB-sZEgc) | ALT COVER | — |

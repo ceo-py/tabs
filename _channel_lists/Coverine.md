@@ -185,7 +185,7 @@
 | 177 | [HIM - Killing Loneliness Bass Cover (Tabs)](https://www.youtube.com/watch?v=r_4M9JJGbzU) | TAB METAL BASS COVER | — |
 | 178 | [Draconian - Morphine Cloud Bass Cover (Tabs)](https://www.youtube.com/watch?v=z6s9DJJRTZY) | TAB BASS COVER | — |
 | 179 | [Elysion - Made Of Lies Bass Cover (Tabs)](https://www.youtube.com/watch?v=dkawjbQn2WA) | TAB BASS COVER | — |
-| 180 | [Green Day - Hitchin' A Ride Bass Cover (Tabs)](https://www.youtube.com/watch?v=OZueDSeJhZM) | TAB PUNK BASS COVER | — |
+| 180 | [Green Day - Hitchin' A Ride Bass Cover (Tabs)](https://www.youtube.com/watch?v=OZueDSeJhZM) | TAB PUNK BASS COVER | ✅ Green Day — Hitchin' A Ride |
 | 181 | [Ghost Bath - Happyhouse Bass Cover (Tabs)](https://www.youtube.com/watch?v=Fg09fjeFT6s) | TAB METAL BASS COVER | — |
 | 182 | [Alestorm - Drink Bass Cover (Tabs)](https://www.youtube.com/watch?v=daLH5_g7c3M) | TAB BASS COVER | — |
 | 183 | [Bloodhound Gang - Socially Awkward Penguin Bass Cover (Tabs)](https://www.youtube.com/watch?v=DYLnl18mdlg) | TAB BASS COVER | — |

@@ -5,7 +5,7 @@
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
 | 1 | TOOL | 22 | — |
-| 2 | Green Day | 10 | — |
+| 2 | Green Day | 10 | ✅ 6 |
 | 3 | Rage Against Machine | 8 | ✅ 2 |
 | 4 | Blink-182 | 7 | ✅ 2 |
 | 5 | Deftones | 6 | — |

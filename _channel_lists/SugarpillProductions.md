@@ -425,7 +425,7 @@
 | 417 | [10 Levels Of Emo Bass](https://www.youtube.com/watch?v=QWAqhbzJdZk) | BASS | — |
 | 418 | [The 5 Most Important Guitar Rhythms In Punk Rock](https://www.youtube.com/watch?v=YduuakN-p_o) | PUNK | — |
 | 419 | [If Blink 182 Wrote 'When You Were Young' By The Killers](https://www.youtube.com/watch?v=z6vbzAAWNzg) | ALT | — |
-| 420 | [If Green Day's 'Basket Case' Was Written By NOFX](https://www.youtube.com/watch?v=MyG0kDDBj7U) | PUNK | — |
+| 420 | [If Green Day's 'Basket Case' Was Written By NOFX](https://www.youtube.com/watch?v=MyG0kDDBj7U) | PUNK | ✅ Green Day — Basket Case |
 | 421 | [The 25 Best Punk Bassists Of All Time (Redux)](https://www.youtube.com/watch?v=YGHgAmR-8os) | PUNK | — |
 | 422 | [How To Make Skate Punk](https://www.youtube.com/watch?v=TAHOn7EfZIY) | PUNK | — |
 | 423 | [If Punk Rock Guitar Riffs Were Played On Bass](https://www.youtube.com/watch?v=bedw3BNlAYI) | PUNK BASS | — |
@@ -613,7 +613,7 @@
 | 605 | [What If Mike Dirnt Played In Blink 182?](https://www.youtube.com/watch?v=Onq6p-TQXxw) |  | — |
 | 606 | [Death Cab For Cutie - Gold Rush Guitar Cover](https://www.youtube.com/watch?v=eNJP_DyT3vo) | CLASSIC COVER | — |
 | 607 | [What If Tom DeLonge Wrote Letterbomb? (With Billie Joe Armstrong's Vocals)](https://www.youtube.com/watch?v=VnP1x7pPYu4) |  | — |
-| 608 | [What If Tom DeLonge Wrote Green Day's Letterbomb? (Full Song)](https://www.youtube.com/watch?v=bBeM5ArNrfk) | PUNK | — |
+| 608 | [What If Tom DeLonge Wrote Green Day's Letterbomb? (Full Song)](https://www.youtube.com/watch?v=bBeM5ArNrfk) | PUNK | ✅ Green Day — Letterbomb |
 | 609 | [Deaf Havana - Sinner Guitar Cover](https://www.youtube.com/watch?v=hdDmibqNHAc) | COVER | — |
 | 610 | [Mom Jeans - Season 9 Ep. 2-3 Guitar Cover](https://www.youtube.com/watch?v=qj9NtAT7a7U) | COVER | — |
 | 611 | [What If Billie Joe Armstrong Played In Blink 182?](https://www.youtube.com/watch?v=0PiLOgaogbw) |  | — |
@@ -1002,7 +1002,7 @@
 | 994 | [AJJ - Golden Eagle Acoustic / Electric Guitar Cover](https://www.youtube.com/watch?v=o5V6LHRGJao) | COVER | — |
 | 995 | [Joyce Manor - Fake I.D. Guitar Cover](https://www.youtube.com/watch?v=Qe6nR-TthyY) | COVER | — |
 | 996 | [Against Me! - Haunting, Haunted, Haunts Guitar Cover](https://www.youtube.com/watch?v=-r8pKOvaQBk) | COVER | — |
-| 997 | [Green Day - Bang Bang Guitar / Bass Cover](https://www.youtube.com/watch?v=ZwFddlAZrWM) | PUNK BASS COVER | — |
+| 997 | [Green Day - Bang Bang Guitar / Bass Cover](https://www.youtube.com/watch?v=ZwFddlAZrWM) | PUNK BASS COVER | ✅ Green Day — Bang Bang |
 | 998 | [PUP - Reservoir Guitar Lesson](https://www.youtube.com/watch?v=-2KhD5HXMz4) | COVER | — |
 | 999 | [Underground Pigeon Patrol - Beginning (G.A.R. Release)](https://www.youtube.com/watch?v=YQgeRbdsNms) |  | — |
 | 1000 | [Tiny Moving Parts - Stay Warm Guitar Cover](https://www.youtube.com/watch?v=Z6eXid8wJD8) | COVER | — |
@@ -1283,7 +1283,7 @@
 | 1275 | [Frank Turner - Get Better Guitar Cover](https://www.youtube.com/watch?v=HU4dzhSXkXU) | COVER | — |
 | 1276 | [AWOLNATION - Headrest For My Soul Acoustic Guitar Cover](https://www.youtube.com/watch?v=Og-o11M9nIY) | COVER | — |
 | 1277 | [Simple Plan - Welcome To My Life Bass Cover](https://www.youtube.com/watch?v=2KeDSPAn6as) | ALT BASS COVER | — |
-| 1278 | [Green Day - Basket Case Collaboration Cover (Vocals/Guitar/Bass)](https://www.youtube.com/watch?v=da9fHdyF9EA) | PUNK BASS COVER | — |
+| 1278 | [Green Day - Basket Case Collaboration Cover (Vocals/Guitar/Bass)](https://www.youtube.com/watch?v=da9fHdyF9EA) | PUNK BASS COVER | ✅ Green Day — Basket Case |
 | 1279 | [The Book Of Mormon - Man Up Guitar Cover](https://www.youtube.com/watch?v=1kNvBz7rKas) | COVER | — |
 | 1280 | [Death Cab For Cutie - The Ghosts Of Beverly Drive Guitar Cover](https://www.youtube.com/watch?v=JNDKMFMy9E8) | COVER | — |
 | 1281 | [Tom DeLonge - New World Bass Cover](https://www.youtube.com/watch?v=KQQSB75M-1M) | BASS COVER | — |
@@ -1345,7 +1345,7 @@
 | 1337 | [Owl City - This Isn't The End Acoustic Guitar Cover](https://www.youtube.com/watch?v=DkZbSmyEaa0) | COVER | — |
 | 1338 | [The Front Bottoms - Harvards Gonna Burn Guitar Cover](https://www.youtube.com/watch?v=RuQ16HGevVU) | COVER | — |
 | 1339 | [Muse - Supermassive Black Hole Collaboration Cover (Guitar/Bass)](https://www.youtube.com/watch?v=I6DDBKCySeI) | GRUNGE ALT BASS COVER | — |
-| 1340 | [Green Day - Hitchin' A Ride Collaboration Cover (Guitar/Bass)](https://www.youtube.com/watch?v=GRMh2ddl7SI) | PUNK BASS COVER | — |
+| 1340 | [Green Day - Hitchin' A Ride Collaboration Cover (Guitar/Bass)](https://www.youtube.com/watch?v=GRMh2ddl7SI) | PUNK BASS COVER | ✅ Green Day — Hitchin' A Ride |
 | 1341 | [Tracy Charpman - Fast Car Acoustic Guitar Cover](https://www.youtube.com/watch?v=Ytw-LUN3WGY) | COVER | — |
 | 1342 | [Awolnation - Kill Your Heroes Bass Cover](https://www.youtube.com/watch?v=h1P5LGWCdIY) | BASS COVER | — |
 | 1343 | [MxPx - Punk Rawk Show Collaboration Cover (Guitar/Bass)](https://www.youtube.com/watch?v=geYt7I434OU) | PUNK BASS COVER | — |

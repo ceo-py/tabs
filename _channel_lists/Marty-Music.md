@@ -1669,7 +1669,7 @@
 | 1661 | [Led Zeppelin Whole Lotta Love Solo Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=uVNjSGjWgKI) | METAL COVER | — |
 | 1662 | [Metallica Master Of Puppets Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=d9-udWfXLDQ) | METAL COVER | — |
 | 1663 | [Led Zeppelin Good Times Bad Times Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=p2dz-3yW3ZQ) | METAL COVER | — |
-| 1664 | [Green Day Longview Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=pElQn1gL-Jo) | PUNK COVER | — |
+| 1664 | [Green Day Longview Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=pElQn1gL-Jo) | PUNK COVER | ✅ Green Day — Longview |
 | 1665 | [Are Vintage Guitars Worth It? Gibson SG Custom Shop vs. Original](https://www.youtube.com/watch?v=nW7uE-F5CnM) |  | — |
 | 1666 | [AC/DC Rock n Roll Ain't Noise Pollution Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=ptoGYQtn48U) | CLASSIC COVER | — |
 | 1667 | [System Of A Down Toxicity Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=IZlfQ57V7uE) | METAL COVER | — |
@@ -1737,7 +1737,7 @@
 | 1729 | [CAGED SYSTEM MASTERED for Chords!](https://www.youtube.com/watch?v=gxZC6Qa4bRo) |  | — |
 | 1730 | [First Les Paul Sunburst Guitar Ever Made!](https://www.youtube.com/watch?v=Z41lmxMsqMg) |  | — |
 | 1731 | [Allman Brothers "Whipping Post" Marty Schwartz Live At The Iridium](https://www.youtube.com/watch?v=dXWj-ukfzJ0) |  | — |
-| 1732 | [Green Day Welcome To Paradise Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=4B0KwPdZsl0) | PUNK COVER | — |
+| 1732 | [Green Day Welcome To Paradise Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=4B0KwPdZsl0) | PUNK COVER | ✅ Green Day — Welcome To Paradise |
 | 1733 | [Red Hot Chili Peppers Snow (DIFFICULT) Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=xXdM57bt3u8) | ALT COVER | ✅ Red Hot Chili Peppers — Snow (Hey Oh) |
 | 1734 | [MILLION Dollar Guitar Collection!](https://www.youtube.com/watch?v=hpJ9881e_-0) |  | — |
 | 1735 | [Monster Mash (Spooktober) Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=3MQThSwdaKo) | COVER | — |
@@ -1762,7 +1762,7 @@
 | 1754 | [Counting Crows Mr. Jones Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=VDdhsYTI-E8) | ALT COVER | — |
 | 1755 | [Beavis and Butthead Theme Song Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=bT21kpwFfok) | COVER | — |
 | 1756 | [The Cars Just What I Needed Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=W9-3ES5rUFE) | COVER | — |
-| 1757 | [Green Day Father of All Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=FrGp81UBSEQ) | PUNK COVER | — |
+| 1757 | [Green Day Father of All Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=FrGp81UBSEQ) | PUNK COVER | ✅ Green Day — Father Of All |
 | 1758 | [Rick Beato's Guitar Collection (PRS, Gibson and more!) @Rick Beato](https://www.youtube.com/watch?v=gat1odV5TXs) |  | — |
 | 1759 | [Tool Sober Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=RluhvtF_Bf4) | METAL COVER | — |
 | 1760 | [The Fastest Way to Learn Guitar on YouTube!](https://www.youtube.com/watch?v=GQllqmqJSeM) |  | — |
@@ -2221,7 +2221,7 @@
 | 2213 | [NAMM 2018 Marty Music](https://www.youtube.com/watch?v=2MsiPsZDDX4) |  | — |
 | 2214 | [Blind Melon No Rain Acoustic Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=GpN7-OTNj1A) | COVER | — |
 | 2215 | [Top 7 Acoustic Guitar Players \| Marty Schwartz](https://www.youtube.com/watch?v=-lco3ugXVVM) |  | — |
-| 2216 | [How to Play Brain Stew by Green Day Guitar + Tutorial](https://www.youtube.com/watch?v=nCzu2c4MGqc) | PUNK COVER | — |
+| 2216 | [How to Play Brain Stew by Green Day Guitar + Tutorial](https://www.youtube.com/watch?v=nCzu2c4MGqc) | PUNK COVER | ✅ Green Day — Brain Stew |
 | 2217 | [Acoustic Blues Guitar Lesson](https://www.youtube.com/watch?v=FdbM_MltTzI) | COVER | — |
 | 2218 | [Matchbox Twenty "Push" Easy Acoustic Guitar Lesson](https://www.youtube.com/watch?v=-XUg95B4Vec) | COVER | — |
 | 2219 | [Top 8 Funkiest Guitar Players \| Marty Schwartz](https://www.youtube.com/watch?v=wak_gBySbm8) |  | — |
@@ -2465,7 +2465,7 @@
 | 2457 | [Top 5 Guitar Tricks](https://www.youtube.com/watch?v=5FSr1rQEFHI) |  | — |
 | 2458 | [B.B. King "BB Box" Guitar Lesson - Phrasing and Theory Licks - Mixing Major and Minor](https://www.youtube.com/watch?v=wDeIpnwyvUY) | COVER | — |
 | 2459 | [Les Paul vs 335 Style Semi-Hollowbody (Heritage)](https://www.youtube.com/watch?v=5evryBIOx7I) |  | — |
-| 2460 | [Green Day "Basket Case" Guitar Lesson - How to Play Green Day Tutorial](https://www.youtube.com/watch?v=fvpy90-6e2g) | PUNK COVER | — |
+| 2460 | [Green Day "Basket Case" Guitar Lesson - How to Play Green Day Tutorial](https://www.youtube.com/watch?v=fvpy90-6e2g) | PUNK COVER | ✅ Green Day — Basket Case |
 | 2461 | [Top 5 Underrated Guitarists \| Marty Music](https://www.youtube.com/watch?v=U-frGz0SEN8) |  | — |
 | 2462 | [Ed Sheeran Perfect Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=Lx5ExrTSMlk) | POP COVER | — |
 | 2463 | [Southern Rock Style Bending Technique a la Lynyrd Skynyrd](https://www.youtube.com/watch?v=crZPrGYTu_s) | CLASSIC | — |
@@ -2651,7 +2651,7 @@
 | 2643 | [Fender American Standard Telecaster From 1996 Demo](https://www.youtube.com/watch?v=IqI7a6NITH8) |  | — |
 | 2644 | [Twenty One Pilots - Lane Boy - How to Play on Guitar - Easy Acoustin Songs for Guitar, Lesson](https://www.youtube.com/watch?v=DFwYBTJ6ys4) | COVER | — |
 | 2645 | [Led Zeppelin Babe I'm Gonna Leave You Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=xxISBEQmy3Q) | METAL COVER | — |
-| 2646 | [Green Day Bang Bang Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=pGu4sP0OYX4) | PUNK COVER | — |
+| 2646 | [Green Day Bang Bang Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=pGu4sP0OYX4) | PUNK COVER | ✅ Green Day — Bang Bang |
 | 2647 | [E Blues Scale Guitar Lesson - Lick 3 - Blues Rock Soloing by Marty Schwartz](https://www.youtube.com/watch?v=bxMy92YsRSA) | COVER | — |
 | 2648 | [E Blues Scale Guitar Lesson - Lick 1- Blues Rock Soloing Guitar Lessons](https://www.youtube.com/watch?v=BQEtLl2eYB4) | COVER | — |
 | 2649 | [E Blues Scale Guitar Lesson - Lick 2 - Blues Rock Soloing Guitar Lessons](https://www.youtube.com/watch?v=TlhuVHgwppI) | COVER | — |

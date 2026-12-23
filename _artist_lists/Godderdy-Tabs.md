@@ -11,7 +11,7 @@
 | 5 | Black Sabbath | 6 | — |
 | 6 | Arch Enemy | 6 | — |
 | 7 | Spongebob Squarepants | 6 | — |
-| 8 | Green Day | 5 | ✅ 2 |
+| 8 | Green Day | 5 | ✅ 4 |
 | 9 | Slayer | 5 | — |
 | 10 | Ghost | 5 | — |
 | 11 | Red Hot Chili Peppers | 5 | ✅ 5 |

@@ -28,7 +28,7 @@
 | 20 | Accept | 41 | — |
 | 21 | AC/DC | 40 | ✅ 1 |
 | 22 | Slayer | 40 | — |
-| 23 | Green Day | 38 | ✅ 2 |
+| 23 | Green Day | 38 | ✅ 13 |
 | 24 | Motorhead | 38 | — |
 | 25 | Heart | 37 | ✅ 1 |
 | 26 | Bon Jovi | 37 | ✅ 5 |
@@ -352,7 +352,7 @@
 | 71 | Siouxsie | 3 | — |
 | 72 | Stevie Ray Vaughan | 3 | — |
 | 73 | Coldplay | 3 | ✅ 1 |
-| 74 | Green Day | 3 | — |
+| 74 | Green Day | 3 | ✅ 2 |
 | 75 | Blink 182 | 3 | ✅ 1 |
 | 76 | Queens Of Stone Age | 3 | — |
 | 77 | Journey | 3 | — |
@@ -513,7 +513,7 @@
 | 232 | Geneva Jacuzzi Do I | 1 | — |
 | 233 | Keluar Ennoea | 1 | — |
 | 234 | TOBACCO Father Sister Berzerker | 1 | — |
-| 235 | Anthony Green She Loves | 1 | — |
+| 235 | Anthony Green She Loves | 1 | ✅ 1 |
 | 236 | M!R!M Survive | 1 | — |
 | 237 | Com Truise VHS | 1 | — |
 | 238 | TR/ST Candy Walls | 1 | — |
@@ -1633,7 +1633,7 @@
 | 4 | Misfits | 38 | — |
 | 5 | Descendents | 33 | — |
 | 6 | Pennywise | 29 | — |
-| 7 | Green Day | 24 | ✅ 1 |
+| 7 | Green Day | 24 | ✅ 7 |
 | 8 | Ramones | 23 | — |
 | 9 | Minor Threat | 19 | — |
 | 10 | NOFX | 18 | — |
@@ -3178,7 +3178,7 @@
 | 77 | Beck | 4 | — |
 | 78 | Mild High Club | 4 | — |
 | 79 | Ziggy Marley | 4 | — |
-| 80 | Green Day | 4 | — |
+| 80 | Green Day | 4 | ✅ 2 |
 | 81 | Guns N' Roses | 4 | ✅ 1 |
 | 82 | Who | 4 | — |
 | 83 | Hot Water Music | 4 | — |
@@ -3592,7 +3592,7 @@
 | 13 | Sleep | 4 | — |
 | 14 | Lit | 4 | — |
 | 15 | Coldplay | 4 | ✅ 2 |
-| 16 | Green Day | 4 | ✅ 3 |
+| 16 | Green Day | 4 | ✅ 4 |
 | 17 | Sum | 4 | — |
 | 18 | Queen | 3 | ✅ 1 |
 | 19 | Free | 3 | — |
@@ -5954,7 +5954,7 @@
 | 249 | AC/DC | 1 | — |
 | 250 | Mikio Fujioka | 1 | — |
 | 251 | Earth Wind and Fire | 1 | — |
-| 252 | Green Day | 1 | — |
+| 252 | Green Day | 1 | ✅ 1 |
 | 253 | Cupid with | 1 | — |
 | 254 | Canon Rock with | 1 | — |
 | 255 | Saint Seiya OP | 1 | — |
@@ -6030,7 +6030,7 @@
 | 10 | Nirvana | 20 | ✅ 18 |
 | 11 | AC/DC | 16 | ✅ 2 |
 | 12 | Black Sabbath | 14 | — |
-| 13 | Green Day | 14 | ✅ 4 |
+| 13 | Green Day | 14 | ✅ 13 |
 | 14 | Megadeth | 12 | — |
 | 15 | Muse | 12 | — |
 | 16 | Red Hot Chili Peppers | 11 | ✅ 5 |
@@ -7037,7 +7037,7 @@
 | 8 | Till Lindemann | 11 | — |
 | 9 | Metallica | 10 | — |
 | 10 | Nirvana | 9 | ✅ 8 |
-| 11 | Green Day | 8 | ✅ 1 |
+| 11 | Green Day | 8 | ✅ 7 |
 | 12 | SLIPKNOT | 8 | — |
 | 13 | Emigrate | 8 | — |
 | 14 | Rob Zombie | 7 | — |
@@ -7176,7 +7176,7 @@
 | 52 | Seether | 2 | — |
 | 53 | Heart | 2 | — |
 | 54 | Placebo | 2 | — |
-| 55 | Green Day | 2 | — |
+| 55 | Green Day | 2 | ✅ 1 |
 | 56 | Rasmus | 2 | — |
 | 57 | Staind | 2 | — |
 | 58 | Manowar | 2 | — |
@@ -7347,7 +7347,7 @@
 | 5 | Black Sabbath | 6 | — |
 | 6 | Arch Enemy | 6 | — |
 | 7 | Spongebob Squarepants | 6 | — |
-| 8 | Green Day | 5 | ✅ 2 |
+| 8 | Green Day | 5 | ✅ 4 |
 | 9 | Slayer | 5 | — |
 | 10 | Ghost | 5 | — |
 | 11 | Children Of Bodom | 5 | — |
@@ -8120,7 +8120,7 @@
 | 7 | Red Hot Chili Peppers | 4 | ✅ 1 |
 | 8 | Country | 4 | — |
 | 9 | KISS | 4 | — |
-| 10 | Green Day | 4 | — |
+| 10 | Green Day | 4 | ✅ 2 |
 | 11 | Jimi Hendrix | 3 | — |
 | 12 | ash | 3 | — |
 | 13 | Dire Straits | 3 | — |
@@ -8537,7 +8537,7 @@
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
 | 1 | Ed Sheeran | 15 | ✅ 12 |
-| 2 | Green Day | 8 | ✅ 7 |
+| 2 | Green Day | 8 | ✅ 8 |
 | 3 | Red Hot Chili Peppers | 7 | ✅ 6 |
 | 4 | Beatles | 5 | — |
 | 5 | Queen | 5 | ✅ 5 |
@@ -9183,9 +9183,9 @@
 
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
-| 1 | + | 80 | ✅ 8 |
+| 1 | + | 80 | ✅ 9 |
 | 2 | BASSLESS BACKING TRACK + | 57 | ✅ 7 |
-| 3 | GUITARLESS BACKING TRACK + | 46 | ✅ 6 |
+| 3 | GUITARLESS BACKING TRACK + | 46 | ✅ 7 |
 | 4 | PROGRESSION + | 19 | ✅ 4 |
 | 5 | DRUMLESS BACKING TRACK + | 10 | ✅ 3 |
 | 6 | BACKING TRACK + | 4 | — |
@@ -9230,7 +9230,7 @@
 | 2 | Ramones | 21 | — |
 | 3 | NOFX | 12 | — |
 | 4 | Interrupters | 8 | — |
-| 5 | Green Day | 7 | ✅ 2 |
+| 5 | Green Day | 7 | ✅ 5 |
 | 6 | Clash | 6 | — |
 | 7 | Operation Ivy | 6 | — |
 | 8 | Descendents | 6 | — |
@@ -9515,7 +9515,7 @@
 | 14 | KISS | 4 | ✅ 1 |
 | 15 | Guns N' Roses | 4 | — |
 | 16 | Red Hot Chili Peppers | 4 | ✅ 1 |
-| 17 | Green Day | 3 | ✅ 1 |
+| 17 | Green Day | 3 | ✅ 2 |
 | 18 | Radiohead | 3 | ✅ 1 |
 | 19 | Rage Against Machine | 3 | — |
 | 20 | Deep Purple | 3 | — |
@@ -9866,7 +9866,7 @@
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
 | 1 | TOOL | 23 | — |
-| 2 | Green Day | 10 | — |
+| 2 | Green Day | 10 | ✅ 6 |
 | 3 | Rage Against Machine | 8 | ✅ 2 |
 | 4 | Blink-182 | 7 | ✅ 2 |
 | 5 | Deftones | 6 | — |
@@ -10197,7 +10197,7 @@
 
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
-| 1 | Green Day | 14 | ✅ 1 |
+| 1 | Green Day | 14 | ✅ 8 |
 | 2 | Social Distortion | 9 | — |
 | 3 | NOFX | 9 | — |
 | 4 | Pennywise | 8 | — |
@@ -10664,7 +10664,7 @@
 | 32 | Before You Accuse Me | 1 | — |
 | 33 | Dio | 1 | ✅ 1 |
 | 34 | Strange Brew Cream | 1 | — |
-| 35 | Green Day | 1 | — |
+| 35 | Green Day | 1 | ✅ 1 |
 | 36 | Blur | 1 | — |
 | 37 | Can't Stop RHCP | 1 | — |
 | 38 | NOFX | 1 | — |
@@ -10699,7 +10699,7 @@
 
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
-| 1 | Yuuki-T | 78 | ✅ 5 |
+| 1 | Yuuki-T | 78 | ✅ 9 |
 | 2 | Green Day | 2 | — |
 | 3 | Offspring | 2 | — |
 | 4 | AC/DC | 2 | — |
@@ -11010,7 +11010,7 @@
 |---|---|---|---|
 | 1 | Weezer | 4 | — |
 | 2 | Static-X | 4 | — |
-| 3 | Green Day | 4 | ✅ 2 |
+| 3 | Green Day | 4 | ✅ 4 |
 | 4 | Alice In Chains | 4 | — |
 | 5 | Helmet | 4 | — |
 | 6 | Nirvana | 4 | ✅ 4 |
@@ -11233,7 +11233,7 @@
 | 57 | "Fast Car" Tracy Chapman | 1 | ✅ 1 |
 | 58 | Television | 1 | — |
 | 59 | David Bowie's " Man | 1 | — |
-| 60 | Green Day | 1 | — |
+| 60 | Green Day | 1 | ✅ 1 |
 | 61 | Follow These 5 Steps | 1 | — |
 | 62 | Deftones | 1 | — |
 | 63 | 5 Iconic Solos | 1 | — |
@@ -11446,7 +11446,7 @@
 |---|---|---|---|
 | 1 | My Chemical Romance | 6 | — |
 | 2 | Sum 41 | 4 | — |
-| 3 | Green Day | 3 | ✅ 1 |
+| 3 | Green Day | 3 | ✅ 2 |
 | 4 | Blink-182 | 3 | — |
 | 5 | A Day Remember | 2 | — |
 | 6 | Alice In Chains | 2 | — |
@@ -11662,7 +11662,7 @@
 | 3 | Paramore | 5 | — |
 | 4 | Papa Roach | 2 | — |
 | 5 | Blink-182 | 2 | — |
-| 6 | Green Day | 2 | — |
+| 6 | Green Day | 2 | ✅ 1 |
 | 7 | Arctic Monkeys | 1 | — |
 | 8 | ONE OK ROCK | 1 | — |
 | 9 | Boring Brick | 1 | — |

@@ -13,7 +13,7 @@
 | 7 | Dire Straits | 3 | — |
 | 8 | Country | 3 | — |
 | 9 | BLUES | 3 | — |
-| 10 | Green Day | 3 | — |
+| 10 | Green Day | 3 | ✅ 1 |
 | 11 | Metallica | 3 | ✅ 2 |
 | 12 | JUDAS PRIEST | 3 | — |
 | 13 | Beatles | 3 | — |
@@ -152,7 +152,7 @@
 | 146 | Angus Young | 1 | — |
 | 147 | BON JOVI | 1 | ✅ 1 |
 | 148 | SCALE LICKS FILLS + | 1 | — |
-| 149 | GREEN DAY | 1 | — |
+| 149 | GREEN DAY | 1 | ✅ 1 |
 | 150 | WALKING and | 1 | — |
 | 151 | Malmsteen | 1 | — |
 | 152 | Funk | 1 | — |

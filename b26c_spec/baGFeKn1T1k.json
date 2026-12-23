@@ -1,0 +1,29 @@
+{
+ "title": "NO ONE KNOWS",
+ "subtitle": "Green Day  ·  Bass & Guitar Lesson  ·  DadRock TABS",
+ "source": "DadRock TABS",
+ "tag": "Bass & Guitar Lesson",
+ "out": "out_gz/Green-Day-No-One-Knows.png",
+ "panels": [
+  {
+   "label": "TAB  ·  INTRO  ·  tempo = 120",
+   "t": 40,
+   "bbox": [372, 186, 1548, 326],
+   "png": "frames/b26c_baGFeKn1T1k/p_intro.png"
+  },
+  {
+   "label": "TAB  ·  P.M.",
+   "t": 90,
+   "bbox": [372, 186, 1548, 326],
+   "png": "frames/b26c_baGFeKn1T1k/p_pm.png"
+  },
+  {
+   "label": "TAB  ·  CHORUS",
+   "t": 160,
+   "bbox": [372, 186, 1548, 326],
+   "png": "frames/b26c_baGFeKn1T1k/p_chorus.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   tempo = 120",
+ "diagram": "DIAGRAM"
+}

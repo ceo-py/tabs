@@ -58,7 +58,7 @@
 | 50 | [【DEFTONES】[ Change (In The House Of Flies) ] cover by Dotti Brothers \| GUITAR LESSON](https://www.youtube.com/watch?v=Lphy1WrZ0y0) | METAL COVER | — |
 | 51 | [【METALLICA】[ For Whom The Bell Tolls ] cover by Dotti Brothers \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=jXGnf8CQybM) | TAB METAL COVER | — |
 | 52 | [【BON JOVI】[ You Give Love a Bad Name ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=mMnqEtIavtE) | TAB METAL CLASSIC COVER | ✅ Bon Jovi — You Give Love A Bad Name |
-| 53 | [【GREEN DAY】[ Brain Stew ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=udNc1ggODqg) | TAB PUNK COVER | — |
+| 53 | [【GREEN DAY】[ Brain Stew ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=udNc1ggODqg) | TAB PUNK COVER | ✅ Green Day — Brain Stew |
 | 54 | [【JUDAS PRIEST】[ Breaking The Law ] cover \| Best music for beginner guitarists](https://www.youtube.com/watch?v=FJpTslkIVKY) | METAL COVER | — |
 | 55 | [【OZZY OSBOURNE】[ I Just Want You ] cover by Dotti Brothers \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=caOMYABpkOs) | TAB METAL COVER | — |
 | 56 | [【LINKIN PARK】[ Papercut ] cover by Dotti Brothers \| GUITAR LESSON](https://www.youtube.com/watch?v=vFEDUYIFnUY) | ALT COVER | — |
@@ -157,7 +157,7 @@
 | 149 | [【LINKIN PARK】[ Faint ] cover by Dotti Brothers \| GUITAR LESSON](https://www.youtube.com/watch?v=NWxdj-itWGw) | ALT COVER | — |
 | 150 | [Green Day - American Idiot \| Bass Cover (+ Tab) \| Dotti Brothers #basscover #bassplayer](https://www.youtube.com/watch?v=Vq326ol6Vro) | TAB PUNK BASS COVER | ✅ Green Day — American Idiot |
 | 151 | [【LINKIN PARK】[ Somewhere I Belong ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=JmrC9VM3iWE) | TAB ALT COVER | — |
-| 152 | [Green Day - Bobby Sox \| Bass Cover (+ Tab) \| Dotti Brothers #basscover #bassplayer](https://www.youtube.com/watch?v=K_OmbNNtNKc) | TAB PUNK BASS COVER | — |
+| 152 | [Green Day - Bobby Sox \| Bass Cover (+ Tab) \| Dotti Brothers #basscover #bassplayer](https://www.youtube.com/watch?v=K_OmbNNtNKc) | TAB PUNK BASS COVER | ✅ Green Day — Bobby Sox |
 | 153 | [【SYSTEM OF A DOWN】[ Lonely Day ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=50DyPH9cW7c) | TAB METAL COVER | — |
 | 154 | [System Of A Down - Aerials \| GUITAR LESSON W TAB](https://www.youtube.com/watch?v=ZsTuwOjIH1o) | TAB METAL COVER | — |
 | 155 | [Fear Of The Dark Guitar Solo \| Live STREAM #cortes](https://www.youtube.com/watch?v=_n5C_8rYVt8) |  | — |
@@ -237,7 +237,7 @@
 | 229 | [【STONE TEMPLE PILOTS】[Plush] Bass Cover \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=cmnvpI1fA44) | TAB GRUNGE ALT BASS COVER | — |
 | 230 | [【LINKIN PARK】[ From The Inside ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=DzbdI9Li3Hg) | TAB ALT COVER | — |
 | 231 | [Guitar Cover : Iron Maiden - The Number Of The Beast \| ALL RIFFS SOLOS WITH TABS](https://www.youtube.com/watch?v=nEZAiA7NP-s) | TAB METAL COVER | — |
-| 232 | [【GREEN DAY】[ She ] Bass Cover \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=ZaDIbQglXUo) | TAB PUNK BASS COVER | — |
+| 232 | [【GREEN DAY】[ She ] Bass Cover \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=ZaDIbQglXUo) | TAB PUNK BASS COVER | ✅ Green Day — She |
 | 233 | [Guitar/Bass Cover : Iron Maiden - The Trooper \| ALL RIFFS SOLOS WITH TABS](https://www.youtube.com/watch?v=esaYs_t-eLM) | TAB METAL BASS COVER | — |
 | 234 | [Alice In Chains - Man In The Box \| ALL RIFFS WITH TABS \| Bass Cover](https://www.youtube.com/watch?v=OcBpMI_SeTg) | TAB GRUNGE ALT BASS COVER | — |
 | 235 | [Guitar Cover : Iron Maiden - 2 Minutes To Midnight \| ALL RIFFS SOLOS WITH TABS](https://www.youtube.com/watch?v=CpQQDPdBOQM) | TAB METAL COVER | — |
@@ -455,7 +455,7 @@
 | 447 | [【IRON MAIDEN】[ Moonchild ] cover by Cesar \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=v7-9HNUxtug) | TAB METAL BASS COVER | — |
 | 448 | [【GUNS N' ROSES】[ Sweet Child O' Mine ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=AKJYqvpb6Es) | TAB COVER | ✅ Guns N' Roses — Sweet Child O' Mine |
 | 449 | [【SCORPIONS】[ Wind Of Change ] cover by Cesar \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=7oyjTejHWVU) | TAB METAL BASS COVER | — |
-| 450 | [【GREEN DAY】[ Welcome To Paradise ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=NB7QGmuaf8s) | TAB PUNK COVER | — |
+| 450 | [【GREEN DAY】[ Welcome To Paradise ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=NB7QGmuaf8s) | TAB PUNK COVER | ✅ Green Day — Welcome To Paradise |
 | 451 | [【IRON MAIDEN】[ Run To The Hills ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=j5WAQKhDimU) | TAB METAL COVER | — |
 | 452 | [【SCORPIONS】[ Rock You Like A Hurricane ] cover by Cesar \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=zQgAXzZAHmg) | TAB METAL BASS COVER | — |
 | 453 | [【IRON MAIDEN】[ Phantom Of The Opera ] cover by Cesar \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=sUAR2bUKRAU) | TAB METAL BASS COVER | — |
@@ -521,7 +521,7 @@
 | 513 | [【FEAR FACTORY】[ Edge Crusher ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=hw2RtPUGlss) | TAB COVER | — |
 | 514 | [【QUEENS OF THE STONE AGE】[ Little Sister ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=eykbIQhUC2Q) | TAB METAL CLASSIC COVER | — |
 | 515 | [【PANTERA】[ Cowboys From Hell ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=HMUSdcynebU) | TAB METAL COVER | — |
-| 516 | [【GREEN DAY】[ She ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=MRjvLWPL9TE) | TAB PUNK COVER | — |
+| 516 | [【GREEN DAY】[ She ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=MRjvLWPL9TE) | TAB PUNK COVER | ✅ Green Day — She |
 | 517 | [【BRING ME THE HORIZON】[ Obey ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=d51VpwhyeAM) | TAB COVER | — |
 | 518 | [【PINK FLOYD】[ Us And Them ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=VcD6nt01eYk) | TAB CLASSIC COVER | — |
 | 519 | [【SEVENDUST】[ Denial ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=LgmBz6B2kuk) | TAB COVER | — |
@@ -559,7 +559,7 @@
 | 551 | [【THE OFFSPRING】[ Smash ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=nsZqQdm_8lo) | TAB PUNK COVER | — |
 | 552 | [【THE OFFSPRING】[ Killboy Powerhead ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=bzJ_Vc65V8M) | TAB PUNK COVER | — |
 | 553 | [【THE OFFSPRING】[ Gotta Get Away ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=2Rf0EC9OdVE) | TAB PUNK COVER | — |
-| 554 | [【GREEN DAY】[ Basket Case ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=mbznznFUax4) | TAB PUNK COVER | — |
+| 554 | [【GREEN DAY】[ Basket Case ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=mbznznFUax4) | TAB PUNK COVER | ✅ Green Day — Basket Case |
 | 555 | [【THE OFFSPRING】[ So Alone ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=zeckn1pFcEQ) | TAB PUNK COVER | — |
 | 556 | [【THE OFFSPRING】[ Nitro (Youth Energy) ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=4IeumUqOUGU) | TAB PUNK COVER | — |
 | 557 | [【SYSTEM OF A DOWN】[ Chop Suey ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=maO7lVKJXkE) | TAB METAL COVER | — |
@@ -599,11 +599,11 @@
 | 591 | [【CHARLIE BROWN JR.】[ Proibida Pra Mim ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=0bly92u6Phw) | TAB COVER | — |
 | 592 | [【POST MALONE FT. OZZY OSBOURNE, TRAVIS】[ Take What You Want ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=jnpSM4ERrhk) | TAB METAL ALT COVER | — |
 | 593 | [【CHARLIE BROWN JR.】[ Te Levar ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=I4kBn084mXM) | TAB COVER | — |
-| 594 | [【GREEN DAY】[ Father Of All ... ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=OUnDtlZ2IQQ) | TAB PUNK COVER | — |
+| 594 | [【GREEN DAY】[ Father Of All ... ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=OUnDtlZ2IQQ) | TAB PUNK COVER | ✅ Green Day — Father Of All |
 | 595 | [#DOTTIVLOG - 2020 (OUTROS FORMATOS ? CADÊ O CABELO?) ►Subtitles EN ◄](https://www.youtube.com/watch?v=l7rX-a1xSRg) |  | — |
 | 596 | [#DOTTICHALLENGE - CESAR FITNESS?x02](https://www.youtube.com/watch?v=Fkv77VFnGkk) |  | — |
 | 597 | [【SEPULTURA】[ Roots Bloody Roots ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=7oSByVlLayY) | TAB METAL COVER | — |
-| 598 | [【GREEN DAY】[ Fire, Ready, Aim ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=wrhGKj2Gzf0) | TAB PUNK COVER | — |
+| 598 | [【GREEN DAY】[ Fire, Ready, Aim ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=wrhGKj2Gzf0) | TAB PUNK COVER | ✅ Green Day — Fire, Ready, Aim |
 | 599 | [【BLACK SABBATH】[ Spiral Architech ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=n2QvOCiTC9U) | TAB METAL COVER | — |
 | 600 | [【FOO FIGHTERS】[ Walk ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=4hbpw-mwc_w) | TAB ALT COVER | — |
 | 601 | [【RAIMUNDOS】[ Pompem ] cover by Cesar \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=AtUpEXuU-jQ) | TAB BASS COVER | — |
@@ -782,7 +782,7 @@
 | 774 | [【FANGCLUB】[ Better To Forget ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=VPRBJjmX8Rg) | TAB COVER | — |
 | 775 | [【MUSE】[ Thought Contagion ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=sHtPAKyFJOk) | TAB ALT COVER | — |
 | 776 | [Daily Vlog #1 - Zombie Walk 2018 {Curitiba Rock City} ►Subtitles EN ◄](https://www.youtube.com/watch?v=uD0h6QH_bBo) |  | — |
-| 777 | [【GREEN DAY】[ She ] cover by Cesar \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=5g9jPstmRVA) | TAB PUNK BASS COVER | — |
+| 777 | [【GREEN DAY】[ She ] cover by Cesar \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=5g9jPstmRVA) | TAB PUNK BASS COVER | ✅ Green Day — She |
 | 778 | [【NIRVANA】[ Polly ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=q9N7UVwGXLg) | TAB GRUNGE ALT COVER | ✅ Nirvana — Polly |
 | 779 | [【BLACK VEIL BRIDES】[ My Vow ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=W2-MuWlReFs) | TAB COVER | — |
 | 780 | [【ALESANA】[ The Thespian ] cover by Cesar \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=F5xSme5VxrE) | TAB BASS COVER | — |

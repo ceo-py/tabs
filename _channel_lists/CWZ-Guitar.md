@@ -166,7 +166,7 @@
 | 158 | [Geneva Jacuzzi Do I Sad Guitar Lesson / Guitar Tab / Guitar Tabs / Guitar Chords / Guitar Cover](https://www.youtube.com/watch?v=CfN03W1pvSw) | TAB COVER | — |
 | 159 | [Keluar Ennoea Guitar Lesson / Guitar Tab / Guitar Tabs / Guitar Chords / Guitar Cover](https://www.youtube.com/watch?v=YAVVr9x5LMs) | TAB COVER | — |
 | 160 | [TOBACCO Father Sister Berzerker Guitar Lesson / Guitar Tab / Guitar Tabs / Chords / Guitar Cover](https://www.youtube.com/watch?v=LQ3a5Zrolt0) | TAB COVER | — |
-| 161 | [Anthony Green She Loves Me So Guitar Lesson / Guitar Tab / Guitar Tabs / Guitar Chords / Cover](https://www.youtube.com/watch?v=A3rGC9lg2RM) | TAB COVER | — |
+| 161 | [Anthony Green She Loves Me So Guitar Lesson / Guitar Tab / Guitar Tabs / Guitar Chords / Cover](https://www.youtube.com/watch?v=A3rGC9lg2RM) | TAB COVER | ✅ Green Day — She |
 | 162 | [M!R!M Survive Guitar Lesson / Guitar Tab / Guitar Tabs / Guitar Chords / Guitar Cover aka MRM](https://www.youtube.com/watch?v=XGRm1zqEWFw) | TAB COVER | — |
 | 163 | [Com Truise VHS Guitar Lesson / Guitar Tab / Guitar Tabs / Guitar Chords / Guitar Cover](https://www.youtube.com/watch?v=DqxG_Yv33DM) | TAB COVER | — |
 | 164 | [TR/ST Candy Walls Guitar Lesson / Guitar Tab / Guitar Tabs / Guitar Chords / Guitar Cover aka Trust](https://www.youtube.com/watch?v=ZwVCHRhBmME) | TAB COVER | — |
@@ -890,7 +890,7 @@
 | 882 | [Blink 182 Always Guitar Lesson / Guitar Tabs / Guitar Tutorial / Guitar Chords / Guitar Cover + Bass](https://www.youtube.com/watch?v=tKUeHFAi7Lg) | TAB BASS COVER | — |
 | 883 | [System Of A Down BYOB Guitar Lesson / Guitar Tabs / Guitar Tutorial / Chords / Cover SOAD B.Y.O.B.](https://www.youtube.com/watch?v=IoyEfjtuqF8) | TAB METAL COVER | — |
 | 884 | [Incubus Stellar Guitar Lesson / Guitar Tabs / Guitar Tutorial / Guitar Chords / Guitar Cover](https://www.youtube.com/watch?v=Mr2kpqiKTg8) | TAB ALT COVER | — |
-| 885 | [Green Day Jesus Of Suburbia Guitar Lesson / Guitar Tabs / Guitar Tutorial / Guitar Chords / Cover](https://www.youtube.com/watch?v=1vCaTqZSvvk) | TAB PUNK COVER | — |
+| 885 | [Green Day Jesus Of Suburbia Guitar Lesson / Guitar Tabs / Guitar Tutorial / Guitar Chords / Cover](https://www.youtube.com/watch?v=1vCaTqZSvvk) | TAB PUNK COVER | ✅ Green Day — Jesus Of Suburbia |
 | 886 | [U2 Mysterious Ways Guitar Lesson / Guitar Tabs / Guitar Tutorial / Guitar Chords / Guitar Cover](https://www.youtube.com/watch?v=XCarGvpw95g) | TAB COVER | — |
 | 887 | [Linkin Park Crawling Guitar Lesson / Guitar Tabs / Guitar Tutorial / Guitar Chords / Guitar Cover](https://www.youtube.com/watch?v=GRQOxPBTjSU) | TAB ALT COVER | ✅ Linkin Park — Crawling |
 | 888 | [Pearl Jam Do The Evolution Guitar Lesson / Guitar Tabs / Guitar Tutorial / Chords / Cover + Solo](https://www.youtube.com/watch?v=vGikKzSkW-A) | TAB GRUNGE ALT COVER | — |
@@ -1006,7 +1006,7 @@
 | 998 | [Radiohead Karma Police Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=s5k7pMUu_-8) | TAB ALT COVER | — |
 | 999 | [Stabbing Westward What Do I Have To Do Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=tYgFQtl2NYU) | TAB COVER | — |
 | 1000 | [STP Creep Chords / Stone Temple Pilots Creep Chords / Stone Temple Pilots Creep Tab / Guitar Lesson](https://www.youtube.com/watch?v=-qIFTOLNIJU) | TAB GRUNGE ALT COVER | — |
-| 1001 | [Green Day Longview Guitar Chords Lesson & Tab Tutorial + Bass](https://www.youtube.com/watch?v=KqPy8QvpE7g) | TAB PUNK BASS COVER | — |
+| 1001 | [Green Day Longview Guitar Chords Lesson & Tab Tutorial + Bass](https://www.youtube.com/watch?v=KqPy8QvpE7g) | TAB PUNK BASS COVER | ✅ Green Day — Longview |
 | 1002 | [Depeche Mode Everything Counts Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=w22Nqn9Tz3M) | TAB ALT COVER | — |
 | 1003 | [Tom Waits Goin Out West Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=E_AIIUZudbI) | TAB COVER | — |
 | 1004 | [Sum 41 Fat Lip Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=ajsnbcnHSoQ) | TAB ALT COVER | — |

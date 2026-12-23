@@ -222,7 +222,7 @@
 | 214 | [How To Play "Quincentuple Your Money" by Lawrence Arms - Guitar Lesson (with guitar tab!)](https://www.youtube.com/watch?v=1kMv8cSX0IY) | TAB COVER | — |
 | 215 | [Nerf Herder - We All Got Covid! - Guitar Cover (guitar tab in description!)](https://www.youtube.com/watch?v=PW_KfrlNiCY) | TAB COVER | — |
 | 216 | [Off With Their Heads - No Love - Guitar Cover (guitar tab in description!)](https://www.youtube.com/watch?v=zw6mqN_QZlA) | TAB COVER | — |
-| 217 | [Green Day - Basket Case - Guitar Cover (guitar tab in description!)](https://www.youtube.com/watch?v=v23MAMsikAU) | TAB PUNK COVER | — |
+| 217 | [Green Day - Basket Case - Guitar Cover (guitar tab in description!)](https://www.youtube.com/watch?v=v23MAMsikAU) | TAB PUNK COVER | ✅ Green Day — Basket Case |
 | 218 | [The Jasons - New Wave Girl - Guitar Cover (guitar tab in description!)](https://www.youtube.com/watch?v=qNhI9FvXLQQ) | TAB COVER | — |
 | 219 | [The Linda Lindas - Remember - Guitar Cover (guitar tab in description!)](https://www.youtube.com/watch?v=_mVlrxAc8rc) | TAB COVER | — |
 | 220 | [Lower Class Brats - Ultra Violence - Guitar Cover (guitar tab in description!)](https://www.youtube.com/watch?v=3uGNX9yr0t0) | TAB COVER | — |
@@ -702,7 +702,7 @@
 | 694 | [Booze & Glory - Three Points - Punk Guitar Cover (guitar tab in description!)](https://www.youtube.com/watch?v=4G5fAUUQhIc) | TAB PUNK COVER | — |
 | 695 | [Weird Al Yankovic - UHF - Guitar Cover (Tab in description!)](https://www.youtube.com/watch?v=9mAOHZyfmVk) | TAB COVER | — |
 | 696 | [The Lillingtons - Danger Lights - Guitar Cover (Tab in description!)](https://www.youtube.com/watch?v=KCYFs9pcRo0) | TAB COVER | — |
-| 697 | [Green Day - Burnout - Guitar Cover (Tab in description!)](https://www.youtube.com/watch?v=vhSZTs1uoZ8) | TAB PUNK COVER | — |
+| 697 | [Green Day - Burnout - Guitar Cover (Tab in description!)](https://www.youtube.com/watch?v=vhSZTs1uoZ8) | TAB PUNK COVER | ✅ Green Day — Burnout |
 | 698 | [MxPx - Foolish - Guitar Cover (Tab in description!)](https://www.youtube.com/watch?v=j2vTBRvNDBA) | TAB PUNK COVER | — |
 | 699 | [The Chats - Identity Theft - Guitar Cover (Tab in description!)](https://www.youtube.com/watch?v=XV_YbFUSt_E) | TAB COVER | — |
 | 700 | [The Toadies - Mister Love - Guitar Cover (Tab in description!)](https://www.youtube.com/watch?v=a09jXyku9DQ) | TAB COVER | — |
@@ -859,7 +859,7 @@
 | 851 | [Bad Religion - End Of History - Guitar Cover (Tab in description!)](https://www.youtube.com/watch?v=9PYym_U_T6A) | TAB PUNK COVER | — |
 | 852 | [Kid Dynamite - Cheap Shots Youth Anthem - Guitar Cover (Tab in description!)](https://www.youtube.com/watch?v=MiVNRGIBCSI) | TAB COVER | — |
 | 853 | [Off With Their Heads - Come Find Me - Punk Guitar Cover (guitar tab in description!)](https://www.youtube.com/watch?v=vgpd1ueXeE4) | TAB PUNK COVER | — |
-| 854 | [Green Day - 2000 Light Years Away - Punk Guitar Cover (guitar tab in description!)](https://www.youtube.com/watch?v=BdcGp-T3m-Q) | TAB PUNK COVER | — |
+| 854 | [Green Day - 2000 Light Years Away - Punk Guitar Cover (guitar tab in description!)](https://www.youtube.com/watch?v=BdcGp-T3m-Q) | TAB PUNK COVER | ✅ Green Day — 2000 Light Years Away |
 | 855 | [Swingin' Utters - Brand New Lungs - Punk Guitar Cover (guitar tab in description!)](https://www.youtube.com/watch?v=L3ZBtoF1W3c) | TAB PUNK POSTHC COVER | — |
 | 856 | [Me First and the Gimme Gimmes - Favorite Things - Punk Guitar Cover (guitar tab in description!)](https://www.youtube.com/watch?v=YMlfXTiwA5s) | TAB PUNK COVER | — |
 | 857 | [Culture Shock - Clampdown - Punk Guitar Cover (guitar tab in description!)](https://www.youtube.com/watch?v=2bsgJxATups) | TAB PUNK COVER | — |
@@ -1042,7 +1042,7 @@
 | 1034 | [Cock Sparrer - Don't Blame Us - Guitar Cover (Tab in description!)](https://www.youtube.com/watch?v=ZKFzQJgd5Os) | TAB COVER | — |
 | 1035 | [Teenage Bottlerocket - Been Too Long - Guitar Cover (Tab in description!)](https://www.youtube.com/watch?v=FAz8VN1OcGo) | TAB PUNK COVER | — |
 | 1036 | [Pennywise - Minor Threat - Guitar Cover (Tab in description!)](https://www.youtube.com/watch?v=wnHLbQwg_7U) | TAB PUNK COVER | — |
-| 1037 | [Green Day - Having A Blast - Guitar Cover (Tab in description!)](https://www.youtube.com/watch?v=RE-aTMZ8l4M) | TAB PUNK COVER | — |
+| 1037 | [Green Day - Having A Blast - Guitar Cover (Tab in description!)](https://www.youtube.com/watch?v=RE-aTMZ8l4M) | TAB PUNK COVER | ✅ Green Day — Having a Blast |
 | 1038 | [Anti-Flag - Police State In The USA - Guitar Cover (Tab in description!)](https://www.youtube.com/watch?v=PzgFbWciy60) | TAB PUNK COVER | — |
 | 1039 | [How To Play "Coxton Yard" by Title Fight - Punk Guitar Lesson (with guitar tab!)](https://www.youtube.com/watch?v=Tkzwr9-GW3U) | TAB PUNK COVER | — |
 | 1040 | [MxPx - Uptown Streets - Guitar Cover (Tab in description!)](https://www.youtube.com/watch?v=8bh3brs93Lw) | TAB PUNK COVER | — |
@@ -1299,7 +1299,7 @@
 | 1291 | [Bad Religion - Who We Are (Guitar Tab + Cover)](https://www.youtube.com/watch?v=1ltNtWQ1xcI) | TAB PUNK COVER | — |
 | 1292 | [Sloppy Seconds - Time Bomb (Guitar Tab + Cover)](https://www.youtube.com/watch?v=uwaoMQWd6Ws) | TAB COVER | — |
 | 1293 | [NOFX - There's No 'Too Soon' If Time Is Relative - Punk Guitar Cover (guitar tab in description!)](https://www.youtube.com/watch?v=9LgUQE5B2ok) | TAB PUNK COVER | — |
-| 1294 | [Green Day - She (Guitar Tab + Cover)](https://www.youtube.com/watch?v=3BmmvNvhaPs) | TAB PUNK COVER | — |
+| 1294 | [Green Day - She (Guitar Tab + Cover)](https://www.youtube.com/watch?v=3BmmvNvhaPs) | TAB PUNK COVER | ✅ Green Day — She |
 | 1295 | [Dropkick Murphys - Hang Em High (Guitar Tab + Cover)](https://www.youtube.com/watch?v=z9QRKyZLHvM) | TAB PUNK COVER | — |
 | 1296 | [No Fun At All - Forth (Guitar Tab + Cover)](https://www.youtube.com/watch?v=8OcB850V_tg) | TAB COVER | — |
 | 1297 | [Teenage Bottlerocket - Necronomicon (Guitar Tab + Cover)](https://www.youtube.com/watch?v=7bQbyI-5k0w) | TAB PUNK COVER | — |
@@ -1337,7 +1337,7 @@
 | 1329 | [The Hives - Die, All Right! (Guitar Tab + Cover)](https://www.youtube.com/watch?v=Icq8_2DHeNA) | TAB COVER | — |
 | 1330 | [Bad Religion - Punk Rock Song (Guitar Tab + Cover)](https://www.youtube.com/watch?v=hchFfdaasb0) | TAB PUNK COVER | — |
 | 1331 | [Teenage Bottlerocket - Bigger Than Kiss (Guitar Tab + Cover)](https://www.youtube.com/watch?v=yMFPNFUvVZY) | TAB PUNK METAL COVER | — |
-| 1332 | [Green Day - Hitchin' A Ride (Guitar Tab + Cover)](https://www.youtube.com/watch?v=bnW4nB_-_uY) | TAB PUNK COVER | — |
+| 1332 | [Green Day - Hitchin' A Ride (Guitar Tab + Cover)](https://www.youtube.com/watch?v=bnW4nB_-_uY) | TAB PUNK COVER | ✅ Green Day — Hitchin' A Ride |
 | 1333 | [Screeching Weasel - Hey Suburbia (Guitar Tab + Cover)](https://www.youtube.com/watch?v=pE0ZhWi-cBA) | TAB COVER | — |
 | 1334 | [Minor Threat - Look Back And Laugh (Guitar Tab + Cover)](https://www.youtube.com/watch?v=eGluWlbktK8) | TAB PUNK COVER | — |
 | 1335 | [MxPx - Middlename (Guitar Tab + Cover)](https://www.youtube.com/watch?v=hdN1BObNKdo) | TAB PUNK COVER | — |

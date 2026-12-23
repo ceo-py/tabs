@@ -201,7 +201,7 @@
 | 193 | [DIO - Holy Diver [DRUM TRACK ISOLATED]](https://www.youtube.com/watch?v=bKUdR6dQz48) | METAL | — |
 | 194 | [CREEDENCE - Fortunate son - Full Band Cover [ROCK FACTORY]](https://www.youtube.com/watch?v=xWQhjXNB0sc) | CLASSIC COVER | — |
 | 195 | [ANDRÉS CALAMARO - Flaca - Full Band Cover [ROCK FACTORY]](https://www.youtube.com/watch?v=zfS01aPlEVs) | COVER | — |
-| 196 | [GREEN DAY - Basket case - Full Band Cover [ROCK FACTORY]](https://www.youtube.com/watch?v=RVe_eCGTx74) | PUNK COVER | — |
+| 196 | [GREEN DAY - Basket case - Full Band Cover [ROCK FACTORY]](https://www.youtube.com/watch?v=RVe_eCGTx74) | PUNK COVER | ✅ Green Day — Basket Case |
 | 197 | [LOS SECRETOS - Déjame - Full Band Cover [ROCK FACTORY]](https://www.youtube.com/watch?v=n8Lof3Rp0sc) | COVER | — |
 | 198 | [BLINK 182 - All the small things [KIDS COVER]](https://www.youtube.com/watch?v=IZUk4IZvObA) | COVER | — |
 | 199 | [AVRIL LAVIGNE - Complicated [CHORD PROGRESSION]](https://www.youtube.com/watch?v=BBkRH8AJEnM) |  | ✅ Avril Lavigne — Complicated |
@@ -279,7 +279,7 @@
 | 271 | [THE BLACK CROWES - Hard to Handle [DRUM SCORE]](https://www.youtube.com/watch?v=bnDoE8ZravQ) |  | — |
 | 272 | [GREEN DAY - Wake me up when september ends [DRUM TRACK ISOLATED]](https://www.youtube.com/watch?v=NAmt3EPbzeI) | PUNK | ✅ Green Day — Wake Me Up When September Ends - |
 | 273 | [CREEDENCE - Fortunate Son [DRUM TRACK ISOLATED]](https://www.youtube.com/watch?v=PHIlhxP57wU) | CLASSIC | — |
-| 274 | [GREEN DAY - Basket Case [DRUM TRACK ISOLATED]](https://www.youtube.com/watch?v=ho_u96uEIDA) | PUNK | — |
+| 274 | [GREEN DAY - Basket Case [DRUM TRACK ISOLATED]](https://www.youtube.com/watch?v=ho_u96uEIDA) | PUNK | ✅ Green Day — Basket Case |
 | 275 | [THE BLACK CROWES - Hard to handle [DRUM TRACK ISOLATED]](https://www.youtube.com/watch?v=3WNyJHRh3Mw) |  | — |
 | 276 | [THE OFFSPRING - All I want "CRAZY TAXI OST" [DRUM TRACK ISOLATED]](https://www.youtube.com/watch?v=OLyjdl_3tds) | PUNK | — |
 | 277 | [THE OFFSPRING - All I want "CRAZY TAXI OST" [BASSLESS BACKING TRACK + TAB]](https://www.youtube.com/watch?v=R_A2hyrbWP4) | TAB PUNK | — |
@@ -629,7 +629,7 @@
 | 621 | [ANDRÉS CALAMARO - Flaca [GUITAR TUTORIAL SPANISH]](https://www.youtube.com/watch?v=iYbo45TdGo0) | COVER | — |
 | 622 | [ANASTACIA - Left outside alone [DRUM SCORE]](https://www.youtube.com/watch?v=smNUQ8Lhgrc) |  | — |
 | 623 | [THE OFFSPRING - The kids aren´t alright [TUTORIAL GUITARRA ESPAÑOL]](https://www.youtube.com/watch?v=gE7fnDE6LR4) | PUNK COVER | — |
-| 624 | [GREEN DAY - Basket Case [GUITAR TUTORIAL]](https://www.youtube.com/watch?v=o0pmyxTFQmM) | PUNK COVER | — |
+| 624 | [GREEN DAY - Basket Case [GUITAR TUTORIAL]](https://www.youtube.com/watch?v=o0pmyxTFQmM) | PUNK COVER | ✅ Green Day — Basket Case |
 | 625 | [COUNTING CROWS - Mr Jones [TUTORIAL GUITARRA ESPAÑOL]](https://www.youtube.com/watch?v=xfJw--onTOQ) | ALT COVER | — |
 | 626 | [PINK - Who knew [DRUM TRACK ISOLATED]](https://www.youtube.com/watch?v=LeDBiovgHtI) |  | — |
 | 627 | [PINK - Who knew [DRUMLESS BACKING TRACK + DRUM SCORE]](https://www.youtube.com/watch?v=GhN_soLlzb8) |  | — |
@@ -785,7 +785,7 @@
 | 777 | [MEGADETH - Symphony of Destruction [DRUMLESS BACKING TRACK + SCORE]](https://www.youtube.com/watch?v=ajZGf4mPQ2I) | METAL | — |
 | 778 | [MEGADETH - Symphony of Destruction [DRUM SCORE]](https://www.youtube.com/watch?v=O7qaUHezJ5M) | METAL | — |
 | 779 | [MICHAEL JACKSON - Beat it [GUITARLESS BACKING TRACK + TAB]](https://www.youtube.com/watch?v=cLQX1oGMNgY) | TAB POP | — |
-| 780 | [GREEN DAY - Basket Case [GUITARLESS BACKING TRACK + TAB]](https://www.youtube.com/watch?v=XoV8_uPeqoM) | TAB PUNK | — |
+| 780 | [GREEN DAY - Basket Case [GUITARLESS BACKING TRACK + TAB]](https://www.youtube.com/watch?v=XoV8_uPeqoM) | TAB PUNK | ✅ Green Day — Basket Case |
 | 781 | [THE OFFSPRING - The kids aren´t alright [GUITARLESS BACKING TRACK + TAB]](https://www.youtube.com/watch?v=rOgQfHM93ho) | TAB PUNK | — |
 | 782 | [JOAN JETT - I love Rock N Roll [GUITARLESS BACKING TRACK + TAB]](https://www.youtube.com/watch?v=k_aOcZjuUqE) | TAB | — |
 | 783 | [JUDAS PRIEST - Breaking the law [GUITARLESS BACKING TRACK + TAB]](https://www.youtube.com/watch?v=fPbhwq-vNSs) | TAB METAL | — |
@@ -851,7 +851,7 @@
 | 843 | [ROCK FACTORY - Guitar Collab](https://www.youtube.com/watch?v=kyuebkReG2g) |  | — |
 | 844 | [GUNS N ROSES - Sweet child o mine [DRUMLESS BACKING TRACK + DRUM SCORE]](https://www.youtube.com/watch?v=nNq_2Y-hEuo) | METAL | ✅ Guns N' Roses — Sweet Child O' Mine |
 | 845 | [SUZANNE VEGA - Luka [BASS COVER + TAB]](https://www.youtube.com/watch?v=48eEbiEjPGI) | TAB BASS COVER | — |
-| 846 | [GREEN DAY - Basket Case [GUITAR COVER + TAB]](https://www.youtube.com/watch?v=poSLef1O4VI) | TAB PUNK COVER | — |
+| 846 | [GREEN DAY - Basket Case [GUITAR COVER + TAB]](https://www.youtube.com/watch?v=poSLef1O4VI) | TAB PUNK COVER | ✅ Green Day — Basket Case |
 | 847 | [ADELE - Rolling in the Deep [GUITAR COVER + TAB]](https://www.youtube.com/watch?v=dDmedg-I_GM) | TAB POP COVER | — |
 | 848 | [MICHAEL JACKSON - Beat it [BASS COVER + TAB]](https://www.youtube.com/watch?v=dLJPWfMUR4Q) | TAB POP BASS COVER | — |
 | 849 | [MICHAEL JACKSON - Beat It [RHYTHM GUITAR COVER + TAB]](https://www.youtube.com/watch?v=_7VlRlsDMNY) | TAB POP COVER | — |

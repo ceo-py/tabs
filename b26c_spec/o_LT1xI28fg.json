@@ -1,0 +1,35 @@
+{
+ "title": "GOING TO PASALACQUA",
+ "subtitle": "Green Day  ·  Bass & Guitar Lesson  ·  DadRock TABS",
+ "source": "DadRock TABS",
+ "tag": "Bass & Guitar Lesson",
+ "out": "out_gz/Green-Day-Going-To-Pasalacqua.png",
+ "panels": [
+  {
+   "label": "TAB  ·  STANDARD TUNING",
+   "t": 45,
+   "bbox": [346, 206, 1574, 350],
+   "png": "frames/b26c_o_LT1xI28fg/p_tuning.png"
+  },
+  {
+   "label": "TAB  ·  CHORD CHANGES  ·  D major",
+   "t": 70,
+   "bbox": [346, 206, 1574, 350],
+   "png": "frames/b26c_o_LT1xI28fg/p_dmajor.png"
+  },
+  {
+   "label": "TAB  ·  VERSE 2  ·  E major",
+   "t": 110,
+   "bbox": [346, 206, 1574, 350],
+   "png": "frames/b26c_o_LT1xI28fg/p_verse2.png"
+  },
+  {
+   "label": "TAB  ·  BRIDGE",
+   "t": 175,
+   "bbox": [346, 206, 1574, 350],
+   "png": "frames/b26c_o_LT1xI28fg/p_bridge.png"
+  }
+ ],
+ "note": "Chords: A major D major E major   Strumming: not shown in the video   Live version in Eb",
+ "diagram": "LETTERS"
+}

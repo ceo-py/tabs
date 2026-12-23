@@ -1,0 +1,68 @@
+[
+ {
+  "song": "Paper Lanterns",
+  "id": "2DNZWDVCtCM",
+  "title": "Paper Lanterns - Green Day - Guitar + Bass TABS Lesson",
+  "channel": "DadRock TABS",
+  "views": 5862,
+  "flags": "TAB PUNK BASS COVER",
+  "out": "out_gz/Green-Day-Paper-Lanterns.png",
+  "ns": "c",
+  "spec": "b26c_spec/2DNZWDVCtCM.json"
+ },
+ {
+  "song": "No One Knows",
+  "id": "baGFeKn1T1k",
+  "title": "No One Knows - Green Day - Guitar + Bass TABS Lesson",
+  "channel": "DadRock TABS",
+  "views": 5023,
+  "flags": "TAB PUNK BASS COVER",
+  "out": "out_gz/Green-Day-No-One-Knows.png",
+  "ns": "c",
+  "spec": "b26c_spec/baGFeKn1T1k.json"
+ },
+ {
+  "song": "2000 Light Years Away",
+  "id": "F7I8l8VK8Ug",
+  "title": "2000 Light Years Away - Green Day - Guitar + Bass TABS Lesson",
+  "channel": "DadRock TABS",
+  "views": 4495,
+  "flags": "TAB PUNK BASS COVER",
+  "out": "out_gz/Green-Day-2000-Light-Years-Away.png",
+  "ns": "c",
+  "spec": "b26c_spec/F7I8l8VK8Ug.json"
+ },
+ {
+  "song": "Going To Pasalacqua",
+  "id": "o_LT1xI28fg",
+  "title": "Going To Pasalacqua - Green Day - Guitar + Bass TABS Lesson",
+  "channel": "DadRock TABS",
+  "views": 4428,
+  "flags": "TAB PUNK BASS COVER",
+  "out": "out_gz/Green-Day-Going-To-Pasalacqua.png",
+  "ns": "c",
+  "spec": "b26c_spec/o_LT1xI28fg.json"
+ },
+ {
+  "song": "86",
+  "id": "-KZThAz9foY",
+  "title": "Green Day - 86 - Guitar Tab | Lesson | Cover | Tutorial",
+  "channel": "Rockin Tabs",
+  "views": 10230,
+  "flags": "TAB PUNK COVER",
+  "out": "out_gz/Green-Day-86.png",
+  "ns": "c",
+  "spec": "b26c_spec/-KZThAz9foY.json"
+ },
+ {
+  "song": "Bobby Sox",
+  "id": "nS6NK4HttIQ",
+  "title": "Green Day - Bobby Sox - Guitar Tab | Lesson | Cover | Tutorial",
+  "channel": "Rockin Tabs",
+  "views": 8084,
+  "flags": "TAB PUNK COVER",
+  "out": "out_gz/Green-Day-Bobby-Sox.png",
+  "ns": "c",
+  "spec": "b26c_spec/nS6NK4HttIQ.json"
+ }
+]
