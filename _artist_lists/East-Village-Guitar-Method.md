@@ -4,7 +4,7 @@
 
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
-| 1 | Nirvana | 4 | — |
+| 1 | Nirvana | 4 | ✅ 3 |
 | 2 | Radiohead | 2 | — |
 | 3 | Metallica | 2 | — |
 | 4 | Smashing Pumpkins | 2 | ✅ 1 |

@@ -43,8 +43,8 @@
 | 35 | [How to Play Tomorrow by Silverchair - Bass Guitar Tutorial (Scrolling Tabs)](https://www.youtube.com/watch?v=2AsarY6l3F0) | TAB ALT BASS COVER | — |
 | 36 | [How to Play Machinehead by Bush - Guitar Tutorial (Scrolling Tab)](https://www.youtube.com/watch?v=sQBCPLoppAE) | TAB ALT COVER | — |
 | 37 | [How to Play Machinehead by Bush - Bass Guitar Tutorial (Scrolling Tab)](https://www.youtube.com/watch?v=XLvEWSrkCVs) | TAB ALT BASS COVER | — |
-| 38 | [How To Play Breed by Nirvana - Guitar Tutorial (Scrolling Tabs)](https://www.youtube.com/watch?v=fJ1Fd40Mbn4) | TAB GRUNGE ALT COVER | — |
-| 39 | [How To Play Breed by Nirvana - Bass Guitar Tutorial (Scrolling Tabs)](https://www.youtube.com/watch?v=N1LRspQuWQA) | TAB GRUNGE ALT BASS COVER | — |
+| 38 | [How To Play Breed by Nirvana - Guitar Tutorial (Scrolling Tabs)](https://www.youtube.com/watch?v=fJ1Fd40Mbn4) | TAB GRUNGE ALT COVER | ✅ Nirvana — Breed |
+| 39 | [How To Play Breed by Nirvana - Bass Guitar Tutorial (Scrolling Tabs)](https://www.youtube.com/watch?v=N1LRspQuWQA) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — Breed |
 | 40 | [How to Play The Unforgiven by Metallica - Guitar Tutorial (Scrolling Tab)](https://www.youtube.com/watch?v=dqn6N842fuc) | TAB METAL COVER | ✅ Metallica — The Unforgiven |
 | 41 | [How to Play The Unforgiven by Metallica - Bass Guitar Tutorial (Scrolling Tab)](https://www.youtube.com/watch?v=T5iEOkDuZ6k) | TAB METAL BASS COVER | ✅ Metallica — The Unforgiven |
 | 42 | [How To Play Long Way Down by Goo Goo Dolls - Guitar Tutorial (Scrolling Tabs)](https://www.youtube.com/watch?v=sJp2gwqK8uo) | TAB COVER | — |
@@ -90,7 +90,7 @@
 | 82 | [How to Play The Life In the Fast Lane Guitar Riff \| The Eagles](https://www.youtube.com/watch?v=5fgSbnvlhJ4) | CLASSIC COVER | — |
 | 83 | [How to Play The Hash Pipe Guitar Riff \| Weezer](https://www.youtube.com/watch?v=mDtPO0dEfCE) | ALT COVER | — |
 | 84 | [How to Play The Still of the Night Guitar Riff \| Whitesnake](https://www.youtube.com/watch?v=wQOUdsr1XTU) | METAL COVER | — |
-| 85 | [How to Play The In Bloom Guitar Riff \| Nirvana](https://www.youtube.com/watch?v=XFd3LEzIQWk) | GRUNGE ALT COVER | — |
+| 85 | [How to Play The In Bloom Guitar Riff \| Nirvana](https://www.youtube.com/watch?v=XFd3LEzIQWk) | GRUNGE ALT COVER | ✅ Nirvana — In Bloom |
 | 86 | [How to Play The Dead and Bloated Guitar Riff \| Stone Temple Pilots](https://www.youtube.com/watch?v=-VvtcY_1w0g) | GRUNGE ALT COVER | — |
 | 87 | [How to Play The Paranoid Guitar Riff \| Black Sabbath](https://www.youtube.com/watch?v=77yi_OzcGus) | METAL COVER | — |
 | 88 | [How to Play The Spoonman Guitar Riff \| Soundgarden](https://www.youtube.com/watch?v=yTziLd711q0) | GRUNGE ALT COVER | — |

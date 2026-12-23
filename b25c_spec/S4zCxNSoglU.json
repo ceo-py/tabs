@@ -1,0 +1,18 @@
+{
+  "title": "PLATEAU",
+  "subtitle": "Nirvana  ·  Tabs  ·  CWZ Guitar",
+  "source": "CWZ Guitar",
+  "tag": "Tabs",
+  "out": "out_gz/Nirvana-Plateau.png",
+  "panels": [
+    {
+     "label": "TAB  ·  PLATEAU",
+     "t": 140,
+     "bbox": [440, 12, 810, 192],
+     "zoom": 2,
+     "png": "frames/b25c_S4zCxNSoglU/p_tab.png"
+    }
+  ],
+  "note": "Chords: not shown in the video   Strumming: not shown in the video",
+  "diagram": "DIAGRAM"
+}

@@ -1,0 +1,32 @@
+{
+  "title": "MEXICAN SEAFOOD",
+  "subtitle": "Nirvana  ·  Tabs  ·  CWZ Guitar",
+  "source": "CWZ Guitar",
+  "tag": "Tabs",
+  "out": "out_gz/Nirvana-Mexican-Seafood.png",
+  "panels": [
+    {
+     "label": "TAB  ·  OPENING",
+     "t": 20,
+     "bbox": [0, 0, 640, 114],
+     "zoom": 2,
+     "png": "frames/b25c_MldgfuDwKVU/p_open.png"
+    },
+    {
+     "label": "TAB  ·  MIDDLE",
+     "t": 90,
+     "bbox": [0, 0, 640, 136],
+     "zoom": 2,
+     "png": "frames/b25c_MldgfuDwKVU/p_mid.png"
+    },
+    {
+     "label": "TAB  ·  ENDING",
+     "t": 120,
+     "bbox": [0, 0, 640, 110],
+     "zoom": 2,
+     "png": "frames/b25c_MldgfuDwKVU/p_end.png"
+    }
+  ],
+  "note": "Chords: not shown in the video   Strumming: not shown in the video",
+  "diagram": "DIAGRAM"
+}

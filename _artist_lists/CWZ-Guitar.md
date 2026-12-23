@@ -5,7 +5,7 @@
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
 | 1 | Deftones | 224 | — |
-| 2 | Nirvana | 23 | ✅ 7 |
+| 2 | Nirvana | 23 | ✅ 20 |
 | 3 | Korn | 22 | — |
 | 4 | Beatles | 17 | — |
 | 5 | Depeche Mode | 16 | — |
@@ -115,7 +115,7 @@
 | 109 | Deep Purple | 2 | — |
 | 110 | Aerosmith | 2 | — |
 | 111 | Blue Oyster Cult | 2 | — |
-| 112 | Meat Puppets | 2 | — |
+| 112 | Meat Puppets | 2 | ✅ 2 |
 | 113 | Motley Crue with and | 2 | — |
 | 114 | Viagra Boys Sports | 1 | — |
 | 115 | Linda Lindas Everybody Told | 1 | — |

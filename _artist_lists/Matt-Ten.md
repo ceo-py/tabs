@@ -7,7 +7,7 @@
 | 1 | Blues | 7 | — |
 | 2 | with | 6 | — |
 | 3 | FUNK | 5 | — |
-| 4 | Nirvana | 4 | — |
+| 4 | Nirvana | 4 | ✅ 2 |
 | 5 | ash | 3 | — |
 | 6 | Red Hot Chili Peppers | 3 | — |
 | 7 | Dire Straits | 3 | — |
@@ -147,7 +147,7 @@
 | 141 | Fingerpicking Arrangement | 1 | — |
 | 142 | Percussive Slap | 1 | — |
 | 143 | Neoclassical with | 1 | — |
-| 144 | NIRVANA | 1 | — |
+| 144 | NIRVANA | 1 | ✅ 1 |
 | 145 | MINOR BLUES Bossa Jazz | 1 | — |
 | 146 | Angus Young | 1 | — |
 | 147 | BON JOVI | 1 | ✅ 1 |

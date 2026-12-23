@@ -2051,8 +2051,8 @@
 | 2043 | [Castles Made Of Sand - Jimi Hendrix - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=7xarIOQCYNA) | TAB CLASSIC BASS COVER | — |
 | 2044 | [Bad Seed - Metallica - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=lDeIAafR8z0) | TAB METAL BASS COVER | — |
 | 2045 | [Carpe Diem Baby - Metallica - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=LweJY4_wnmc) | TAB METAL BASS COVER | — |
-| 2046 | [On A Plain - Nirvana - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=MhaR9PdP33c) | TAB GRUNGE ALT BASS COVER | — |
-| 2047 | [Something In The Way - Nirvana - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=NY7KVROFiSA) | TAB GRUNGE ALT BASS COVER | — |
+| 2046 | [On A Plain - Nirvana - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=MhaR9PdP33c) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — On A Plain |
+| 2047 | [Something In The Way - Nirvana - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=NY7KVROFiSA) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — Something In The Way |
 | 2048 | [Ice 9 - Joe Satriani - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=bzdE_aZr8kc) | TAB CLASSIC BASS COVER | — |
 | 2049 | [Crushing Day - Joe Satriani - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=2hNHPdrOPqI) | TAB CLASSIC BASS COVER | — |
 | 2050 | [Rockin' In The Free World - Neil Young - Guitar + Bass TABS Lesson (Request)](https://www.youtube.com/watch?v=Ob4Z7UeIt7Q) | TAB BASS COVER | — |
@@ -2068,8 +2068,8 @@
 | 2060 | [Slither - Metallica - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=WkEC6zqoANw) | TAB METAL BASS COVER | — |
 | 2061 | [Better Than You - Metallica - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=sHtuqUmaJkU) | TAB METAL BASS COVER | — |
 | 2062 | [Looks That Kill - Motley Crue - Guitar + Bass TABS Lesson (Playback Request)](https://www.youtube.com/watch?v=ogZq93d3QFE) | TAB METAL CLASSIC BASS COVER | — |
-| 2063 | [Stay Away - Nirvana - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=ShtMagFkIu8) | TAB GRUNGE ALT BASS COVER | — |
-| 2064 | [Lounge Act - Nirvana - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=yjhVJWAz9x4) | TAB GRUNGE ALT BASS COVER | — |
+| 2063 | [Stay Away - Nirvana - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=ShtMagFkIu8) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — Stay Away |
+| 2064 | [Lounge Act - Nirvana - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=yjhVJWAz9x4) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — Lounge Act |
 | 2065 | [Surfing With The Alien - Joe Satriani - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=ziLPrNra5RI) | TAB CLASSIC BASS COVER | — |
 | 2066 | [Memories - Joe Satriani - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=alyW8hh1OP0) | TAB CLASSIC BASS COVER | — |
 | 2067 | [And On The 8th Day - KISS - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=41mLXvlgb0w) | TAB METAL BASS COVER | — |
@@ -2083,8 +2083,8 @@
 | 2075 | [Hey Joe - Jimi Hendrix - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=R-S2y4nbiP0) | TAB CLASSIC BASS COVER | — |
 | 2076 | [Unforgiven 2 - Metallica - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=6zJk8E8SzYQ) | TAB METAL BASS COVER | — |
 | 2077 | [Devil's Dance - Metallica - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=FN2zj8AMDhk) | TAB METAL BASS COVER | — |
-| 2078 | [Drain You - Nirvana - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=StdUYZ-1c7Q) | TAB GRUNGE ALT BASS COVER | — |
-| 2079 | [Territorial Pissings - Nirvana - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=QE25ZX5Rp0A) | TAB GRUNGE ALT BASS COVER | — |
+| 2078 | [Drain You - Nirvana - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=StdUYZ-1c7Q) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — Drain You |
+| 2079 | [Territorial Pissings - Nirvana - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=QE25ZX5Rp0A) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — Territorial Pissings |
 | 2080 | [Not Of This Earth - Joe Satriani - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=Q8TCSXM3gLY) | TAB CLASSIC BASS COVER | — |
 | 2081 | [Rubina - Joe Satriani - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=ATeVrmuU1OM) | TAB CLASSIC BASS COVER | — |
 | 2082 | [All Hell's Breakin Loose - KISS - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=tp02XSKpsB4) | TAB METAL BASS COVER | — |
@@ -2113,7 +2113,7 @@
 | 2105 | [Ronnie - Metallica - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=_RcO3gEB104) | TAB METAL BASS COVER | — |
 | 2106 | [I Am The Highway - Audioslave - Guitar + Bass TABS Lesson (Request)](https://www.youtube.com/watch?v=-8owqQHsT0k) | TAB BASS COVER | — |
 | 2107 | [Come As You Are - Nirvana - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=o3aOAXP8zOQ) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — Come As You Are |
-| 2108 | [Breed - Nirvana - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=ZiKC_DFw7gg) | TAB GRUNGE ALT BASS COVER | — |
+| 2108 | [Breed - Nirvana - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=ZiKC_DFw7gg) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — Breed |
 | 2109 | [(You Can Still) Rock In America - Night Ranger - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=HprN3hYxtbs) | TAB BASS COVER | — |
 | 2110 | [Why Does Love Have To Change - Night Ranger - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=ujjvARsNuAY) | TAB BASS COVER | — |
 | 2111 | [War Machine - KISS - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=55Ssx7QSa_U) | TAB METAL BASS COVER | — |
@@ -2126,7 +2126,7 @@
 | 2118 | [Purple Haze - Jimi Hendrix - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=54tc1-DfF30) | TAB CLASSIC BASS COVER | — |
 | 2119 | [Thorn Within - Metallica - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=ikxAwSTHY3A) | TAB METAL BASS COVER | — |
 | 2120 | [Wasting My Hate - Metallica - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=5IYlsFJjiZI) | TAB METAL BASS COVER | — |
-| 2121 | [In Bloom - Nirvana - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=mZY5NgjFFcs) | TAB GRUNGE ALT BASS COVER | — |
+| 2121 | [In Bloom - Nirvana - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=mZY5NgjFFcs) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — In Bloom |
 | 2122 | [Smells Like Teen Spirit - Nirvana - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=p8lu5-nzOeE) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — Smells Like Teen Spirit |
 | 2123 | [Time Stand Still - RUSH - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=nJBdyBRf8AE) | TAB CLASSIC BASS COVER | — |
 | 2124 | [Roll The Bones - RUSH - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=54mIq-kl15Y) | TAB CLASSIC BASS COVER | — |
@@ -2184,7 +2184,7 @@
 | 2176 | [I Don't Know - Ozzy Osbourne - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=csbFWbC9CWY) | TAB METAL BASS COVER | — |
 | 2177 | [The God That Failed - Metallica - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=Lljr_TEzPI8) | TAB METAL BASS COVER | — |
 | 2178 | [The Struggle Within - Metallica - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=UAELyOqVq7A) | TAB METAL BASS COVER | — |
-| 2179 | [Negative Creep - Nirvana - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=tq4tYevFOuQ) | TAB GRUNGE ALT BASS COVER | — |
+| 2179 | [Negative Creep - Nirvana - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=tq4tYevFOuQ) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — Negative Creep |
 | 2180 | [Paper Cuts - Nirvana - Guitar + Bass TABS](https://www.youtube.com/watch?v=djVauyrrKYU) | TAB GRUNGE ALT BASS | — |
 | 2181 | [Digital Man - RUSH - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=myvsvnQmVKU) | TAB CLASSIC BASS COVER | — |
 | 2182 | [Chemistry - RUSH - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=ckxjipZ47Og) | TAB CLASSIC BASS COVER | — |
@@ -2199,7 +2199,7 @@
 | 2191 | [Holier Than Thou - Metallica - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=JxRXO6j8S0g) | TAB METAL BASS COVER | — |
 | 2192 | [Of Wolf And Man - Metallica - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=A2yZ3V2zRmo) | TAB METAL BASS COVER | — |
 | 2193 | [Love Buzz - Nirvana - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=sNU87dNxf5M) | TAB GRUNGE ALT BASS COVER | — |
-| 2194 | [School - Nirvana - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=z_img24RqsA) | TAB GRUNGE ALT BASS COVER | — |
+| 2194 | [School - Nirvana - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=z_img24RqsA) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — School |
 | 2195 | [Subdivisions - RUSH - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=rRz0sjnQ_zI) | TAB CLASSIC BASS COVER | — |
 | 2196 | [Vital Signs - RUSH - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=iChKH8S5XSQ) | TAB CLASSIC BASS COVER | — |
 | 2197 | [Gimme Back My Bullets - Lynyrd Skynyrd - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=WhRgAhj8rUQ) | TAB CLASSIC BASS COVER | — |
@@ -2228,7 +2228,7 @@
 | 2220 | [Over The Mountain - Ozzy Osbourne - Guitar + Bass (Backing track With TABS)](https://www.youtube.com/watch?v=zAPFwUpO-j0) | TAB METAL BASS | — |
 | 2221 | [Harvester Of Sorrow - Metallica - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=Bm7St9PO0Qs) | TAB METAL BASS COVER | — |
 | 2222 | [The Shortest Straw - Metallica - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=xCvrzFvoRqs) | TAB METAL BASS COVER | — |
-| 2223 | [Blew - Nirvana - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=CpzP8jMoidA) | TAB GRUNGE ALT BASS COVER | — |
+| 2223 | [Blew - Nirvana - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=CpzP8jMoidA) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — Blew |
 | 2224 | [Cupid's Dead - Extreme - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=HTYs80S1usY) | TAB BASS COVER | — |
 | 2225 | [Limelight - RUSH - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=GqY6DkMzAwY) | TAB CLASSIC BASS COVER | — |
 | 2226 | [Tom Sawyer - RUSH - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=F6_b_wPvC4k) | TAB CLASSIC BASS COVER | — |
@@ -2696,7 +2696,7 @@
 | 2688 | [Shake Me - Cinderella - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=3Rf4oT1Yu1k) | TAB BASS COVER | — |
 | 2689 | [Nobody's Fool - Cinderella - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=jtqACo95OPo) | TAB BASS COVER | — |
 | 2690 | [Heart Shaped Box - Nirvana - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=BW21cquvOz0) | TAB GRUNGE CLASSIC ALT BASS COVER | ✅ Nirvana — Heart Shaped Box |
-| 2691 | [All Apologies - Nirvana - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=Q3B-HWip-8g) | TAB GRUNGE ALT BASS COVER | — |
+| 2691 | [All Apologies - Nirvana - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=Q3B-HWip-8g) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — All Apologies |
 | 2692 | [Stargazer - Rainbow - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=LaleW4ZhS6g) | TAB BASS COVER | — |
 | 2693 | [Do You Close Your Eyes - Rainbow - Lead Guitar TABS Lesson](https://www.youtube.com/watch?v=xBwQkBVB5WE) | TAB COVER | — |
 | 2694 | [Ace Of Spades - Motorhead - Guitar + Bass TABS Lesson](https://www.youtube.com/watch?v=zAuSmN3X27o) | TAB METAL BASS COVER | — |

@@ -1,0 +1,35 @@
+{
+ "title": "STAY AWAY",
+ "subtitle": "Nirvana  ·  Tabs  ·  Marc Sanz Guitar",
+ "source": "Marc Sanz Guitar",
+ "tag": "Tabs",
+ "out": "out_gz/Nirvana-Stay-Away.png",
+ "panels": [
+  {
+   "label": "TAB  ·  Standard Tuning",
+   "t": 0,
+   "bbox": [0, 676, 1672, 312],
+   "png": "frames/b25b_4MfV7YfFYA8/p_std.png"
+  },
+  {
+   "label": "TAB  ·  MEASURES 22–27",
+   "t": 35,
+   "bbox": [0, 676, 1672, 312],
+   "png": "frames/b25b_4MfV7YfFYA8/p_m23.png"
+  },
+  {
+   "label": "TAB  ·  MEASURES 82–86",
+   "t": 120,
+   "bbox": [0, 676, 1672, 312],
+   "png": "frames/b25b_4MfV7YfFYA8/p_m83.png"
+  },
+  {
+   "label": "TAB  ·  MEASURES 110–113",
+   "t": 160,
+   "bbox": [0, 676, 1672, 312],
+   "png": "frames/b25b_4MfV7YfFYA8/p_m111.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   TAB: ‘Standard Tuning’, tempo 164–165, markings ‘accel’, ‘sl.’, half-bend ‘½’",
+ "diagram": "DIAGRAM"
+}

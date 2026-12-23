@@ -735,7 +735,7 @@
 | 729 | Pamungkas | 1 | — |
 | 730 | IDGAF Easy | 1 | — |
 | 731 | Every Woman in World | 1 | — |
-| 732 | Nirvana | 1 | — |
+| 732 | Nirvana | 1 | ✅ 1 |
 | 733 | Batman 2022 | 1 | — |
 | 734 | Haechan NCT | 1 | — |
 | 735 | Rodrigo Amarante | 1 | — |

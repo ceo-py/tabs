@@ -1,0 +1,35 @@
+{
+ "title": "ON A PLAIN",
+ "subtitle": "Nirvana  ·  Tabs  ·  Marc Sanz Guitar",
+ "source": "Marc Sanz Guitar",
+ "tag": "Tabs",
+ "out": "out_gz/Nirvana-On-A-Plain.png",
+ "panels": [
+  {
+   "label": "TAB  ·  MEASURES 1–6",
+   "t": 0,
+   "bbox": [0, 698, 1672, 278],
+   "png": "frames/b25b_bfYkN_lgCH8/p_m1.png"
+  },
+  {
+   "label": "TAB  ·  MEASURES 27–31",
+   "t": 50,
+   "bbox": [0, 698, 1672, 278],
+   "png": "frames/b25b_bfYkN_lgCH8/p_m28.png"
+  },
+  {
+   "label": "TAB  ·  MEASURES 68–72",
+   "t": 120,
+   "bbox": [0, 698, 1672, 278],
+   "png": "frames/b25b_bfYkN_lgCH8/p_m69.png"
+  },
+  {
+   "label": "TAB  ·  MEASURES 96–100",
+   "t": 170,
+   "bbox": [0, 698, 1672, 278],
+   "png": "frames/b25b_bfYkN_lgCH8/p_m97.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   TAB: tempo 132–136, markings ‘sl.’, ‘H’ (hammer-on), ‘P’ (pull-off)",
+ "diagram": "DIAGRAM"
+}

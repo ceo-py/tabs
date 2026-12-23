@@ -102,7 +102,7 @@
 | 94 | [COUNTRY SOLO in E Guitar Lesson + TAB \| Learn To Play Country Lead Guitar TUTORIAL](https://www.youtube.com/watch?v=Ejkgf8zNqaI) | TAB COVER | — |
 | 95 | [HENDRIX Guitar TAB \| How To Play In The Style of JIMI HENDRIX \| Lesson Tutorial](https://www.youtube.com/watch?v=UVbMljytDGQ) | TAB CLASSIC COVER | — |
 | 96 | [BLUES in C Guitar TAB Lesson \| Straight 12 Bar Riff & Turnaround \| Tutorial \| EASY BLUES](https://www.youtube.com/watch?v=AqFT7se5WSQ) | TAB COVER | — |
-| 97 | [IN BLOOM Guitar TAB Nirvana \| Cover + TABS \| Chords & Solo](https://www.youtube.com/watch?v=2yXYAgpnzNQ) | TAB GRUNGE ALT COVER | — |
+| 97 | [IN BLOOM Guitar TAB Nirvana \| Cover + TABS \| Chords & Solo](https://www.youtube.com/watch?v=2yXYAgpnzNQ) | TAB GRUNGE ALT COVER | ✅ Nirvana — In Bloom |
 | 98 | [Play ELECTRIC BASS in ALL STYLES with TABs \| Rock Country Ska Funk Blues Metal Fusion Reggae...](https://www.youtube.com/watch?v=mcPtrh0JMsA) | TAB BASS | — |
 | 99 | [GUITAR TAPPING Tutorial Master 5 LICKS Arpeggios & Scales LESSON with TABS](https://www.youtube.com/watch?v=bZi5ADa-iWw) | TAB COVER | — |
 | 100 | [LOVE HURTS Guitar Cover TAB Lesson NAZARETH Chords & Solo LESSON TUTORIAL](https://www.youtube.com/watch?v=5zpjtqtzy_Q) | TAB COVER | — |
@@ -146,7 +146,7 @@
 | 138 | [How To Play BASS like PRIMUS Les Claypool \| LESSON + TAB - Percussive Slap TABS](https://www.youtube.com/watch?v=vjiJA9_z1Ag) | TAB BASS COVER | — |
 | 139 | [TOM PETTY I Won't Back Down GUITAR COVER TABS \| Lesson Tutorial \| Chords & Slide Solo](https://www.youtube.com/watch?v=43tsq1dq4x4) | TAB COVER | — |
 | 140 | [Neoclassical GUITAR LESSON with TAB - Alternate Picking \| Legato \| Sweep \| Tapping \| SHRED TUTORIAL](https://www.youtube.com/watch?v=7GtfClUf6gc) | TAB COVER | — |
-| 141 | [NIRVANA In Bloom BASS COVER TAB \| Lesson \| Tutorial \| How To Play](https://www.youtube.com/watch?v=TrBPOpRbk3o) | TAB GRUNGE ALT BASS COVER | — |
+| 141 | [NIRVANA In Bloom BASS COVER TAB \| Lesson \| Tutorial \| How To Play](https://www.youtube.com/watch?v=TrBPOpRbk3o) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — In Bloom |
 | 142 | [BOSSA NOVA JAZZ Guitar Lesson + TAB - How To Play MINOR BLUES Bossa Jazz - Guitar Tutorial TABS](https://www.youtube.com/watch?v=OKZvjpN8thY) | TAB COVER | — |
 | 143 | [YOU SHOOK ME ALL NIGHT LONG AcDc GUITAR SOLO TAB COVER - Angus Young TABS TUTORIAL](https://www.youtube.com/watch?v=imotLyruSwc) | TAB COVER | — |
 | 144 | [Are You Gonna Be My Girl BASS Tutorial TAB COVER \| Jet \| Lesson How To Play](https://www.youtube.com/watch?v=JEkrufSNCl8) | TAB BASS COVER | — |
@@ -315,7 +315,7 @@
 | 307 | [Should I Stay Or Should I Go (The Clash) GUITAR CHORDS / STRUMMING / TAB](https://www.youtube.com/watch?v=NmUFQ2mqmm0) | TAB PUNK | — |
 | 308 | [Dorian Pentatonic Extended Scale GUITAR LESSON - Rock Fusion Scale](https://www.youtube.com/watch?v=3tBcderHWCc) | COVER | — |
 | 309 | [Phrygian Dominant Licks GUITAR LESSON with TAB - Harmonic Minor Licks](https://www.youtube.com/watch?v=EHk3Uo8o_yU) | TAB COVER | — |
-| 310 | [Rape Me (Nirvana) GUITAR LESSON + TAB & CHORDS - Easy Rock Song GUITAR TABS TUTORIAL](https://www.youtube.com/watch?v=i9veDSNPma4) | TAB GRUNGE ALT COVER | — |
+| 310 | [Rape Me (Nirvana) GUITAR LESSON + TAB & CHORDS - Easy Rock Song GUITAR TABS TUTORIAL](https://www.youtube.com/watch?v=i9veDSNPma4) | TAB GRUNGE ALT COVER | ✅ Nirvana — Rape Me |
 | 311 | [New Rose THE DAMNED Cover \| Guitar TAB \| Lesson \| Tutorial \| Punk Song \| How To Play](https://www.youtube.com/watch?v=ZLz4GCseT5k) | TAB PUNK COVER | — |
 | 312 | [TURKISH MARCH Guitar Lesson TAB \| Rondo Alla Turca Tutorial \| Mozart Rock Shred Version](https://www.youtube.com/watch?v=9NjBWqV68xo) | TAB COVER | — |
 | 313 | [BEVERLY HILLS Weezer GUITAR COVER \| TAB \| LESSON \| TUTORIAL \| EASY ROCK SONG](https://www.youtube.com/watch?v=yPx48kwsJys) | TAB ALT COVER | — |

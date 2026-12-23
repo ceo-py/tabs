@@ -15,9 +15,9 @@
 | 7 | [Michael Jackson - Billie Jean (Easy Beginner Guitar Tab & Chords)](https://www.youtube.com/watch?v=cRKoBWDPiXY) | TAB POP | — |
 | 8 | [Fleetwood Mac - Dreams (Easy Beginner Guitar Tab & Chords)](https://www.youtube.com/watch?v=iBm7au9Fd3I) | TAB | ✅ Fleetwood Mac — Dreams |
 | 9 | [Radiohead - Creep (Easy Beginner Guitar Tab & Chords)](https://www.youtube.com/watch?v=NEbNgYVu7h8) | TAB ALT | — |
-| 10 | [Nirvana - In Bloom (Guitar Tab \| Cover \| Lesson \| Tutorial)](https://www.youtube.com/watch?v=NjR2jy2mtYw) | TAB GRUNGE ALT COVER | — |
+| 10 | [Nirvana - In Bloom (Guitar Tab \| Cover \| Lesson \| Tutorial)](https://www.youtube.com/watch?v=NjR2jy2mtYw) | TAB GRUNGE ALT COVER | ✅ Nirvana — In Bloom |
 | 11 | [15 Beginner Bass Riffs](https://www.youtube.com/watch?v=rIaLmY6Itl0) | BASS | — |
-| 12 | [Nirvana - Drain You (Guitar Tab \| Cover \| Lesson \| Tutorial)](https://www.youtube.com/watch?v=ezm-3gGSHrA) | TAB GRUNGE ALT COVER | — |
+| 12 | [Nirvana - Drain You (Guitar Tab \| Cover \| Lesson \| Tutorial)](https://www.youtube.com/watch?v=ezm-3gGSHrA) | TAB GRUNGE ALT COVER | ✅ Nirvana — Drain You |
 | 13 | [Nirvana - Lithium (Guitar Tab \| Cover \| Lesson \| Tutorial)](https://www.youtube.com/watch?v=_YRlF4uUE8M) | TAB GRUNGE ALT COVER | ✅ Nirvana — Lithium |
 | 14 | [Nirvana - Come As You Are (Guitar Tab \| Cover \| Lesson \| Tutorial)](https://www.youtube.com/watch?v=F3HBlP3ARyk) | TAB GRUNGE ALT COVER | ✅ Nirvana — Come As You Are |
 | 15 | [Nirvana - Smells Like Teen Spirit (Guitar Tab \| Cover \| Lesson \| Tutorial)](https://www.youtube.com/watch?v=SX3o4glRpGo) | TAB GRUNGE ALT COVER | ✅ Nirvana — Smells Like Teen Spirit |
@@ -194,7 +194,7 @@
 | 186 | [Undertale - Megalovania \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=Ug6ybwZuUig) | TAB COVER | — |
 | 187 | [Spooky Scary Skeletons \| EASY Guitar Tabs Tutorial](https://www.youtube.com/watch?v=c4E6HeNALHw) | TAB COVER | — |
 | 188 | [Misfits - Astro Zombies \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=dP9A3b0udfE) | TAB PUNK COVER | — |
-| 189 | [Nirvana - School \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=fVNt43sx33I) | TAB GRUNGE ALT COVER | — |
+| 189 | [Nirvana - School \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=fVNt43sx33I) | TAB GRUNGE ALT COVER | ✅ Nirvana — School |
 | 190 | [METAL on a TELECASTER?!](https://www.youtube.com/watch?v=cFXqCS5c1Yo) |  | — |
 | 191 | [10 Iconic Black Sabbath Riffs \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=IaM3Y807W-M) | TAB METAL COVER | — |
 | 192 | [10 Easy Guitar Riffs for Beginners (with Tabs) PART 2](https://www.youtube.com/watch?v=ECSv93Sau2g) | TAB | — |

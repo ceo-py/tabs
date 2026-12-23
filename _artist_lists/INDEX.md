@@ -4,36 +4,36 @@
 
 | # | Канал | Tab видеа | Артисти | Имаме | Файл |
 |---|---|---|---|---|---|
-| 1 | DadRock TABS | 3183 | 285 | 53 | [DadRock-TABS.md](DadRock-TABS.md) |
-| 2 | CWZ Guitar | 2096 | 1359 | 68 | [CWZ-Guitar.md](CWZ-Guitar.md) |
+| 1 | DadRock TABS | 3183 | 285 | 65 | [DadRock-TABS.md](DadRock-TABS.md) |
+| 2 | CWZ Guitar | 2096 | 1359 | 83 | [CWZ-Guitar.md](CWZ-Guitar.md) |
 | 3 | Schmuck's Punk Tabs | 1489 | 769 | 3 | [Schmuck-s-Punk-Tabs.md](Schmuck-s-Punk-Tabs.md) |
-| 4 | SAW | 1469 | 708 | 164 | [SAW.md](SAW.md) |
-| 5 | CoverSolutions | 1431 | 481 | 76 | [CoverSolutions.md](CoverSolutions.md) |
+| 4 | SAW | 1469 | 708 | 168 | [SAW.md](SAW.md) |
+| 5 | CoverSolutions | 1431 | 481 | 83 | [CoverSolutions.md](CoverSolutions.md) |
 | 6 | Mike Atsushi | 1145 | 981 | 56 | [Mike-Atsushi.md](Mike-Atsushi.md) |
-| 7 | Easy Guitar Tabs Tutorial  | 1120 | 839 | 37 | [Easy-Guitar-Tabs-Tutorial.md](Easy-Guitar-Tabs-Tutorial.md) |
+| 7 | Easy Guitar Tabs Tutorial  | 1120 | 839 | 38 | [Easy-Guitar-Tabs-Tutorial.md](Easy-Guitar-Tabs-Tutorial.md) |
 | 8 | Fiddling with my Whistle | 1047 | 330 | 72 | [Fiddling-with-my-Whistle.md](Fiddling-with-my-Whistle.md) |
-| 9 | guitar cover with tabs & chords | 682 | 318 | 58 | [guitar-cover-with-tabs-chords.md](guitar-cover-with-tabs-chords.md) |
-| 10 | Dotti Brothers | 680 | 170 | 59 | [Dotti-Brothers.md](Dotti-Brothers.md) |
+| 9 | guitar cover with tabs & chords | 682 | 318 | 62 | [guitar-cover-with-tabs-chords.md](guitar-cover-with-tabs-chords.md) |
+| 10 | Dotti Brothers | 680 | 170 | 67 | [Dotti-Brothers.md](Dotti-Brothers.md) |
 | 11 | Thomas Friedt Music | 645 | 324 | 36 | [Thomas-Friedt-Music.md](Thomas-Friedt-Music.md) |
 | 12 | GuitarZero2Hero Express | 611 | 418 | 392 | [GuitarZero2Hero-Express.md](GuitarZero2Hero-Express.md) |
-| 13 | Nikola Gugoski | 514 | 124 | 32 | [Nikola-Gugoski.md](Nikola-Gugoski.md) |
-| 14 | Steven Perrone | 470 | 99 | 5 | [Steven-Perrone.md](Steven-Perrone.md) |
-| 15 | Coverine | 442 | 227 | 18 | [Coverine.md](Coverine.md) |
-| 16 | Godderdy Tabs | 439 | 238 | 25 | [Godderdy-Tabs.md](Godderdy-Tabs.md) |
-| 17 | GuitarForce.Com | 412 | 148 | 9 | [GuitarForce.Com.md](GuitarForce.Com.md) |
+| 13 | Nikola Gugoski | 514 | 124 | 34 | [Nikola-Gugoski.md](Nikola-Gugoski.md) |
+| 14 | Steven Perrone | 470 | 99 | 12 | [Steven-Perrone.md](Steven-Perrone.md) |
+| 15 | Coverine | 442 | 227 | 20 | [Coverine.md](Coverine.md) |
+| 16 | Godderdy Tabs | 439 | 238 | 26 | [Godderdy-Tabs.md](Godderdy-Tabs.md) |
+| 17 | GuitarForce.Com | 412 | 148 | 13 | [GuitarForce.Com.md](GuitarForce.Com.md) |
 | 18 | EZ Song Lessons | 405 | 173 | 39 | [EZ-Song-Lessons.md](EZ-Song-Lessons.md) |
 | 19 | Stanley 4-string | 396 | 211 | 1 | [Stanley-4-string.md](Stanley-4-string.md) |
-| 20 | Matt Ten | 385 | 307 | 15 | [Matt-Ten.md](Matt-Ten.md) |
-| 21 | Mr. Tabs (real) | 317 | 142 | 34 | [Mr.-Tabs-real.md](Mr.-Tabs-real.md) |
+| 20 | Matt Ten | 385 | 307 | 18 | [Matt-Ten.md](Matt-Ten.md) |
+| 21 | Mr. Tabs (real) | 317 | 142 | 37 | [Mr.-Tabs-real.md](Mr.-Tabs-real.md) |
 | 22 | GuitarZero2Hero | 315 | 247 | 160 | [GuitarZero2Hero.md](GuitarZero2Hero.md) |
-| 23 | Kevin Balke | 286 | 172 | 27 | [Kevin-Balke.md](Kevin-Balke.md) |
-| 24 | ike | 264 | 67 | 28 | [ike.md](ike.md) |
+| 23 | Kevin Balke | 286 | 172 | 30 | [Kevin-Balke.md](Kevin-Balke.md) |
+| 24 | ike | 264 | 67 | 30 | [ike.md](ike.md) |
 | 25 | Frostic Tabs | 257 | 152 | 0 | [Frostic-Tabs.md](Frostic-Tabs.md) |
 | 26 | Rock Factory | 252 | 38 | 34 | [Rock-Factory.md](Rock-Factory.md) |
 | 27 | Guitar Tab Lab | 245 | 103 | 5 | [Guitar-Tab-Lab.md](Guitar-Tab-Lab.md) |
-| 28 | Romain CNC | 233 | 162 | 6 | [Romain-CNC.md](Romain-CNC.md) |
+| 28 | Romain CNC | 233 | 162 | 9 | [Romain-CNC.md](Romain-CNC.md) |
 | 29 | Lex Guitar Tabs | 198 | 95 | 28 | [Lex-Guitar-Tabs.md](Lex-Guitar-Tabs.md) |
-| 30 | christianvib | 184 | 165 | 25 | [christianvib.md](christianvib.md) |
+| 30 | christianvib | 184 | 165 | 26 | [christianvib.md](christianvib.md) |
 | 31 | Sightline Guitar | 184 | 56 | 8 | [Sightline-Guitar.md](Sightline-Guitar.md) |
 | 32 | Shadow Mantra Steve | 174 | 42 | 0 | [Shadow-Mantra-Steve.md](Shadow-Mantra-Steve.md) |
 | 33 | Rockin Tabs | 161 | 57 | 8 | [Rockin-Tabs.md](Rockin-Tabs.md) |
@@ -42,22 +42,22 @@
 | 36 | Yoni Schlesinger | 141 | 76 | 35 | [Yoni-Schlesinger.md](Yoni-Schlesinger.md) |
 | 37 | Eu Toco Punk Assim | 140 | 50 | 1 | [Eu-Toco-Punk-Assim.md](Eu-Toco-Punk-Assim.md) |
 | 38 | Juha Aitakangas | 138 | 82 | 1 | [Juha-Aitakangas.md](Juha-Aitakangas.md) |
-| 39 | Play Along Guitar | 128 | 82 | 18 | [Play-Along-Guitar.md](Play-Along-Guitar.md) |
+| 39 | Play Along Guitar | 128 | 82 | 19 | [Play-Along-Guitar.md](Play-Along-Guitar.md) |
 | 40 | De Gaspari Guitar | 122 | 78 | 28 | [De-Gaspari-Guitar.md](De-Gaspari-Guitar.md) |
 | 41 | Guitar Tab Studio | 113 | 44 | 2 | [Guitar-Tab-Studio.md](Guitar-Tab-Studio.md) |
 | 42 | ThunderB Music | 109 | 74 | 0 | [ThunderB-Music.md](ThunderB-Music.md) |
-| 43 | Marc Sanz Guitar | 96 | 53 | 12 | [Marc-Sanz-Guitar.md](Marc-Sanz-Guitar.md) |
+| 43 | Marc Sanz Guitar | 96 | 53 | 19 | [Marc-Sanz-Guitar.md](Marc-Sanz-Guitar.md) |
 | 44 | Nik Nocturnal | 94 | 65 | 0 | [Nik-Nocturnal.md](Nik-Nocturnal.md) |
 | 45 | Yuuki Tsujimura | 94 | 14 | 5 | [Yuuki-Tsujimura.md](Yuuki-Tsujimura.md) |
 | 46 | TAB 'EM ALL | 94 | 7 | 6 | [TAB-EM-ALL.md](TAB-EM-ALL.md) |
 | 47 | İBRAHİM BİRDAL | 88 | 68 | 0 | [BRAH-M-B-RDAL.md](BRAH-M-B-RDAL.md) |
 | 48 | Dino Šipić | 87 | 71 | 0 | [Dino-ipi.md](Dino-ipi.md) |
 | 49 | sing & play along 4 guitar | 79 | 71 | 2 | [sing-play-along-4-guitar.md](sing-play-along-4-guitar.md) |
-| 50 | Guitropolis | 75 | 31 | 8 | [Guitropolis.md](Guitropolis.md) |
+| 50 | Guitropolis | 75 | 31 | 10 | [Guitropolis.md](Guitropolis.md) |
 | 51 | Law of the Riff | 74 | 28 | 2 | [Law-of-the-Riff.md](Law-of-the-Riff.md) |
 | 52 | Super Easy Bass | 74 | 67 | 16 | [Super-Easy-Bass.md](Super-Easy-Bass.md) |
 | 53 | Max Niessl | 74 | 21 | 0 | [Max-Niessl.md](Max-Niessl.md) |
-| 54 | East Village Guitar Method | 73 | 67 | 2 | [East-Village-Guitar-Method.md](East-Village-Guitar-Method.md) |
+| 54 | East Village Guitar Method | 73 | 67 | 5 | [East-Village-Guitar-Method.md](East-Village-Guitar-Method.md) |
 | 55 | Soumyajit Bhattacharya | 72 | 48 | 16 | [Soumyajit-Bhattacharya.md](Soumyajit-Bhattacharya.md) |
 | 56 | Dave Shannon Guitar Academy | 67 | 42 | 7 | [Dave-Shannon-Guitar-Academy.md](Dave-Shannon-Guitar-Academy.md) |
 | 57 | Felipe Quintero Músic | 58 | 48 | 2 | [Felipe-Quintero-M-sic.md](Felipe-Quintero-M-sic.md) |
@@ -65,11 +65,11 @@
 | 59 | MLC - MidLifeCrisis | Guitars & Stuff | 52 | 35 | 4 | [MLC---MidLifeCrisis-Guitars-Stuff.md](MLC---MidLifeCrisis-Guitars-Stuff.md) |
 | 60 | Gareth Evans | 48 | 44 | 5 | [Gareth-Evans.md](Gareth-Evans.md) |
 | 61 | The Mad Professor of Rock | 46 | 43 | 6 | [The-Mad-Professor-of-Rock.md](The-Mad-Professor-of-Rock.md) |
-| 62 | Yellow Tabs | 42 | 35 | 1 | [Yellow-Tabs.md](Yellow-Tabs.md) |
+| 62 | Yellow Tabs | 42 | 35 | 2 | [Yellow-Tabs.md](Yellow-Tabs.md) |
 | 63 | WobbleKnobGuitarTabs | 42 | 32 | 6 | [WobbleKnobGuitarTabs.md](WobbleKnobGuitarTabs.md) |
 | 64 | Aileron | 40 | 16 | 0 | [Aileron.md](Aileron.md) |
 | 65 | Fred Guitar Tab  🎸 | 38 | 36 | 6 | [Fred-Guitar-Tab.md](Fred-Guitar-Tab.md) |
-| 66 | Cameron Ford Music | 37 | 30 | 2 | [Cameron-Ford-Music.md](Cameron-Ford-Music.md) |
+| 66 | Cameron Ford Music | 37 | 30 | 7 | [Cameron-Ford-Music.md](Cameron-Ford-Music.md) |
 | 67 | Nate Navarro | 34 | 31 | 2 | [Nate-Navarro.md](Nate-Navarro.md) |
 | 68 | 1cover 1shot | 33 | 23 | 2 | [1cover-1shot.md](1cover-1shot.md) |
 | 69 | Benson Brothers | 32 | 29 | 7 | [Benson-Brothers.md](Benson-Brothers.md) |
@@ -78,7 +78,7 @@
 | 72 | SoundsWood | 20 | 13 | 0 | [SoundsWood.md](SoundsWood.md) |
 | 73 | XESTEROCK | 15 | 9 | 0 | [XESTEROCK.md](XESTEROCK.md) |
 | 74 | Music2 Soul | 13 | 12 | 2 | [Music2-Soul.md](Music2-Soul.md) |
-| 75 | Jacopo Stella | Nirvana Legacy | 13 | 1 | 2 | [Jacopo-Stella-Nirvana-Legacy.md](Jacopo-Stella-Nirvana-Legacy.md) |
+| 75 | Jacopo Stella | Nirvana Legacy | 13 | 1 | 8 | [Jacopo-Stella-Nirvana-Legacy.md](Jacopo-Stella-Nirvana-Legacy.md) |
 | 76 | Will Ripley Guitar | 13 | 11 | 0 | [Will-Ripley-Guitar.md](Will-Ripley-Guitar.md) |
 | 77 | Rock Guitar Lessons Made Easy | 12 | 12 | 0 | [Rock-Guitar-Lessons-Made-Easy.md](Rock-Guitar-Lessons-Made-Easy.md) |
 | 78 | Pierote | 11 | 9 | 0 | [Pierote.md](Pierote.md) |

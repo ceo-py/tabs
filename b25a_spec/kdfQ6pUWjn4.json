@@ -1,0 +1,17 @@
+{
+ "title": "IN BLOOM",
+ "subtitle": "Nirvana  ·  Tabs + Chords  ·  Mr. Tabs (real)",
+ "out": "out_gz/Nirvana-In-Bloom.png",
+ "source": "Mr. Tabs (real)",
+ "tag": "Tabs + Chords",
+ "panels": [
+  {"label": "TAB  ·  TEMPO = 78  ·  BARS 1-4", "t": 3, "bbox": [0, 670, 1920, 410], "png": "frames/b25a_kdfQ6pUWjn4/p_bars1.png"},
+  {"label": "TAB  ·  BARS 10-15  ·  A# F#sus4 D#", "t": 30, "bbox": [0, 670, 1920, 410], "png": "frames/b25a_kdfQ6pUWjn4/p_bars10.png"},
+  {"label": "TAB  ·  BARS 19-21  ·  G5 A#5", "t": 60, "bbox": [0, 670, 1920, 410], "png": "frames/b25a_kdfQ6pUWjn4/p_bars19.png"},
+  {"label": "TAB  ·  BARS 38-40  ·  D# B A A# F#sus4", "t": 115, "bbox": [0, 670, 1920, 410], "png": "frames/b25a_kdfQ6pUWjn4/p_bars38.png"},
+  {"label": "TAB  ·  BARS 53-55  ·  D# C G5 F5", "t": 160, "bbox": [0, 670, 1920, 410], "png": "frames/b25a_kdfQ6pUWjn4/p_bars53.png"},
+  {"label": "TAB  ·  BARS 80-82  ·  A#5 G5 F5 G#5 A5 A#5", "t": 245, "bbox": [0, 670, 1920, 410], "png": "frames/b25a_kdfQ6pUWjn4/p_bars80.png"}
+ ],
+ "note": "Chords: A#5 G5 F5 G#5 A5 A#5 (bars 1-4)   A# F#sus4 D# (bars 10-15)   G5 A#5 (bars 19-21)   A# F#sus4 D# B A (bars 38-40)   D# C G5 F5 (bars 53-55)   D# A#5 G5 F5 G#5 A5 A#5 (bars 80-82)   Strumming: not shown in the video   On screen: tempo = 78, TAB clef with 4/4 time signature, bar numbers 1-82   Layout: the performance video plays in the upper half of the frame, the TAB sheet scrolls across the bottom   Note: the video shows no section titles, the panels are labelled with the tempo and the bar numbers printed on the TAB",
+ "diagram": "LETTERS"
+}

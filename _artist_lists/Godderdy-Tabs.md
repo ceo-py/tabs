@@ -39,7 +39,7 @@
 | 33 | In Flames | 3 | — |
 | 34 | Blue Öyster Cult | 3 | — |
 | 35 | Iron Maiden | 3 | — |
-| 36 | Nirvana | 3 | ✅ 1 |
+| 36 | Nirvana | 3 | ✅ 2 |
 | 37 | Primus | 3 | — |
 | 38 | Van Halen | 3 | — |
 | 39 | Police | 3 | — |

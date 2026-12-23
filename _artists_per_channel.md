@@ -40,7 +40,7 @@
 | 32 | King Diamond | 32 | — |
 | 33 | Poison | 27 | — |
 | 34 | Cult | 26 | — |
-| 35 | Nirvana | 26 | ✅ 4 |
+| 35 | Nirvana | 26 | ✅ 16 |
 | 36 | Aerosmith | 25 | — |
 | 37 | Slash w/ Myles Kennedy | 25 | — |
 | 38 | Dream Theater | 25 | — |
@@ -281,7 +281,7 @@
 |---|---|---|---|
 | 1 | Deftones | 224 | — |
 | 2 | Korn | 23 | — |
-| 3 | Nirvana | 23 | ✅ 7 |
+| 3 | Nirvana | 23 | ✅ 20 |
 | 4 | Beatles | 17 | — |
 | 5 | ash | 16 | ✅ 1 |
 | 6 | Depeche Mode | 16 | — |
@@ -385,7 +385,7 @@
 | 104 | Deep Purple | 2 | — |
 | 105 | Aerosmith | 2 | — |
 | 106 | Blue Oyster Cult | 2 | — |
-| 107 | Meat Puppets | 2 | — |
+| 107 | Meat Puppets | 2 | ✅ 2 |
 | 108 | Motley Crue with and | 2 | — |
 | 109 | Viagra Boys Sports | 1 | — |
 | 110 | Linda Lindas Everybody Told | 1 | — |
@@ -2415,7 +2415,7 @@
 | 19 | Linkin Park | 9 | ✅ 9 |
 | 20 | KISS | 9 | — |
 | 21 | Carcass | 9 | — |
-| 22 | Nirvana | 8 | ✅ 4 |
+| 22 | Nirvana | 8 | ✅ 8 |
 | 23 | Me | 8 | ✅ 8 |
 | 24 | Simon & Garfunkel \| EASY Lessons | 8 | — |
 | 25 | ash | 8 | — |
@@ -3109,7 +3109,7 @@
 | 8 | Queen | 19 | ✅ 3 |
 | 9 | Jamiroquai | 18 | — |
 | 10 | Vulfpeck | 16 | — |
-| 11 | Nirvana | 15 | ✅ 6 |
+| 11 | Nirvana | 15 | ✅ 13 |
 | 12 | Michael Jackson | 14 | — |
 | 13 | TOOL | 14 | — |
 | 14 | RUSH | 13 | — |
@@ -5268,7 +5268,7 @@
 | 714 | Pamungkas | 1 | — |
 | 715 | IDGAF Easy | 1 | — |
 | 716 | Every Woman in World | 1 | — |
-| 717 | Nirvana | 1 | — |
+| 717 | Nirvana | 1 | ✅ 1 |
 | 718 | Batman 2022 | 1 | — |
 | 719 | Haechan NCT | 1 | — |
 | 720 | Rodrigo Amarante | 1 | — |
@@ -5713,7 +5713,7 @@
 | 8 | Oasis | 11 | ✅ 11 |
 | 9 | K-ON! | 10 | — |
 | 10 | Linkin Park | 9 | ✅ 3 |
-| 11 | Nirvana | 8 | ✅ 4 |
+| 11 | Nirvana | 8 | ✅ 8 |
 | 12 | Måneskin | 8 | — |
 | 13 | Vacations | 8 | — |
 | 14 | Slayer | 7 | — |
@@ -6027,7 +6027,7 @@
 | 7 | Foo Fighters | 26 | ✅ 7 |
 | 8 | Metallica | 25 | ✅ 4 |
 | 9 | Ghost | 25 | — |
-| 10 | Nirvana | 20 | ✅ 10 |
+| 10 | Nirvana | 20 | ✅ 18 |
 | 11 | AC/DC | 16 | ✅ 2 |
 | 12 | Black Sabbath | 14 | — |
 | 13 | Green Day | 14 | ✅ 4 |
@@ -6924,7 +6924,7 @@
 | 14 | System of a Down | 7 | — |
 | 15 | Deftones | 7 | — |
 | 16 | Stone Temple Pilots | 6 | — |
-| 17 | Nirvana | 6 | ✅ 3 |
+| 17 | Nirvana | 6 | ✅ 5 |
 | 18 | Ichika Nito | 6 | — |
 | 19 | Weezer | 5 | — |
 | 20 | Pearl Jam | 5 | — |
@@ -7036,7 +7036,7 @@
 | 7 | Lindemann | 17 | — |
 | 8 | Till Lindemann | 11 | — |
 | 9 | Metallica | 10 | — |
-| 10 | Nirvana | 9 | ✅ 1 |
+| 10 | Nirvana | 9 | ✅ 8 |
 | 11 | Green Day | 8 | ✅ 1 |
 | 12 | SLIPKNOT | 8 | — |
 | 13 | Emigrate | 8 | — |
@@ -7133,7 +7133,7 @@
 | 9 | Disturbed | 8 | — |
 | 10 | Rammstein | 7 | — |
 | 11 | Bloodhound Gang | 7 | — |
-| 12 | Nirvana | 7 | ✅ 4 |
+| 12 | Nirvana | 7 | ✅ 6 |
 | 13 | Sleep | 6 | — |
 | 14 | Chevelle | 6 | — |
 | 15 | yes | 6 | — |
@@ -7375,7 +7375,7 @@
 | 33 | IN FLAMES | 3 | — |
 | 34 | Blue Öyster Cult | 3 | — |
 | 35 | Iron Maiden | 3 | — |
-| 36 | Nirvana | 3 | ✅ 1 |
+| 36 | Nirvana | 3 | ✅ 2 |
 | 37 | Primus | 3 | — |
 | 38 | Van Halen | 3 | — |
 | 39 | Police | 3 | — |
@@ -7587,7 +7587,7 @@
 | 6 | Slayer | 14 | — |
 | 7 | Led Zeppelin | 12 | — |
 | 8 | Bad Company | 7 | — |
-| 9 | Nirvana | 6 | ✅ 2 |
+| 9 | Nirvana | 6 | ✅ 6 |
 | 10 | Ozzy Osbourne | 6 | — |
 | 11 | Stone Temple Pilots | 6 | — |
 | 12 | Sepultura | 5 | — |
@@ -8115,7 +8115,7 @@
 | 2 | FUNK | 6 | — |
 | 3 | WITH | 6 | — |
 | 4 | Lit | 6 | ✅ 1 |
-| 5 | Nirvana | 5 | — |
+| 5 | Nirvana | 5 | ✅ 3 |
 | 6 | Judas Priest | 5 | — |
 | 7 | Red Hot Chili Peppers | 4 | ✅ 1 |
 | 8 | Country | 4 | — |
@@ -8398,7 +8398,7 @@
 | 5 | Led Zeppelin | 11 | — |
 | 6 | Megadeth | 10 | — |
 | 7 | Van Halen | 9 | — |
-| 8 | Nirvana | 8 | ✅ 5 |
+| 8 | Nirvana | 8 | ✅ 8 |
 | 9 | Jimi Hendrix | 8 | — |
 | 10 | Pantera | 8 | — |
 | 11 | Stevie Ray Vaughan | 6 | — |
@@ -8788,7 +8788,7 @@
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
 | 1 | Rammstein | 17 | — |
-| 2 | Nirvana | 13 | ✅ 9 |
+| 2 | Nirvana | 13 | ✅ 12 |
 | 3 | Blink-182 | 13 | ✅ 3 |
 | 4 | Metallica | 8 | ✅ 1 |
 | 5 | Misfits | 8 | — |
@@ -8959,7 +8959,7 @@
 | 2 | Ramones | 12 | — |
 | 3 | Sex Pistols | 12 | — |
 | 4 | Oasis | 10 | ✅ 10 |
-| 5 | Nirvana | 9 | ✅ 4 |
+| 5 | Nirvana | 9 | ✅ 6 |
 | 6 | Ventures | 6 | — |
 | 7 | Heart | 5 | ✅ 1 |
 | 8 | David Bowie | 5 | ✅ 1 |
@@ -9337,7 +9337,7 @@
 | 3 | Joy Division | 10 | — |
 | 4 | Blur | 6 | — |
 | 5 | New Order | 6 | — |
-| 6 | Nirvana | 5 | ✅ 2 |
+| 6 | Nirvana | 5 | ✅ 5 |
 | 7 | Pixies | 4 | — |
 | 8 | Siouxsie | 3 | — |
 | 9 | Молчат Дома Molchat Doma | 3 | — |
@@ -9660,7 +9660,7 @@
 | 2 | Dio | 3 | — |
 | 3 | Linkin Park | 3 | ✅ 3 |
 | 4 | Coldplay | 3 | ✅ 3 |
-| 5 | Nirvana | 3 | ✅ 2 |
+| 5 | Nirvana | 3 | ✅ 3 |
 | 6 | Imagine Dragons | 3 | ✅ 1 |
 | 7 | Green Day | 3 | ✅ 2 |
 | 8 | Man Who Sold World | 2 | — |
@@ -10340,7 +10340,7 @@
 | 1 | Jimi Hendrix | 8 | — |
 | 2 | Metallica | 6 | ✅ 1 |
 | 3 | Oasis | 4 | ✅ 4 |
-| 4 | Nirvana | 4 | ✅ 3 |
+| 4 | Nirvana | 4 | ✅ 4 |
 | 5 | Doors | 4 | — |
 | 6 | Motörhead | 3 | — |
 | 7 | Alice In Chains | 3 | — |
@@ -10630,7 +10630,7 @@
 
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
-| 1 | Nirvana | 12 | ✅ 4 |
+| 1 | Nirvana | 12 | ✅ 11 |
 | 2 | Jimi Hendrix | 10 | — |
 | 3 | Led Zeppelin | 5 | — |
 | 4 | Creed | 5 | — |
@@ -11013,7 +11013,7 @@
 | 3 | Green Day | 4 | ✅ 2 |
 | 4 | Alice In Chains | 4 | — |
 | 5 | Helmet | 4 | — |
-| 6 | Nirvana | 4 | ✅ 2 |
+| 6 | Nirvana | 4 | ✅ 4 |
 | 7 | Metallica | 4 | ✅ 2 |
 | 8 | Toadies | 3 | — |
 | 9 | TOOL | 2 | — |
@@ -11174,7 +11174,7 @@
 
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
-| 1 | Nirvana | 4 | — |
+| 1 | Nirvana | 4 | ✅ 3 |
 | 2 | Korn | 2 | — |
 | 3 | Dinosaur Jr | 2 | — |
 | 4 | Radiohead | 2 | — |
@@ -11599,7 +11599,7 @@
 | 17 | Attack on titan opening | 1 | — |
 | 18 | Lordi | 1 | — |
 | 19 | Despacito | 1 | — |
-| 20 | Nirvana | 1 | — |
+| 20 | Nirvana | 1 | ✅ 1 |
 | 21 | Lady Gaga | 1 | — |
 | 22 | Duran Duran | 1 | — |
 | 23 | Cold | 1 | — |
@@ -11719,7 +11719,7 @@
 
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
-| 1 | Nirvana | 8 | ✅ 1 |
+| 1 | Nirvana | 8 | ✅ 6 |
 | 2 | Can you Segue | 1 | — |
 | 3 | Silverchair | 1 | — |
 | 4 | + | 1 | — |
@@ -11955,7 +11955,7 @@
 
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
-| 1 | NIRVANA Easy | 13 | ✅ 2 |
+| 1 | NIRVANA Easy | 13 | ✅ 8 |
 
 ## Rock Guitar Lessons Made Easy — 12 видеа с tab, 12 различни артисти
 

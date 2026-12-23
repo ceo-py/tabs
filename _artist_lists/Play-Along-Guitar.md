@@ -7,7 +7,7 @@
 | 1 | Jimi Hendrix | 8 | — |
 | 2 | Metallica | 6 | ✅ 1 |
 | 3 | Oasis | 4 | ✅ 4 |
-| 4 | Nirvana | 4 | ✅ 3 |
+| 4 | Nirvana | 4 | ✅ 4 |
 | 5 | Doors | 4 | — |
 | 6 | Motörhead | 3 | — |
 | 7 | Van Halen | 3 | — |

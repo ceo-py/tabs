@@ -1,0 +1,35 @@
+{
+  "title": "ANEURYSM",
+  "subtitle": "Nirvana  ·  Tabs + Chords  ·  CWZ Guitar",
+  "source": "CWZ Guitar",
+  "tag": "Tabs + Chords",
+  "out": "out_gz/Nirvana-Aneurysm.png",
+  "panels": [
+    {
+     "label": "INTRO x2",
+     "t": 0,
+     "bbox": [960, 610, 768, 294],
+     "png": "frames/b25c_TAo5SsQUFJs/p_intro.png"
+    },
+    {
+     "label": "INTRO PART 3",
+     "t": 30,
+     "bbox": [960, 594, 768, 326],
+     "png": "frames/b25c_TAo5SsQUFJs/p_intro3.png"
+    },
+    {
+     "label": "VERSE",
+     "t": 55,
+     "bbox": [964, 606, 764, 300],
+     "png": "frames/b25c_TAo5SsQUFJs/p_verse.png"
+    },
+    {
+     "label": "CHORUS",
+     "t": 72,
+     "bbox": [990, 650, 672, 320],
+     "png": "frames/b25c_TAo5SsQUFJs/p_chorus.png"
+    }
+  ],
+  "note": "Chords: INTRO x2 F#5 C B A5; INTRO PART 3 F#5 C5 B5 A5; VERSE B5(mute) Bsu4 D; CHORUS F#5 G#5 A5 Bb5 B5 Bb5 A5   Strumming: not shown in the video",
+  "diagram": "LETTERS"
+}

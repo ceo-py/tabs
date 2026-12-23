@@ -82,7 +82,7 @@
 | 74 | [Siouxsie and the Banshees - Dear Prudence (Guitar tabs)](https://www.youtube.com/watch?v=tismP8uOU2U) | TAB | — |
 | 75 | [Pixies - Ana (Guitar tabs)](https://www.youtube.com/watch?v=s5JkQLUrBBg) | TAB | — |
 | 76 | [R.E.M. - The One I Love (Guitar tabs)](https://www.youtube.com/watch?v=AqrL6d95gV0) | TAB | — |
-| 77 | [Nirvana - Territorial Pissings (Guitar tabs)](https://www.youtube.com/watch?v=CxVaRNEYeVo) | TAB GRUNGE ALT | — |
+| 77 | [Nirvana - Territorial Pissings (Guitar tabs)](https://www.youtube.com/watch?v=CxVaRNEYeVo) | TAB GRUNGE ALT | ✅ Nirvana — Territorial Pissings |
 | 78 | [Beach Fossils - Down The Line (Guitar & Bass tabs)](https://www.youtube.com/watch?v=Vzu3QzFbhFs) | TAB BASS | — |
 | 79 | [The Chameleons - Don't Fall (Guitar tabs)](https://www.youtube.com/watch?v=9jFRb0abI8o) | TAB | — |
 | 80 | [Blur - Song 2 (Guitar & Bass tabs)](https://www.youtube.com/watch?v=GSKmNnZb08w) | TAB ALT BASS | — |
@@ -181,7 +181,7 @@
 | 173 | [The Rapture - Out Of The Races And Onto The Tracks (guitar tabs)](https://www.youtube.com/watch?v=bjMDC6JsILs) | TAB | — |
 | 174 | [The Smashing Pumpkins - 1979 (Guitar cover with tabs)](https://www.youtube.com/watch?v=beBZ5rD6b90) | TAB ALT COVER | ✅ The Smashing Pumpkins — 1979 |
 | 175 | [Wet Leg - Chaise Longue (Bass X Guitar tabs)](https://www.youtube.com/watch?v=TG9qJcFUYTA) | TAB BASS | — |
-| 176 | [Nirvana - Breed (Guitar tabs)](https://www.youtube.com/watch?v=lJqZhRlFjlk) | TAB GRUNGE ALT | — |
+| 176 | [Nirvana - Breed (Guitar tabs)](https://www.youtube.com/watch?v=lJqZhRlFjlk) | TAB GRUNGE ALT | ✅ Nirvana — Breed |
 | 177 | [Тоска (Toska) - Молчат Дома (Molchat Doma) - Guitar tab](https://www.youtube.com/watch?v=VX8Z-stsObk) | TAB | — |
 | 178 | [X - Los Angeles (Guitar cover)](https://www.youtube.com/watch?v=U2VN0G_r26k) | COVER | — |
 | 179 | [Joy Division - Digital (Guitar Tabs)](https://www.youtube.com/watch?v=AI6MyO6dcHs) | TAB | — |
@@ -274,8 +274,8 @@
 | 266 | [Fortunate Son - Creedence Clearwater Revival (Cover with 2 guitars)](https://www.youtube.com/watch?v=Dkc2fyT0qoM) | CLASSIC COVER | — |
 | 267 | [America - Razorlight (tab and guitar cover)](https://www.youtube.com/watch?v=J5miBHwW-go) | TAB COVER | — |
 | 268 | [Born To Be Wild - Steppenwolf (Guitar tab & Cover)](https://www.youtube.com/watch?v=S7Rx6cPVuFo) | TAB COVER | — |
-| 269 | [Rape Me - Nirvana (with tab - guitar cover)](https://www.youtube.com/watch?v=Fvn4GoAEqhA) | TAB GRUNGE ALT COVER | — |
-| 270 | [Rape me - Nirvana (backing track - drums and bass only)](https://www.youtube.com/watch?v=c2g5zfDW5Jg) | GRUNGE ALT BASS | — |
+| 269 | [Rape Me - Nirvana (with tab - guitar cover)](https://www.youtube.com/watch?v=Fvn4GoAEqhA) | TAB GRUNGE ALT COVER | ✅ Nirvana — Rape Me |
+| 270 | [Rape me - Nirvana (backing track - drums and bass only)](https://www.youtube.com/watch?v=c2g5zfDW5Jg) | GRUNGE ALT BASS | ✅ Nirvana — Rape Me |
 | 271 | [Tame Impala - Half full glass of wine (Tab with guitar cover)](https://www.youtube.com/watch?v=8euz8TKKjrw) | TAB ALT COVER | — |
 | 272 | [Half full glass of wine - Tame Impala (Guitar backing track)](https://www.youtube.com/watch?v=zokWIY8_lCw) | ALT | — |
 | 273 | [Cornerstone - Arctic Monkeys (Backing track guitar & vocals)](https://www.youtube.com/watch?v=tbpZz1rHqU0) | ALT | — |

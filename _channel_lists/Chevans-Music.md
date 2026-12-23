@@ -300,7 +300,7 @@
 | 292 | [This Guitar Song Takes 10 Minutes to Learn](https://www.youtube.com/watch?v=6cHdI8kyxes) |  | — |
 | 293 | [Learn Cast No Shadow on Acoustic Guitar](https://www.youtube.com/watch?v=j-wbGMsoP-s) |  | — |
 | 294 | [Lookin' Out My Back Door Easy Guitar Tutorial!](https://www.youtube.com/watch?v=PUQTMm4BBJo) | COVER | — |
-| 295 | [Something in the Way Guitar Tutorial Nirvana Lesson \| Chords + Strumming Pattern](https://www.youtube.com/watch?v=yHKlNT-B398) | GRUNGE ALT COVER | — |
+| 295 | [Something in the Way Guitar Tutorial Nirvana Lesson \| Chords + Strumming Pattern](https://www.youtube.com/watch?v=yHKlNT-B398) | GRUNGE ALT COVER | ✅ Nirvana — Something In The Way |
 | 296 | [About A Girl Guitar Tutorial Nirvana \| Easy Chords + Strumming Pattern](https://www.youtube.com/watch?v=HyjaCWkju6Q) | GRUNGE ALT COVER | ✅ Nirvana — About A Girl |
 | 297 | [Don't Look Back In Anger Easy Guitar Tutorial!](https://www.youtube.com/watch?v=MZz6ggrHP_Q) | COVER | — |
 | 298 | [Mr Tambourine Man by Bob Dylan Easy Guitar Tutorial!](https://www.youtube.com/watch?v=LhdJwhtnCyY) | COVER | — |

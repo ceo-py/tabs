@@ -8,7 +8,7 @@
 | 2 | Ramones | 12 | — |
 | 3 | Sex Pistols | 12 | — |
 | 4 | Oasis | 10 | ✅ 10 |
-| 5 | Nirvana | 9 | ✅ 4 |
+| 5 | Nirvana | 9 | ✅ 6 |
 | 6 | Ventures | 6 | — |
 | 7 | David Bowie | 5 | ✅ 1 |
 | 8 | Elvis Presley | 5 | ✅ 1 |

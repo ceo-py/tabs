@@ -103,7 +103,7 @@
 | 95 | [The Amity Affliction - Pittsburgh BASS TABS \| Cover \| Tutorial \| Lesson](https://www.youtube.com/watch?v=bYDQ7RZ6RZo) | TAB BASS COVER | — |
 | 96 | [Black Sabbath - Heaven And Hell BASS TABS \| Cover \| Tutorial \| Lesson](https://www.youtube.com/watch?v=TtRip-6abGc) | TAB METAL BASS COVER | — |
 | 97 | [Pearl Jam - Even Flow \| Rhythm & Lead GUITAR TABS \| Cover \| Tutorial \| Lesson](https://www.youtube.com/watch?v=lu_uP26LqgE) | TAB GRUNGE ALT COVER | — |
-| 98 | [Nirvana - In Bloom GUITAR TABS \| Cover \| Tutorial \| Lesson](https://www.youtube.com/watch?v=ChBXJ9-6scI) | TAB GRUNGE ALT COVER | — |
+| 98 | [Nirvana - In Bloom GUITAR TABS \| Cover \| Tutorial \| Lesson](https://www.youtube.com/watch?v=ChBXJ9-6scI) | TAB GRUNGE ALT COVER | ✅ Nirvana — In Bloom |
 | 99 | [Hot Water Music - Freightliner BASS TABS \| Cover \| Tutorial \| Lesson](https://www.youtube.com/watch?v=El1pVJerqRI) | TAB BASS COVER | — |
 | 100 | [Héroes Del Silencio - Avalancha \| Rhythm & Lead GUITAR TABS \| Cover \| Tutorial \| Lesson](https://www.youtube.com/watch?v=zOJLfpFFvWc) | TAB COVER | — |
 | 101 | [Led Zeppelin - Black Dog BASS TABS \| Cover \| Tutorial \| Lesson](https://www.youtube.com/watch?v=z5cuJuYOIGQ) | TAB METAL BASS COVER | — |

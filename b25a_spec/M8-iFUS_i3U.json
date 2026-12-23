@@ -1,0 +1,14 @@
+{
+ "title": "LAKE OF FIRE",
+ "subtitle": "Nirvana  ·  Tabs + Chords  ·  GuitarForce.Com",
+ "out": "out_gz/Nirvana-Lake-Of-Fire.png",
+ "source": "GuitarForce.Com",
+ "tag": "Tabs + Chords",
+ "panels": [
+  {"label": "TAB  ·  STANDARD NOTATION + TAB", "t": 130, "bbox": [456, 0, 1464, 354], "png": "frames/b25a_M8-iFUS_i3U/p_tab.png"},
+  {"label": "CHORD CHART  ·  Dm Bb Dm A", "t": 410, "bbox": [456, 0, 1464, 328], "png": "frames/b25a_M8-iFUS_i3U/p_chart1.png"},
+  {"label": "CHORD CHART  ·  Dm Bb C D5 Dm", "t": 420, "bbox": [456, 0, 1464, 354], "png": "frames/b25a_M8-iFUS_i3U/p_chart2.png"}
+ ],
+ "note": "Chords: Dm Bb Dm A   Dm Bb C D5 Dm   Strumming: not shown in the video   On screen: the video switches between a standard-notation + TAB view and a chord-chart view with the chord names Dm, Bb, C, D5 and A printed above the staff, 4/4 time signature   Layout: a notation panel is overlaid on the upper part of the performance video and scrolls horizontally   Note: the video shows no section titles and no strumming pattern panel",
+ "diagram": "LETTERS"
+}

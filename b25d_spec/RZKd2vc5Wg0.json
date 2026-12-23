@@ -1,0 +1,44 @@
+{
+ "title": "SOMETHING IN THE WAY",
+ "subtitle": "Nirvana  ·  Tabs + Chords  ·  christianvib",
+ "source": "christianvib",
+ "tag": "Tabs + Chords",
+ "out": "out_gz/Nirvana-Something-In-The-Way.png",
+ "panels": [
+  {
+   "label": "Guitar 1 | Stnd Tuning",
+   "t": 130,
+   "bbox": [
+    0,
+    724,
+    1600,
+    356
+   ],
+   "png": "frames/b25d_RZKd2vc5Wg0/p_g1.png"
+  },
+  {
+   "label": "Guitar2 | Drop C  ·  E5",
+   "t": 50,
+   "bbox": [
+    1660,
+    724,
+    260,
+    356
+   ],
+   "png": "frames/b25d_RZKd2vc5Wg0/p_e5.png"
+  },
+  {
+   "label": "Guitar2 | Drop C  ·  C5",
+   "t": 10,
+   "bbox": [
+    1660,
+    724,
+    260,
+    356
+   ],
+   "png": "frames/b25d_RZKd2vc5Wg0/p_c5.png"
+  }
+ ],
+ "note": "Chords: E5 C5   Strumming: not shown in the video",
+ "diagram": "LETTERS"
+}

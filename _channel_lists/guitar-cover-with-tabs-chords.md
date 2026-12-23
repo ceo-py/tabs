@@ -6,7 +6,7 @@
 
 | # | Видео | Флагове | Карта |
 |---|---|---|---|
-| 1 | [Nirvana - All Apologies (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=8iHUymL-N4w) | TAB GRUNGE ALT COVER | — |
+| 1 | [Nirvana - All Apologies (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=8iHUymL-N4w) | TAB GRUNGE ALT COVER | ✅ Nirvana — All Apologies |
 | 2 | [T-SQUARE - TRUTH (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=vuWcf23V_2g) | TAB COVER | — |
 | 3 | [Nirvana - Lithium (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=orlIovT0--E) | TAB GRUNGE ALT COVER | ✅ Nirvana — Lithium |
 | 4 | [Bryan Adams - Summer Of 69 (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=f95EiJIVjUY) | TAB COVER | — |
@@ -20,7 +20,7 @@
 | 12 | [Starship - Nothing's Gonna Stop Us Now (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=xUyuC5B6l6I) | TAB COVER | — |
 | 13 | [blink-182 - All The Small Things (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=jpvbIVjaMMQ) | TAB ALT COVER | — |
 | 14 | [Bryan Adams - Heaven (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=YoSbLEWmMvk) | TAB COVER | — |
-| 15 | [Nirvana - Drain You (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=dI1PcQL1b_4) | TAB GRUNGE ALT COVER | — |
+| 15 | [Nirvana - Drain You (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=dI1PcQL1b_4) | TAB GRUNGE ALT COVER | ✅ Nirvana — Drain You |
 | 16 | [Lipps Inc. - Funkytown (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=8waR2z4oCn4) | TAB COVER | — |
 | 17 | [Fullmetal Alchemist Brotherhood OP - Again (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=_5UpOEFPHfQ) | TAB COVER | — |
 | 18 | [T. Rex - 20th Century Boy (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=5-C2KR5h4Ik) | TAB COVER | — |
@@ -42,7 +42,7 @@
 | 34 | [Pantera - Cowboys From Hell (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=GsEjv8x93MM) | TAB METAL COVER | — |
 | 35 | [Red Hot Chili Peppers - The Zephyr Song (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=fSxo-pH2WQ8) | TAB ALT COVER | ✅ Red Hot Chili Peppers — The Zephyr Song |
 | 36 | [Foo Fighters - The Pretender (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=C51EDRrdWQg) | TAB ALT COVER | ✅ Foo Fighters — The Pretender |
-| 37 | [Nirvana - Breed (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=AyDCs6WbvS0) | TAB GRUNGE ALT COVER | — |
+| 37 | [Nirvana - Breed (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=AyDCs6WbvS0) | TAB GRUNGE ALT COVER | ✅ Nirvana — Breed |
 | 38 | [John Mayer - I Don't Trust Myself (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=17nzLIYDaik) | TAB COVER | — |
 | 39 | [Paramore - That's What You Get (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=fvy_GnjN9IY) | TAB COVER | — |
 | 40 | [Bocchi The Rock! - 星座になれたら [Bocchi part] (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=35Ej3XAibEM) | TAB POP COVER | — |
@@ -596,7 +596,7 @@
 | 588 | [Stacey Ryan - Fall In Love Alone (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=OSb1lkiC0-E) | TAB COVER | — |
 | 589 | [Bocchi The Rock! - 青春コンプレックス Seisyun Complex (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=KBwfZXjzrAs) | TAB POP COVER | — |
 | 590 | [Stairway To Heaven (guitar solo cover with tabs & chords)](https://www.youtube.com/watch?v=u0nJQ-t6W64) | TAB COVER | — |
-| 591 | [Nirvana - Lounge Act (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=5YhbFNv4hes) | TAB GRUNGE ALT COVER | — |
+| 591 | [Nirvana - Lounge Act (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=5YhbFNv4hes) | TAB GRUNGE ALT COVER | ✅ Nirvana — Lounge Act |
 | 592 | [Vacations - Young (guitar backing track with tab)](https://www.youtube.com/watch?v=MuxtrPQH548) | TAB | — |
 | 593 | [Vacations - Telephones (guitar backing track with tab)](https://www.youtube.com/watch?v=GQJ-p6-hfEQ) | TAB | — |
 | 594 | [Bocchi The Rock! - ギターと孤独と蒼い惑星 Guitar, Loneliness and Blue Planet (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=NeGfm_5lqgY) | TAB POP COVER | — |

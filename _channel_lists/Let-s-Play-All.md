@@ -134,7 +134,7 @@
 | 126 | [How to Play "Do The Evolution" by Pearl Jam \| Mike McCready Guitar Lesson](https://www.youtube.com/watch?v=ga7A0QFMKjw) | GRUNGE ALT COVER | — |
 | 127 | [How to Play "If Only" by Queens Of The Stone Age \| Guitar Lesson](https://www.youtube.com/watch?v=GuXqNODIfPs) | METAL CLASSIC COVER | — |
 | 128 | [10 Rotary Riffs! \| BOSS RT-2 Rotary Ensemble Pedal Demo](https://www.youtube.com/watch?v=j3P4hlppnZ4) |  | — |
-| 129 | [How to Play "School" by Nirvana \| Guitar Lesson](https://www.youtube.com/watch?v=7yyBfNPvUmk) | GRUNGE ALT COVER | — |
+| 129 | [How to Play "School" by Nirvana \| Guitar Lesson](https://www.youtube.com/watch?v=7yyBfNPvUmk) | GRUNGE ALT COVER | ✅ Nirvana — School |
 | 130 | [10 Klon Inspired Riffs - One Pedal \| Walrus Audio Voyager MKII Pedal Demo](https://www.youtube.com/watch?v=eZong1wUn0k) |  | — |
 | 131 | [How to Play "Price I Pay" by Jane's Addiction \| Guitar Lesson](https://www.youtube.com/watch?v=_ai--2FLTlQ) | COVER | — |
 | 132 | [10 Germanium Riffs! \| Shotmaker Instruments The Healer Germanium OD Pedal Demo](https://www.youtube.com/watch?v=g_9prb50dwc) |  | — |
@@ -167,7 +167,7 @@
 | 159 | [Sonicake Pocket Master - Amazing Multi Effects Pedal for just $69!! \| Demo](https://www.youtube.com/watch?v=okHN4iIGhkM) |  | — |
 | 160 | [How to Play "Supersonic" by Oasis \| Guitar Lesson](https://www.youtube.com/watch?v=-1u59zWWWkM) | ALT COVER | ✅ Oasis — Supersonic |
 | 161 | [How to Play "I Like It Small" by Mudhoney \| Guitar Lesson](https://www.youtube.com/watch?v=3qtOqw1Bg2E) | GRUNGE COVER | — |
-| 162 | [How to Play "Blew" by Nirvana \| Guitar Lesson](https://www.youtube.com/watch?v=n5zZ7nErBQA) | GRUNGE ALT COVER | — |
+| 162 | [How to Play "Blew" by Nirvana \| Guitar Lesson](https://www.youtube.com/watch?v=n5zZ7nErBQA) | GRUNGE ALT COVER | ✅ Nirvana — Blew |
 | 163 | [Beetronics Swarm Fuzz Harmoniser Pedal Demo](https://www.youtube.com/watch?v=bPBGkCtKbGg) |  | — |
 | 164 | [How to Play "Battery" by Metallica \| Complete Guitar Lesson](https://www.youtube.com/watch?v=y-hHaiEM3Pk) | METAL COVER | — |
 | 165 | [How I Get My Pearl Jam Guitar Tones \| Live Pedalboard Rig Rundown!](https://www.youtube.com/watch?v=TY_17hEHSDY) | GRUNGE ALT | — |
@@ -189,7 +189,7 @@
 | 181 | [Beetronics Larva Morphing Phaser Pedal Demo](https://www.youtube.com/watch?v=vhmxVM8suR4) |  | — |
 | 182 | [Rat Inspired Riffs!! \| Krozz Devices Royalbreaker Distortion Pedal Demo](https://www.youtube.com/watch?v=daEJjFLyq0M) |  | — |
 | 183 | [3rd Secret - Queens \| Guitar Cover Version](https://www.youtube.com/watch?v=qSjszU__AcI) | CLASSIC COVER | — |
-| 184 | [How to Play "Sappy" by Nirvana \| Guitar Lesson](https://www.youtube.com/watch?v=rKUiEILwW04) | GRUNGE ALT COVER | — |
+| 184 | [How to Play "Sappy" by Nirvana \| Guitar Lesson](https://www.youtube.com/watch?v=rKUiEILwW04) | GRUNGE ALT COVER | ✅ Nirvana — Sappy |
 | 185 | [How to Play "Queens" by 3rd Secret \| Guitar Lesson](https://www.youtube.com/watch?v=1oPjtAEmmN8) | CLASSIC COVER | — |
 | 186 | [World's Smallest Pedal?? \| Olinthus Cicada Overdrive Pedal Demo](https://www.youtube.com/watch?v=npig5K4UGtg) |  | — |
 | 187 | [How to Play "Marigold" by Nirvana / Foo Fighters \| Guitar Lesson](https://www.youtube.com/watch?v=e2R3oJZJbl8) | GRUNGE ALT COVER | — |
@@ -232,7 +232,7 @@
 | 224 | [How to Play "Imminent Redemption" by Jane's Addiction \| Guitar Lesson](https://www.youtube.com/watch?v=zmyTgyVpmF0) | COVER | — |
 | 225 | [How to Play "Vilified" by Jerry Cantrell \| Guitar Lesson with Tab](https://www.youtube.com/watch?v=GjvEJ_ABElI) | TAB COVER | — |
 | 226 | [How to Play "Naked Sunday" by Stone Temple Pilots \| Guitar Lesson](https://www.youtube.com/watch?v=9vckd7giPrM) | GRUNGE ALT COVER | — |
-| 227 | [How to Play "You Know You're Right" by Nirvana \| Guitar Lesson](https://www.youtube.com/watch?v=c5AZTU-KYYI) | GRUNGE ALT COVER | — |
+| 227 | [How to Play "You Know You're Right" by Nirvana \| Guitar Lesson](https://www.youtube.com/watch?v=c5AZTU-KYYI) | GRUNGE ALT COVER | ✅ Nirvana — You Know You're Right |
 | 228 | [Yungblud "I Was Made For Lovin' You" as featured in "The Fall Guy" \| Guitar Lesson (KISS Cover)](https://www.youtube.com/watch?v=rmH0c68iGxM) | METAL COVER | — |
 | 229 | [10 Queen Riffs \| Catalinbread Galileo Pedal Demo](https://www.youtube.com/watch?v=AVpfe3UzCgM) | CLASSIC | — |
 | 230 | [How to Play "Rebel Girl" by Bikini Kill \| Guitar Lesson \| Donner Hush-I](https://www.youtube.com/watch?v=gJpNG9OcCa4) | COVER | — |
@@ -338,7 +338,7 @@
 | 330 | [How to Play "Bodysnatchers" by Radiohead \| Guitar Lesson](https://www.youtube.com/watch?v=mI0YcvJShNI) | ALT COVER | — |
 | 331 | [Nirvana Tones and More!! \| JPTR FX Bleach Distortion and Chorus Pedal Demo](https://www.youtube.com/watch?v=u53efPak2tU) | GRUNGE ALT | — |
 | 332 | [How to Play "Low" by Foo Fighters \| Guitar Lesson](https://www.youtube.com/watch?v=L_TQvAOrd0E) | ALT COVER | — |
-| 333 | [How to Play "Rape Me" by Nirvana \| Guitar Lesson](https://www.youtube.com/watch?v=FbcR8QnqCmM) | GRUNGE ALT COVER | — |
+| 333 | [How to Play "Rape Me" by Nirvana \| Guitar Lesson](https://www.youtube.com/watch?v=FbcR8QnqCmM) | GRUNGE ALT COVER | ✅ Nirvana — Rape Me |
 | 334 | [10 Tremolo Riffs \| Jam Pedals Harmonious Monk Mk2 Pedal Demo](https://www.youtube.com/watch?v=sCIzkVhjsNc) |  | — |
 | 335 | [How to Play "Galaxie" by Blind Melon \| Guitar Lesson](https://www.youtube.com/watch?v=bp0xXwWTHPI) | COVER | — |
 | 336 | [How to Play "Fatal" by Pearl Jam \| Guitar Lesson](https://www.youtube.com/watch?v=dPNrTaW25Q0) | GRUNGE ALT COVER | — |
@@ -393,7 +393,7 @@
 | 385 | [How to Play "Pennyroyal Tea" by Nirvana \| Guitar Lesson](https://www.youtube.com/watch?v=LFffLNDsVPQ) | GRUNGE ALT COVER | — |
 | 386 | [How to Play "Mr Brightside" by The Killers \| Guitar Lesson](https://www.youtube.com/watch?v=ZDRoxF8gsWs) | ALT COVER | — |
 | 387 | [10 John Mayer Riffs \| J Rockett Audio Hot Rubber Monkey (HRM) V2 Pedal Demo](https://www.youtube.com/watch?v=CIZJfWq3Ols) |  | — |
-| 388 | [How to Play "Scentless Apprentice" by Nirvana \| Guitar Lesson](https://www.youtube.com/watch?v=MKxs_zbk3bk) | GRUNGE ALT COVER | — |
+| 388 | [How to Play "Scentless Apprentice" by Nirvana \| Guitar Lesson](https://www.youtube.com/watch?v=MKxs_zbk3bk) | GRUNGE ALT COVER | ✅ Nirvana — Scentless Apprentice |
 | 389 | [How to Play "All The Small Things" by Blink-182 \| Guitar Lesson](https://www.youtube.com/watch?v=O1hlxYskKKk) | ALT COVER | — |
 | 390 | [Octave Fuzz Riffs \| Beetronics Octahive V2 Octave Fuzz Pedal Demo](https://www.youtube.com/watch?v=Wg9A3VBIVdU) |  | — |
 | 391 | [Analog vs Digital Delay Riffs \| Boss DM-101 and SDE-3000D Pedal Demo](https://www.youtube.com/watch?v=V4JlgwQ1y9Y) |  | — |
@@ -454,7 +454,7 @@
 | 446 | [How to Play "Let It Die" by Foo Fighters \| Guitar Lesson](https://www.youtube.com/watch?v=RFvuqBxaRRA) | ALT COVER | — |
 | 447 | [Uses of Vibe in Grunge! \| J. Rockett Uni-Verb Univibe & Reverb Pedal Demo](https://www.youtube.com/watch?v=L3d4vuR4YZA) | GRUNGE | — |
 | 448 | [Pearl Jam "Alive" Isolated Solo \| Mike McCready #shorts](https://www.youtube.com/watch?v=C7iJGOUcXEA) | GRUNGE ALT | — |
-| 449 | [How to Play "Serve The Servants" by Nirvana \| Guitar Lesson](https://www.youtube.com/watch?v=Zgi1tel4cLg) | GRUNGE ALT COVER | — |
+| 449 | [How to Play "Serve The Servants" by Nirvana \| Guitar Lesson](https://www.youtube.com/watch?v=Zgi1tel4cLg) | GRUNGE ALT COVER | ✅ Nirvana — Serve the Servants |
 | 450 | [How to Play "Michelle" by The Beatles \| Guitar Lesson](https://www.youtube.com/watch?v=DPDAGil_Ts0) | COVER | — |
 | 451 | [Get Ready for Some Epic Guitar Tones! \| IK Multimedia AmpliTube TONEX Pedal Demo](https://www.youtube.com/watch?v=KY_FU0fHw3E) |  | — |
 | 452 | [How to Play "Dead Leaves and The Dirty Ground" by The White Stripes \| Guitar Lesson](https://www.youtube.com/watch?v=NQeZATdXQM8) | ALT COVER | — |
@@ -478,7 +478,7 @@
 | 470 | [How to Play "Freak" by Silverchair \| Guitar Lesson](https://www.youtube.com/watch?v=KdRFXXKlW-4) | ALT COVER | — |
 | 471 | [Nirvana Riffs - Classic Grunge Pedals Reimagined \| Drunk Beaver Pedals Demo](https://www.youtube.com/watch?v=5aHWZKJFT08) | GRUNGE ALT | — |
 | 472 | [10 Neil Young Riffs \| Catalinbread Formula 51 (Pedal Demo)](https://www.youtube.com/watch?v=Rq1mfu_89xE) |  | — |
-| 473 | [How to Play "Lounge Act" by Nirvana \| Guitar Lesson](https://www.youtube.com/watch?v=WT304l0hkUU) | GRUNGE ALT COVER | — |
+| 473 | [How to Play "Lounge Act" by Nirvana \| Guitar Lesson](https://www.youtube.com/watch?v=WT304l0hkUU) | GRUNGE ALT COVER | ✅ Nirvana — Lounge Act |
 | 474 | [How to Play "Soup" by Blind Melon \| Guitar Lesson](https://www.youtube.com/watch?v=UmDZ9Uc24mc) | COVER | — |
 | 475 | [How to Play "Supersonic" by Pearl Jam \| Guitar Lesson](https://www.youtube.com/watch?v=9I_k3IVNclU) | GRUNGE ALT COVER | — |
 | 476 | [How to Play "Pretty Noose" by Soundgarden \| Guitar Lesson](https://www.youtube.com/watch?v=uRZUSJbda5k) | GRUNGE ALT COVER | — |
@@ -531,7 +531,7 @@
 | 523 | [How to Play "Hey Jealousy" by Gin Blossoms \| Guitar Lesson](https://www.youtube.com/watch?v=0bxSjt_cyJs) | ALT COVER | ✅ Gin Blossoms — Hey Jealousy |
 | 524 | [How to Play "Tones of Home" by Blind Melon \| Complete Guitar Lesson](https://www.youtube.com/watch?v=3-FMx9NgH9w) | COVER | — |
 | 525 | [Instant Shoegaze Tones \| Catalinbread "Soft Focus" Reverb (Pedal Demo)](https://www.youtube.com/watch?v=PdTIp1IxdMQ) |  | — |
-| 526 | [How to Play "Stay Away" by Nirvana \| Guitar Lesson](https://www.youtube.com/watch?v=dx4jb4JFi3w) | GRUNGE ALT COVER | — |
+| 526 | [How to Play "Stay Away" by Nirvana \| Guitar Lesson](https://www.youtube.com/watch?v=dx4jb4JFi3w) | GRUNGE ALT COVER | ✅ Nirvana — Stay Away |
 | 527 | [10 Foo Fighters Riffs \| Electronic Audio Experiments "Dagger" Overdrive (Pedal Demo)](https://www.youtube.com/watch?v=4kzAbxzAv9M) | ALT | — |
 | 528 | [How to Play "Unglued" by Stone Temple Pilots \| Guitar Lesson](https://www.youtube.com/watch?v=jUSfK1hcQUY) | GRUNGE ALT COVER | — |
 | 529 | [How to Play "Tippa My Tongue" by Red Hot Chili Peppers \| Guitar Lesson](https://www.youtube.com/watch?v=D5_470utNAU) | ALT COVER | — |
@@ -543,7 +543,7 @@
 | 535 | [How to Play "Mayonaise" by Smashing Pumpkins \| Guitar Lesson \| Complete Guide](https://www.youtube.com/watch?v=c_mfW_xPSkc) | ALT COVER | — |
 | 536 | [How to Play "Walk" by Foo Fighters \| Guitar Lesson](https://www.youtube.com/watch?v=cxQsFRbwv68) | ALT COVER | — |
 | 537 | [5 Vintage Fuzz Riffs and 5 Modern Fuzz Riffs \| Catalinbread Fuzzrite Germanium (Pedal Demo)](https://www.youtube.com/watch?v=PW4530bZEuU) |  | — |
-| 538 | [How to Play "Negative Creep" by Nirvana \| Easy Guitar Lesson](https://www.youtube.com/watch?v=VjcQeuryNdI) | GRUNGE ALT COVER | — |
+| 538 | [How to Play "Negative Creep" by Nirvana \| Easy Guitar Lesson](https://www.youtube.com/watch?v=VjcQeuryNdI) | GRUNGE ALT COVER | ✅ Nirvana — Negative Creep |
 | 539 | [How to Play "Falling Slowly" from Once by Glen Hansard \| Guitar Lesson](https://www.youtube.com/watch?v=buyAOFnRVac) | COVER | — |
 | 540 | [How to Play "Cut You In" by Jerry Cantrell \| Guitar Lesson](https://www.youtube.com/watch?v=1VuEv7dkUZI) | COVER | — |
 | 541 | [How to Play "My Iron Lung" by Radiohead \| Guitar Lesson](https://www.youtube.com/watch?v=iJOMxmD1DhA) | ALT COVER | — |
@@ -552,7 +552,7 @@
 | 544 | [Soundgarden "Room A Thousand Years Wide" Guitar Lesson \| Donner DLP-142S Guitar Demo](https://www.youtube.com/watch?v=U0aPNtHD5B0) | GRUNGE ALT COVER | — |
 | 545 | [How to Play "Nightrain" by Guns N' Roses \| Guitar Lesson](https://www.youtube.com/watch?v=zVidNG-57to) | COVER | — |
 | 546 | [How to Play "Dark Necessities" by Red Hot Chili Peppers \| Guitar Lesson](https://www.youtube.com/watch?v=p8t5cEFRJEM) | ALT COVER | — |
-| 547 | [How to Play "Dumb" by Nirvana \| Easy Guitar Lesson](https://www.youtube.com/watch?v=nJivJROsS_E) | GRUNGE ALT COVER | — |
+| 547 | [How to Play "Dumb" by Nirvana \| Easy Guitar Lesson](https://www.youtube.com/watch?v=nJivJROsS_E) | GRUNGE ALT COVER | ✅ Nirvana — Dumb |
 | 548 | [10 Orange Amp-Style Riffs \| Tubesteader "The Sunkeeper" Tube Preamp (Pedal Demo)](https://www.youtube.com/watch?v=s5VpBODtFpU) |  | — |
 | 549 | [How to Play "Master Of Puppets" by Metallica as featured in Stranger Things \| Guitar Lesson (Part 2)](https://www.youtube.com/watch?v=iVLejoq9H0Y) | METAL COVER | — |
 | 550 | [How to Play "Paint It Black" by The Rolling Stones \| Guitar Lesson](https://www.youtube.com/watch?v=EHkHkQPzB_I) | COVER | ✅ The Rolling Stones — Paint It Black |
@@ -563,7 +563,7 @@
 | 555 | [Dave Navarro Teaches Me How To Play "Rexall" \| Guitar Lesson](https://www.youtube.com/watch?v=k1FCHSZpIpI) | COVER | — |
 | 556 | [How to Play "Tremor Christ" by Pearl Jam \| Guitar Lesson](https://www.youtube.com/watch?v=jZwBz4Q2R2Q) | GRUNGE ALT COVER | — |
 | 557 | [10 Riffs That Use Reverb \| Empress Effects "Reverb" (Pedal Demo)](https://www.youtube.com/watch?v=zmi405fbH1Q) |  | — |
-| 558 | [How to Play "Drain You" by Nirvana \| Guitar Lesson](https://www.youtube.com/watch?v=lZkd9B58c7w) | GRUNGE ALT COVER | — |
+| 558 | [How to Play "Drain You" by Nirvana \| Guitar Lesson](https://www.youtube.com/watch?v=lZkd9B58c7w) | GRUNGE ALT COVER | ✅ Nirvana — Drain You |
 | 559 | [How to Play "Mountain Song" (with solo) by Jane's Addiction \| Guitar Lesson](https://www.youtube.com/watch?v=NuuJoV1kb_Y) | COVER | — |
 | 560 | [How to Play "Unemployable" by Pearl Jam \| Guitar Lesson](https://www.youtube.com/watch?v=7-tcz-5sxr0) | GRUNGE ALT COVER | — |
 | 561 | [How to Play "Midlife Crisis" by Faith No More \| Guitar Lesson](https://www.youtube.com/watch?v=ilcWAj4z2yY) | COVER | — |
@@ -582,7 +582,7 @@
 | 574 | [How to Play "Watch The Corners" by Dinosaur Jr \| Guitar Lesson](https://www.youtube.com/watch?v=EZvKMja_xOY) | GRUNGE COVER | — |
 | 575 | [How to Play "Sea Of Sorrow" by Alice In Chains \| Guitar Lesson](https://www.youtube.com/watch?v=HY_glb-5Au4) | GRUNGE ALT COVER | — |
 | 576 | [How to Play "All Over You" by Live \| Guitar Lesson](https://www.youtube.com/watch?v=xgOvwSFJQe0) | COVER | — |
-| 577 | [How to Play "All Apologies" by Nirvana \| Guitar Lesson](https://www.youtube.com/watch?v=cMaAIotYgQs) | GRUNGE ALT COVER | — |
+| 577 | [How to Play "All Apologies" by Nirvana \| Guitar Lesson](https://www.youtube.com/watch?v=cMaAIotYgQs) | GRUNGE ALT COVER | ✅ Nirvana — All Apologies |
 | 578 | [Jerry Cantrell "Wino" Les Paul Custom Guitar....a tribute!](https://www.youtube.com/watch?v=9L2i31nXcGk) |  | — |
 | 579 | [How to Play "Hard To Imagine" by Pearl Jam \| Guitar Lesson](https://www.youtube.com/watch?v=8Xv7B1mmats) | GRUNGE ALT COVER | — |
 | 580 | [How to Play "Sour Girl" by Stone Temple Pilots \| Guitar Lesson](https://www.youtube.com/watch?v=2MRAgxCvf-M) | GRUNGE ALT COVER | — |
@@ -601,7 +601,7 @@
 | 593 | [How to Play "Feel The Pain" by Dinosaur Jr \| Guitar Lesson](https://www.youtube.com/watch?v=nkUMsIZ0b_M) | GRUNGE COVER | — |
 | 594 | [10 Heavy Grunge Riffs \| Empress Effects "Heavy" Distortion (Pedal Demo)](https://www.youtube.com/watch?v=JrnRzC8JQ-Q) | GRUNGE | — |
 | 595 | [How to Play "California Queen" by Wolfmother \| Guitar Lesson](https://www.youtube.com/watch?v=69kJxvD58iY) | CLASSIC COVER | — |
-| 596 | [How to Play "Something In The Way" by Nirvana as featured in The Batman \| Guitar Lesson](https://www.youtube.com/watch?v=28Y2mhbDp5o) | GRUNGE ALT COVER | — |
+| 596 | [How to Play "Something In The Way" by Nirvana as featured in The Batman \| Guitar Lesson](https://www.youtube.com/watch?v=28Y2mhbDp5o) | GRUNGE ALT COVER | ✅ Nirvana — Something In The Way |
 | 597 | [How to Play "Cold Day In The Sun" by Foo Fighters \| Acoustic Guitar Lesson](https://www.youtube.com/watch?v=ILBtg0_8m7k) | ALT COVER | — |
 | 598 | [10 Chorus Riffs from the 1980s \| Jam Pedals Waterfall Chorus/Vibrato (Pedal Demo)](https://www.youtube.com/watch?v=FdwQurT6zoE) |  | — |
 | 599 | [How to Play "Tonight Tonight" by Smashing Pumpkins \| Guitar Lesson](https://www.youtube.com/watch?v=EHTI5ikTPwE) | ALT COVER | ✅ The Smashing Pumpkins — Tonight Tonight |
@@ -697,7 +697,7 @@
 | 689 | [How to Play "Brighten" by Jerry Cantrell \| Guitar Lesson](https://www.youtube.com/watch?v=wKsLfzL2YCE) | COVER | — |
 | 690 | [How to Play "Frogs" by Alice In Chains (MTV Unplugged Acoustic Version) \| Guitar Lesson](https://www.youtube.com/watch?v=Y8Bzvl9puwA) | GRUNGE ALT COVER | — |
 | 691 | [How to Play "Pretend We're Dead" by L7 \| Easy Guitar Lesson](https://www.youtube.com/watch?v=bR5l7qcWw80) | COVER | — |
-| 692 | [How to Play "Territorial Pissings" by Nirvana \| Easy Guitar Lesson](https://www.youtube.com/watch?v=XZVkhuDGrLM) | GRUNGE ALT COVER | — |
+| 692 | [How to Play "Territorial Pissings" by Nirvana \| Easy Guitar Lesson](https://www.youtube.com/watch?v=XZVkhuDGrLM) | GRUNGE ALT COVER | ✅ Nirvana — Territorial Pissings |
 | 693 | [10 Fuzz Riffs - One Pedal \| ThorpyFX Field Marshall (Pedal Demo)](https://www.youtube.com/watch?v=RZ3atwW83KY) |  | — |
 | 694 | [How to Play "Zombie" by The Cranberries \| Guitar Lesson](https://www.youtube.com/watch?v=9r5Bt7NgcNE) | ALT COVER | — |
 | 695 | [How to Play "There There" by Radiohead \| Easy Acoustic Guitar Lesson](https://www.youtube.com/watch?v=p0Yn_VoFotQ) | ALT COVER | — |
@@ -783,7 +783,7 @@
 | 775 | [How to Play "Purple Rain" by Prince \| Wendy Melvoin Guitar Lesson](https://www.youtube.com/watch?v=JN2ihSTwuow) | COVER | — |
 | 776 | [Eddie Vedder "Tribute" Telecaster Guitar - First Impressions :-)](https://www.youtube.com/watch?v=VPCHT3yPFFk) |  | — |
 | 777 | [How to Play "Would?" by Alice In Chains \| Guitar Lesson](https://www.youtube.com/watch?v=DDRXJ0zhTc4) | GRUNGE ALT COVER | — |
-| 778 | [How to Play "On A Plain" by Nirvana \| Kurt Cobain Guitar Lesson](https://www.youtube.com/watch?v=x_qWCN8tsow) | GRUNGE ALT COVER | — |
+| 778 | [How to Play "On A Plain" by Nirvana \| Kurt Cobain Guitar Lesson](https://www.youtube.com/watch?v=x_qWCN8tsow) | GRUNGE ALT COVER | ✅ Nirvana — On A Plain |
 | 779 | [My Fave Guitars in my Collection (at the moment...) :-)](https://www.youtube.com/watch?v=4flr8JXyppo) |  | — |
 | 780 | [How to Play "Breaking The Girl" by Red Hot Chili Peppers \| Acoustic Guitar Lesson](https://www.youtube.com/watch?v=gV9-dtu2rzw) | ALT COVER | — |
 | 781 | [How to Play "Jesus Christ Pose" by Soundgarden \| Guitar Lesson](https://www.youtube.com/watch?v=v1QoeP8iACQ) | GRUNGE ALT COVER | — |
@@ -874,7 +874,7 @@
 | 866 | [How to Play the SOLO to "Cherub Rock" by Smashing Pumpkins \| Guitar Lesson](https://www.youtube.com/watch?v=ymMQ9CzJauw) | ALT COVER | — |
 | 867 | [How to Play "Again" by Black Stone Cherry \| Chris Robertson Guitar Lesson](https://www.youtube.com/watch?v=FrU7YGn1ELw) | COVER | — |
 | 868 | [How to Play "Head Down" by Soundgarden \| Acoustic Guitar Lesson (Standard Tuning)](https://www.youtube.com/watch?v=m6IqqlJknuI) | GRUNGE ALT COVER | — |
-| 869 | [How to Play "Breed" by Nirvana \| Kurt Cobain Guitar Lesson](https://www.youtube.com/watch?v=D8FEVdFL1Lw) | GRUNGE ALT COVER | — |
+| 869 | [How to Play "Breed" by Nirvana \| Kurt Cobain Guitar Lesson](https://www.youtube.com/watch?v=D8FEVdFL1Lw) | GRUNGE ALT COVER | ✅ Nirvana — Breed |
 | 870 | [How to Play "Soon Forget" by Pearl Jam \| Eddie Vedder Ukulele Lesson](https://www.youtube.com/watch?v=tEGusMIBS_U) | GRUNGE ALT COVER | — |
 | 871 | [How to Play "Heaven Beside You" by Alice In Chains \| Acoustic Guitar Lesson](https://www.youtube.com/watch?v=LiKXF9br2fo) | GRUNGE ALT COVER | — |
 | 872 | [How to Play "Come As You Are" by Nirvana \| Guitar Lesson](https://www.youtube.com/watch?v=MtiF_WFHHjA) | GRUNGE ALT COVER | ✅ Nirvana — Come As You Are |
@@ -885,7 +885,7 @@
 | 877 | [How to Play "Dirt" by Alice In Chains \| Jerry Cantrell Guitar Lesson](https://www.youtube.com/watch?v=zGwvJ3mbVVg) | GRUNGE ALT COVER | — |
 | 878 | [Nirvana "Nevermind" \| All The Riffs](https://www.youtube.com/watch?v=1gDb1bAbdkU) | GRUNGE ALT | — |
 | 879 | [How to Play "Grievance" by Pearl Jam \| Guitar Lesson](https://www.youtube.com/watch?v=c9DqlQ1LKoU) | GRUNGE ALT COVER | — |
-| 880 | [How to Play "In Bloom" by Nirvana \| Kurt Cobain Guitar Lesson](https://www.youtube.com/watch?v=EKwcq2EHswo) | GRUNGE ALT COVER | — |
+| 880 | [How to Play "In Bloom" by Nirvana \| Kurt Cobain Guitar Lesson](https://www.youtube.com/watch?v=EKwcq2EHswo) | GRUNGE ALT COVER | ✅ Nirvana — In Bloom |
 | 881 | [How to Play "Lost In The Woods" by Weezer (Frozen 2 Soundtrack) \| Guitar Lesson](https://www.youtube.com/watch?v=FAW6p84B-88) | ALT COVER | — |
 | 882 | [How to Play "Smile" by Pearl Jam \| Guitar Lesson](https://www.youtube.com/watch?v=TOmIiQzvxR0) | GRUNGE ALT COVER | — |
 | 883 | [How to Play "Junkhead" by Alice In Chains \| Jerry Cantrell Guitar Lesson](https://www.youtube.com/watch?v=L3OP95_xXR0) | GRUNGE ALT COVER | — |

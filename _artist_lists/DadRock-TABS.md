@@ -38,7 +38,7 @@
 | 32 | Queen | 29 | — |
 | 33 | Poison | 27 | — |
 | 34 | Cult | 26 | — |
-| 35 | Nirvana | 26 | ✅ 4 |
+| 35 | Nirvana | 26 | ✅ 16 |
 | 36 | Lit | 25 | ✅ 2 |
 | 37 | Aerosmith | 25 | — |
 | 38 | Slash w/ Myles Kennedy | 25 | — |

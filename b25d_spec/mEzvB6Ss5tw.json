@@ -1,0 +1,33 @@
+{
+ "title": "SAPPY",
+ "subtitle": "Nirvana  ·  Tabs  ·  Jacopo Stella | Nirvana Legacy",
+ "source": "Jacopo Stella | Nirvana Legacy",
+ "tag": "Tabs",
+ "out": "out_gz/Nirvana-Sappy.png",
+ "panels": [
+  {
+   "label": "SAPPY  ·  Eb Tuning",
+   "t": 70,
+   "bbox": [
+    20,
+    326,
+    1258,
+    176
+   ],
+   "png": "frames/b25d_mEzvB6Ss5tw/p_a.png"
+  },
+  {
+   "label": "SAPPY  ·  Eb Tuning  ·  CONTINUED",
+   "t": 100,
+   "bbox": [
+    20,
+    326,
+    1598,
+    176
+   ],
+   "png": "frames/b25d_mEzvB6Ss5tw/p_b.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video",
+ "diagram": "DIAGRAM"
+}

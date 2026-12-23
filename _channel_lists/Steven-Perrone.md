@@ -363,7 +363,7 @@
 | 355 | [System of a Down - Jet Pilot \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=THhwa_Cr_oE) | TAB METAL COVER | — |
 | 356 | [Rammstein - Sex \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=7xEMmPxnfXA) | TAB METAL COVER | — |
 | 357 | [System of a Down - 36 \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=VnIIjU680z4) | TAB METAL COVER | — |
-| 358 | [Nirvana - Sliver \|Guitar & Bass Cover\| \|Tab\|](https://www.youtube.com/watch?v=29OlYGlhdAk) | TAB GRUNGE ALT BASS COVER | — |
+| 358 | [Nirvana - Sliver \|Guitar & Bass Cover\| \|Tab\|](https://www.youtube.com/watch?v=29OlYGlhdAk) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — Sliver |
 | 359 | [Daron Malakian and Scars on Broadway - Guns Are Loaded \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=cZCyM5PIeC0) | TAB COVER | — |
 | 360 | [Rammstein - Lügen \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=pJngW0G0GC8) | TAB METAL COVER | — |
 | 361 | [Nirvana - Polly \|Guitar & Bass Cover\| \|Tab\|](https://www.youtube.com/watch?v=8o0N0fKIU3c) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — Polly |
@@ -380,12 +380,12 @@
 | 372 | [The Black Sabbath's return? Reaction to Ozzy Osbourne - Degradation Rules ft. Tony Iommi](https://www.youtube.com/watch?v=2i_14falzLA) | METAL | — |
 | 373 | [Rammstein - Giftig \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=a8_f5LCCxf0) | TAB METAL COVER | — |
 | 374 | [They're Back! Reaction to Slipknot - The Dying Song](https://www.youtube.com/watch?v=8bdmGyVqSlk) | METAL | — |
-| 375 | [Nirvana - Something in the Way \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=eC3J-FuHvjg) | TAB GRUNGE ALT COVER | — |
+| 375 | [Nirvana - Something in the Way \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=eC3J-FuHvjg) | TAB GRUNGE ALT COVER | ✅ Nirvana — Something In The Way |
 | 376 | [Reaction to Amon Amarth - The Great Heathen Army #amonamarth #reaction](https://www.youtube.com/watch?v=dCA2JBvmOZA) |  | — |
 | 377 | [Rammstein - Mein Herz Brennt \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=8Gvrlt6Tb00) | TAB METAL COVER | — |
 | 378 | [Reaction to Municipal Waste - Electrified Brain #municipalwaste #reaction](https://www.youtube.com/watch?v=pXOYFQU-axs) |  | — |
 | 379 | [Reaction to Aesthetic Perfection - Gods & Gold feat. Richard Z. Kruspe](https://www.youtube.com/watch?v=z_krzfDKee8) |  | — |
-| 380 | [Nirvana - In Bloom \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=ROU7WdESxIg) | TAB GRUNGE ALT COVER | — |
+| 380 | [Nirvana - In Bloom \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=ROU7WdESxIg) | TAB GRUNGE ALT COVER | ✅ Nirvana — In Bloom |
 | 381 | [Reaction to Megadeth - We'll Be Back Chapter 1 #megadeth #reaction](https://www.youtube.com/watch?v=QzEajWb3iLU) | METAL | — |
 | 382 | [Can you play metal on a Tele? - Squier Affinity Telecaster Bsb Test & Review](https://www.youtube.com/watch?v=5CgmUtoC1mA) |  | — |
 | 383 | [Deftones - My Own Summer (Shove It) \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=rBWCGkfH65I) | TAB METAL COVER | — |
@@ -411,7 +411,7 @@
 | 403 | [Tristania - My Lost Lenore \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=881D1MevA6A) | TAB COVER | — |
 | 404 | [Rammstein - Morgenstern \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=D7ReQEz4FVo) | TAB METAL COVER | — |
 | 405 | [System of a Down - Cherry/Virginity \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=7ueylQAzIk8) | TAB METAL COVER | — |
-| 406 | [Nirvana - Lounge Act \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=CWTxYryPwHg) | TAB GRUNGE ALT COVER | — |
+| 406 | [Nirvana - Lounge Act \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=CWTxYryPwHg) | TAB GRUNGE ALT COVER | ✅ Nirvana — Lounge Act |
 | 407 | [Dark Funeral - My Funeral \|Guitar cover\| \|Tabs\|](https://www.youtube.com/watch?v=Tnbh8kzpG-w) | TAB COVER | — |
 | 408 | [Korn - Make Me Bad \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=NKEsi7GK-Rc) | TAB METAL COVER | — |
 | 409 | [Metallica - Die Die My Darling \|Guitar & Attempted Backing Vocals Cover\| \|Tab\|](https://www.youtube.com/watch?v=49EWczvGpRI) | TAB METAL COVER | — |
@@ -422,7 +422,7 @@
 | 414 | [Rammstein - Ich tu dir weh \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=VopcPRB5HSg) | TAB METAL COVER | — |
 | 415 | [Dead Kennedys - Police Truck \|Guitar Cover\| \|Tabs\|](https://www.youtube.com/watch?v=D7Ted7HdIwY) | TAB PUNK COVER | — |
 | 416 | [Daron Malakian and Scars on Broadway - Sickening Wars \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=AZa8bw9pptQ) | TAB COVER | — |
-| 417 | [Nirvana - Territorial Pissings \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=cjqw1AhUHWs) | TAB GRUNGE ALT COVER | — |
+| 417 | [Nirvana - Territorial Pissings \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=cjqw1AhUHWs) | TAB GRUNGE ALT COVER | ✅ Nirvana — Territorial Pissings |
 | 418 | [Rammstein - Stein Um Stein \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=AjiFY96L9Us) | TAB METAL COVER | — |
 | 419 | [System of a Down - Old School Hollywood \|Guitar cover\| \|Tab\|](https://www.youtube.com/watch?v=MgWosRsbiME) | TAB METAL COVER | — |
 | 420 | [Rammstein - Bestrafe Mich \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=OuuxH91PvvU) | TAB METAL COVER | — |
@@ -523,8 +523,8 @@
 | 515 | [Rammstein - Alter Mann \|Guitar cover\| \|Tab\|](https://www.youtube.com/watch?v=0zz9TO4mHcY) | TAB METAL COVER | — |
 | 516 | [Korn - Did my time \|Guitar Cover\| \|Tab\|](https://www.youtube.com/watch?v=myWOHWy39UQ) | TAB METAL COVER | — |
 | 517 | [The Offspring - Original Prankster \|Guitar cover\| \|Tab\|](https://www.youtube.com/watch?v=tJikeOsLMbk) | TAB PUNK COVER | — |
-| 518 | [Nirvana - Breed - \|Bass cover\| \|Tab\|](https://www.youtube.com/watch?v=f83fpwGWJxQ) | TAB GRUNGE ALT BASS COVER | — |
-| 519 | [Nirvana - Breed \|Guitar cover\| \|Tab\|](https://www.youtube.com/watch?v=6buOrzJ0gyI) | TAB GRUNGE ALT COVER | — |
+| 518 | [Nirvana - Breed - \|Bass cover\| \|Tab\|](https://www.youtube.com/watch?v=f83fpwGWJxQ) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — Breed |
+| 519 | [Nirvana - Breed \|Guitar cover\| \|Tab\|](https://www.youtube.com/watch?v=6buOrzJ0gyI) | TAB GRUNGE ALT COVER | ✅ Nirvana — Breed |
 | 520 | [Marilyn Manson - Disposable Teens \|Bass cover\| \|Tabs\|](https://www.youtube.com/watch?v=AoS35yf2-0M) | TAB METAL BASS COVER | — |
 | 521 | [Marilyn Manson - Disposable Teens \|Guitar cover\| \|Tabs\|](https://www.youtube.com/watch?v=5xsJJYs7YhA) | TAB METAL COVER | — |
 | 522 | [Barathrum - Virgin Blood Spiller \|Guitar cover\| \|Tab\|](https://www.youtube.com/watch?v=MuggalwF7I4) | TAB COVER | — |

@@ -1,0 +1,15 @@
+{
+ "title": "BLEW",
+ "subtitle": "Nirvana  ·  Tabs  ·  GuitarForce.Com",
+ "out": "out_gz/Nirvana-Blew.png",
+ "source": "GuitarForce.Com",
+ "tag": "Tabs",
+ "panels": [
+  {"label": "INTRO  ·  BARS 12-15", "t": 250, "bbox": [306, 0, 974, 228], "png": "frames/b25a_YjQd6dIMFuA/p_intro.png"},
+  {"label": "TAB  ·  STANDARD NOTATION + TAB", "t": 360, "bbox": [306, 0, 974, 228], "png": "frames/b25a_YjQd6dIMFuA/p_tab.png"},
+  {"label": "CHORUS", "t": 650, "bbox": [306, 0, 974, 210], "png": "frames/b25a_YjQd6dIMFuA/p_chorus.png"},
+  {"label": "OUTRO  ·  7x", "t": 1310, "bbox": [306, 0, 974, 222], "png": "frames/b25a_YjQd6dIMFuA/p_outro.png"}
+ ],
+ "note": "Chords: not shown in the video - the video shows standard notation and TAB only   Strumming: not shown in the video   On screen: section titles Intro, Chorus and Outro, 4/4 time signature, '7x' repeat marks, bends marked 1/2 and 1/4   Layout: a notation panel is overlaid on the upper part of the performance video and scrolls horizontally, it is shown in short intervals during the lesson   Note: the video shows no chord names and no strumming pattern panel",
+ "diagram": "DIAGRAM"
+}

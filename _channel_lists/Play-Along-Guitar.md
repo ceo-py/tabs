@@ -124,7 +124,7 @@
 | 116 | [Sweet Child O' Mine - Play Along Guitar Tab and Original Backing Track (E Flat Tuning)](https://www.youtube.com/watch?v=rAGQlYEHk4E) | TAB COVER | — |
 | 117 | [Guns N' Roses - Sweet Child O' Mine - Play Along Guitar Tab and Original Track (E Flat Tuning)](https://www.youtube.com/watch?v=F6NzEzvgWGM) | TAB COVER | ✅ Guns N' Roses — Sweet Child O' Mine |
 | 118 | [Little Wing - Jimi Hendrix - Play Along Guitar Tab and Original Track - E Flat Tuning](https://www.youtube.com/watch?v=fYtZqF_alfg) | TAB CLASSIC COVER | — |
-| 119 | [In Bloom - Nirvana - Play Along Guitar Tab and Original Track](https://www.youtube.com/watch?v=oIVtjDVIqS0) | TAB GRUNGE ALT COVER | — |
+| 119 | [In Bloom - Nirvana - Play Along Guitar Tab and Original Track](https://www.youtube.com/watch?v=oIVtjDVIqS0) | TAB GRUNGE ALT COVER | ✅ Nirvana — In Bloom |
 | 120 | [Hurt - Johnny Cash - Play Along Guitar Tab and Original Track](https://www.youtube.com/watch?v=20S-bs5eUfM) | TAB COVER | — |
 | 121 | [Learn to Play 'Plug in Baby' by Muse \| Guitar Tabs & Play-Along](https://www.youtube.com/watch?v=OInleWFAeLM) | TAB ALT | — |
 | 122 | [Black Magic Woman - Santana - Play Along Guitar - Guitar Tab and Original Song](https://www.youtube.com/watch?v=Y4ges-VFbf4) | TAB COVER | ✅ Santana — Black Magic Woman |

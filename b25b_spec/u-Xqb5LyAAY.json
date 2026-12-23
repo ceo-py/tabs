@@ -1,0 +1,35 @@
+{
+ "title": "SLIVER",
+ "subtitle": "Nirvana  ·  Tabs  ·  Marc Sanz Guitar",
+ "source": "Marc Sanz Guitar",
+ "tag": "Tabs",
+ "out": "out_gz/Nirvana-Sliver.png",
+ "panels": [
+  {
+   "label": "TAB  ·  MEASURES 2–9",
+   "t": 0,
+   "bbox": [0, 786, 1672, 228],
+   "png": "frames/b25b_u-Xqb5LyAAY/p_m1.png"
+  },
+  {
+   "label": "TAB  ·  MEASURES 10–14",
+   "t": 20,
+   "bbox": [0, 786, 1672, 228],
+   "png": "frames/b25b_u-Xqb5LyAAY/p_m11.png"
+  },
+  {
+   "label": "TAB  ·  MEASURES 59–63",
+   "t": 100,
+   "bbox": [0, 786, 1672, 228],
+   "png": "frames/b25b_u-Xqb5LyAAY/p_m60.png"
+  },
+  {
+   "label": "TAB  ·  MEASURES 72–77",
+   "t": 125,
+   "bbox": [0, 786, 1672, 228],
+   "png": "frames/b25b_u-Xqb5LyAAY/p_m73.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   TAB: tempo 139–142, 6-line tablature with numbered measures",
+ "diagram": "DIAGRAM"
+}

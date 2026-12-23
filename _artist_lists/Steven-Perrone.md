@@ -13,7 +13,7 @@
 | 7 | Lindemann | 17 | — |
 | 8 | Metallica | 10 | — |
 | 9 | Till Lindemann | 9 | — |
-| 10 | Nirvana | 9 | ✅ 1 |
+| 10 | Nirvana | 9 | ✅ 8 |
 | 11 | Green Day | 8 | ✅ 1 |
 | 12 | Slipknot | 8 | — |
 | 13 | Limp Bizkit | 7 | — |

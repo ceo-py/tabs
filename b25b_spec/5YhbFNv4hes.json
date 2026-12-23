@@ -1,0 +1,29 @@
+{
+ "title": "LOUNGE ACT",
+ "subtitle": "Nirvana  ·  Tabs + Chords  ·  guitar cover with tabs & chords",
+ "source": "guitar cover with tabs & chords",
+ "tag": "Tabs + Chords",
+ "out": "out_gz/Nirvana-Lounge-Act.png",
+ "panels": [
+  {
+   "label": "TAB  ·  MEASURES 1–4  ·  CHORDS Bm G C",
+   "t": 5,
+   "bbox": [0, 624, 1672, 440],
+   "png": "frames/b25b_5YhbFNv4hes/p_ch1.png"
+  },
+  {
+   "label": "TAB  ·  MEASURES 17–20  ·  CHORDS D G E A",
+   "t": 35,
+   "bbox": [0, 564, 1672, 506],
+   "png": "frames/b25b_5YhbFNv4hes/p_ch2.png"
+  },
+  {
+   "label": "TAB  ·  MEASURES 35–38  ·  CHORDS G C Bm E A",
+   "t": 60,
+   "bbox": [0, 598, 1672, 466],
+   "png": "frames/b25b_5YhbFNv4hes/p_ch3.png"
+  }
+ ],
+ "note": "Chords: Bm  G  C  E  A  D   Strumming: not shown in the video   Sheet: standard-notation rhythm written over the TAB staff",
+ "diagram": "LETTERS"
+}

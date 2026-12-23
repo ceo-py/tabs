@@ -1,0 +1,55 @@
+{
+ "title": "ALL APOLOGIES",
+ "subtitle": "Nirvana  ·  Tabs  ·  Nikola Gugoski",
+ "source": "Nikola Gugoski",
+ "tag": "Tabs",
+ "out": "out_gz/Nirvana-All-Apologies.png",
+ "panels": [
+  {
+   "label": "TAB  ·  INTRO",
+   "t": 4,
+   "bbox": [
+    0,
+    660,
+    1340,
+    400
+   ],
+   "png": "frames/b25d_ojbOnznWljc/p_intro.png"
+  },
+  {
+   "label": "TAB  ·  VERSE",
+   "t": 30,
+   "bbox": [
+    40,
+    700,
+    1340,
+    356
+   ],
+   "png": "frames/b25d_ojbOnznWljc/p_verse.png"
+  },
+  {
+   "label": "TAB  ·  CHORUS 1",
+   "t": 55,
+   "bbox": [
+    40,
+    700,
+    1340,
+    356
+   ],
+   "png": "frames/b25d_ojbOnznWljc/p_chorus1.png"
+  },
+  {
+   "label": "TAB  ·  LAST VERSE",
+   "t": 115,
+   "bbox": [
+    40,
+    700,
+    1340,
+    356
+   ],
+   "png": "frames/b25d_ojbOnznWljc/p_lastverse.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video",
+ "diagram": "DIAGRAM"
+}

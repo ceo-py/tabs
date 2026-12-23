@@ -24,7 +24,7 @@
 | 16 | [Hulk Hogan - Real American - Rick Derringer - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=TX5YSXm0x1w) | TAB COVER | — |
 | 17 | [Metallica - The Day that Never Comes - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=1E7_2S1VeGM) | TAB METAL COVER | — |
 | 18 | [Rick Springfield - Jessie's Girl - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=oSfPICziaOY) | TAB COVER | — |
-| 19 | [Nirvana - Breed - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=aSnqgew4Z2w) | TAB GRUNGE ALT COVER | — |
+| 19 | [Nirvana - Breed - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=aSnqgew4Z2w) | TAB GRUNGE ALT COVER | ✅ Nirvana — Breed |
 | 20 | [The Beatles f. Eric Clapton - While My Guitar Gently Weeps - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=MUnm0iFHP_c) | TAB COVER | — |
 | 21 | [Guns N' Roses - Right Next Door to Hell - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=-yNJjsoflWQ) | TAB COVER | — |
 | 22 | [Alice In Chains - Would? - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=m1upcqb3ubU) | TAB GRUNGE ALT COVER | — |
@@ -157,7 +157,7 @@
 | 149 | [Mississippi Queen - Mountain - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=ztXYnp1i_3c) | TAB CLASSIC COVER | — |
 | 150 | [Eric Clapton - Tears in Heaven - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=kydM2Hk4fus) | TAB COVER | ✅ Eric Clapton — Tears In Heaven |
 | 151 | [Rush - YYZ - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=ZMnBvC1FYcw) | TAB CLASSIC COVER | — |
-| 152 | [Nirvana - You Know You're Right - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=S9v-1jFle1I) | TAB GRUNGE ALT COVER | — |
+| 152 | [Nirvana - You Know You're Right - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=S9v-1jFle1I) | TAB GRUNGE ALT COVER | ✅ Nirvana — You Know You're Right |
 | 153 | [Metallica - Creeping Death - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=BPoNXCW8Ous) | TAB METAL COVER | — |
 | 154 | [Super Mario Bros. Theme - Level 1 - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=8Z6WA3rXEq0) | TAB POP COVER | — |
 | 155 | [Roadhouse Blues - The Doors - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=VbMLD_N5VdI) | TAB CLASSIC COVER | — |
@@ -189,7 +189,7 @@
 | 181 | [Dire Straits - Brothers in Arms - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=y21pNRJaok0) | TAB CLASSIC COVER | — |
 | 182 | [Black Sabbath - N.I.B. - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=HanyEAkgI_Y) | TAB METAL COVER | — |
 | 183 | [Jason Becker - Air - (Melody Guitar Only) Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=pk7SIShgY-s) | TAB COVER | — |
-| 184 | [Nirvana - In Bloom - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=kdfQ6pUWjn4) | TAB GRUNGE ALT COVER | — |
+| 184 | [Nirvana - In Bloom - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=kdfQ6pUWjn4) | TAB GRUNGE ALT COVER | ✅ Nirvana — In Bloom |
 | 185 | [Master of Puppets - Backing Track (No Guitar) - Guitar Tab](https://www.youtube.com/watch?v=WMcXCpCYE7c) | TAB | — |
 | 186 | [Still Got the Blues - Backing Track (No Guitar) - Guitar Tab](https://www.youtube.com/watch?v=S8NxsNN6CQ8) | TAB | — |
 | 187 | [Update from Mr. Tabs](https://www.youtube.com/watch?v=t7y31at0Q8M) | TAB | — |

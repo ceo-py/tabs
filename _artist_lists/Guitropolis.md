@@ -8,7 +8,7 @@
 | 2 | Static-X | 4 | — |
 | 3 | Green Day | 4 | ✅ 2 |
 | 4 | Alice In Chains | 4 | — |
-| 5 | Nirvana | 4 | ✅ 2 |
+| 5 | Nirvana | 4 | ✅ 4 |
 | 6 | Metallica | 4 | ✅ 2 |
 | 7 | Toadies | 3 | — |
 | 8 | Tool | 2 | — |

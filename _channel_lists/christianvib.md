@@ -105,7 +105,7 @@
 | 97 | [And I Love Her - The Beatles GUITAR CHORDS COVER \| Demo Christianvib](https://www.youtube.com/watch?v=S7SMk0o8VxI) | COVER | — |
 | 98 | [And I Love Her - The Beatles GUITAR TAB COVER \| Demo Christianvib](https://www.youtube.com/watch?v=d7Mb_Qwed_E) | TAB COVER | — |
 | 99 | [En Otra Vida - Yami Safdie, Lasso ACORDES GUITARRA \| Tutorial Christianvib](https://www.youtube.com/watch?v=6a6yVSg2q8k) | COVER | — |
-| 100 | [Oh Me - Nirvana (Unplugged) CHORDS + SOLO \| Demo Christianvib](https://www.youtube.com/watch?v=OrCLZDktqdQ) | GRUNGE ALT | — |
+| 100 | [Oh Me - Nirvana (Unplugged) CHORDS + SOLO \| Demo Christianvib](https://www.youtube.com/watch?v=OrCLZDktqdQ) | GRUNGE ALT | ✅ Nirvana — Oh Me |
 | 101 | [Ojitos Mentirosos - Chino Pacas REQUINTO + ACORDES \| TUTORIAL Guitarra Christianvib](https://www.youtube.com/watch?v=H56JfdeAsjA) | COVER | — |
 | 102 | [FROM GAMER TO BASSIST, THE IDEA WAS TO BE A GUITARIST \| Fedelobo](https://www.youtube.com/watch?v=Ph0v6HtshNA) |  | — |
 | 103 | [Ojitos Mentirosos - Chino Pacas REQUINTO + ACORDES \| Cover Guitarra Demo Christianvib](https://www.youtube.com/watch?v=DVsMdkbVFYg) | COVER | — |
@@ -448,7 +448,7 @@
 | 440 | [Roadhouse Blues THE DOORS Tutorial \| Notas Musicales CLASES DE PIANO](https://www.youtube.com/watch?v=7xlHsPyEUi0) | CLASSIC COVER | — |
 | 441 | [Parallel Universe - Nahuel Pennisi GUITAR Tutorial \| ACORDES RHYTHM Christianvib](https://www.youtube.com/watch?v=X377_mCmyos) | COVER | — |
 | 442 | [HEIDI - Abuelito Dime tu \| Guitarra TAB ACORDES \| SUPER FÁCIL Tutorial Cover Christianvib](https://www.youtube.com/watch?v=7D0oB-Q7Ixs) | TAB COVER | — |
-| 443 | [Something In The Way - Nirvana THE BATMAN SONG \| Guitar TAB Tutorial Cover Chirstianvib](https://www.youtube.com/watch?v=RZKd2vc5Wg0) | TAB GRUNGE ALT COVER | — |
+| 443 | [Something In The Way - Nirvana THE BATMAN SONG \| Guitar TAB Tutorial Cover Chirstianvib](https://www.youtube.com/watch?v=RZKd2vc5Wg0) | TAB GRUNGE ALT COVER | ✅ Nirvana — Something In The Way |
 | 444 | [Windows XP Startup and Shutdown Sound Guitar TAB \| Windows XP Sonido Encendido y Apagado GUITARRA](https://www.youtube.com/watch?v=mBE59aviEAA) | TAB | — |
 | 445 | [Ella Ya Me Olvidó - Manuel Medrano Tutorial \| Notas Musicales CLASES DE PIANO](https://www.youtube.com/watch?v=oW4UHHrrya8) | COVER | — |
 | 446 | [Don't Start Now - Dua Lipa Tutorial \| Notas Musicales CLASES DE PIANO](https://www.youtube.com/watch?v=02RQ1LE9F6I) | POP COVER | — |
@@ -1184,7 +1184,7 @@
 | 1176 | [Tiedraw Dropped Milk \| SESIONES Christianvib](https://www.youtube.com/watch?v=RsZw1OVNDbY) |  | — |
 | 1177 | [Como tocar Oye Mi amor en Guitarra MANA \| Tutorial Acordes FACIL](https://www.youtube.com/watch?v=x6XYk9shKSg) | COVER | — |
 | 1178 | [Tecnicas para Pedal de Bombo \| Clases de Bateria](https://www.youtube.com/watch?v=NDUetawGRXA) |  | — |
-| 1179 | [Como tocar In Bloom de NIRVANA En Guitarra \| Tutorial Christianvib](https://www.youtube.com/watch?v=MxkB1ZcPwk4) | GRUNGE ALT COVER | — |
+| 1179 | [Como tocar In Bloom de NIRVANA En Guitarra \| Tutorial Christianvib](https://www.youtube.com/watch?v=MxkB1ZcPwk4) | GRUNGE ALT COVER | ✅ Nirvana — In Bloom |
 | 1180 | [Gracias CDMX !! Esto fue algo de lo que se vivio en la Convivencia](https://www.youtube.com/watch?v=Z488jIGbQtY) |  | — |
 | 1181 | [Mi Primer Tatuaje =O \| Christianvib](https://www.youtube.com/watch?v=SLW4UsjLOgc) |  | — |
 | 1182 | [How to play I Wanna Be Like You "The Jungle Book" \| SUPER EASY for Beginners](https://www.youtube.com/watch?v=YJRjxA08pRw) | COVER | — |
@@ -1312,7 +1312,7 @@
 | 1304 | [Como tocar Puente de GUSTAVO CERATI en Guitarra (HD) Tutorial COMPLETO](https://www.youtube.com/watch?v=HzwBL1VoSbA) | COVER | — |
 | 1305 | [Como tocar Tan lejos de NO TE VA A GUSTAR (HD) Tutorial COMPLETO](https://www.youtube.com/watch?v=3BR7ZiGNQyM) | COVER | — |
 | 1306 | [Como tocar Every Breath You Take THE POLICE En Guitarra Acustica (HD) Tutorial COMPLETO](https://www.youtube.com/watch?v=0zdi-pKQYdY) | COVER | ✅ The Police — Every Breath You Take |
-| 1307 | [Como tocar Dumb de NIRVANA en Guitarra Acustica (HD) Tutorial COMPLETO](https://www.youtube.com/watch?v=MqsWCTzXbQQ) | GRUNGE ALT COVER | — |
+| 1307 | [Como tocar Dumb de NIRVANA en Guitarra Acustica (HD) Tutorial COMPLETO](https://www.youtube.com/watch?v=MqsWCTzXbQQ) | GRUNGE ALT COVER | ✅ Nirvana — Dumb |
 | 1308 | [Como tocar DE MUSICA LIGERA Soda Stereo SOLO (HD) Guitarra Electrica](https://www.youtube.com/watch?v=cSy4BFQ5anU) |  | — |
 | 1309 | [...El Ultimo Adios ...Gracias a todos por Compartir estos Años Conmigo =)](https://www.youtube.com/watch?v=XXvHtOWSWhE) |  | — |
 | 1310 | ["Los Expedientes Secretos X" GUITARRA Tutorial (HD) Arpegio X FILES](https://www.youtube.com/watch?v=_RZsczTz7qs) | COVER | — |
@@ -1479,7 +1479,7 @@
 | 1471 | [How to play "Green Eyes" by Coldplay on Acoustic Guitar (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=_16-nf6Eg4o) | ALT COVER | ✅ Coldplay — Green Eyes |
 | 1472 | [How to play "Valiente" by Koko on Acoustic Guitar (HD) Full Tutorial - Christianvib](https://www.youtube.com/watch?v=Ku37EQLxaLo) | COVER | — |
 | 1473 | [How to play "Lo Dejaría Todo" by Chayanne on Acoustic Guitar (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=C8WGMAAOVhU) | COVER | — |
-| 1474 | [Cómo tocar "All Apologies" de Nirvana en guitarra Acústica (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=KFdYLh5aEnA) | GRUNGE ALT COVER | — |
+| 1474 | [Cómo tocar "All Apologies" de Nirvana en guitarra Acústica (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=KFdYLh5aEnA) | GRUNGE ALT COVER | ✅ Nirvana — All Apologies |
 | 1475 | [Backing Track de "Like A Stone" Guitarra Base / Tutorial - Christianvib](https://www.youtube.com/watch?v=vlsQtuXGWZ4) | COVER | — |
 | 1476 | [Cómo tocar "Colgando en tus Manos" de Carlos Baute en Guitarra VERSIÓN ORIGINAL (HD) - Christianvib](https://www.youtube.com/watch?v=a_5wtHKavkk) |  | — |
 | 1477 | [How to play "Apnea" by Ricardo Arjona on Acoustic Guitar (HD) Perfect Tutorial - Christianvib](https://www.youtube.com/watch?v=mzjzAgzSTe4) | COVER | — |
@@ -1523,7 +1523,7 @@
 | 1515 | [Cover de "Blanca Navidad" en Guitarra (HD) Villancico - Christianvib](https://www.youtube.com/watch?v=6oCL0vYn0Z4) | COVER | — |
 | 1516 | [Cómo tocar "Personal Jesus" de Depeche Mode en Guitarra Acústica (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=DYxEm5DyA6k) | ALT COVER | — |
 | 1517 | [Cómo tocar "Paint it Black" de The Rolling Stones en guitarra acústica (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=LFdDUGf_vJE) | COVER | ✅ The Rolling Stones — Paint It Black |
-| 1518 | [Cómo tocar "Something in the Way" de Nirvana en Guitarra Acústica (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=QIwrmE3pOJU) | GRUNGE ALT COVER | — |
+| 1518 | [Cómo tocar "Something in the Way" de Nirvana en Guitarra Acústica (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=QIwrmE3pOJU) | GRUNGE ALT COVER | ✅ Nirvana — Something In The Way |
 | 1519 | [Cómo tocar "Rodolfo El Reno" en Guitarra Acústica (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=4rzeDvMaEy4) | COVER | — |
 | 1520 | [Cómo tocar "Hey Brother" de AVICII en Guitarra Acústica (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=Zog4kwIl6OA) | COVER | — |
 | 1521 | [Cómo tocar el Villancico "Feliz Navidad" en Guitarra Acústica (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=o2UuPeYGqwo) | COVER | — |
@@ -1595,7 +1595,7 @@
 | 1587 | [Cover acústico de "La Herida" de Estrambóticos - christianvib](https://www.youtube.com/watch?v=gA93Hv11ens) | COVER | — |
 | 1588 | [Cómo tocar "Have You Ever Seen the Rain" de Creedence en Guitarra (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=A6C3-nb0fyU) | CLASSIC COVER | — |
 | 1589 | [How to play "Inolvidable" by Reik on Acoustic Guitar (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=akk8bAqgk5E) | COVER | — |
-| 1590 | [Cómo tocar "Rape Me" de Nirvana en Guitarra Acústica- (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=hgT7a6ocXQY) | GRUNGE ALT COVER | — |
+| 1590 | [Cómo tocar "Rape Me" de Nirvana en Guitarra Acústica- (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=hgT7a6ocXQY) | GRUNGE ALT COVER | ✅ Nirvana — Rape Me |
 | 1591 | [Cómo tocar "A Dios Le Pido" de Juanes en Guitarra Acústica (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=vRi7B9nYpxw) | COVER | — |
 | 1592 | [How to play "Tu Poeta" by Alex Campos on Acoustic Guitar (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=GW_eS-zP63s) | COVER | — |
 | 1593 | [Cómo tocar LOS SIMPSONS en Guitarra Acústica (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=A7U2YeIgUwc) | COVER | — |

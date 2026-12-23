@@ -2674,11 +2674,62 @@
   "C",
   "C5"
  ],
+ "out_gz/Nirvana-Aneurysm.png": [
+  "F#5",
+  "C",
+  "B",
+  "A5"
+ ],
+ "out_gz/Nirvana-Breed.png": [
+  "A5",
+  "F#5",
+  "F#",
+  "D5",
+  "C",
+  "B",
+  "B5"
+ ],
  "out_gz/Nirvana-Come-As-You-Are.png": [
   "F#sus4",
   "A",
   "B5",
   "D5"
+ ],
+ "out_gz/Nirvana-In-Bloom.png": [
+  "A#5",
+  "G5",
+  "F5",
+  "G#5",
+  "A5",
+  "A#",
+  "F#sus4",
+  "D#",
+  "B",
+  "A",
+  "C"
+ ],
+ "out_gz/Nirvana-Lake-Of-Fire.png": [
+  "Dm",
+  "Bb",
+  "A",
+  "C",
+  "D5"
+ ],
+ "out_gz/Nirvana-Lounge-Act.png": [
+  "Bm",
+  "G",
+  "C",
+  "E",
+  "A",
+  "D"
+ ],
+ "out_gz/Nirvana-Oh-Me.png": [
+  "E",
+  "Dsus4add9",
+  "C5",
+  "D5",
+  "E5",
+  "G5"
  ],
  "out_gz/Nirvana-Polly.png": [
   "Em",
@@ -2692,6 +2743,10 @@
   "A#5",
   "G#5",
   "C#5"
+ ],
+ "out_gz/Nirvana-Something-In-The-Way.png": [
+  "E5",
+  "C5"
  ],
  "out_gz/Nirvana-The-Man-Who-Sold-The-World-MTV-Unplugged.png": [
   "A",

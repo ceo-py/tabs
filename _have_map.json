@@ -20,6 +20,13 @@
   "card_artist": "Nirvana",
   "card_title": "Heart Shaped Box"
  },
+ "https://www.youtube.com/watch?v=TAo5SsQUFJs": {
+  "channel": "CWZ Guitar",
+  "title": "Nirvana Aneurysm Guitar Lesson / Guitar Tabs / Guitar Tutorial / Guitar Chords / Guitar Cover",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Aneurysm"
+ },
  "https://www.youtube.com/watch?v=kS13LxgGWVM": {
   "channel": "CWZ Guitar",
   "title": "Ed Sheeran Bad Habits Guitar Lesson / Guitar Tabs / Guitar Tutorial / Guitar Chords / Guitar Cover",
@@ -139,6 +146,13 @@
   "card_artist": "4 Non Blondes",
   "card_title": "What's Up"
  },
+ "https://www.youtube.com/watch?v=mVljC7UsSwA": {
+  "channel": "CWZ Guitar",
+  "title": "Nirvana School Guitar Chords Lesson & Tab Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "School"
+ },
  "https://www.youtube.com/watch?v=j8OQw9TO0sM": {
   "channel": "CWZ Guitar",
   "title": "Radiohead Fake Plastic Trees Guitar Chords Lesson & Tab Tutorial",
@@ -160,12 +174,33 @@
   "card_artist": "Johnny Cash",
   "card_title": "I Walk the Line"
  },
+ "https://www.youtube.com/watch?v=HDtKuH5E9S8": {
+  "channel": "CWZ Guitar",
+  "title": "Nirvana On A Plain Guitar Lesson with Chords and TAB Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "On A Plain"
+ },
+ "https://www.youtube.com/watch?v=9HbZbP5qtkQ": {
+  "channel": "CWZ Guitar",
+  "title": "Nirvana Sliver Guitar Chords Lesson & Tab Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Sliver"
+ },
  "https://www.youtube.com/watch?v=N1l8FA4JruI": {
   "channel": "CWZ Guitar",
   "title": "Everybody Hurts Chords REM Guitar Tab Lesson R.E.M. Tutorial",
   "match": "exact",
   "card_artist": "REM",
   "card_title": "Everybody Hurts"
+ },
+ "https://www.youtube.com/watch?v=gHcjfTo4wB0": {
+  "channel": "CWZ Guitar",
+  "title": "Nirvana Negative Creep Guitar Chords Lesson & Tab Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Negative Creep"
  },
  "https://www.youtube.com/watch?v=H4H5WmTZFPU": {
   "channel": "CWZ Guitar",
@@ -195,12 +230,26 @@
   "card_artist": "Bob Dylan",
   "card_title": "Blowin' In The Wind"
  },
+ "https://www.youtube.com/watch?v=C0G7xQwMbPY": {
+  "channel": "CWZ Guitar",
+  "title": "Nirvana Serve The Servants Guitar Chords Lesson & Tab Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Serve the Servants"
+ },
  "https://www.youtube.com/watch?v=ILZl7oKhtlM": {
   "channel": "CWZ Guitar",
   "title": "GUITAR HULA HOOP | Guitar Tricks Spinning & Throwing Moves Playing AC/DC Back In Black Riff",
   "match": "exact",
   "card_artist": "AC/DC",
   "card_title": "Back in Black"
+ },
+ "https://www.youtube.com/watch?v=JVj1dus9Gvs": {
+  "channel": "CWZ Guitar",
+  "title": "Nirvana Dumb Guitar Chords Lesson & Tab Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Dumb"
  },
  "https://www.youtube.com/watch?v=B8_USO8xGn8": {
   "channel": "CWZ Guitar",
@@ -272,6 +321,13 @@
   "card_artist": "George Harrison",
   "card_title": "My Sweet Lord"
  },
+ "https://www.youtube.com/watch?v=PG6FOIfbERE": {
+  "channel": "CWZ Guitar",
+  "title": "Nirvana Stay Away Guitar Lesson with Chords & Tab and Bass",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Stay Away"
+ },
  "https://www.youtube.com/watch?v=Y5aNqpNSQb8": {
   "channel": "CWZ Guitar",
   "title": "Bush Glycerine Guitar Lesson Chords & Tab Tutorial",
@@ -300,6 +356,13 @@
   "card_artist": "The Smashing Pumpkins",
   "card_title": "Disarm"
  },
+ "https://www.youtube.com/watch?v=-GzZTLC-Nck": {
+  "channel": "CWZ Guitar",
+  "title": "Nirvana Something In The Way The Batman Trailer 2022 Guitar Lesson / Guitar Tabs / Chords Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Something In The Way"
+ },
  "https://www.youtube.com/watch?v=aXvjSMu6oMw": {
   "channel": "CWZ Guitar",
   "title": "Ain't No Sunshine Guitar Lesson Chords & Tab Tutorial RIP Bill Withers",
@@ -320,6 +383,13 @@
   "match": "exact",
   "card_artist": "The Smashing Pumpkins",
   "card_title": "1979"
+ },
+ "https://www.youtube.com/watch?v=MldgfuDwKVU": {
+  "channel": "CWZ Guitar",
+  "title": "Nirvana Mexican Seafood Guitar Lesson Chords and Tab Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Mexican Seafood"
  },
  "https://www.youtube.com/watch?v=HoRusDKJHn8": {
   "channel": "CWZ Guitar",
@@ -419,6 +489,13 @@
   "card_artist": "Nirvana",
   "card_title": "Come As You Are"
  },
+ "https://www.youtube.com/watch?v=pqSXoDDF718": {
+  "channel": "CWZ Guitar",
+  "title": "Nirvana All Apologies Bass Guitar Lesson with TAB Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "All Apologies"
+ },
  "https://www.youtube.com/watch?v=dv5GFzB8oC8": {
   "channel": "CWZ Guitar",
   "title": "Folsom Prison Blues Chords & Guitar Tab with Guitar Lesson by Johnny Cash",
@@ -460,6 +537,34 @@
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Come As You Are"
+ },
+ "https://www.youtube.com/watch?v=Svl4KXa5P8Y": {
+  "channel": "CWZ Guitar",
+  "title": "Nirvana Breed Guitar Riff with Tab and Chords Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
+ },
+ "https://www.youtube.com/watch?v=CHDDCOKUsuE": {
+  "channel": "CWZ Guitar",
+  "title": "Nirvana In Bloom Guitar Riff with Tab and Chords Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "In Bloom"
+ },
+ "https://www.youtube.com/watch?v=3ZVs9uvhahk": {
+  "channel": "CWZ Guitar",
+  "title": "Nirvana Lake of Fire Guitar Lesson with Chords & Tab Tutorial also by Meat Puppets",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Lake Of Fire"
+ },
+ "https://www.youtube.com/watch?v=S4zCxNSoglU": {
+  "channel": "CWZ Guitar",
+  "title": "Plateau Nirvana Chords Guitar Tab | Guitar Chords | Guitar Lesson also by Meat Puppets",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Plateau"
  },
  "https://www.youtube.com/watch?v=0tkALGKrPLE": {
   "channel": "CWZ Guitar",
@@ -762,6 +867,34 @@
   "card_artist": "Arctic Monkeys",
   "card_title": "I Wanna Be Yours"
  },
+ "https://www.youtube.com/watch?v=zW4sIOaEPkA": {
+  "channel": "CoverSolutions",
+  "title": "Nirvana - In Bloom (Bass Only) (Play Along Tabs In Video)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "In Bloom"
+ },
+ "https://www.youtube.com/watch?v=E6iXRdTKtV4": {
+  "channel": "CoverSolutions",
+  "title": "Nirvana - In Bloom (Bass Cover) (Play Along Tabs In Video)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "In Bloom"
+ },
+ "https://www.youtube.com/watch?v=rjYGXfgCIn0": {
+  "channel": "CoverSolutions",
+  "title": "Nirvana - Something In The Way (Bass Only) (Play Along Tabs In Video)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Something In The Way"
+ },
+ "https://www.youtube.com/watch?v=VfwHDM9DSpw": {
+  "channel": "CoverSolutions",
+  "title": "Nirvana - Something In The Way (Bass Cover) (Play Along Tabs In Video)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Something In The Way"
+ },
  "https://www.youtube.com/watch?v=VpytIXvowxU": {
   "channel": "CoverSolutions",
   "title": "Linkin Park - Numb (Bass Only) (Play Along Tabs In Video)",
@@ -796,6 +929,20 @@
   "match": "exact",
   "card_artist": "Bill Withers",
   "card_title": "Ain't No Sunshine"
+ },
+ "https://www.youtube.com/watch?v=4CnlRyYctk8": {
+  "channel": "CoverSolutions",
+  "title": "Nirvana - You Know You're Right (Bass Only) (Play Along Tabs In Video)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "You Know You're Right"
+ },
+ "https://www.youtube.com/watch?v=2zgtMS6jt_I": {
+  "channel": "CoverSolutions",
+  "title": "Nirvana - You Know You're Right (Bass Cover) (Play Along Tabs In Video)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "You Know You're Right"
  },
  "https://www.youtube.com/watch?v=dK6v06Ia_V4": {
   "channel": "CoverSolutions",
@@ -1042,6 +1189,13 @@
   "card_artist": "Red Hot Chili Peppers",
   "card_title": "Snow (Hey Oh)"
  },
+ "https://www.youtube.com/watch?v=BMZsYSbHna0": {
+  "channel": "CoverSolutions",
+  "title": "Nirvana - Lounge Act (Bass Cover) (Play Along Tabs In Video)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Lounge Act"
+ },
  "https://www.youtube.com/watch?v=oFicPQh0NtQ": {
   "channel": "CoverSolutions",
   "title": "Rage Against The Machine - Killing In The Name (Bass Cover) (Play Along Tabs In Video)",
@@ -1055,6 +1209,13 @@
   "match": "exact",
   "card_artist": "Queen",
   "card_title": "Crazy Little Thing Called Love"
+ },
+ "https://www.youtube.com/watch?v=pDWLkvrMSlQ": {
+  "channel": "Dotti Brothers",
+  "title": "【NIRVANA】[ In Bloom ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "In Bloom"
  },
  "https://www.youtube.com/watch?v=WY0dAzMlYpA": {
   "channel": "Dotti Brothers",
@@ -1259,12 +1420,40 @@
   "card_artist": "Metallica",
   "card_title": "Enter Sandman"
  },
+ "https://www.youtube.com/watch?v=a4eX4nDg5mA": {
+  "channel": "Dotti Brothers",
+  "title": "Nirvana - In Bloom【BASS RIFFS | TABS】",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "In Bloom"
+ },
  "https://www.youtube.com/watch?v=AoqVuWEPRhM": {
   "channel": "Dotti Brothers",
   "title": "【RED HOT CHILI PEPPERS】[ Snow (Hey Oh) ] cover Dotti Brothers | LESSON | GUITAR TAB",
   "match": "exact",
   "card_artist": "Red Hot Chili Peppers",
   "card_title": "Snow (Hey Oh)"
+ },
+ "https://www.youtube.com/watch?v=CZ_7l4HFtyc": {
+  "channel": "Dotti Brothers",
+  "title": "【NIRVANA】[ In Bloom ] cover by Dotti Brothers | LESSON | BASS TAB",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "In Bloom"
+ },
+ "https://www.youtube.com/watch?v=VJtqYNZl9P0": {
+  "channel": "Dotti Brothers",
+  "title": "【NIRVANA】[ Dumb ] cover Dotti Brothers | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Dumb"
+ },
+ "https://www.youtube.com/watch?v=pWghBCWOc5o": {
+  "channel": "Dotti Brothers",
+  "title": "【NIRVANA】[ Breed ] cover by Dotti Brothers | LESSON | BASS TAB",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
  },
  "https://www.youtube.com/watch?v=i24OxzxAfzY": {
   "channel": "Dotti Brothers",
@@ -1370,6 +1559,13 @@
   "match": "exact",
   "card_artist": "Foo Fighters",
   "card_title": "The Pretender"
+ },
+ "https://www.youtube.com/watch?v=9ox6co7tVNg": {
+  "channel": "Dotti Brothers",
+  "title": "【NIRVANA】[ All Apologies ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "All Apologies"
  },
  "https://www.youtube.com/watch?v=0agHIDQeim0": {
   "channel": "Dotti Brothers",
@@ -1497,6 +1693,13 @@
   "card_artist": "Nirvana",
   "card_title": "Heart Shaped Box"
  },
+ "https://www.youtube.com/watch?v=1YvujWJZh-0": {
+  "channel": "Dotti Brothers",
+  "title": "【NIRVANA】[ Rape Me ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Rape Me"
+ },
  "https://www.youtube.com/watch?v=q9N7UVwGXLg": {
   "channel": "Dotti Brothers",
   "title": "【NIRVANA】[ Polly ] cover by Masuka | LESSON | GUITAR TAB",
@@ -1517,6 +1720,13 @@
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Come As You Are"
+ },
+ "https://www.youtube.com/watch?v=8BXMvA0xVyk": {
+  "channel": "Dotti Brothers",
+  "title": "【NIRVANA】[ In Bloom ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "In Bloom"
  },
  "https://www.youtube.com/watch?v=Q1E-EI9cA_A": {
   "channel": "Dotti Brothers",
@@ -1658,6 +1868,13 @@
   "card_artist": "And Dry Radiohead",
   "card_title": "High"
  },
+ "https://www.youtube.com/watch?v=ojbOnznWljc": {
+  "channel": "Nikola Gugoski",
+  "title": "Nirvana - All Apologies (Guitar lesson with TAB)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "All Apologies"
+ },
  "https://www.youtube.com/watch?v=Pfls6AFl7YU": {
   "channel": "Nikola Gugoski",
   "title": "Red Hot Chili Peppers - Soul To Squeeze (Guitar lesson with TAB)",
@@ -1678,6 +1895,13 @@
   "match": "exact",
   "card_artist": "Radiohead",
   "card_title": "No Surprises"
+ },
+ "https://www.youtube.com/watch?v=9IkrXfvIQdc": {
+  "channel": "Nikola Gugoski",
+  "title": "Nirvana - Something In The Way (Guitar lesson with TAB)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Something In The Way"
  },
  "https://www.youtube.com/watch?v=cGtI02bZPkI": {
   "channel": "Nikola Gugoski",
@@ -1770,6 +1994,13 @@
   "card_artist": "Metallica",
   "card_title": "Enter Sandman"
  },
+ "https://www.youtube.com/watch?v=8iHUymL-N4w": {
+  "channel": "guitar cover with tabs & chords",
+  "title": "Nirvana - All Apologies (guitar cover with tabs & chords)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "All Apologies"
+ },
  "https://www.youtube.com/watch?v=orlIovT0--E": {
   "channel": "guitar cover with tabs & chords",
   "title": "Nirvana - Lithium (guitar cover with tabs & chords)",
@@ -1790,6 +2021,13 @@
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Come As You Are"
+ },
+ "https://www.youtube.com/watch?v=dI1PcQL1b_4": {
+  "channel": "guitar cover with tabs & chords",
+  "title": "Nirvana - Drain You (guitar cover with tabs & chords)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Drain You"
  },
  "https://www.youtube.com/watch?v=r796RE8rdzo": {
   "channel": "guitar cover with tabs & chords",
@@ -1825,6 +2063,13 @@
   "match": "exact",
   "card_artist": "Foo Fighters",
   "card_title": "The Pretender"
+ },
+ "https://www.youtube.com/watch?v=AyDCs6WbvS0": {
+  "channel": "guitar cover with tabs & chords",
+  "title": "Nirvana - Breed (guitar cover with tabs & chords)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
  },
  "https://www.youtube.com/watch?v=KGz_mF5c4ok": {
   "channel": "guitar cover with tabs & chords",
@@ -2113,6 +2358,13 @@
   "card_artist": "Oasis",
   "card_title": "Don't Look Back In Anger"
  },
+ "https://www.youtube.com/watch?v=5YhbFNv4hes": {
+  "channel": "guitar cover with tabs & chords",
+  "title": "Nirvana - Lounge Act (guitar cover with tabs & chords)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Lounge Act"
+ },
  "https://www.youtube.com/watch?v=iop2pF2hyw8": {
   "channel": "guitar cover with tabs & chords",
   "title": "Oasis - I Hope, I Think, I Know (guitar cover with tabs & chords)",
@@ -2204,12 +2456,61 @@
   "card_artist": "Linkin Park",
   "card_title": "Numb"
  },
+ "https://www.youtube.com/watch?v=29OlYGlhdAk": {
+  "channel": "Steven Perrone",
+  "title": "Nirvana - Sliver |Guitar & Bass Cover| |Tab|",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Sliver"
+ },
  "https://www.youtube.com/watch?v=8o0N0fKIU3c": {
   "channel": "Steven Perrone",
   "title": "Nirvana - Polly |Guitar & Bass Cover| |Tab|",
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Polly"
+ },
+ "https://www.youtube.com/watch?v=eC3J-FuHvjg": {
+  "channel": "Steven Perrone",
+  "title": "Nirvana - Something in the Way |Guitar Cover| |Tab|",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Something In The Way"
+ },
+ "https://www.youtube.com/watch?v=ROU7WdESxIg": {
+  "channel": "Steven Perrone",
+  "title": "Nirvana - In Bloom |Guitar Cover| |Tab|",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "In Bloom"
+ },
+ "https://www.youtube.com/watch?v=CWTxYryPwHg": {
+  "channel": "Steven Perrone",
+  "title": "Nirvana - Lounge Act |Guitar Cover| |Tab|",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Lounge Act"
+ },
+ "https://www.youtube.com/watch?v=cjqw1AhUHWs": {
+  "channel": "Steven Perrone",
+  "title": "Nirvana - Territorial Pissings |Guitar Cover| |Tab|",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Territorial Pissings"
+ },
+ "https://www.youtube.com/watch?v=f83fpwGWJxQ": {
+  "channel": "Steven Perrone",
+  "title": "Nirvana - Breed - |Bass cover| |Tab|",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
+ },
+ "https://www.youtube.com/watch?v=6buOrzJ0gyI": {
+  "channel": "Steven Perrone",
+  "title": "Nirvana - Breed |Guitar cover| |Tab|",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
  },
  "https://www.youtube.com/watch?v=4pS4CCOQuyw": {
   "channel": "Godderdy Tabs",
@@ -2231,6 +2532,13 @@
   "match": "exact",
   "card_artist": "Wheatus",
   "card_title": "Teenage Dirtbag"
+ },
+ "https://www.youtube.com/watch?v=ChBXJ9-6scI": {
+  "channel": "Godderdy Tabs",
+  "title": "Nirvana - In Bloom GUITAR TABS | Cover | Tutorial | Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "In Bloom"
  },
  "https://www.youtube.com/watch?v=AV3SOvG1iTs": {
   "channel": "Godderdy Tabs",
@@ -2393,6 +2701,13 @@
   "card_artist": "The Eagles",
   "card_title": "Hotel California"
  },
+ "https://www.youtube.com/watch?v=2yXYAgpnzNQ": {
+  "channel": "Matt Ten",
+  "title": "IN BLOOM Guitar TAB Nirvana | Cover + TABS | Chords & Solo",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "In Bloom"
+ },
  "https://www.youtube.com/watch?v=Kc7hKIqQEdE": {
   "channel": "Matt Ten",
   "title": "CAN'T STOP Guitar TAB Cover | RED HOT CHILI PEPPERS | Lesson Tutorial INTRO RIFF CHORDS SOLO",
@@ -2406,6 +2721,13 @@
   "match": "exact",
   "card_artist": "Creedence Clearwater Revival",
   "card_title": "Down on the Corner"
+ },
+ "https://www.youtube.com/watch?v=TrBPOpRbk3o": {
+  "channel": "Matt Ten",
+  "title": "NIRVANA In Bloom BASS COVER TAB | Lesson | Tutorial | How To Play",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "In Bloom"
  },
  "https://www.youtube.com/watch?v=iEytWUSXWw8": {
   "channel": "Matt Ten",
@@ -2455,6 +2777,13 @@
   "match": "exact",
   "card_artist": "Johnny Cash",
   "card_title": "I Walk the Line"
+ },
+ "https://www.youtube.com/watch?v=i9veDSNPma4": {
+  "channel": "Matt Ten",
+  "title": "Rape Me (Nirvana) GUITAR LESSON + TAB & CHORDS - Easy Rock Song GUITAR TABS TUTORIAL",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Rape Me"
  },
  "https://www.youtube.com/watch?v=eAsiNFrX8ig": {
   "channel": "Matt Ten",
@@ -2519,6 +2848,13 @@
   "card_artist": "Guns N' Roses",
   "card_title": "Sweet Child O' Mine"
  },
+ "https://www.youtube.com/watch?v=aSnqgew4Z2w": {
+  "channel": "Mr. Tabs (real)",
+  "title": "Nirvana - Breed - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
+ },
  "https://www.youtube.com/watch?v=DBUl--jX_qk": {
   "channel": "Mr. Tabs (real)",
   "title": "Nirvana - Lithium - Guitar Tab | Lesson | Cover | Tutorial",
@@ -2561,6 +2897,13 @@
   "card_artist": "Eric Clapton",
   "card_title": "Tears In Heaven"
  },
+ "https://www.youtube.com/watch?v=S9v-1jFle1I": {
+  "channel": "Mr. Tabs (real)",
+  "title": "Nirvana - You Know You're Right - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "You Know You're Right"
+ },
  "https://www.youtube.com/watch?v=NPUPq7Q3gGM": {
   "channel": "Mr. Tabs (real)",
   "title": "Rockin’ Around the Christmas Tree - Brenda Lee - Guitar Tab | Lesson | Cover | Tutorial",
@@ -2595,6 +2938,13 @@
   "match": "exact",
   "card_artist": "Santana",
   "card_title": "Black Magic Woman"
+ },
+ "https://www.youtube.com/watch?v=kdfQ6pUWjn4": {
+  "channel": "Mr. Tabs (real)",
+  "title": "Nirvana - In Bloom - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "In Bloom"
  },
  "https://www.youtube.com/watch?v=WW_iOXWCGLE": {
   "channel": "Mr. Tabs (real)",
@@ -6684,6 +7034,13 @@
   "card_artist": "Nirvana",
   "card_title": "Smells Like Teen Spirit"
  },
+ "https://www.youtube.com/watch?v=pfi6ouYSb_Q": {
+  "channel": "GuitarZero2Hero",
+  "title": "Something In The Way Guitar Tutorial Nirvana Guitar Lesson |Standard Tuning + Studio Tuning|",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Something In The Way"
+ },
  "https://www.youtube.com/watch?v=On-_4AppmL8": {
   "channel": "GuitarZero2Hero",
   "title": "About A Girl (Unplugged) Guitar Tutorial Nirvana Guitar Lesson |Chords + Solo|",
@@ -8707,6 +9064,13 @@
   "card_artist": "Oasis",
   "card_title": "Wonderwall"
  },
+ "https://www.youtube.com/watch?v=XKRfonlVwZI": {
+  "channel": "Sparky Guitar",
+  "title": "Territorial Pissings - Nirvana (Guitar Cover #314)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Territorial Pissings"
+ },
  "https://www.youtube.com/watch?v=Pjjw0_6lHOc": {
   "channel": "Sparky Guitar",
   "title": "Some Might Say - Oasis (Guitar Cover & Tab) for everyone (like me) that didn’t get tickets :-(",
@@ -8728,6 +9092,13 @@
   "card_artist": "Coldplay",
   "card_title": "Sparks"
  },
+ "https://www.youtube.com/watch?v=z1h13-LJnZU": {
+  "channel": "Sparky Guitar",
+  "title": "Drain You - Nirvana (Guitar Cover #302)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Drain You"
+ },
  "https://www.youtube.com/watch?v=E3Oc_b9seXI": {
   "channel": "Sparky Guitar",
   "title": "Wish You Were Here - Pink Floyd (Guitar Cover #251)",
@@ -8735,12 +9106,33 @@
   "card_artist": "Pink Floyd",
   "card_title": "Wish You Were Here"
  },
+ "https://www.youtube.com/watch?v=Y1HnxVY6h-I": {
+  "channel": "Sparky Guitar",
+  "title": "Lounge Act - Nirvana (Guitar Cover #301)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Lounge Act"
+ },
+ "https://www.youtube.com/watch?v=XDR2NwY2my0": {
+  "channel": "Sparky Guitar",
+  "title": "Stay Away - Nirvana (Guitar Cover #298)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Stay Away"
+ },
  "https://www.youtube.com/watch?v=y-RRqHjaEns": {
   "channel": "Sparky Guitar",
   "title": "Everlong - Foo Fighters - Learn to Play! (Guitar Cover & Tabs)",
   "match": "exact",
   "card_artist": "Foo Fighters",
   "card_title": "Everlong"
+ },
+ "https://www.youtube.com/watch?v=6j3PqA77SJo": {
+  "channel": "Sparky Guitar",
+  "title": "On A Plain - Nirvana (Guitar Cover #297)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "On A Plain"
  },
  "https://www.youtube.com/watch?v=lXhzS_OD7ro": {
   "channel": "Sparky Guitar",
@@ -8777,12 +9169,26 @@
   "card_artist": "Foo Fighters",
   "card_title": "Times Like These"
  },
+ "https://www.youtube.com/watch?v=s2D5SZvoQik": {
+  "channel": "Sparky Guitar",
+  "title": "Serve The Servants - Nirvana (Guitar Cover #238)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Serve the Servants"
+ },
  "https://www.youtube.com/watch?v=n_RoOEyY6ac": {
   "channel": "Sparky Guitar",
   "title": "Wonderwall - Oasis (Guitar Cover #225)",
   "match": "exact",
   "card_artist": "Oasis",
   "card_title": "Wonderwall"
+ },
+ "https://www.youtube.com/watch?v=DZsP7Z6sSPU": {
+  "channel": "Sparky Guitar",
+  "title": "In Bloom - Nirvana (Guitar Cover #222)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "In Bloom"
  },
  "https://www.youtube.com/watch?v=2KXANWf7brs": {
   "channel": "Sparky Guitar",
@@ -9225,6 +9631,13 @@
   "card_artist": "Guns N' Roses",
   "card_title": "Sweet Child O' Mine"
  },
+ "https://www.youtube.com/watch?v=oZRYnURNiUw": {
+  "channel": "East Village Guitar Method",
+  "title": "Nirvana - Breed (Guitar Cover with TABS)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
+ },
  "https://www.youtube.com/watch?v=2r8C_UOl-2o": {
   "channel": "East Village Guitar Method",
   "title": "Smashing Pumpkins - 1979 (Guitar Cover with TAB)",
@@ -9232,12 +9645,26 @@
   "card_artist": "The Smashing Pumpkins",
   "card_title": "1979"
  },
+ "https://www.youtube.com/watch?v=z9tMP0NOh2I": {
+  "channel": "East Village Guitar Method",
+  "title": "Nirvana - Scentless Apprentice (Guitar Cover with TAB)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Scentless Apprentice"
+ },
  "https://www.youtube.com/watch?v=nrI7qcmmBM4": {
   "channel": "East Village Guitar Method",
   "title": "\"Fast Car\" (Tracy Chapman) Played on an Electric Guitar (with Guitar Tab)",
   "match": "exact",
   "card_artist": "Tracy Chapman",
   "card_title": "Fast Car"
+ },
+ "https://www.youtube.com/watch?v=-yOk8kKo2Yg": {
+  "channel": "East Village Guitar Method",
+  "title": "How To Play Nirvana - “Serve the Servants” The RIGHT Way (with Guitar Tab)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Serve the Servants"
  },
  "https://www.youtube.com/watch?v=OvnJEYSv0tE": {
   "channel": "Cameron Ford Music",
@@ -9295,12 +9722,47 @@
   "card_artist": "Foo Fighters",
   "card_title": "My Hero"
  },
+ "https://www.youtube.com/watch?v=W08ThSOTrjg": {
+  "channel": "Cameron Ford Music",
+  "title": "How to play \"Drain You\" on Acoustic Guitar (LIVE Nirvana Tutorial)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Drain You"
+ },
+ "https://www.youtube.com/watch?v=qJ9YY5z0xnA": {
+  "channel": "Cameron Ford Music",
+  "title": "\"Dumb\" by Nirvana | LIVE Guitar Lesson with Breakdown",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Dumb"
+ },
+ "https://www.youtube.com/watch?v=d_smJqqMu-k": {
+  "channel": "Cameron Ford Music",
+  "title": "\"Rape Me\" Nirvana | Live Guitar Tutorial for Beginners",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Rape Me"
+ },
+ "https://www.youtube.com/watch?v=Baw7ECMqktc": {
+  "channel": "Cameron Ford Music",
+  "title": "\"Serve The Servants\" - Nirvana (Live Guitar Tutorial | Chords + Strumming)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Serve the Servants"
+ },
  "https://www.youtube.com/watch?v=iQcUE4_ToTg": {
   "channel": "Cameron Ford Music",
   "title": "\"Nothing Else Matters\" Metallica (Acoustic Guitar Tutorial)",
   "match": "exact",
   "card_artist": "Metallica",
   "card_title": "Nothing Else Matters"
+ },
+ "https://www.youtube.com/watch?v=hS7zhQ7HtBs": {
+  "channel": "Cameron Ford Music",
+  "title": "\"All Apologies\" by Nirvana (Live Guitar Tutorial)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "All Apologies"
  },
  "https://www.youtube.com/watch?v=kucXZ4b0Zbc": {
   "channel": "Cameron Ford Music",
@@ -9323,6 +9785,34 @@
   "card_artist": "Jack Johnson",
   "card_title": "Taylor"
  },
+ "https://www.youtube.com/watch?v=MKBCSPATEaI": {
+  "channel": "Cameron Ford Music",
+  "title": "Something In The Way (Nirvana) Guitar Tutorial | Chords + Strumming",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Something In The Way"
+ },
+ "https://www.youtube.com/watch?v=KEkSDRzuIuY": {
+  "channel": "Cameron Ford Music",
+  "title": "\"Stay Away\" Nirvana Guitar Tutorial With Tab",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Stay Away"
+ },
+ "https://www.youtube.com/watch?v=BSnL2E9E70o": {
+  "channel": "Cameron Ford Music",
+  "title": "Nirvana - \"Drain You\" Guitar Lesson | Full Tutorial with TAB",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Drain You"
+ },
+ "https://www.youtube.com/watch?v=UZNgt9XAlqg": {
+  "channel": "Cameron Ford Music",
+  "title": "Learn \"Territorial Pissings\" on Guitar | Nirvana Song Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Territorial Pissings"
+ },
  "https://www.youtube.com/watch?v=1XLy72hVN1Y": {
   "channel": "Cameron Ford Music",
   "title": "Tonight Tonight | Smashing Pumpkins Acoustic Cover – Timeless 90s Classic",
@@ -9337,12 +9827,26 @@
   "card_artist": "Nirvana",
   "card_title": "Lithium"
  },
+ "https://www.youtube.com/watch?v=OTmuqxZ7xGk": {
+  "channel": "Cameron Ford Music",
+  "title": "\"Breed\" Guitar Lesson *WITH TAB* - Nirvana Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
+ },
  "https://www.youtube.com/watch?v=zreqhWwfDQI": {
   "channel": "Cameron Ford Music",
   "title": "Nirvana Come As You Are Guitar Tutorial |Full Breakdown + TAB|",
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Come As You Are"
+ },
+ "https://www.youtube.com/watch?v=gZW0r64tA6c": {
+  "channel": "Cameron Ford Music",
+  "title": "In Bloom - Nirvana Guitar Tutorial | Chords + Tab",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "In Bloom"
  },
  "https://www.youtube.com/watch?v=o9SIFu4_S9A": {
   "channel": "Cameron Ford Music",
@@ -9357,6 +9861,13 @@
   "match": "exact",
   "card_artist": "Foo Fighters",
   "card_title": "Learn To Fly"
+ },
+ "https://www.youtube.com/watch?v=MJyJvU8CDrk": {
+  "channel": "Cameron Ford Music",
+  "title": "“Serve The Servants” - Nirvana Guitar Tab Tutorial ",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Serve the Servants"
  },
  "https://www.youtube.com/watch?v=X7mPXjGNvfc": {
   "channel": "Cameron Ford Music",
@@ -9406,6 +9917,13 @@
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Lithium"
+ },
+ "https://www.youtube.com/watch?v=95pHly4oemk": {
+  "channel": "Cameron Ford Music",
+  "title": "Nirvana \"In Bloom\" (Chords and Harmony)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "In Bloom"
  },
  "https://www.youtube.com/watch?v=RJ19H1K8pv4": {
   "channel": "Cameron Ford Music",
@@ -9687,12 +10205,54 @@
   "card_artist": "Nirvana",
   "card_title": "Polly"
  },
+ "https://www.youtube.com/watch?v=t66jEW0HVpw": {
+  "channel": "Marc Sanz Guitar",
+  "title": "Nirvana - Drain You (Backing Track) | No Guitar",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Drain You"
+ },
  "https://www.youtube.com/watch?v=Ylf7FP4XVKE": {
   "channel": "Marc Sanz Guitar",
   "title": "Lithium Nirvana Guitar Tab Cover Lesson Tutorial",
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Lithium"
+ },
+ "https://www.youtube.com/watch?v=4MfV7YfFYA8": {
+  "channel": "Marc Sanz Guitar",
+  "title": "Stay Away Nirvana Guitar Tab Cover Lesson Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Stay Away"
+ },
+ "https://www.youtube.com/watch?v=aJP9uLCmSy4": {
+  "channel": "Marc Sanz Guitar",
+  "title": "Territorial Pissings Nirvana Guitar Tab Cover Lesson Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Territorial Pissings"
+ },
+ "https://www.youtube.com/watch?v=NQWBzDR-6ng": {
+  "channel": "Marc Sanz Guitar",
+  "title": "Lounge Act Nirvana Guitar Tab Cover Lesson Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Lounge Act"
+ },
+ "https://www.youtube.com/watch?v=ak09mH_xgqA": {
+  "channel": "Marc Sanz Guitar",
+  "title": "Breed Nirvana Guitar Tab Cover Lesson Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
+ },
+ "https://www.youtube.com/watch?v=bfYkN_lgCH8": {
+  "channel": "Marc Sanz Guitar",
+  "title": "On A Plain Nirvana Guitar Tab Cover Lesson Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "On A Plain"
  },
  "https://www.youtube.com/watch?v=_AOU2WXbhL0": {
   "channel": "Marc Sanz Guitar",
@@ -9708,12 +10268,26 @@
   "card_artist": "Oasis",
   "card_title": "Don't Look Back In Anger"
  },
+ "https://www.youtube.com/watch?v=u-Xqb5LyAAY": {
+  "channel": "Marc Sanz Guitar",
+  "title": "Sliver Nirvana Guitar Tab Cover Lesson Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Sliver"
+ },
  "https://www.youtube.com/watch?v=S3Az_WKc8N0": {
   "channel": "Marc Sanz Guitar",
   "title": "American Idiot Green Day Guitar Tab Cover Lesson Tutorial",
   "match": "exact",
   "card_artist": "Green Day",
   "card_title": "American Idiot"
+ },
+ "https://www.youtube.com/watch?v=9mNmVtwZtTM": {
+  "channel": "Marc Sanz Guitar",
+  "title": "Drain You Nirvana Guitar Tab Cover Lesson Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Drain You"
  },
  "https://www.youtube.com/watch?v=bFHu6CDe06U": {
   "channel": "Marc Sanz Guitar",
@@ -9763,6 +10337,20 @@
   "match": "exact",
   "card_artist": "Fleetwood Mac",
   "card_title": "Dreams"
+ },
+ "https://www.youtube.com/watch?v=NjR2jy2mtYw": {
+  "channel": "Kevin Balke",
+  "title": "Nirvana  - In Bloom (Guitar Tab | Cover | Lesson | Tutorial)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "In Bloom"
+ },
+ "https://www.youtube.com/watch?v=ezm-3gGSHrA": {
+  "channel": "Kevin Balke",
+  "title": "Nirvana  - Drain You (Guitar Tab | Cover | Lesson | Tutorial)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Drain You"
  },
  "https://www.youtube.com/watch?v=_YRlF4uUE8M": {
   "channel": "Kevin Balke",
@@ -9819,6 +10407,13 @@
   "match": "exact",
   "card_artist": "Linkin Park",
   "card_title": "Crawling"
+ },
+ "https://www.youtube.com/watch?v=fVNt43sx33I": {
+  "channel": "Kevin Balke",
+  "title": "Nirvana - School | Guitar Tabs Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "School"
  },
  "https://www.youtube.com/watch?v=FoRfXJy2WKU": {
   "channel": "Kevin Balke",
@@ -9967,12 +10562,26 @@
   "card_artist": "Oasis",
   "card_title": "Slide Away"
  },
+ "https://www.youtube.com/watch?v=7yyBfNPvUmk": {
+  "channel": "Let's Play All",
+  "title": "How to Play \"School\" by Nirvana  | Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "School"
+ },
  "https://www.youtube.com/watch?v=-1u59zWWWkM": {
   "channel": "Let's Play All",
   "title": "How to Play \"Supersonic\" by Oasis  | Guitar Lesson",
   "match": "exact",
   "card_artist": "Oasis",
   "card_title": "Supersonic"
+ },
+ "https://www.youtube.com/watch?v=n5zZ7nErBQA": {
+  "channel": "Let's Play All",
+  "title": "How to Play \"Blew\" by Nirvana  | Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Blew"
  },
  "https://www.youtube.com/watch?v=52RWiuQXyvo": {
   "channel": "Let's Play All",
@@ -9981,12 +10590,26 @@
   "card_artist": "Foo Fighters",
   "card_title": "Everlong"
  },
+ "https://www.youtube.com/watch?v=rKUiEILwW04": {
+  "channel": "Let's Play All",
+  "title": "How to Play \"Sappy\" by Nirvana | Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Sappy"
+ },
  "https://www.youtube.com/watch?v=AHqtIIlvjxQ": {
   "channel": "Let's Play All",
   "title": "How to Play \"Rock 'n' Roll Star\" by Oasis | Guitar Lesson",
   "match": "exact",
   "card_artist": "Oasis",
   "card_title": "Rock 'n' Roll Star"
+ },
+ "https://www.youtube.com/watch?v=c5AZTU-KYYI": {
+  "channel": "Let's Play All",
+  "title": "How to Play \"You Know You're Right\" by Nirvana  | Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "You Know You're Right"
  },
  "https://www.youtube.com/watch?v=vMcVIs6wp8I": {
   "channel": "Let's Play All",
@@ -10016,6 +10639,13 @@
   "card_artist": "Oasis",
   "card_title": "Live Forever"
  },
+ "https://www.youtube.com/watch?v=FbcR8QnqCmM": {
+  "channel": "Let's Play All",
+  "title": "How to Play \"Rape Me\" by Nirvana | Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Rape Me"
+ },
  "https://www.youtube.com/watch?v=EhNZb2VRtYc": {
   "channel": "Let's Play All",
   "title": "How to Play \"Wonderwall\" by Oasis  | Guitar Lesson - All The Nuances!",
@@ -10023,12 +10653,33 @@
   "card_artist": "Oasis",
   "card_title": "Wonderwall"
  },
+ "https://www.youtube.com/watch?v=MKxs_zbk3bk": {
+  "channel": "Let's Play All",
+  "title": "How to Play \"Scentless Apprentice\" by Nirvana  | Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Scentless Apprentice"
+ },
  "https://www.youtube.com/watch?v=-naspvEMDBo": {
   "channel": "Let's Play All",
   "title": "How to Play \"My Hero\" by Foo Fighters | Guitar Lesson",
   "match": "exact",
   "card_artist": "Foo Fighters",
   "card_title": "My Hero"
+ },
+ "https://www.youtube.com/watch?v=Zgi1tel4cLg": {
+  "channel": "Let's Play All",
+  "title": "How to Play \"Serve The Servants\" by Nirvana | Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Serve the Servants"
+ },
+ "https://www.youtube.com/watch?v=WT304l0hkUU": {
+  "channel": "Let's Play All",
+  "title": "How to Play \"Lounge Act\" by Nirvana | Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Lounge Act"
  },
  "https://www.youtube.com/watch?v=zqWUXiW93Hw": {
   "channel": "Let's Play All",
@@ -10051,12 +10702,40 @@
   "card_artist": "Gin Blossoms",
   "card_title": "Hey Jealousy"
  },
+ "https://www.youtube.com/watch?v=dx4jb4JFi3w": {
+  "channel": "Let's Play All",
+  "title": "How to Play \"Stay Away\" by Nirvana | Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Stay Away"
+ },
+ "https://www.youtube.com/watch?v=VjcQeuryNdI": {
+  "channel": "Let's Play All",
+  "title": "How to Play \"Negative Creep\" by Nirvana | Easy Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Negative Creep"
+ },
+ "https://www.youtube.com/watch?v=nJivJROsS_E": {
+  "channel": "Let's Play All",
+  "title": "How to Play \"Dumb\" by Nirvana | Easy Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Dumb"
+ },
  "https://www.youtube.com/watch?v=EHkHkQPzB_I": {
   "channel": "Let's Play All",
   "title": "How to Play \"Paint It Black\" by The Rolling Stones | Guitar Lesson",
   "match": "exact",
   "card_artist": "The Rolling Stones",
   "card_title": "Paint It Black"
+ },
+ "https://www.youtube.com/watch?v=lZkd9B58c7w": {
+  "channel": "Let's Play All",
+  "title": "How to Play \"Drain You\" by Nirvana | Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Drain You"
  },
  "https://www.youtube.com/watch?v=VdO24oq0-uU": {
   "channel": "Let's Play All",
@@ -10065,12 +10744,26 @@
   "card_artist": "Incubus",
   "card_title": "Drive"
  },
+ "https://www.youtube.com/watch?v=cMaAIotYgQs": {
+  "channel": "Let's Play All",
+  "title": "How to Play \"All Apologies\" by Nirvana | Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "All Apologies"
+ },
  "https://www.youtube.com/watch?v=RrLVhaZlUcE": {
   "channel": "Let's Play All",
   "title": "How to Play \"Soul To Squeeze\" by Red Hot Chili Peppers | Guitar Lesson",
   "match": "exact",
   "card_artist": "Red Hot Chili Peppers",
   "card_title": "Soul To Squeeze"
+ },
+ "https://www.youtube.com/watch?v=28Y2mhbDp5o": {
+  "channel": "Let's Play All",
+  "title": "How to Play \"Something In The Way\" by Nirvana as featured in The Batman | Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Something In The Way"
  },
  "https://www.youtube.com/watch?v=EHTI5ikTPwE": {
   "channel": "Let's Play All",
@@ -10142,6 +10835,13 @@
   "card_artist": "Oasis",
   "card_title": "Don't Look Back In Anger"
  },
+ "https://www.youtube.com/watch?v=XZVkhuDGrLM": {
+  "channel": "Let's Play All",
+  "title": "How to Play \"Territorial Pissings\" by Nirvana | Easy Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Territorial Pissings"
+ },
  "https://www.youtube.com/watch?v=mTn-2CiUmIw": {
   "channel": "Let's Play All",
   "title": "How to Play \"1979\" by Smashing Pumpkins | Guitar Lesson",
@@ -10183,6 +10883,13 @@
   "match": "exact",
   "card_artist": "Foo Fighters",
   "card_title": "Everlong"
+ },
+ "https://www.youtube.com/watch?v=x_qWCN8tsow": {
+  "channel": "Let's Play All",
+  "title": "How to Play \"On A Plain\" by Nirvana | Kurt Cobain Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "On A Plain"
  },
  "https://www.youtube.com/watch?v=Oy2oCm2ZmKE": {
   "channel": "Let's Play All",
@@ -10233,12 +10940,26 @@
   "card_artist": "The Smashing Pumpkins",
   "card_title": "Disarm"
  },
+ "https://www.youtube.com/watch?v=D8FEVdFL1Lw": {
+  "channel": "Let's Play All",
+  "title": "How to Play \"Breed\" by Nirvana | Kurt Cobain Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
+ },
  "https://www.youtube.com/watch?v=MtiF_WFHHjA": {
   "channel": "Let's Play All",
   "title": "How to Play \"Come As You Are\" by Nirvana | Guitar Lesson",
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Come As You Are"
+ },
+ "https://www.youtube.com/watch?v=EKwcq2EHswo": {
+  "channel": "Let's Play All",
+  "title": "How to Play \"In Bloom\" by Nirvana | Kurt Cobain Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "In Bloom"
  },
  "https://www.youtube.com/watch?v=p0J2AygH5Kk": {
   "channel": "Let's Play All",
@@ -10324,12 +11045,82 @@
   "card_artist": "Foo Fighters",
   "card_title": "The Pretender"
  },
+ "https://www.youtube.com/watch?v=mV-AIBu2H3c": {
+  "channel": "Mike Kã",
+  "title": "Aneurysm - Nirvana - (Guitar cover with backing track)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Aneurysm"
+ },
  "https://www.youtube.com/watch?v=fnDcxOfpkEk": {
   "channel": "Mike Kã",
   "title": "(Guitar backing track) - LINKIN PARK - NUMB",
   "match": "exact",
   "card_artist": "Linkin Park",
   "card_title": "Numb"
+ },
+ "https://www.youtube.com/watch?v=bQ3uFkwnnmg": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Territorial Pissings - (Guitar cover with backing track)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Territorial Pissings"
+ },
+ "https://www.youtube.com/watch?v=KbPY_FFm_Ew": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - All Apologies - unplugged - (guitar backing track)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "All Apologies"
+ },
+ "https://www.youtube.com/watch?v=Bd6S4NXa1Iw": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - All Apologies - unplugged - (guitar backing track)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "All Apologies"
+ },
+ "https://www.youtube.com/watch?v=BipXVnjWVtY": {
+  "channel": "Mike Kã",
+  "title": "Something In The Way - Nirvana - (guitar backing track)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Something In The Way"
+ },
+ "https://www.youtube.com/watch?v=Y9UNEgsILbs": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - BREED - (guitar cover with backing track)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
+ },
+ "https://www.youtube.com/watch?v=aiTt0MzWNng": {
+  "channel": "Mike Kã",
+  "title": "Breed - Nirvana - (guitar cover with backing track)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
+ },
+ "https://www.youtube.com/watch?v=iU_a2BhjMd4": {
+  "channel": "Mike Kã",
+  "title": "Breed - Nirvana - (guitar cover with backing trac)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
+ },
+ "https://www.youtube.com/watch?v=9W9HbFkJiGM": {
+  "channel": "Mike Kã",
+  "title": "Breed - Nirvana - (only guitar cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
+ },
+ "https://www.youtube.com/watch?v=wS4mqx9LoaU": {
+  "channel": "Mike Kã",
+  "title": "Essai Breed #2 (Nirvana) - only guitar cover",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
  },
  "https://www.youtube.com/watch?v=ilylH6ErQ70": {
   "channel": "Mike Kã",
@@ -10366,6 +11157,13 @@
   "card_artist": "Nirvana",
   "card_title": "Heart Shaped Box"
  },
+ "https://www.youtube.com/watch?v=TY1nH7NEkEA": {
+  "channel": "Mike Kã",
+  "title": "Aneurysm - Nirvana - (guitar cover with backing track)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Aneurysm"
+ },
  "https://www.youtube.com/watch?v=lCrp_RLX5mA": {
   "channel": "Mike Kã",
   "title": "Heart Shaped Box - Nirvana - (only acoustic guitar cover)",
@@ -10380,6 +11178,20 @@
   "card_artist": "Nirvana",
   "card_title": "Heart Shaped Box"
  },
+ "https://www.youtube.com/watch?v=x_6U35M68X0": {
+  "channel": "Mike Kã",
+  "title": "Negative Creep - Nirvana - (Guitar cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Negative Creep"
+ },
+ "https://www.youtube.com/watch?v=LlFSDYjM_KU": {
+  "channel": "Mike Kã",
+  "title": "Mexican Seafood - Nirvana - (guitar cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Mexican Seafood"
+ },
  "https://www.youtube.com/watch?v=HKypo8XIzlw": {
   "channel": "Mike Kã",
   "title": "Driff - Lithium by Nirvana - cover ",
@@ -10393,6 +11205,34 @@
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Smells Like Teen Spirit"
+ },
+ "https://www.youtube.com/watch?v=IKMf1m1ensc": {
+  "channel": "Mike Kã",
+  "title": "Sappy - Sad - Nirvana - (only guitar cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Sappy"
+ },
+ "https://www.youtube.com/watch?v=Nvp3owhLwLc": {
+  "channel": "Mike Kã",
+  "title": "Dumb - Nirvana live on Tunnel - (guitar cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Dumb"
+ },
+ "https://www.youtube.com/watch?v=PInvZTgipb4": {
+  "channel": "Mike Kã",
+  "title": "Sappy - Nirvana - (guitar cover by Mike Kã)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Sappy"
+ },
+ "https://www.youtube.com/watch?v=_niJmaisfiE": {
+  "channel": "Mike Kã",
+  "title": "All Apologies - Nirvana unplugged - (guitar cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "All Apologies"
  },
  "https://www.youtube.com/watch?v=pdWJQR9ezyY": {
   "channel": "Mike Kã",
@@ -10436,6 +11276,62 @@
   "card_artist": "Nirvana",
   "card_title": "Lithium"
  },
+ "https://www.youtube.com/watch?v=6YBa-O8L4es": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Drain You - Live in Paris \"Nul Part Ailleurs\"",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Drain You"
+ },
+ "https://www.youtube.com/watch?v=wIQEnCxsMSU": {
+  "channel": "Mike Kã",
+  "title": "Drain You - by Nirvana - (only guitar cover by Mike Kã) - \"Nul Part Ailleurs\"",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Drain You"
+ },
+ "https://www.youtube.com/watch?v=jL-hbwi02Nc": {
+  "channel": "Mike Kã",
+  "title": "Drain you - Nirvana live - (Nul part ailleurs)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Drain You"
+ },
+ "https://www.youtube.com/watch?v=x2hhSw5pfHo": {
+  "channel": "Mike Kã",
+  "title": "Drain you - Nirvana - Live Nul Part Ailleurs - (guitar backing track)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Drain You"
+ },
+ "https://www.youtube.com/watch?v=LZj38Z4QtdU": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Oh Me - (guitar cover by Mike Kã)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Oh Me"
+ },
+ "https://www.youtube.com/watch?v=KW5Qw5QpEMc": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Oh Me - (guitar backing track)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Oh Me"
+ },
+ "https://www.youtube.com/watch?v=4YTILZBAv6M": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Serve The Servants - (guitar cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Serve the Servants"
+ },
+ "https://www.youtube.com/watch?v=f_RBhEYaBcE": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Serve the servants - (guitar backing track)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Serve the Servants"
+ },
  "https://www.youtube.com/watch?v=Xu7NTAeQA4U": {
   "channel": "Mike Kã",
   "title": "Nirvana - Polly - \"Nevermind accoustic version\" - (guitar cover by Mike Kã)",
@@ -10450,12 +11346,47 @@
   "card_artist": "Nirvana",
   "card_title": "Polly"
  },
+ "https://www.youtube.com/watch?v=ET0kLpSKVNw": {
+  "channel": "Mike Kã",
+  "title": "Exercices du jour - Aneurysm - (guitar cover) - Nirvana",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Aneurysm"
+ },
  "https://www.youtube.com/watch?v=r_9diKSHk30": {
   "channel": "Mike Kã",
   "title": "(Guitar cover) - Heart Shaped Box - Nirvana",
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Heart Shaped Box"
+ },
+ "https://www.youtube.com/watch?v=RaH3-PL9vy0": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - (guitar backing track) -Something In The Way - \"Alternate version\"",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Something In The Way"
+ },
+ "https://www.youtube.com/watch?v=_P-CnTS-g2M": {
+  "channel": "Mike Kã",
+  "title": "Something In The Way - Nirvana - guitar cover by Mike Ká - (alternative version)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Something In The Way"
+ },
+ "https://www.youtube.com/watch?v=3F5jXPiso7M": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Something in the way - (unplugged) - \"Guitar cover by Mike Ká\"",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Something In The Way"
+ },
+ "https://www.youtube.com/watch?v=WnW17jcfLq0": {
+  "channel": "Mike Kã",
+  "title": "Something In The Way - Nirvana unplugged- (only guitar cover by MikeKã)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Something In The Way"
  },
  "https://www.youtube.com/watch?v=3dimpEuPJco": {
   "channel": "Mike Kã",
@@ -10477,6 +11408,13 @@
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "About A Girl"
+ },
+ "https://www.youtube.com/watch?v=zhMHcIY56Bc": {
+  "channel": "Mike Kã",
+  "title": "Negative Creep - (grunge band Bubblegum cover) - Nirvana",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Negative Creep"
  },
  "https://www.youtube.com/watch?v=bxDQO1G-Cew": {
   "channel": "Mike Kã",
@@ -10505,6 +11443,20 @@
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "About A Girl"
+ },
+ "https://www.youtube.com/watch?v=Qqf5Em6F2lo": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Breed (Live and Loud) couverture de guitare 🎸",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
+ },
+ "https://www.youtube.com/watch?v=k0dQ_6N00HY": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Breed - guitar backing track (Live and Loud)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
  },
  "https://www.youtube.com/watch?v=rF3fbWgNri0": {
   "channel": "Mike Kã",
@@ -10555,6 +11507,27 @@
   "card_artist": "Nirvana",
   "card_title": "Come As You Are"
  },
+ "https://www.youtube.com/watch?v=NyWS82heHtE": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - On A Plain - Live at the Paramount - (guitar cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "On A Plain"
+ },
+ "https://www.youtube.com/watch?v=w4KFo6P5fUY": {
+  "channel": "Mike Kã",
+  "title": "(only guitar cover)- Nirvana - On A Plain - \"Live at the paramount\"",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "On A Plain"
+ },
+ "https://www.youtube.com/watch?v=ipqKYhMG0sk": {
+  "channel": "Mike Kã",
+  "title": "(guitar backing track) - On A Plain - Nirvana live at the Paramount",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "On A Plain"
+ },
  "https://www.youtube.com/watch?v=sv_9Cq1ors8": {
   "channel": "Mike Kã",
   "title": "(guitar cover) - About A Girl - Nirvana - \"Love at the paramount\"",
@@ -10575,6 +11548,83 @@
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "About A Girl"
+ },
+ "https://www.youtube.com/watch?v=fqGzuEWnMlI": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Drain You - (guitar cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Drain You"
+ },
+ "https://www.youtube.com/watch?v=pqjOWrBU2Tk": {
+  "channel": "Mike Kã",
+  "title": "(only guitar cover) - Drain You - Nirvana",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Drain You"
+ },
+ "https://www.youtube.com/watch?v=beW1koHfXUc": {
+  "channel": "Mike Kã",
+  "title": "(only guitar cover) - Drain You - Nirvana",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Drain You"
+ },
+ "https://www.youtube.com/watch?v=1yJg_PzVVGI": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Drain You - (Live on \"Nulle Part Ailleurs\")",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Drain You"
+ },
+ "https://www.youtube.com/watch?v=_1SdPmloLWM": {
+  "channel": "Mike Kã",
+  "title": "(guitar backing track) - Drain You - Live on \"Nulle Part Ailleurs\" - Nirvana",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Drain You"
+ },
+ "https://www.youtube.com/watch?v=1x0US-_77u4": {
+  "channel": "Mike Kã",
+  "title": "(Guitar backing track) - Drain You - Nirvana",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Drain You"
+ },
+ "https://www.youtube.com/watch?v=4gdiXZUmScw": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Rape Me - (guitar cover by Mike Kã)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Rape Me"
+ },
+ "https://www.youtube.com/watch?v=kqzi_cE3RLo": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Rape Me - (guitar cover by Mike Kã)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Rape Me"
+ },
+ "https://www.youtube.com/watch?v=PZjjwE8XC6U": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Rape Me - (guitar backing track)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Rape Me"
+ },
+ "https://www.youtube.com/watch?v=w5JdMSVjBKs": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Rape Me - (only guitar)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Rape Me"
+ },
+ "https://www.youtube.com/watch?v=8-O2_JfBAp4": {
+  "channel": "Mike Kã",
+  "title": "Nirvana -Rape Me - (guitar backing track)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Rape Me"
  },
  "https://www.youtube.com/watch?v=Xr63290XCgc": {
   "channel": "Mike Kã",
@@ -10604,6 +11654,20 @@
   "card_artist": "Nirvana",
   "card_title": "Heart Shaped Box"
  },
+ "https://www.youtube.com/watch?v=O5w91kF1eUQ": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Breed - (guitar cover by Mike Ká)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
+ },
+ "https://www.youtube.com/watch?v=9gViJG_iYIw": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Rape Me - (guitar backing track)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Rape Me"
+ },
  "https://www.youtube.com/watch?v=NJW5Wt8xULM": {
   "channel": "Mike Kã",
   "title": "Nirvana - Lithium - (guitar backing track)",
@@ -10618,12 +11682,89 @@
   "card_artist": "Nirvana",
   "card_title": "Come As You Are"
  },
+ "https://www.youtube.com/watch?v=UumToZEIgDg": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Sappy - (guitar backing track)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Sappy"
+ },
  "https://www.youtube.com/watch?v=wiRvPQNlGwQ": {
   "channel": "Mike Kã",
   "title": "Nirvana - Polly (Wishkah) - (guitar backing track)",
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Polly"
+ },
+ "https://www.youtube.com/watch?v=jiHaGi6us3o": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Aneurysm - (guitar backing track)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Aneurysm"
+ },
+ "https://www.youtube.com/watch?v=jugguhT5Wcs": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Negative Creep - (guitar backing track)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Negative Creep"
+ },
+ "https://www.youtube.com/watch?v=_OBzNeGUsCY": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Lounge Act - (guitar cover by Mike Kã)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Lounge Act"
+ },
+ "https://www.youtube.com/watch?v=8yf99nQyXVM": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Lounge Act - (guitar cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Lounge Act"
+ },
+ "https://www.youtube.com/watch?v=LV4z5K2imko": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Breed - (guitar backing track)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
+ },
+ "https://www.youtube.com/watch?v=e0NnkkexjLE": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Lounge Act - (guitar backing track)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Lounge Act"
+ },
+ "https://www.youtube.com/watch?v=Gr_UeVuuDzE": {
+  "channel": "Mike Kã",
+  "title": "All Apologies - Nirvana - (guitar cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "All Apologies"
+ },
+ "https://www.youtube.com/watch?v=zwj0kJkXYQM": {
+  "channel": "Mike Kã",
+  "title": "Something In The Way - Nirvana - (alternate version/guitar cover by Mike Kã)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Something In The Way"
+ },
+ "https://www.youtube.com/watch?v=VU3-Lfc3Dak": {
+  "channel": "Mike Kã",
+  "title": "Breed - Nirvana - (Guitar cover by Mike Kã)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
+ },
+ "https://www.youtube.com/watch?v=8Pf3tKdjcJw": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Negative Creep - (Guitar vocals cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Negative Creep"
  },
  "https://www.youtube.com/watch?v=wZskPXIb_fI": {
   "channel": "Mike Kã",
@@ -10681,6 +11822,48 @@
   "card_artist": "Nirvana",
   "card_title": "Come As You Are"
  },
+ "https://www.youtube.com/watch?v=-PBQDwgTehc": {
+  "channel": "Mike Kã",
+  "title": "Aneurysm - Nirvana - (guitar cover by Mike Kã)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Aneurysm"
+ },
+ "https://www.youtube.com/watch?v=20KAeRta5oU": {
+  "channel": "Mike Kã",
+  "title": "Aneurysm - Nirvana - (guitar cover by Mike Kã)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Aneurysm"
+ },
+ "https://www.youtube.com/watch?v=yCZP9xXAhxA": {
+  "channel": "Mike Kã",
+  "title": "aneurysm- Nirvana demo- (guitar cover by Mike Kã)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Aneurysm"
+ },
+ "https://www.youtube.com/watch?v=w2clX2AZ5ww": {
+  "channel": "Mike Kã",
+  "title": "Aneurysm demo - Nirvana - (backing track)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Aneurysm"
+ },
+ "https://www.youtube.com/watch?v=9iQQm3bEcyk": {
+  "channel": "Mike Kã",
+  "title": "Aneurysm- Nirvana - (guitar backing track)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Aneurysm"
+ },
+ "https://www.youtube.com/watch?v=mSR2YBv5lIk": {
+  "channel": "Mike Kã",
+  "title": "Negative Creep- Nirvana - (guitar cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Negative Creep"
+ },
  "https://www.youtube.com/watch?v=W2hgUYU-nU0": {
   "channel": "Mike Kã",
   "title": "About A Girl - Nirvana - Live - (Guitar cover 🎸🎸)",
@@ -10701,6 +11884,13 @@
   "match": "exact",
   "card_artist": "Radiohead",
   "card_title": "Fake Plastic Trees"
+ },
+ "https://www.youtube.com/watch?v=SG_jqZv5pdc": {
+  "channel": "Mike Kã",
+  "title": "Blew - Nirvana - Guitar cover by Mike Ka",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Blew"
  },
  "https://www.youtube.com/watch?v=oLAoIT-lqn4": {
   "channel": "Mike Kã",
@@ -10723,12 +11913,110 @@
   "card_artist": "Nirvana",
   "card_title": "Polly"
  },
+ "https://www.youtube.com/watch?v=R7u73bu2EEs": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Dive - Guitar cover",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Dive"
+ },
  "https://www.youtube.com/watch?v=TcTkMLqYh5k": {
   "channel": "Mike Kã",
   "title": "Nutshell - Alice In Chains - (guitar vocals cover)",
   "match": "exact",
   "card_artist": "Alice In Chains",
   "card_title": "Nutshell"
+ },
+ "https://www.youtube.com/watch?v=i4-E4ZMOm7E": {
+  "channel": "Mike Kã",
+  "title": "Rape Me - Nirvana - (guitar cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Rape Me"
+ },
+ "https://www.youtube.com/watch?v=15Xv8k8P8iU": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Sad (Early \"Sappy\")  - guitar cover 🎸🎸",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Sappy"
+ },
+ "https://www.youtube.com/watch?v=cb0WpmNI9bg": {
+  "channel": "Mike Kã",
+  "title": "Something In The Way - Nirvana - (guitar vocals cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Something In The Way"
+ },
+ "https://www.youtube.com/watch?v=rlXSQcbtBgQ": {
+  "channel": "Mike Kã",
+  "title": "Sliver - Nirvana - (essai2) - (Guitar vocals cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Sliver"
+ },
+ "https://www.youtube.com/watch?v=3x9KXea2Dlc": {
+  "channel": "Mike Kã",
+  "title": "Sliver - Nirvana - (guitar vocals cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Sliver"
+ },
+ "https://www.youtube.com/watch?v=DliLNWx5oF0": {
+  "channel": "Mike Kã",
+  "title": "Sliver - Nirvana - guitar cover- cover",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Sliver"
+ },
+ "https://www.youtube.com/watch?v=l1DGd-4n-dU": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - On A Plain (guitar vocals cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "On A Plain"
+ },
+ "https://www.youtube.com/watch?v=UckJK1M721M": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - On A Plain (guitar cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "On A Plain"
+ },
+ "https://www.youtube.com/watch?v=7ef7X2oenCk": {
+  "channel": "Mike Kã",
+  "title": "All Apologies - Nirvana - Guitar cover - Cover",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "All Apologies"
+ },
+ "https://www.youtube.com/watch?v=DpvVyVnCW9E": {
+  "channel": "Mike Kã",
+  "title": "All Apologies - Nirvana - guitar vocals cover",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "All Apologies"
+ },
+ "https://www.youtube.com/watch?v=Wj_NDReP4dY": {
+  "channel": "Mike Kã",
+  "title": "Dumb - Nirvana -guitar vocal cover",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Dumb"
+ },
+ "https://www.youtube.com/watch?v=VH2QGIazo8A": {
+  "channel": "Mike Kã",
+  "title": "Dumb - Nirvana - guitar cover",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Dumb"
+ },
+ "https://www.youtube.com/watch?v=i2EmkxwWFU4": {
+  "channel": "Mike Kã",
+  "title": "Dumb - Nirvana - Backing track - In Utero",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Dumb"
  },
  "https://www.youtube.com/watch?v=D6wcv30__x4": {
   "channel": "Mike Kã",
@@ -10744,6 +12032,62 @@
   "card_artist": "Nirvana",
   "card_title": "Smells Like Teen Spirit"
  },
+ "https://www.youtube.com/watch?v=F0KWEWTUEbs": {
+  "channel": "Mike Kã",
+  "title": "Drain You - Nirvana - guitar - cover",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Drain You"
+ },
+ "https://www.youtube.com/watch?v=ytDvw-saQMc": {
+  "channel": "Mike Kã",
+  "title": "Drain You - Nirvana - guitar - cover - by Mike K",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Drain You"
+ },
+ "https://www.youtube.com/watch?v=IXSsC5AiuhQ": {
+  "channel": "Mike Kã",
+  "title": "Sappy - Nirvana - Guitar vocal - cover (by Mike K)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Sappy"
+ },
+ "https://www.youtube.com/watch?v=g4NUBXIF-W4": {
+  "channel": "Mike Kã",
+  "title": "Sappy - Nirvana - Guitar - Cover - (by Mike K)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Sappy"
+ },
+ "https://www.youtube.com/watch?v=Vu8OvT2GnOE": {
+  "channel": "Mike Kã",
+  "title": "Blew - Nirvana - guitar - cover",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Blew"
+ },
+ "https://www.youtube.com/watch?v=tElmnqsiPHQ": {
+  "channel": "Mike Kã",
+  "title": "Rape Me - Nirvana (guitar cover by Mike K)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Rape Me"
+ },
+ "https://www.youtube.com/watch?v=ZfIkcm-M_L0": {
+  "channel": "Mike Kã",
+  "title": "Something In The Way - Nirvana - (Guitar vocals cover by Mike K)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Something In The Way"
+ },
+ "https://www.youtube.com/watch?v=asV5IBtMeb0": {
+  "channel": "Mike Kã",
+  "title": "Something In The Way - Nirvana electro-acoustic guitar cover",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Something In The Way"
+ },
  "https://www.youtube.com/watch?v=-xC5zekuUPI": {
   "channel": "Mike Kã",
   "title": "Nutshell - Alice In Chains - (vocal-guitar-cover by Mike K)",
@@ -10758,12 +12102,54 @@
   "card_artist": "Alice In Chains",
   "card_title": "Nutshell"
  },
+ "https://www.youtube.com/watch?v=K_oGhUssAM4": {
+  "channel": "Mike Kã",
+  "title": "All Apologies - Nirvana - (Acoustic guitar cover by Mike K)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "All Apologies"
+ },
+ "https://www.youtube.com/watch?v=syElDTF9VcI": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Serve The Servants - ( Guitar solo ) guitar cover by Mike K",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Serve the Servants"
+ },
+ "https://www.youtube.com/watch?v=rEbAI2XMrxA": {
+  "channel": "Mike Kã",
+  "title": "Serve The Servants - Nirvana - (guitar cover by Mike K)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Serve the Servants"
+ },
+ "https://www.youtube.com/watch?v=KSVVo7LCfR8": {
+  "channel": "Mike Kã",
+  "title": "Mexican Seafood (Nirvana) - guitar cover by Mike K",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Mexican Seafood"
+ },
  "https://www.youtube.com/watch?v=X1L_1bPkvEs": {
   "channel": "Mike Kã",
   "title": "Heart Shaped Box - Nirvana - (🎸guitar cover by Mike K)",
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Heart Shaped Box"
+ },
+ "https://www.youtube.com/watch?v=TRhWzJ0GFbU": {
+  "channel": "Mike Kã",
+  "title": "Nirvana -Aneurysm - guitar cover by Mike K",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Aneurysm"
+ },
+ "https://www.youtube.com/watch?v=k9tmH0qUSow": {
+  "channel": "Mike Kã",
+  "title": "Negative Creep - Nirvana - (guitar cover by Mike K)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Negative Creep"
  },
  "https://www.youtube.com/watch?v=Tw4E2jfsK6o": {
   "channel": "Mike Kã",
@@ -10772,12 +12158,54 @@
   "card_artist": "Nirvana",
   "card_title": "Polly"
  },
+ "https://www.youtube.com/watch?v=IWSdpeT_zDM": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Rape Me - ( guitar cover by Mike K )",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Rape Me"
+ },
+ "https://www.youtube.com/watch?v=beeZ3VYIwoQ": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Drain You - ( guitar cover by Mike K )",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Drain You"
+ },
+ "https://www.youtube.com/watch?v=avEkyugSpC4": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Blew - guitar cover by Mike K",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Blew"
+ },
+ "https://www.youtube.com/watch?v=drKBVFmSzmU": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Lounge Act - ( Accoustic guitar cover by Mike K )",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Lounge Act"
+ },
+ "https://www.youtube.com/watch?v=EtSMAEBy6CI": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Dumb - ( Guitar cover by Mike K )",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Dumb"
+ },
  "https://www.youtube.com/watch?v=UFo980eV1vQ": {
   "channel": "Mike Kã",
   "title": "Nirvana - Lithium - ( guitar cover by Mike K )",
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Lithium"
+ },
+ "https://www.youtube.com/watch?v=TgU8QH0xJa0": {
+  "channel": "Mike Kã",
+  "title": "Nirvana Unplugged - Oh me - Guitar cover by Mike K",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Oh Me"
  },
  "https://www.youtube.com/watch?v=Rtu32K6mceY": {
   "channel": "Mike Kã",
@@ -10786,12 +12214,40 @@
   "card_artist": "Nirvana",
   "card_title": "Heart Shaped Box"
  },
+ "https://www.youtube.com/watch?v=WCMdQ_2pfu4": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Breed - (Guitar cover by Mike K)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
+ },
+ "https://www.youtube.com/watch?v=QLEFwvSaI7M": {
+  "channel": "Mike Kã",
+  "title": "Nirvana - Dive - (Guitar cover by Mike K)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Dive"
+ },
  "https://www.youtube.com/watch?v=j0Vp_iH9GKo": {
   "channel": "Mike Kã",
   "title": "Nirvana - About a girl - Guitar cover by Mike K",
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "About A Girl"
+ },
+ "https://www.youtube.com/watch?v=pSuC_znIuc4": {
+  "channel": "Mike Kã",
+  "title": "Nirvana Sad (Early \"Sappy\") guitar cover  by Mike K",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Sappy"
+ },
+ "https://www.youtube.com/watch?v=9-rAMDOcw_4": {
+  "channel": "Mike Kã",
+  "title": "Sappy Nirvana (Guitar cover Mike K )",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Sappy"
  },
  "https://www.youtube.com/watch?v=JyeAZXM6dmo": {
   "channel": "Ernesto Schnack",
@@ -11227,6 +12683,13 @@
   "card_artist": "Bob Marley",
   "card_title": "Three Little Birds"
  },
+ "https://www.youtube.com/watch?v=XECbjQejTu4": {
+  "channel": "Guitar Push",
+  "title": "Dumb (Nirvana) - Fingerstyle Guitar",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Dumb"
+ },
  "https://www.youtube.com/watch?v=CB0VMCAhGTU": {
   "channel": "Guitar Push",
   "title": "Billie Eilish - Happier Than Ever (Guitar Improvisation)",
@@ -11304,6 +12767,34 @@
   "card_artist": "Green Day",
   "card_title": "When I Come Around"
  },
+ "https://www.youtube.com/watch?v=YjQd6dIMFuA": {
+  "channel": "GuitarForce.Com",
+  "title": "Nirvana - Blew - Grunge Guitar Lesson (w/Tabs)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Blew"
+ },
+ "https://www.youtube.com/watch?v=aX8P-KYAbuw": {
+  "channel": "GuitarForce.Com",
+  "title": "Nirvana (Unplugged) - \"Oh Me\" - Acoustic Guitar Lesson (w/Tabs)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Oh Me"
+ },
+ "https://www.youtube.com/watch?v=M8-iFUS_i3U": {
+  "channel": "GuitarForce.Com",
+  "title": "Nirvana (Unplugged) - Lake Of Fire - Acoustic Guitar Lesson (w/Tabs)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Lake Of Fire"
+ },
+ "https://www.youtube.com/watch?v=b4IibbTN8Og": {
+  "channel": "GuitarForce.Com",
+  "title": "Nirvana - In Bloom - Alternative Rock Guitar Lesson (w/Tabs)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "In Bloom"
+ },
  "https://www.youtube.com/watch?v=0E7ZYLhoeOo": {
   "channel": "wang.elozzi",
   "title": "Smells Like Teen Spirit Guitar - Nirvana (Guitar Cover)",
@@ -11317,6 +12808,34 @@
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Lithium"
+ },
+ "https://www.youtube.com/watch?v=Z6dtiTo2Wuo": {
+  "channel": "wang.elozzi",
+  "title": "Sappy - Nirvana (Guitar Cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Sappy"
+ },
+ "https://www.youtube.com/watch?v=-baXBAFta6k": {
+  "channel": "wang.elozzi",
+  "title": "Sliver - Nirvana (Guitar Cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Sliver"
+ },
+ "https://www.youtube.com/watch?v=GNMhwGa4-3I": {
+  "channel": "wang.elozzi",
+  "title": "Breed - Nirvana (Guitar Cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
+ },
+ "https://www.youtube.com/watch?v=Q0ug2DqDMwQ": {
+  "channel": "wang.elozzi",
+  "title": "Territorial Pissings - Nirvana (Guitar Cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Territorial Pissings"
  },
  "https://www.youtube.com/watch?v=PdzR9VD9ahw": {
   "channel": "Chevans Music",
@@ -11429,6 +12948,13 @@
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Polly"
+ },
+ "https://www.youtube.com/watch?v=yHKlNT-B398": {
+  "channel": "Chevans Music",
+  "title": "Something in the Way Guitar Tutorial Nirvana Lesson | Chords + Strumming Pattern",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Something In The Way"
  },
  "https://www.youtube.com/watch?v=HyjaCWkju6Q": {
   "channel": "Chevans Music",
@@ -11661,6 +13187,13 @@
   "card_artist": "Guns N' Roses",
   "card_title": "Sweet Child O' Mine"
  },
+ "https://www.youtube.com/watch?v=oIVtjDVIqS0": {
+  "channel": "Play Along Guitar",
+  "title": "In Bloom - Nirvana - Play Along Guitar Tab and Original Track",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "In Bloom"
+ },
  "https://www.youtube.com/watch?v=Y4ges-VFbf4": {
   "channel": "Play Along Guitar",
   "title": "Black Magic Woman - Santana - Play Along Guitar - Guitar Tab and Original Song",
@@ -11738,6 +13271,13 @@
   "card_artist": "Elvis Presley",
   "card_title": "Love Me Tender"
  },
+ "https://www.youtube.com/watch?v=b4ZSX0a_ouo": {
+  "channel": "SAW",
+  "title": "Slow Tempo ‼️ All Apologies - Nirvana  | EASY Guitar Lessons TAB - Guitar Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "All Apologies"
+ },
  "https://www.youtube.com/watch?v=jwIWen291u4": {
   "channel": "SAW",
   "title": "( Backing Track ) Love Me Tender - Elvis Presley | EASY Guitar Lessons TAB - Guitar Tutorial",
@@ -11786,6 +13326,27 @@
   "match": "exact",
   "card_artist": "Linkin Park",
   "card_title": "Numb"
+ },
+ "https://www.youtube.com/watch?v=U6ig9EWT7Kk": {
+  "channel": "SAW",
+  "title": "( Backing Track ) All Apologies - Nirvana  | EASY Guitar Lessons TAB - Guitar Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "All Apologies"
+ },
+ "https://www.youtube.com/watch?v=2INSpRGu-s0": {
+  "channel": "SAW",
+  "title": "(Melody) All Apologies - Nirvana  | EASY Guitar Lessons TAB - Guitar Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "All Apologies"
+ },
+ "https://www.youtube.com/watch?v=rgxvqpY1mLo": {
+  "channel": "SAW",
+  "title": "All Apologies - Nirvana  | EASY Guitar Lessons TAB - Guitar Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "All Apologies"
  },
  "https://www.youtube.com/watch?v=ldT89yY4WF4": {
   "channel": "SAW",
@@ -13418,6 +14979,13 @@
   "card_artist": "Harry Styles",
   "card_title": "As It Was"
  },
+ "https://www.youtube.com/watch?v=xfNzBdu0fjQ": {
+  "channel": "Yellow Tabs",
+  "title": "Nirvana  - In bloom (Bass cover with Tabs)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "In Bloom"
+ },
  "https://www.youtube.com/watch?v=PachbDgRHL0": {
   "channel": "Yellow Tabs",
   "title": "Charlie Puth - Attention (Bass cover with Tabs)",
@@ -13495,6 +15063,20 @@
   "card_artist": "Bob Marley",
   "card_title": "Three Little Birds"
  },
+ "https://www.youtube.com/watch?v=fJ1Fd40Mbn4": {
+  "channel": "Guitropolis",
+  "title": "How To Play Breed by Nirvana - Guitar Tutorial (Scrolling Tabs)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
+ },
+ "https://www.youtube.com/watch?v=N1LRspQuWQA": {
+  "channel": "Guitropolis",
+  "title": "How To Play Breed by Nirvana - Bass Guitar Tutorial (Scrolling Tabs)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
+ },
  "https://www.youtube.com/watch?v=dqn6N842fuc": {
   "channel": "Guitropolis",
   "title": "How to Play The Unforgiven by Metallica - Guitar Tutorial (Scrolling Tab)",
@@ -13550,6 +15132,13 @@
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Smells Like Teen Spirit"
+ },
+ "https://www.youtube.com/watch?v=XFd3LEzIQWk": {
+  "channel": "Guitropolis",
+  "title": "How to Play The In Bloom Guitar Riff | Nirvana",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "In Bloom"
  },
  "https://www.youtube.com/watch?v=BEPwfGmWgWQ": {
   "channel": "Guitropolis",
@@ -15063,6 +16652,13 @@
   "card_artist": "Coldplay",
   "card_title": "Yellow"
  },
+ "https://www.youtube.com/watch?v=OrCLZDktqdQ": {
+  "channel": "christianvib",
+  "title": "Oh Me - Nirvana  (Unplugged) CHORDS + SOLO | Demo Christianvib",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Oh Me"
+ },
  "https://www.youtube.com/watch?v=jfjMAtnZfI8": {
   "channel": "christianvib",
   "title": "WHAT´S UP - 4 Non Blondes COVER Acoustic | Maya Burns Ft Christianvib",
@@ -15146,6 +16742,13 @@
   "match": "exact",
   "card_artist": "Coldplay",
   "card_title": "Yellow"
+ },
+ "https://www.youtube.com/watch?v=RZKd2vc5Wg0": {
+  "channel": "christianvib",
+  "title": "Something In The Way - Nirvana THE BATMAN SONG | Guitar TAB  Tutorial Cover Chirstianvib",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Something In The Way"
  },
  "https://www.youtube.com/watch?v=Vjb1x-An-L4": {
   "channel": "christianvib",
@@ -15413,6 +17016,13 @@
   "card_artist": "Blink-182",
   "card_title": "Adam's Song"
  },
+ "https://www.youtube.com/watch?v=MxkB1ZcPwk4": {
+  "channel": "christianvib",
+  "title": "Como tocar In Bloom de NIRVANA En Guitarra | Tutorial Christianvib",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "In Bloom"
+ },
  "https://www.youtube.com/watch?v=3ukk8ctEETU": {
   "channel": "christianvib",
   "title": "Como tocar Enter Sandman METALLICA en UKULELE Super Facil Principiantes | Christianvib",
@@ -15461,6 +17071,13 @@
   "match": "exact",
   "card_artist": "The Police",
   "card_title": "Every Breath You Take"
+ },
+ "https://www.youtube.com/watch?v=MqsWCTzXbQQ": {
+  "channel": "christianvib",
+  "title": "Como tocar Dumb de NIRVANA en Guitarra Acustica (HD) Tutorial COMPLETO",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Dumb"
  },
  "https://www.youtube.com/watch?v=cU9c7W96QZA": {
   "channel": "christianvib",
@@ -15546,6 +17163,13 @@
   "card_artist": "Coldplay",
   "card_title": "Green Eyes"
  },
+ "https://www.youtube.com/watch?v=KFdYLh5aEnA": {
+  "channel": "christianvib",
+  "title": "Cómo tocar \"All Apologies\" de Nirvana en guitarra Acústica (HD) Tutorial - Christianvib",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "All Apologies"
+ },
  "https://www.youtube.com/watch?v=VXA_t1DpYco": {
   "channel": "christianvib",
   "title": "Cómo tocar \"Like a Stone\" de Audioslave en Guitarra Acústica (HD) Tutorial - Christianvib",
@@ -15566,6 +17190,13 @@
   "match": "exact",
   "card_artist": "The Rolling Stones",
   "card_title": "Paint It Black"
+ },
+ "https://www.youtube.com/watch?v=QIwrmE3pOJU": {
+  "channel": "christianvib",
+  "title": "Cómo tocar \"Something in the Way\" de Nirvana en Guitarra Acústica (HD) Tutorial - Christianvib",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Something In The Way"
  },
  "https://www.youtube.com/watch?v=-iaNyB23xIA": {
   "channel": "christianvib",
@@ -15643,6 +17274,13 @@
   "match": "exact",
   "card_artist": "Slipknot",
   "card_title": "Snuff"
+ },
+ "https://www.youtube.com/watch?v=hgT7a6ocXQY": {
+  "channel": "christianvib",
+  "title": "Cómo tocar \"Rape Me\" de Nirvana en Guitarra Acústica- (HD) Tutorial - Christianvib",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Rape Me"
  },
  "https://www.youtube.com/watch?v=FIV4wKRDyOk": {
   "channel": "christianvib",
@@ -17317,6 +18955,13 @@
   "card_artist": "Nirvana",
   "card_title": "Come As You Are"
  },
+ "https://www.youtube.com/watch?v=LuzKmWjnymw": {
+  "channel": "ike",
+  "title": "Something In The Way - Nirvana Guitar Cover with Tab",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Something In The Way"
+ },
  "https://www.youtube.com/watch?v=XmJm_QW0yG0": {
   "channel": "ike",
   "title": "About A Girl Nirvana Guitar Cover with Tab",
@@ -17435,6 +19080,13 @@
   "match": "exact",
   "card_artist": "Oasis",
   "card_title": "Roll With It"
+ },
+ "https://www.youtube.com/watch?v=ntfVIO6hu6w": {
+  "channel": "ike",
+  "title": "All Apologies - Nirvana Guitar Tab",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "All Apologies"
  },
  "https://www.youtube.com/watch?v=phIlpIJcuDg": {
   "channel": "ike",
@@ -17709,6 +19361,13 @@
   "card_artist": "Blink-182",
   "card_title": "What's My Age Again"
  },
+ "https://www.youtube.com/watch?v=EwSUjEyTnl8": {
+  "channel": "Marty Music",
+  "title": "Nirvana Rape Me Guitar Lesson + Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Rape Me"
+ },
  "https://www.youtube.com/watch?v=YBr0jNX4Ndo": {
   "channel": "Marty Music",
   "title": "Audioslave Like a Stone Guitar Lesson + Tutorial",
@@ -17877,6 +19536,13 @@
   "card_artist": "John Mayer",
   "card_title": "Carry Me Away"
  },
+ "https://www.youtube.com/watch?v=0LjFnSIYo44": {
+  "channel": "Marty Music",
+  "title": "How to Play Nirvana You Know You're Right - Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "You Know You're Right"
+ },
  "https://www.youtube.com/watch?v=GxzqvzrVE8g": {
   "channel": "Marty Music",
   "title": "How to Play Hey Jealousy by Gin Blossoms Guitar Lesson",
@@ -17932,6 +19598,13 @@
   "match": "exact",
   "card_artist": "And Dry Radiohead",
   "card_title": "High"
+ },
+ "https://www.youtube.com/watch?v=v4RnNlXv0fE": {
+  "channel": "Marty Music",
+  "title": "Nirvana School Guitar Lesson + Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "School"
  },
  "https://www.youtube.com/watch?v=w2tar7HyNi0": {
   "channel": "Marty Music",
@@ -18269,6 +19942,13 @@
   "card_artist": "Queen",
   "card_title": "Crazy Little Thing Called Love"
  },
+ "https://www.youtube.com/watch?v=sTptUmwHBtI": {
+  "channel": "Marty Music",
+  "title": "How to Play Nirvana \"Something in the Way\" Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Something In The Way"
+ },
  "https://www.youtube.com/watch?v=4IOGmNIHhK8": {
   "channel": "Marty Music",
   "title": "Green Day - Holiday  - Guitar Lesson (With Solo)",
@@ -18283,6 +19963,13 @@
   "card_artist": "Billie Eilish",
   "card_title": "Come Out And Play"
  },
+ "https://www.youtube.com/watch?v=ZfYQx3eFta4": {
+  "channel": "Marty Music",
+  "title": "Nirvana - On a Plain - Guitar Lesson, How to Play",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "On A Plain"
+ },
  "https://www.youtube.com/watch?v=dKnE-BVjN1k": {
   "channel": "Marty Music",
   "title": "Metallica - Nothing Else Matters - Part 3 - Guitar Lesson",
@@ -18296,6 +19983,13 @@
   "match": "exact",
   "card_artist": "Green Day",
   "card_title": "When I Come Around"
+ },
+ "https://www.youtube.com/watch?v=Z9LJqtc-RQw": {
+  "channel": "Marty Music",
+  "title": "Nirvana \"All Apologies\" Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "All Apologies"
  },
  "https://www.youtube.com/watch?v=sBC9vHxhw_o": {
   "channel": "Marty Music",
@@ -18317,6 +20011,13 @@
   "match": "exact",
   "card_artist": "Queen",
   "card_title": "Bohemian Rhapsody"
+ },
+ "https://www.youtube.com/watch?v=TClFM-9Y7pA": {
+  "channel": "Marty Music",
+  "title": "Guitar Lesson For Nirvana \"Stay Away\" - Nirvana Guitar Lessons",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Stay Away"
  },
  "https://www.youtube.com/watch?v=yfCbHZ1arB0": {
   "channel": "Marty Music",
@@ -18360,12 +20061,26 @@
   "card_artist": "Eric Clapton",
   "card_title": "Wonderful Tonight"
  },
+ "https://www.youtube.com/watch?v=V1xVn5Iwxpg": {
+  "channel": "Marty Music",
+  "title": "How to Play \"Lounge Act\" by Nirvana on Guitar - Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Lounge Act"
+ },
  "https://www.youtube.com/watch?v=UPVV_-irFFk": {
   "channel": "Marty Music",
   "title": "How to Play \"Ring of Fire\" by Johnny Cash (Easy Acoustic)",
   "match": "exact",
   "card_artist": "Johnny Cash",
   "card_title": "Ring Of Fire"
+ },
+ "https://www.youtube.com/watch?v=1fRIpVLsMIk": {
+  "channel": "Marty Music",
+  "title": "How to Play \"Breed\" By Nirvana on Guitar",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
  },
  "https://www.youtube.com/watch?v=zx3Tv5uBAaE": {
   "channel": "Marty Music",
@@ -18401,6 +20116,13 @@
   "match": "exact",
   "card_artist": "Boston",
   "card_title": "More Than A Feeling"
+ },
+ "https://www.youtube.com/watch?v=crKNBAX4XUQ": {
+  "channel": "Marty Music",
+  "title": "Nirvana \"Drain You\" Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Drain You"
  },
  "https://www.youtube.com/watch?v=iS9kWyI1dxw": {
   "channel": "Marty Music",
@@ -18444,6 +20166,20 @@
   "card_artist": "Nirvana",
   "card_title": "About A Girl"
  },
+ "https://www.youtube.com/watch?v=sxvoAR5Mzrg": {
+  "channel": "Marty Music",
+  "title": "How to Play \"Dumb\" by Nirvana on guitar - Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Dumb"
+ },
+ "https://www.youtube.com/watch?v=DZT0XbDHZsk": {
+  "channel": "Marty Music",
+  "title": "How to Play \"Territorial Pissings\" by Nirvana on Guitar - Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Territorial Pissings"
+ },
  "https://www.youtube.com/watch?v=4fqm5OuONaE": {
   "channel": "Marty Music",
   "title": "Red Hot Chili Peppers \"Can't Stop\" Guitar Lesson",
@@ -18485,6 +20221,13 @@
   "match": "exact",
   "card_artist": "Pearl Jam",
   "card_title": "Last Kiss"
+ },
+ "https://www.youtube.com/watch?v=_w1mAfYk_Us": {
+  "channel": "Marty Music",
+  "title": "Nirvana - Lake of Fire - Acoustic Guitar Lesson - Meat Puppets - Nirvana Unplugged",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Lake Of Fire"
  },
  "https://www.youtube.com/watch?v=srljYIyzl5I": {
   "channel": "Marty Music",
@@ -18535,12 +20278,26 @@
   "card_artist": "R.E.M.",
   "card_title": "Losing My Religion"
  },
+ "https://www.youtube.com/watch?v=vj9Kg9eW-WA": {
+  "channel": "Marty Music",
+  "title": "Nirvana  Serve the Servants Guitar Lesson + Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Serve the Servants"
+ },
  "https://www.youtube.com/watch?v=1vdMUhTRQMo": {
   "channel": "Marty Music",
   "title": "George Michael Careless Whisper Guitar Lesson + Tutorial",
   "match": "exact",
   "card_artist": "George Michael",
   "card_title": "Careless Whisper"
+ },
+ "https://www.youtube.com/watch?v=QUFMzG3xtcI": {
+  "channel": "Marty Music",
+  "title": "Nirvana - In Bloom - How to Play on guitar - Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "In Bloom"
  },
  "https://www.youtube.com/watch?v=YUw1eQUArTc": {
   "channel": "Marty Music",
@@ -19074,6 +20831,13 @@
   "card_artist": "Harry Styles",
   "card_title": "As It Was"
  },
+ "https://www.youtube.com/watch?v=wsOB7xb1ZjE": {
+  "channel": "Easy Guitar Tabs Tutorial ",
+  "title": "The Batman (2022) - Something in the Way (Nirvana) (Easy Guitar Tabs Tutorial)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Something In The Way"
+ },
  "https://www.youtube.com/watch?v=-MMnlT1UZfk": {
   "channel": "Easy Guitar Tabs Tutorial ",
   "title": "Justin Bieber, Benny Blanco - Lonely (Easy Guitar Tabs Tutorial)",
@@ -19459,6 +21223,13 @@
   "card_artist": "America",
   "card_title": "Ventura Highway"
  },
+ "https://www.youtube.com/watch?v=CxVaRNEYeVo": {
+  "channel": "Romain CNC",
+  "title": "Nirvana - Territorial Pissings (Guitar tabs)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Territorial Pissings"
+ },
  "https://www.youtube.com/watch?v=3CYGvUEnuHg": {
   "channel": "Romain CNC",
   "title": "Nirvana - About a Girl (Guitar tabs)",
@@ -19472,6 +21243,13 @@
   "match": "exact",
   "card_artist": "The Smashing Pumpkins",
   "card_title": "1979"
+ },
+ "https://www.youtube.com/watch?v=lJqZhRlFjlk": {
+  "channel": "Romain CNC",
+  "title": "Nirvana - Breed (Guitar tabs)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
  },
  "https://www.youtube.com/watch?v=atm0RWn0wks": {
   "channel": "Romain CNC",
@@ -19500,6 +21278,20 @@
   "match": "exact",
   "card_artist": "Chris Isaak",
   "card_title": "Wicked Game"
+ },
+ "https://www.youtube.com/watch?v=Fvn4GoAEqhA": {
+  "channel": "Romain CNC",
+  "title": "Rape Me - Nirvana (with tab - guitar cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Rape Me"
+ },
+ "https://www.youtube.com/watch?v=c2g5zfDW5Jg": {
+  "channel": "Romain CNC",
+  "title": "Rape me - Nirvana (backing track - drums and bass only)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Rape Me"
  },
  "https://www.youtube.com/watch?v=jrMRQLVc56g": {
   "channel": "Romain CNC",
@@ -19648,6 +21440,13 @@
   "card_artist": "Nirvana",
   "card_title": "Lithium"
  },
+ "https://www.youtube.com/watch?v=dWim9V7ETAM": {
+  "channel": "Coverine",
+  "title": "Nirvana - Breed Bass Cover (Tabs)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
+ },
  "https://www.youtube.com/watch?v=5FgsW-YX-N0": {
   "channel": "Coverine",
   "title": "Nirvana - Heart-Shaped Box Bass Cover (Tabs)",
@@ -19696,6 +21495,13 @@
   "match": "exact",
   "card_artist": "Linkin Park",
   "card_title": "Crawling"
+ },
+ "https://www.youtube.com/watch?v=3XOFd0hvyXw": {
+  "channel": "Coverine",
+  "title": "Nirvana - Rape Me Bass Cover (Tabs)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Rape Me"
  },
  "https://www.youtube.com/watch?v=lVs8oVQ3cqc": {
   "channel": "Coverine",
@@ -19935,6 +21741,48 @@
   "card_artist": "AC/DC",
   "card_title": "Back in Black"
  },
+ "https://www.youtube.com/watch?v=MhaR9PdP33c": {
+  "channel": "DadRock TABS",
+  "title": "On A Plain - Nirvana - Guitar + Bass TABS Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "On A Plain"
+ },
+ "https://www.youtube.com/watch?v=NY7KVROFiSA": {
+  "channel": "DadRock TABS",
+  "title": "Something In The Way - Nirvana - Guitar + Bass TABS Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Something In The Way"
+ },
+ "https://www.youtube.com/watch?v=ShtMagFkIu8": {
+  "channel": "DadRock TABS",
+  "title": "Stay Away - Nirvana - Guitar + Bass TABS Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Stay Away"
+ },
+ "https://www.youtube.com/watch?v=yjhVJWAz9x4": {
+  "channel": "DadRock TABS",
+  "title": "Lounge Act - Nirvana - Guitar + Bass TABS Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Lounge Act"
+ },
+ "https://www.youtube.com/watch?v=StdUYZ-1c7Q": {
+  "channel": "DadRock TABS",
+  "title": "Drain You - Nirvana - Guitar + Bass TABS Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Drain You"
+ },
+ "https://www.youtube.com/watch?v=QE25ZX5Rp0A": {
+  "channel": "DadRock TABS",
+  "title": "Territorial Pissings - Nirvana - Guitar + Bass TABS Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Territorial Pissings"
+ },
  "https://www.youtube.com/watch?v=a9XDZvIpmuU": {
   "channel": "DadRock TABS",
   "title": "Lithium - Nirvana - Guitar + Bass TABS Lesson",
@@ -19956,6 +21804,20 @@
   "card_artist": "Nirvana",
   "card_title": "Come As You Are"
  },
+ "https://www.youtube.com/watch?v=ZiKC_DFw7gg": {
+  "channel": "DadRock TABS",
+  "title": "Breed - Nirvana - Guitar + Bass TABS Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
+ },
+ "https://www.youtube.com/watch?v=mZY5NgjFFcs": {
+  "channel": "DadRock TABS",
+  "title": "In Bloom - Nirvana - Guitar + Bass TABS Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "In Bloom"
+ },
  "https://www.youtube.com/watch?v=p8lu5-nzOeE": {
   "channel": "DadRock TABS",
   "title": "Smells Like Teen Spirit - Nirvana - Guitar + Bass TABS Lesson",
@@ -19963,12 +21825,33 @@
   "card_artist": "Nirvana",
   "card_title": "Smells Like Teen Spirit"
  },
+ "https://www.youtube.com/watch?v=tq4tYevFOuQ": {
+  "channel": "DadRock TABS",
+  "title": "Negative Creep - Nirvana - Guitar + Bass TABS Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Negative Creep"
+ },
+ "https://www.youtube.com/watch?v=z_img24RqsA": {
+  "channel": "DadRock TABS",
+  "title": "School - Nirvana - Guitar + Bass TABS Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "School"
+ },
  "https://www.youtube.com/watch?v=JZXLJ221D-A": {
   "channel": "DadRock TABS",
   "title": "About A Girl - Nirvana - Guitar + Bass TABS Lesson",
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "About A Girl"
+ },
+ "https://www.youtube.com/watch?v=CpzP8jMoidA": {
+  "channel": "DadRock TABS",
+  "title": "Blew - Nirvana - Guitar + Bass TABS Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Blew"
  },
  "https://www.youtube.com/watch?v=tz3kaJIpj0E": {
   "channel": "DadRock TABS",
@@ -20032,6 +21915,13 @@
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Heart Shaped Box"
+ },
+ "https://www.youtube.com/watch?v=Q3B-HWip-8g": {
+  "channel": "DadRock TABS",
+  "title": "All Apologies - Nirvana - Guitar + Bass TABS Lesson",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "All Apologies"
  },
  "https://www.youtube.com/watch?v=IOmQ12OYa7I": {
   "channel": "DadRock TABS",
@@ -20222,12 +22112,26 @@
   "card_artist": "Rage Against The Machine",
   "card_title": "Killing In The Name"
  },
+ "https://www.youtube.com/watch?v=atG0jz26lJ4": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - Lounge Act (Demo) [Guitar Cover + Amp & Pedal Settings]",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Lounge Act"
+ },
  "https://www.youtube.com/watch?v=EDirZ0oSCU4": {
   "channel": "Jacopo Stella | Nirvana Legacy",
   "title": "Recreating Nirvana Guitar Tone: Smells Like Teen Spirit | Saturday Night Live, 1992",
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Smells Like Teen Spirit"
+ },
+ "https://www.youtube.com/watch?v=55kPFAdDRbI": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - Territorial Pissings [Guitar Cover + Amp & Pedal Settings]",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Territorial Pissings"
  },
  "https://www.youtube.com/watch?v=yoYKEqY9Dr8": {
   "channel": "Jacopo Stella | Nirvana Legacy",
@@ -20236,6 +22140,20 @@
   "card_artist": "Nirvana",
   "card_title": "Polly"
  },
+ "https://www.youtube.com/watch?v=VZH4oap94O8": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "How to play DIVE by NIRVANA (Easy Guitar TAB)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Dive"
+ },
+ "https://www.youtube.com/watch?v=8LQ14qATV3E": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "How to play BREED by NIRVANA (Easy Guitar TAB)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
+ },
  "https://www.youtube.com/watch?v=1uIQ0JoH1dc": {
   "channel": "Jacopo Stella | Nirvana Legacy",
   "title": "NIRVANA - (New Wave) Polly | Guitar Cover + Amp & Pedal Setting",
@@ -20243,12 +22161,61 @@
   "card_artist": "Nirvana",
   "card_title": "Polly"
  },
+ "https://www.youtube.com/watch?v=u_yHbhVpzw0": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "How to play RAPE ME by NIRVANA (Easy Guitar TAB)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Rape Me"
+ },
+ "https://www.youtube.com/watch?v=2zAa6w4jdKo": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "How to play ALL APOLOGIES by NIRVANA (Easy Guitar TAB)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "All Apologies"
+ },
+ "https://www.youtube.com/watch?v=h38BPbV-VwY": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - Breed | Guitar Cover + Amp & Pedal Setting",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
+ },
+ "https://www.youtube.com/watch?v=mEzvB6Ss5tw": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "How to play SAPPY by NIRVANA (Easy Guitar TAB)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Sappy"
+ },
+ "https://www.youtube.com/watch?v=VlOXH3z_scw": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - Sliver | Guitar Cover + Amp & Pedal Setting",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Sliver"
+ },
+ "https://www.youtube.com/watch?v=BDQzAQqfInc": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - Aneurysm (B-side) | Guitar Backing Track",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Aneurysm"
+ },
  "https://www.youtube.com/watch?v=et39eMosen4": {
   "channel": "Jacopo Stella | Nirvana Legacy",
   "title": "Nirvana - Polly (1989) | Guitar Backing Track",
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Polly"
+ },
+ "https://www.youtube.com/watch?v=riHt0Ear5WU": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - Mexican Seafood | Guitar Cover + Amp & Pedal Setting",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Mexican Seafood"
  },
  "https://www.youtube.com/watch?v=u9brdMYCBds": {
   "channel": "Jacopo Stella | Nirvana Legacy",
@@ -20271,12 +22238,68 @@
   "card_artist": "Nirvana",
   "card_title": "About A Girl"
  },
+ "https://www.youtube.com/watch?v=MGfPrt7L_Oc": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - All Apologies | Guitar Cover + Amp & Pedal Setting",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "All Apologies"
+ },
+ "https://www.youtube.com/watch?v=Xd91qyg5hrM": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "How to play DUMB by NIRVANA (Easy Guitar TAB)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Dumb"
+ },
+ "https://www.youtube.com/watch?v=ruulIeHHxdk": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - All Apologies | Guitar Backing Track",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "All Apologies"
+ },
  "https://www.youtube.com/watch?v=3KRWz8o1dmc": {
   "channel": "Jacopo Stella | Nirvana Legacy",
   "title": "HEART-SHAPED BOX by Nirvana w/ BIG MUFF Distortion | Community Requests #01",
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Heart Shaped Box"
+ },
+ "https://www.youtube.com/watch?v=DejA3gskYEY": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - On A Plain | Guitar Cover + Amp & Pedal Setting",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "On A Plain"
+ },
+ "https://www.youtube.com/watch?v=MiKCWMa4l1I": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - Dumb | Guitar Backing Track",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Dumb"
+ },
+ "https://www.youtube.com/watch?v=E3lL9vPIskk": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "How To Play DIVE by Nirvana | Guitar Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Dive"
+ },
+ "https://www.youtube.com/watch?v=9W9pau9nxCs": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "How To Play SAPPY by Nirvana | Guitar Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Sappy"
+ },
+ "https://www.youtube.com/watch?v=mS9REs3O9Ro": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - Rape Me | Guitar Backing Track",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Rape Me"
  },
  "https://www.youtube.com/watch?v=irz2-I1_3VE": {
   "channel": "Jacopo Stella | Nirvana Legacy",
@@ -20292,6 +22315,20 @@
   "card_artist": "Nirvana",
   "card_title": "Heart Shaped Box"
  },
+ "https://www.youtube.com/watch?v=bu9uslVCB2Y": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "How To Play SOMETHING IN THE WAY by Nirvana | Guitar Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Something In The Way"
+ },
+ "https://www.youtube.com/watch?v=DOT0UWwsEp8": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - Scentless Apprentice | Guitar Backing Track",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Scentless Apprentice"
+ },
  "https://www.youtube.com/watch?v=fZ4U5ViYbLM": {
   "channel": "Jacopo Stella | Nirvana Legacy",
   "title": "How To Play ABOUT A GIRL by Nirvana | Guitar Tutorial",
@@ -20299,12 +22336,68 @@
   "card_artist": "Nirvana",
   "card_title": "About A Girl"
  },
+ "https://www.youtube.com/watch?v=jR-AUGiyy9A": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - Serve The Servants | Guitar Backing Track",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Serve the Servants"
+ },
+ "https://www.youtube.com/watch?v=-cAQ5gaTahk": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "How To Play BLEW by Nirvana | Guitar Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Blew"
+ },
+ "https://www.youtube.com/watch?v=deouhZxOYTQ": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - Aneurysm | Guitar Backing Track",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Aneurysm"
+ },
+ "https://www.youtube.com/watch?v=RdSGBaiRkuE": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - Dive | Guitar Cover + Amp & Pedal Setting",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Dive"
+ },
+ "https://www.youtube.com/watch?v=0y-uX1GUbrQ": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - Mexican Seafood | Guitar Backing Track",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Mexican Seafood"
+ },
+ "https://www.youtube.com/watch?v=VE9Mjt7eAck": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "How To Play ANEURYSM (B-SIDE) by Nirvana | Guitar Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Aneurysm"
+ },
+ "https://www.youtube.com/watch?v=xuixcYb2SuY": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - Sappy | Guitar Cover + Amp & Pedal Setting",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Sappy"
+ },
  "https://www.youtube.com/watch?v=Cf92nyLHwP8": {
   "channel": "Jacopo Stella | Nirvana Legacy",
   "title": "Nirvana - (New Wave) Polly | Guitar Backing Track",
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Polly"
+ },
+ "https://www.youtube.com/watch?v=ZQQqbI9LXcU": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - Blew | Guitar Cover + Amp & Pedal Setting",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Blew"
  },
  "https://www.youtube.com/watch?v=fjB5r73xUNk": {
   "channel": "Jacopo Stella | Nirvana Legacy",
@@ -20320,12 +22413,89 @@
   "card_artist": "Nirvana",
   "card_title": "Come As You Are"
  },
+ "https://www.youtube.com/watch?v=62SkGh_jn28": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - Sliver | Guitar Backing Track",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Sliver"
+ },
  "https://www.youtube.com/watch?v=OMFYFTm9h5Q": {
   "channel": "Jacopo Stella | Nirvana Legacy",
   "title": "NIRVANA - About A Girl | Guitar Cover + Amp & Pedal Setting",
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "About A Girl"
+ },
+ "https://www.youtube.com/watch?v=n16dY4_in2A": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - Dive | Guitar Backing Track",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Dive"
+ },
+ "https://www.youtube.com/watch?v=WKRZfKV2KEI": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - Aneurysm (B-Side)  | Guitar Cover + Amp & Pedal Setting",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Aneurysm"
+ },
+ "https://www.youtube.com/watch?v=WUwjAGQrN_4": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - Something In The Way | Guitar Backing Track",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Something In The Way"
+ },
+ "https://www.youtube.com/watch?v=4MsuxQdExos": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - On A Plain | Guitar Backing Track",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "On A Plain"
+ },
+ "https://www.youtube.com/watch?v=XP1q89NGKYk": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "How To Play DUMB by Nirvana | Guitar Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Dumb"
+ },
+ "https://www.youtube.com/watch?v=hH4w8SZlwi8": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - Stay Away | Guitar Backing Track",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Stay Away"
+ },
+ "https://www.youtube.com/watch?v=XruGkGjuiOU": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - Lounge Act | Guitar Backing Track",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Lounge Act"
+ },
+ "https://www.youtube.com/watch?v=Tg67nEGU7t4": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - Drain You | Guitar Backing Track",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Drain You"
+ },
+ "https://www.youtube.com/watch?v=yMAYrOfpJtw": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - Territorial Pissings | Guitar Backing Track",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Territorial Pissings"
+ },
+ "https://www.youtube.com/watch?v=w3nDIiS3d5k": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - Something In The Way | Guitar Cover",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Something In The Way"
  },
  "https://www.youtube.com/watch?v=AZxu2AclpfU": {
   "channel": "Jacopo Stella | Nirvana Legacy",
@@ -20334,6 +22504,20 @@
   "card_artist": "Nirvana",
   "card_title": "Polly"
  },
+ "https://www.youtube.com/watch?v=RVnAqE5Pn8M": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - Dumb | Guitar Cover",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Dumb"
+ },
+ "https://www.youtube.com/watch?v=GSUbyTkAKm8": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "How To Play SCHOOL by Nirvana | Guitar Tutorial",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "School"
+ },
  "https://www.youtube.com/watch?v=7p68ieribFI": {
   "channel": "Jacopo Stella | Nirvana Legacy",
   "title": "Nirvana - Lithium | Guitar Backing Track",
@@ -20341,12 +22525,40 @@
   "card_artist": "Nirvana",
   "card_title": "Lithium"
  },
+ "https://www.youtube.com/watch?v=kUxxwXn7Cv8": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - Rape Me (Demo) - Nirvana | Guitar Cover",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Rape Me"
+ },
+ "https://www.youtube.com/watch?v=hTTzZkIXR5g": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - Breed | Guitar Backing Track",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
+ },
  "https://www.youtube.com/watch?v=k5hg9tjiI8I": {
   "channel": "Jacopo Stella | Nirvana Legacy",
   "title": "Nirvana - Come As You Are | Guitar Backing Track",
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Come As You Are"
+ },
+ "https://www.youtube.com/watch?v=F1YUmROlJo0": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - In Bloom | Guitar Backing Track",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "In Bloom"
+ },
+ "https://www.youtube.com/watch?v=MzIr9DvfcpE": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - In Bloom | Guitar Cover",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "In Bloom"
  },
  "https://www.youtube.com/watch?v=AzylB_MDsPo": {
   "channel": "Jacopo Stella | Nirvana Legacy",
@@ -20362,12 +22574,54 @@
   "card_artist": "Nirvana",
   "card_title": "Come As You Are"
  },
+ "https://www.youtube.com/watch?v=d0F0nByam3k": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - Negative Creep | Guitar Backing Track",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Negative Creep"
+ },
+ "https://www.youtube.com/watch?v=yckLe9TUumo": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - School | Guitar Backing Track",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "School"
+ },
  "https://www.youtube.com/watch?v=AGBGoA1p15k": {
   "channel": "Jacopo Stella | Nirvana Legacy",
   "title": "Nirvana - About A Girl | Guitar Backing Track",
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "About A Girl"
+ },
+ "https://www.youtube.com/watch?v=2oWEoyIQwNM": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - Sappy (Live U4, Vienna 1989) | Guitar Cover",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Sappy"
+ },
+ "https://www.youtube.com/watch?v=u0ANJ9rLqDA": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - Blew | Guitar Backing Track",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Blew"
+ },
+ "https://www.youtube.com/watch?v=wAQ-K4FLdeQ": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - Something In The Way (Live At The BBC) | Guitar Cover",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Something In The Way"
+ },
+ "https://www.youtube.com/watch?v=ZUCOxyT23Ig": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - Drain You | Guitar Cover",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Drain You"
  },
  "https://www.youtube.com/watch?v=io9rS-UVMMM": {
   "channel": "Jacopo Stella | Nirvana Legacy",
@@ -20376,12 +22630,75 @@
   "card_artist": "Nirvana",
   "card_title": "Lithium"
  },
+ "https://www.youtube.com/watch?v=xtD0Y698TpY": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - School | Guitar Cover",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "School"
+ },
+ "https://www.youtube.com/watch?v=hJqfbESH4AU": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - Negative Creep | Guitar Cover w/ BLEACH by @JPTRFX",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Negative Creep"
+ },
+ "https://www.youtube.com/watch?v=WfgfbEP4EV0": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - Stay Away (Guitar Cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Stay Away"
+ },
+ "https://www.youtube.com/watch?v=oFVRtKpJr04": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - You Know You're Right (Guitar Cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "You Know You're Right"
+ },
+ "https://www.youtube.com/watch?v=JPzfKcy0ndc": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - Serve The Servants (Guitar Cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Serve the Servants"
+ },
+ "https://www.youtube.com/watch?v=mocPaOuWMYY": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - Scentless Apprentice (Guitar Cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Scentless Apprentice"
+ },
  "https://www.youtube.com/watch?v=c7QXaF2emn4": {
   "channel": "Jacopo Stella | Nirvana Legacy",
   "title": "Nirvana - Polly (Live At The Paramount, Seattle / 1991) | Guitar Cover",
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Polly"
+ },
+ "https://www.youtube.com/watch?v=PntfBdcwZhs": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - On A Plain (Live At The Paramount, Seattle / 1991) | Guitar Cover",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "On A Plain"
+ },
+ "https://www.youtube.com/watch?v=bXN3GcH8iG0": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - Blew (Live At The Paramount, Seattle / 1991) | Guitar Cover",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Blew"
+ },
+ "https://www.youtube.com/watch?v=8V_LF-dbfsI": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - Negative Creep (Live At The Paramount, Seattle / 1991) | Guitar Cover",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Negative Creep"
  },
  "https://www.youtube.com/watch?v=e2xyl-8GJco": {
   "channel": "Jacopo Stella | Nirvana Legacy",
@@ -20390,6 +22707,13 @@
   "card_artist": "Nirvana",
   "card_title": "Smells Like Teen Spirit"
  },
+ "https://www.youtube.com/watch?v=dYOvsLc19Hg": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - Aneurysm (Live At The Paramount, Seattle / 1991) | Guitar Cover",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Aneurysm"
+ },
  "https://www.youtube.com/watch?v=HZUL5umXmVM": {
   "channel": "Jacopo Stella | Nirvana Legacy",
   "title": "Nirvana - About A Girl (Live At The Paramount, Seattle / 1991) | Guitar Cover",
@@ -20397,12 +22721,40 @@
   "card_artist": "Nirvana",
   "card_title": "About A Girl"
  },
+ "https://www.youtube.com/watch?v=IQDRWCqRwkE": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - School (Live At The Paramount, Seattle / 1991) | Guitar Cover",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "School"
+ },
  "https://www.youtube.com/watch?v=b_8zxLBZqBk": {
   "channel": "Jacopo Stella | Nirvana Legacy",
   "title": "Nirvana - Lithium (Live At The Paramount, Seattle / 1991) | Guitar Cover",
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Lithium"
+ },
+ "https://www.youtube.com/watch?v=ipn4mOrZmIs": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - Drain You (Live At The Paramount, Seattle / 1991) | Guitar Cover",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Drain You"
+ },
+ "https://www.youtube.com/watch?v=cFlMjrry1zw": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - Breed (Guitar Cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Breed"
+ },
+ "https://www.youtube.com/watch?v=cRjANJys8Mw": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "Nirvana - Sliver (Guitar Cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Sliver"
  },
  "https://www.youtube.com/watch?v=AzHfgdQWP18": {
   "channel": "Jacopo Stella | Nirvana Legacy",
@@ -20418,12 +22770,61 @@
   "card_artist": "Nirvana",
   "card_title": "Heart Shaped Box"
  },
+ "https://www.youtube.com/watch?v=rD2dPLnGHno": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - All Apologies (Guitar Cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "All Apologies"
+ },
+ "https://www.youtube.com/watch?v=vwWSvy4BHzU": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - Rape Me (Guitar Cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Rape Me"
+ },
+ "https://www.youtube.com/watch?v=-v0wvOyNbKI": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - Dumb (Guitar Cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Dumb"
+ },
+ "https://www.youtube.com/watch?v=QvXGRwC1rjU": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - Territorial Pissings (Guitar Cover) | Nevermind 30th Anniversary",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Territorial Pissings"
+ },
  "https://www.youtube.com/watch?v=PcQeKL9Ckk0": {
   "channel": "Jacopo Stella | Nirvana Legacy",
   "title": "NIRVANA - About A Girl (Guitar Cover)",
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "About A Girl"
+ },
+ "https://www.youtube.com/watch?v=nRtYdz2I9d0": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - On A Plain (Guitar Cover) | Nevermind 30th Anniversary",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "On A Plain"
+ },
+ "https://www.youtube.com/watch?v=vlwiYVdJayk": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - In Bloom (Guitar Cover) | Nevermind 30th Anniversary",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "In Bloom"
+ },
+ "https://www.youtube.com/watch?v=a1dUrgEWkw8": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - Sappy (Guitar Cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Sappy"
  },
  "https://www.youtube.com/watch?v=GutC79_I7eo": {
   "channel": "Jacopo Stella | Nirvana Legacy",
@@ -20439,11 +22840,32 @@
   "card_artist": "Nirvana",
   "card_title": "Come As You Are"
  },
+ "https://www.youtube.com/watch?v=fO5R4Vr0k_o": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - Drain You (Guitar Cover) | Nevermind 30th Anniversary",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Drain You"
+ },
  "https://www.youtube.com/watch?v=qh0HgLQK688": {
   "channel": "Jacopo Stella | Nirvana Legacy",
   "title": "NIRVANA - Smells Like Teen Spirit (Guitar Cover) | Nevermind 30th Anniversary",
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Smells Like Teen Spirit"
+ },
+ "https://www.youtube.com/watch?v=Sz-zKXPuA3Y": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - Lounge Act (Guitar Cover) | Nevermind 30th Anniversary",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Lounge Act"
+ },
+ "https://www.youtube.com/watch?v=XKk3BtZtN18": {
+  "channel": "Jacopo Stella | Nirvana Legacy",
+  "title": "NIRVANA - Dive (Guitar Cover)",
+  "match": "exact",
+  "card_artist": "Nirvana",
+  "card_title": "Dive"
  }
 }

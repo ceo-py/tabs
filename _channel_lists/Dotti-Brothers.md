@@ -7,7 +7,7 @@
 | # | Видео | Флагове | Карта |
 |---|---|---|---|
 | 1 | [Limp Bizkit - My Way \| Bass Cover (+ Tab) \| Cesar Dotti #basscover #bassplayer](https://www.youtube.com/watch?v=s0F7JJQ5dCc) | TAB METAL BASS COVER | — |
-| 2 | [【NIRVANA】[ In Bloom ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=pDWLkvrMSlQ) | TAB GRUNGE ALT COVER | — |
+| 2 | [【NIRVANA】[ In Bloom ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=pDWLkvrMSlQ) | TAB GRUNGE ALT COVER | ✅ Nirvana — In Bloom |
 | 3 | [【THE POLICE】[ Every Breath You Take ] Lesson \| Guitar Tab](https://www.youtube.com/watch?v=WY0dAzMlYpA) | TAB COVER | ✅ The Police — Every Breath You Take |
 | 4 | [【RED HOT CHILI PEPPERS】[ Around The World ] cover Dotti Brothers \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=lBYVtWTN00w) | TAB ALT COVER | — |
 | 5 | [【RED HOT CHILI PEPPERS】[ Snow (Hey Oh) ] cover Dotti Brothers \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=GwlIW3CyJ8M) | TAB ALT COVER | ✅ Red Hot Chili Peppers — Snow (Hey Oh) |
@@ -299,7 +299,7 @@
 | 291 | [System Of A Down - Lonely Day【 GUITAR SOLO LESSON 】](https://www.youtube.com/watch?v=rN_BuIjutGY) | METAL COVER | — |
 | 292 | [【METALLICA】[ Enter Sandman ] cover by Dotti Brothers \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=mBJRN1_113Y) | TAB METAL BASS COVER | ✅ Metallica — Enter Sandman |
 | 293 | [【IRON MAIDEN】[ Wasted Years ] cover Dotti Brothers \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=m9aq3Gicfeo) | TAB METAL COVER | — |
-| 294 | [Nirvana - In Bloom【BASS RIFFS \| TABS】](https://www.youtube.com/watch?v=a4eX4nDg5mA) | TAB GRUNGE ALT BASS | — |
+| 294 | [Nirvana - In Bloom【BASS RIFFS \| TABS】](https://www.youtube.com/watch?v=a4eX4nDg5mA) | TAB GRUNGE ALT BASS | ✅ Nirvana — In Bloom |
 | 295 | [【THE OFFSPRING】[ Why Don't You Get A Job ] cover by Dotti Brothers \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=nyBzxY7T3KA) | TAB PUNK BASS COVER | — |
 | 296 | [【RED HOT CHILI PEPPERS】[ Snow (Hey Oh) ] cover Dotti Brothers \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=AoqVuWEPRhM) | TAB ALT COVER | ✅ Red Hot Chili Peppers — Snow (Hey Oh) |
 | 297 | [Iron Maiden - Wasting Love【 GUITAR SOLO LESSON 】](https://www.youtube.com/watch?v=DLTNYSraK0o) | METAL COVER | — |
@@ -316,10 +316,10 @@
 | 308 | [FIFA World Cup Qatar 2022 - Who Will Be The Champion? 🏆](https://www.youtube.com/watch?v=ywuzKHVrqzs) |  | — |
 | 309 | [【MEGADETH】[ Tornado Of Souls ] cover Dotti Brothers \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=9J_pQG_DbvU) | TAB METAL COVER | — |
 | 310 | [Black Sabbath - Paranoid【 GUITAR SOLO LESSON 】](https://www.youtube.com/watch?v=WhjEF8dFkoI) | METAL COVER | — |
-| 311 | [【NIRVANA】[ In Bloom ] cover by Dotti Brothers \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=CZ_7l4HFtyc) | TAB GRUNGE ALT BASS COVER | — |
-| 312 | [【NIRVANA】[ Dumb ] cover Dotti Brothers \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=VJtqYNZl9P0) | TAB GRUNGE ALT COVER | — |
+| 311 | [【NIRVANA】[ In Bloom ] cover by Dotti Brothers \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=CZ_7l4HFtyc) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — In Bloom |
+| 312 | [【NIRVANA】[ Dumb ] cover Dotti Brothers \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=VJtqYNZl9P0) | TAB GRUNGE ALT COVER | ✅ Nirvana — Dumb |
 | 313 | [Ozzy Osbourne - No More Tears【 GUITAR SOLO LESSON 】](https://www.youtube.com/watch?v=ZgUXPR2CYiU) | METAL COVER | — |
-| 314 | [【NIRVANA】[ Breed ] cover by Dotti Brothers \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=pWghBCWOc5o) | TAB GRUNGE ALT BASS COVER | — |
+| 314 | [【NIRVANA】[ Breed ] cover by Dotti Brothers \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=pWghBCWOc5o) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — Breed |
 | 315 | [【BLINK 182】[ Edging ] cover Dotti Brothers \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=i24OxzxAfzY) | TAB COVER | ✅ Blink-182 — Edging |
 | 316 | [Linkin Park - One Step Closer 【BASS RIFFS \| TABS】](https://www.youtube.com/watch?v=pL3BeNYQxvs) | TAB ALT BASS | — |
 | 317 | [🎃 SPECIAL HALLOWEEN - TOP RIFFS](https://www.youtube.com/watch?v=b6nteixcqCc) |  | — |
@@ -440,7 +440,7 @@
 | 432 | [【KISS】[ I Love It Loud ] cover by Cesar \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=WOizeASVRvM) | TAB METAL BASS COVER | — |
 | 433 | [【AC/DC】[ Hells Bells ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=PVLeb-9j0KA) | TAB CLASSIC COVER | — |
 | 434 | [【JUDAS PRIEST】[ Breaking The Law ] cover by Cesar \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=i_OZU2eAukU) | TAB METAL BASS COVER | — |
-| 435 | [【NIRVANA】[ All Apologies ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=9ox6co7tVNg) | TAB GRUNGE ALT COVER | — |
+| 435 | [【NIRVANA】[ All Apologies ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=9ox6co7tVNg) | TAB GRUNGE ALT COVER | ✅ Nirvana — All Apologies |
 | 436 | [【AC/DC】[ Thunderstruck ] cover by Cesar \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=5JbZoZzQius) | TAB CLASSIC BASS COVER | — |
 | 437 | [【AC/DC】[ T.N.T. ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=ikuiKQ9R9Ig) | TAB CLASSIC COVER | — |
 | 438 | [【AC/DC】[ Dirty Deeds Done Dirt Cheap ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=SXcJJlN3oLg) | TAB CLASSIC COVER | — |
@@ -770,7 +770,7 @@
 | 762 | [【NIRVANA】[ Heart Shaped Box ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=ovBA8g2mhB4) | TAB GRUNGE CLASSIC ALT COVER | ✅ Nirvana — Heart Shaped Box |
 | 763 | [【SYSTEM OF A DOWN】[ B.Y.O.B. ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=MwQUDkVKtaE) | TAB METAL COVER | — |
 | 764 | [【ENTER SHIKARI】[ Sorry You're Not A Winner ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=N59pdbuTuPE) | TAB COVER | — |
-| 765 | [【NIRVANA】[ Rape Me ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=1YvujWJZh-0) | TAB GRUNGE ALT COVER | — |
+| 765 | [【NIRVANA】[ Rape Me ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=1YvujWJZh-0) | TAB GRUNGE ALT COVER | ✅ Nirvana — Rape Me |
 | 766 | [【LIMP BIZKIT】[ My Way ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=v_rTSEPw9to) | TAB METAL COVER | — |
 | 767 | [【SYSTEM OF A DOWN】[ Chop Suey ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=C6Or_nZl3As) | TAB METAL COVER | — |
 | 768 | [【SYSTEM OF A DOWN】[ Toxicity ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=9u8xVUQyPak) | TAB METAL COVER | — |
@@ -792,7 +792,7 @@
 | 784 | [【NIRVANA】[ Smells Like Teen Spirit ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=4aU_IrGepfE) | TAB GRUNGE ALT COVER | ✅ Nirvana — Smells Like Teen Spirit |
 | 785 | [【MARILYN MANSON】[ Kill4me ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=_mYvCY4lRHg) | TAB METAL COVER | — |
 | 786 | [【NIRVANA】[ Come As You Are ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=fGtGlYxQStA) | TAB GRUNGE ALT COVER | ✅ Nirvana — Come As You Are |
-| 787 | [【NIRVANA】[ In Bloom ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=8BXMvA0xVyk) | TAB GRUNGE ALT COVER | — |
+| 787 | [【NIRVANA】[ In Bloom ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=8BXMvA0xVyk) | TAB GRUNGE ALT COVER | ✅ Nirvana — In Bloom |
 | 788 | [【GHOST】[ Stand By Him ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=6ZUnpJaOeA4) | TAB METAL COVER | — |
 | 789 | [【LINKIN PARK】[ With You ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=_mrxb0eYUgE) | TAB ALT COVER | — |
 | 790 | [【TRIBULATION】[ The Motherhood Of God ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=hIgbUXgVj5I) | TAB COVER | — |

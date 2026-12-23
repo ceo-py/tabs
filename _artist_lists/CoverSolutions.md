@@ -13,7 +13,7 @@
 | 7 | Queen | 19 | ✅ 3 |
 | 8 | Jamiroquai | 18 | — |
 | 9 | Vulfpeck | 16 | — |
-| 10 | Nirvana | 15 | ✅ 6 |
+| 10 | Nirvana | 15 | ✅ 13 |
 | 11 | Michael Jackson | 14 | — |
 | 12 | Tool | 14 | — |
 | 13 | Lit | 14 | — |

@@ -360,7 +360,7 @@
 | 352 | [Linkin Park - Lying From You Bass Cover (Tabs)](https://www.youtube.com/watch?v=Xt_5Z9xaN5w) | TAB ALT BASS COVER | — |
 | 353 | [Nirvana - Lithium Bass Cover (Tabs)](https://www.youtube.com/watch?v=-Ojs5h4w1Q0) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — Lithium |
 | 354 | [Rise Against - Satellite Bass Cover (Tabs)](https://www.youtube.com/watch?v=ktKb5Eqdo-I) | TAB BASS COVER | — |
-| 355 | [Nirvana - Breed Bass Cover (Tabs)](https://www.youtube.com/watch?v=dWim9V7ETAM) | TAB GRUNGE ALT BASS COVER | — |
+| 355 | [Nirvana - Breed Bass Cover (Tabs)](https://www.youtube.com/watch?v=dWim9V7ETAM) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — Breed |
 | 356 | [Avenged Sevenfold - Dear God Bass Cover (Tabs)](https://www.youtube.com/watch?v=T4O7VEwL30A) | TAB METAL BASS COVER | — |
 | 357 | [The Killers - When You Were Young Bass Cover (Tabs)](https://www.youtube.com/watch?v=dt-_Kc7z_0s) | TAB ALT BASS COVER | — |
 | 358 | [Chevelle - The Red Bass Cover (Tabs)](https://www.youtube.com/watch?v=0h4SOGSbR0k) | TAB METAL BASS COVER | — |
@@ -470,7 +470,7 @@
 | 462 | [t.A.T.u. - All The Things She Said Bass Cover (Tabs)](https://www.youtube.com/watch?v=rbkUUvJn5VU) | TAB BASS COVER | — |
 | 463 | [H.I.M. - Gone With The Sin Bass Cover (Tabs)](https://www.youtube.com/watch?v=pYx0qCq9MIE) | TAB BASS COVER | — |
 | 464 | [Another Influence - Disaster Day Bass Cover (Tabs)](https://www.youtube.com/watch?v=mU_HnpYB39Q) | TAB BASS COVER | — |
-| 465 | [Nirvana - Rape Me Bass Cover (Tabs)](https://www.youtube.com/watch?v=3XOFd0hvyXw) | TAB GRUNGE ALT BASS COVER | — |
+| 465 | [Nirvana - Rape Me Bass Cover (Tabs)](https://www.youtube.com/watch?v=3XOFd0hvyXw) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — Rape Me |
 | 466 | [Spineshank - Smothered Bass Cover (Tabs)](https://www.youtube.com/watch?v=ocIED-qtuzU) | TAB BASS COVER | — |
 | 467 | [blink-182 - All The Small Things Bass Cover (Tabs)](https://www.youtube.com/watch?v=VSrRCiZnGH8) | TAB ALT BASS COVER | — |
 | 468 | [Gorillaz - Feel Good Inc. Bass Cover (Tabs)](https://www.youtube.com/watch?v=mJqQfVE4_is) | TAB BASS COVER | — |

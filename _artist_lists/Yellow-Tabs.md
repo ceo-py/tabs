@@ -23,7 +23,7 @@
 | 17 | Attack on titan opening | 1 | — |
 | 18 | Lordi | 1 | — |
 | 19 | Despacito | 1 | — |
-| 20 | Nirvana | 1 | — |
+| 20 | Nirvana | 1 | ✅ 1 |
 | 21 | Lady Gaga | 1 | — |
 | 22 | Duran Duran | 1 | — |
 | 23 | Cold | 1 | — |

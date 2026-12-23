@@ -4,7 +4,7 @@
 
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
-| 1 | Nirvana | 12 | ✅ 4 |
+| 1 | Nirvana | 12 | ✅ 11 |
 | 2 | Jimi Hendrix | 10 | — |
 | 3 | Led Zeppelin | 5 | — |
 | 4 | Creed | 5 | — |

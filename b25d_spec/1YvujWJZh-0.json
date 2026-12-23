@@ -1,0 +1,33 @@
+{
+ "title": "RAPE ME",
+ "subtitle": "Nirvana  ·  Tabs  ·  Dotti Brothers",
+ "source": "Dotti Brothers",
+ "tag": "Tabs",
+ "out": "out_gz/Nirvana-Rape-Me.png",
+ "panels": [
+  {
+   "label": "TAB  ·  eb Bb Gb Db Ab Eb",
+   "t": 60,
+   "bbox": [
+    0,
+    876,
+    1290,
+    192
+   ],
+   "png": "frames/b25d_1YvujWJZh-0/p_a.png"
+  },
+  {
+   "label": "TAB  ·  eb Bb Gb Db Ab Eb  ·  CONTINUED",
+   "t": 130,
+   "bbox": [
+    0,
+    876,
+    1290,
+    192
+   ],
+   "png": "frames/b25d_1YvujWJZh-0/p_b.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video",
+ "diagram": "DIAGRAM"
+}

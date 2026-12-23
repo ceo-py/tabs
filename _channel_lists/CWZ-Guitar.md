@@ -687,7 +687,7 @@
 | 679 | [CCR Don't Look Now Guitar Lesson / Guitar Tabs / Tutorial / Chords Creedence Clearwater Revival](https://www.youtube.com/watch?v=OkbMQzWeFgM) | TAB CLASSIC COVER | — |
 | 680 | [Wind Cries Mary Tab Jimi Hendrix Live / John Mayer Key Guitar Lesson / Guitar Chords / Guitar Cover](https://www.youtube.com/watch?v=fUHwnVhIe4Y) | TAB CLASSIC COVER | — |
 | 681 | [Deftones Nosebleed Guitar Lesson / Guitar Tabs / Guitar Tutorial / Guitar Chords / Guitar Cover](https://www.youtube.com/watch?v=iED-lmnR3pM) | TAB METAL COVER | — |
-| 682 | [Nirvana Aneurysm Guitar Lesson / Guitar Tabs / Guitar Tutorial / Guitar Chords / Guitar Cover](https://www.youtube.com/watch?v=TAo5SsQUFJs) | TAB GRUNGE ALT COVER | — |
+| 682 | [Nirvana Aneurysm Guitar Lesson / Guitar Tabs / Guitar Tutorial / Guitar Chords / Guitar Cover](https://www.youtube.com/watch?v=TAo5SsQUFJs) | TAB GRUNGE ALT COVER | ✅ Nirvana — Aneurysm |
 | 683 | [Deftones Romantic Dreams Guitar Lesson / Guitar Tabs / Guitar Tutorial / Guitar Chords / Cover](https://www.youtube.com/watch?v=ab1SVqW11M8) | TAB METAL COVER | — |
 | 684 | [Deftones Bloody Cape Guitar Lesson / Guitar Tabs / Guitar Tutorial / Guitar Chords / Guitar Cover](https://www.youtube.com/watch?v=gksgGNsw8M0) | TAB METAL COVER | — |
 | 685 | [Deftones Riviere Guitar Lesson / Guitar Tabs / Guitar Tutorial / Guitar Chords / Guitar Cover](https://www.youtube.com/watch?v=34TPBrt4wEg) | TAB METAL COVER | — |
@@ -1070,7 +1070,7 @@
 | 1062 | [Big Country In A Big Country Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=x6VBOtieoZA) | TAB COVER | — |
 | 1063 | [General Public Tenderness Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=dJhW_350DFk) | TAB COVER | — |
 | 1064 | [Bruce Springsteen Born To Run Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=fLHZd1_hmQo) | TAB COVER | — |
-| 1065 | [Nirvana School Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=mVljC7UsSwA) | TAB GRUNGE ALT COVER | — |
+| 1065 | [Nirvana School Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=mVljC7UsSwA) | TAB GRUNGE ALT COVER | ✅ Nirvana — School |
 | 1066 | [Charlie Daniels Devil Went Down To Georgia Guitar Chords Lesson & Tab Tutorial also by Primus](https://www.youtube.com/watch?v=V8SJoo4oQ9Y) | TAB COVER | — |
 | 1067 | [Baltimora Tarzan Boy Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=QpCiVEybSCI) | TAB COVER | — |
 | 1068 | [Team America F - Yeah World Police Theme Guitar Lesson with Chords and TAB Soundtrack Tutorial OST](https://www.youtube.com/watch?v=y2poFi9BCes) | TAB COVER | — |
@@ -1104,7 +1104,7 @@
 | 1096 | [Peter Schilling Major Tom Coming Home Guitar Chords Lesson & Tab Tutorial völlig losgelöst](https://www.youtube.com/watch?v=_6Ez18-kPdo) | TAB COVER | — |
 | 1097 | [TOP 10 Soundgarden Riffs Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=lXZjtjReHNg) | TAB GRUNGE ALT COVER | — |
 | 1098 | [Joan Jett I Hate Myself For Loving You Guitar Chords Lesson & Tab Tutorial + Solo](https://www.youtube.com/watch?v=UOh7Z4f4Nto) | TAB COVER | — |
-| 1099 | [Nirvana On A Plain Guitar Lesson with Chords and TAB Tutorial](https://www.youtube.com/watch?v=HDtKuH5E9S8) | TAB GRUNGE ALT COVER | — |
+| 1099 | [Nirvana On A Plain Guitar Lesson with Chords and TAB Tutorial](https://www.youtube.com/watch?v=HDtKuH5E9S8) | TAB GRUNGE ALT COVER | ✅ Nirvana — On A Plain |
 | 1100 | [Don't Pull Your Love Hamilton Joe Frank Reynolds Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=TE26Hu1yCys) | TAB COVER | — |
 | 1101 | [Jimmy Ray Are You Jimmy Ray Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=aO7GLLAHkHc) | TAB COVER | — |
 | 1102 | [The Guess Who No Sugar Tonight / New Mother Nature Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=nKDHABCUEw0) | TAB COVER | — |
@@ -1201,7 +1201,7 @@
 | 1193 | [I Will Survive Guitar Tabs Gloria Gaynor Guitar Lesson & Chords Tutorial also by Cake](https://www.youtube.com/watch?v=NSd20ITrY8k) | TAB COVER | — |
 | 1194 | [Led Zeppelin When The Levee Breaks Guitar Chords Lesson & Tab Tutorial with Slide Solo and Tuning](https://www.youtube.com/watch?v=7HOUOjDSD2A) | TAB METAL COVER | — |
 | 1195 | [ZZ Top Got Me Under Pressure Guitar Chords Lesson & Tab Tutorial with Solo](https://www.youtube.com/watch?v=F6mjHYpTKnA) | TAB CLASSIC COVER | — |
-| 1196 | [Nirvana Sliver Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=9HbZbP5qtkQ) | TAB GRUNGE ALT COVER | — |
+| 1196 | [Nirvana Sliver Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=9HbZbP5qtkQ) | TAB GRUNGE ALT COVER | ✅ Nirvana — Sliver |
 | 1197 | [Catherine Wheel Way Down Guitar Chords Lesson & Tab Tutorial with Solo](https://www.youtube.com/watch?v=rr3-8RCvQV0) | TAB COVER | — |
 | 1198 | [RIP Dolly Parton Kenny Rogers Islands In The Stream Guitar Chords Lesson Tab Tutorial / Barry Gibb](https://www.youtube.com/watch?v=LcvrbCBSdfs) | TAB COVER | — |
 | 1199 | [Missing Persons Words Guitar Chords Lesson & Tab Tutorial with Solo aka What Are Words For](https://www.youtube.com/watch?v=H_uvtzG5oIg) | TAB COVER | — |
@@ -1303,7 +1303,7 @@
 | 1295 | [Accept Balls To The Wall Guitar Lesson with Guitar Tab & Guitar Chords + Solo](https://www.youtube.com/watch?v=PI2JvjbmxrI) | TAB METAL COVER | — |
 | 1296 | [Misfits Die Die My Darling Guitar Chords Lesson & Tab Tutorial also by Metallica](https://www.youtube.com/watch?v=o2rWubKvSs8) | TAB PUNK METAL COVER | — |
 | 1297 | [Prong Snap Your Fingers Snap Your Neck Guitar Chords Lesson & Tab Tutorial with Solo](https://www.youtube.com/watch?v=N-uEPeco8A0) | TAB COVER | — |
-| 1298 | [Nirvana Negative Creep Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=gHcjfTo4wB0) | TAB GRUNGE ALT COVER | — |
+| 1298 | [Nirvana Negative Creep Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=gHcjfTo4wB0) | TAB GRUNGE ALT COVER | ✅ Nirvana — Negative Creep |
 | 1299 | [Danzig I'm The One Blues Guitar Tutorial with Tab & Chords Lesson](https://www.youtube.com/watch?v=PdaxRsJW_FQ) | TAB COVER | — |
 | 1300 | [Southern Culture on the Skids White Trash Guitar Chords Lesson & Tab Tutorial SCOTS](https://www.youtube.com/watch?v=_DowZzofmVo) | TAB COVER | — |
 | 1301 | [Wipeout Guitar Chords Lesson & Tab Tutorial with Solo by the Surfaris](https://www.youtube.com/watch?v=ONhzSp2rsL0) | TAB COVER | — |
@@ -1387,7 +1387,7 @@
 | 1379 | [Thin Lizzy The Boys Are Back In Town Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=Upss2No0ksc) | TAB CLASSIC COVER | — |
 | 1380 | [Talking Heads Take Me To The River Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=F4bCQ3xWE9M) | TAB COVER | — |
 | 1381 | [The Who My Generation Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=rCjWe6uZRbI) | TAB COVER | — |
-| 1382 | [Nirvana Serve The Servants Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=C0G7xQwMbPY) | TAB GRUNGE ALT COVER | — |
+| 1382 | [Nirvana Serve The Servants Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=C0G7xQwMbPY) | TAB GRUNGE ALT COVER | ✅ Nirvana — Serve the Servants |
 | 1383 | [RATM Freedom Guitar Lesson & Guitar Tab for Rage Against the Machine](https://www.youtube.com/watch?v=zyDE3hsyVoM) | TAB COVER | — |
 | 1384 | [The Entertainer Guitar Chords Lesson & Tab Tutorial by Scott Joplin](https://www.youtube.com/watch?v=ecq3dlHCdAQ) | TAB COVER | — |
 | 1385 | [Ministry Just One Fix Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=f6BaIW3sUt8) | TAB COVER | — |
@@ -1473,7 +1473,7 @@
 | 1465 | [Simple Minds Don't You Forget About Me Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=8c5l6iP8gOA) | TAB COVER | — |
 | 1466 | [Roy Orbison You Got It Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=4eFBWTOtw8Q) | TAB COVER | — |
 | 1467 | [Bloodhound Gang Bad Touch Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=L_zcHUiu7qs) | TAB COVER | — |
-| 1468 | [Nirvana Dumb Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=JVj1dus9Gvs) | TAB GRUNGE ALT COVER | — |
+| 1468 | [Nirvana Dumb Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=JVj1dus9Gvs) | TAB GRUNGE ALT COVER | ✅ Nirvana — Dumb |
 | 1469 | [Crash Test Dummies Mmm Mmm Mmm Mmm Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=o0lsycesqBw) | TAB COVER | — |
 | 1470 | [Live Lightning Crashes Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=9f7MUfgUWs8) | TAB COVER | — |
 | 1471 | [Pearl Jam Last Kiss Guitar Chords Lesson & Tab Tutorial Originally J Frank Wilson & The Cavaliers](https://www.youtube.com/watch?v=B8_USO8xGn8) | TAB GRUNGE METAL ALT COVER | ✅ Pearl Jam — Last Kiss |
@@ -1690,7 +1690,7 @@
 | 1682 | [Don't Dream It's Over Chords Crowded House Guitar Tab Lesson](https://www.youtube.com/watch?v=52SEcPCok-0) | TAB COVER | — |
 | 1683 | [My Sweet Lord Chords George Harrison Guitar Chords & Tab Lesson with Slide Solo Tutorial](https://www.youtube.com/watch?v=3XlXSkyVoWY) | TAB COVER | ✅ George Harrison — My Sweet Lord |
 | 1684 | [Killing Joke Eighties Guitar Tab & Chords Lesson for 80s](https://www.youtube.com/watch?v=s1J2omQCZGM) | TAB COVER | — |
-| 1685 | [Nirvana Stay Away Guitar Lesson with Chords & Tab and Bass](https://www.youtube.com/watch?v=PG6FOIfbERE) | TAB GRUNGE ALT BASS COVER | — |
+| 1685 | [Nirvana Stay Away Guitar Lesson with Chords & Tab and Bass](https://www.youtube.com/watch?v=PG6FOIfbERE) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — Stay Away |
 | 1686 | [Peaches by PUSA Guitar Chords & Tab Lesson Presidents of the United States of America](https://www.youtube.com/watch?v=tRVx5GzQF2U) | TAB COVER | — |
 | 1687 | [Everybody Have Fun Tonight by Wang Chung Guitar Lesson with Chords & Tab Tutorial](https://www.youtube.com/watch?v=31oPtMXartg) | TAB COVER | — |
 | 1688 | [Love Fool Chords & Guitar Tab with Guitar Lesson by Cardigans Romeo & Juliet Soundtrack aka Lovefool](https://www.youtube.com/watch?v=sQPzVHdfR-Y) | TAB COVER | — |
@@ -1729,7 +1729,7 @@
 | 1721 | [Nine Inch Nails Down In It Guitar Lesson Chords & Tab Tutorial NIN](https://www.youtube.com/watch?v=0hrselX7SoQ) | TAB METAL ALT COVER | — |
 | 1722 | [Retractable EBow Holder for Guitar](https://www.youtube.com/watch?v=EIS05jux-ZQ) |  | — |
 | 1723 | [Phil Collins In the Air Tonight Guitar Lesson Chords & Tab Tutorial](https://www.youtube.com/watch?v=w9wecdywdu4) | TAB COVER | — |
-| 1724 | [Nirvana Something In The Way The Batman Trailer 2022 Guitar Lesson / Guitar Tabs / Chords Tutorial](https://www.youtube.com/watch?v=-GzZTLC-Nck) | TAB GRUNGE ALT COVER | — |
+| 1724 | [Nirvana Something In The Way The Batman Trailer 2022 Guitar Lesson / Guitar Tabs / Chords Tutorial](https://www.youtube.com/watch?v=-GzZTLC-Nck) | TAB GRUNGE ALT COVER | ✅ Nirvana — Something In The Way |
 | 1725 | [Offspring Come Out and Play Guitar Lesson Chords & Tab Tutorial](https://www.youtube.com/watch?v=jW31c9aRnqI) | TAB PUNK COVER | — |
 | 1726 | [Devo Girl U Want Guitar Lesson Chords & Tab Tutorial](https://www.youtube.com/watch?v=zSbc7KRSV9A) | TAB COVER | — |
 | 1727 | [Hall and Oates I Can't Go for That Guitar Lesson Chords & Tab Tutorial](https://www.youtube.com/watch?v=gqCtHbM9dVU) | TAB COVER | — |
@@ -1801,7 +1801,7 @@
 | 1793 | [Terminator Theme 1984 Guitar Tab Lesson also T2 by Brad Fiedel](https://www.youtube.com/watch?v=l0bSaMXWHMw) | TAB COVER | — |
 | 1794 | [Alice In Chains Rooster Guitar Lesson Chords & Tab Tutorial AIC](https://www.youtube.com/watch?v=b6nEWqe6IYU) | TAB GRUNGE ALT COVER | — |
 | 1795 | [Teenage Mutant Ninja Turtles Theme Guitar Lesson Chords and TAB Tutorial TV Cartoon Intro TMNT](https://www.youtube.com/watch?v=BeiqDGEl5pA) | TAB COVER | — |
-| 1796 | [Nirvana Mexican Seafood Guitar Lesson Chords and Tab Tutorial](https://www.youtube.com/watch?v=MldgfuDwKVU) | TAB GRUNGE ALT COVER | — |
+| 1796 | [Nirvana Mexican Seafood Guitar Lesson Chords and Tab Tutorial](https://www.youtube.com/watch?v=MldgfuDwKVU) | TAB GRUNGE ALT COVER | ✅ Nirvana — Mexican Seafood |
 | 1797 | [Iron Man Tab & Guitar Chords with Guitar Solo Lesson by Black Sabbath](https://www.youtube.com/watch?v=3nfkvxoeFdU) | TAB METAL COVER | — |
 | 1798 | [Judas Priest Living After Midnight Guitar Lesson Chords and TAB Tutorial](https://www.youtube.com/watch?v=6RBjGugc0zw) | TAB METAL COVER | — |
 | 1799 | [ZZ Top Thug Guitar Lesson Chords and Tab Tutorial from Afterburner](https://www.youtube.com/watch?v=lVQEmf4MLoM) | TAB CLASSIC COVER | — |
@@ -1991,7 +1991,7 @@
 | 1983 | [Cream Badge Bass Guitar Lesson with TAB Tutorial](https://www.youtube.com/watch?v=bzc59ka3Vbw) | TAB BASS COVER | — |
 | 1984 | [Queen Another One Bites The Dust Bass Guitar Lesson with TAB Tutorial](https://www.youtube.com/watch?v=KdD_WVOYqQY) | TAB CLASSIC BASS COVER | — |
 | 1985 | [Elvis Presley All Shook Up Bass Guitar Lesson with Tab](https://www.youtube.com/watch?v=4iEAwF3s2_s) | TAB BASS COVER | — |
-| 1986 | [Nirvana All Apologies Bass Guitar Lesson with TAB Tutorial](https://www.youtube.com/watch?v=pqSXoDDF718) | TAB GRUNGE ALT BASS COVER | — |
+| 1986 | [Nirvana All Apologies Bass Guitar Lesson with TAB Tutorial](https://www.youtube.com/watch?v=pqSXoDDF718) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — All Apologies |
 | 1987 | [Folsom Prison Blues Chords & Guitar Tab with Guitar Lesson by Johnny Cash](https://www.youtube.com/watch?v=dv5GFzB8oC8) | TAB COVER | ✅ Johnny Cash — Folsom Prison Blues |
 | 1988 | [Guns N Roses Welcome to the Jungle Guitar Riffs Lesson Tab & Chords](https://www.youtube.com/watch?v=L0vrM7FPJx4) | TAB METAL COVER | — |
 | 1989 | [Foreigner Hot Blooded Guitar Lesson with Chords & Tab](https://www.youtube.com/watch?v=S9Ke0foqDAg) | TAB CLASSIC COVER | — |
@@ -2091,17 +2091,17 @@
 | 2083 | [Godzilla Blue Oyster Cult Guitar Instrumental Arrangement with Tab at End by BOC](https://www.youtube.com/watch?v=rJrgVtXDoBw) | TAB CLASSIC | — |
 | 2084 | [Ukelele jam](https://www.youtube.com/watch?v=eZWnLKNQfzs) |  | — |
 | 2085 | [Temple Of The Dog Hunger Strike Guitar Chords and Tab Lesson](https://www.youtube.com/watch?v=dFUDo7i3a_I) | TAB GRUNGE COVER | — |
-| 2086 | [Nirvana Breed Guitar Riff with Tab and Chords Lesson](https://www.youtube.com/watch?v=Svl4KXa5P8Y) | TAB GRUNGE ALT COVER | — |
+| 2086 | [Nirvana Breed Guitar Riff with Tab and Chords Lesson](https://www.youtube.com/watch?v=Svl4KXa5P8Y) | TAB GRUNGE ALT COVER | ✅ Nirvana — Breed |
 | 2087 | [Tool Prison Sex Guitar Riff with Tab Lesson](https://www.youtube.com/watch?v=kUlOSbLW0KI) | TAB METAL COVER | — |
 | 2088 | [Legend of Zelda NES nintendo theme cover Squarewave Triangle DIY Synth](https://www.youtube.com/watch?v=l-ROhSwIwjs) | POP COVER | — |
 | 2089 | [Depeche Mode I Feel You Guitar Solo Cover with Chords and Tab at End](https://www.youtube.com/watch?v=55iOhK7zDaE) | TAB ALT COVER | — |
 | 2090 | [Enjoy the Silence Tab by Depeche Mode Guitar Tab \| Guitar Chords \| Guitar Lesson](https://www.youtube.com/watch?v=EcSNEf2QyqU) | TAB ALT COVER | — |
 | 2091 | [Depeche Mode I Feel You Guitar Lesson Chords and Tab](https://www.youtube.com/watch?v=A9Jxcojudj4) | TAB ALT COVER | — |
-| 2092 | [Nirvana In Bloom Guitar Riff with Tab and Chords Lesson](https://www.youtube.com/watch?v=CHDDCOKUsuE) | TAB GRUNGE ALT COVER | — |
+| 2092 | [Nirvana In Bloom Guitar Riff with Tab and Chords Lesson](https://www.youtube.com/watch?v=CHDDCOKUsuE) | TAB GRUNGE ALT COVER | ✅ Nirvana — In Bloom |
 | 2093 | [Elvis Presley Jailhouse Rock Rockabilly Guitar Chords and Tab Lesson](https://www.youtube.com/watch?v=6Bb1xXhm8Dk) | TAB COVER | — |
-| 2094 | [Nirvana Lake of Fire Guitar Lesson with Chords & Tab Tutorial also by Meat Puppets](https://www.youtube.com/watch?v=3ZVs9uvhahk) | TAB GRUNGE ALT COVER | — |
+| 2094 | [Nirvana Lake of Fire Guitar Lesson with Chords & Tab Tutorial also by Meat Puppets](https://www.youtube.com/watch?v=3ZVs9uvhahk) | TAB GRUNGE ALT COVER | ✅ Nirvana — Lake Of Fire |
 | 2095 | [Depeche Mode Personal Jesus Guitar Lesson Chords and Tab](https://www.youtube.com/watch?v=qbB1ZHuj7qI) | TAB ALT COVER | — |
-| 2096 | [Plateau Nirvana Chords Guitar Tab \| Guitar Chords \| Guitar Lesson also by Meat Puppets](https://www.youtube.com/watch?v=S4zCxNSoglU) | TAB GRUNGE ALT COVER | — |
+| 2096 | [Plateau Nirvana Chords Guitar Tab \| Guitar Chords \| Guitar Lesson also by Meat Puppets](https://www.youtube.com/watch?v=S4zCxNSoglU) | TAB GRUNGE ALT COVER | ✅ Nirvana — Plateau |
 | 2097 | [Rob Zombie Dragula Guitar Tab Lesson](https://www.youtube.com/watch?v=bUlmt0_3-p4) | TAB METAL COVER | — |
 | 2098 | [Rob Zombie Superbeast Guitar Tab Lesson](https://www.youtube.com/watch?v=a9RaBh8Gsio) | TAB METAL COVER | — |
 | 2099 | [U2 Bullet The Blue Sky Bass Guitar Tab Lesson](https://www.youtube.com/watch?v=VeRYhgyl37U) | TAB BASS COVER | — |

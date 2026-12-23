@@ -874,7 +874,7 @@
 | 866 | [Creedence Clearwater Revival Up Around the Bend Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=eMRZjXk4U-M) | CLASSIC COVER | — |
 | 867 | [Led Zeppelin Fool In The Rain Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=AGDpvrmYfzE) | METAL COVER | — |
 | 868 | [Wilco Impossible Germany Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=ceE989FCpiM) | COVER | — |
-| 869 | [Nirvana Rape Me Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=EwSUjEyTnl8) | GRUNGE ALT COVER | — |
+| 869 | [Nirvana Rape Me Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=EwSUjEyTnl8) | GRUNGE ALT COVER | ✅ Nirvana — Rape Me |
 | 870 | [Are Trumpet Players The BEST Musicians!? feat. @Eric Benny Bloom](https://www.youtube.com/watch?v=a2kJxOVSPgo) |  | — |
 | 871 | [T. Rex Bang a Gong (Get It On) Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=tzTefq2kfNk) | COVER | — |
 | 872 | [Lynyrd Skynyrd Call Me the Breeze Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=hqhfiAD9IFc) | CLASSIC COVER | — |
@@ -1219,7 +1219,7 @@
 | 1211 | [Your Very FIRST Music Theory Lesson on Guitar](https://www.youtube.com/watch?v=6V4SRq1SaMI) | COVER | — |
 | 1212 | [Ohio Players Love Rollercoaster Guitar Lesson + Tutorial w/ ESSENTIAL Funk Chords!](https://www.youtube.com/watch?v=hqlIMuYZJSg) | COVER | — |
 | 1213 | [My Top 10 FAVORITE Led Zeppelin Riffs](https://www.youtube.com/watch?v=zI9Nf2u9Z6s) | METAL | — |
-| 1214 | [How to Play Nirvana You Know You're Right - Guitar Lesson](https://www.youtube.com/watch?v=0LjFnSIYo44) | GRUNGE ALT COVER | — |
+| 1214 | [How to Play Nirvana You Know You're Right - Guitar Lesson](https://www.youtube.com/watch?v=0LjFnSIYo44) | GRUNGE ALT COVER | ✅ Nirvana — You Know You're Right |
 | 1215 | [jxdn w/ Machine Gun Kelly WANNA BE Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=ZgKb8sIy4J0) | COVER | — |
 | 1216 | [JP Saxe with JOHN MAYER Here's Hopin' Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=fJQAyiCSnlY) | COVER | — |
 | 1217 | [Crosby, Stills, Nash & Young Teach Your Children Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=x8jPE7-Gs2I) | COVER | — |
@@ -1345,7 +1345,7 @@
 | 1337 | [MASTER Your Guitar Vibrato + Bends](https://www.youtube.com/watch?v=CqhAt-SwG7w) |  | — |
 | 1338 | [Metallica Guitar Tone DECONSTRUCTED](https://www.youtube.com/watch?v=TbLqwhGocqU) | METAL | — |
 | 1339 | [The Ultimate B.B. King Lick Tutorial](https://www.youtube.com/watch?v=-h49wjjL4SQ) | COVER | — |
-| 1340 | [Nirvana School Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=v4RnNlXv0fE) | GRUNGE ALT COVER | — |
+| 1340 | [Nirvana School Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=v4RnNlXv0fE) | GRUNGE ALT COVER | ✅ Nirvana — School |
 | 1341 | [Foo Fighters No Son Of Mine Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=c3azD8bxIVo) | ALT COVER | — |
 | 1342 | [NAMM Show 2021 Recap](https://www.youtube.com/watch?v=sPsDT1u4gTg) |  | — |
 | 1343 | [David Bowie Ziggy Stardust Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=MY29e6YBuq4) | COVER | — |
@@ -1971,7 +1971,7 @@
 | 1963 | [Guitar Pick Trick - Marty Music Gear Thursday](https://www.youtube.com/watch?v=HIWBBdy7psk) |  | — |
 | 1964 | [Black Keys - Little Black Submarines - Guitar Lesson - Acoustic Fingerpicking](https://www.youtube.com/watch?v=8-dlrR0mDqs) | COVER | — |
 | 1965 | [Jimi Hendrix vs Eric Clapton \| Marty vs Marty](https://www.youtube.com/watch?v=XOsGLgKqQUc) | CLASSIC | — |
-| 1966 | [How to Play Nirvana "Something in the Way" Guitar Lesson](https://www.youtube.com/watch?v=sTptUmwHBtI) | GRUNGE ALT COVER | — |
+| 1966 | [How to Play Nirvana "Something in the Way" Guitar Lesson](https://www.youtube.com/watch?v=sTptUmwHBtI) | GRUNGE ALT COVER | ✅ Nirvana — Something In The Way |
 | 1967 | [The Beatles "Hey Jude" Solo Theory And Guitar Techniques Lesson](https://www.youtube.com/watch?v=9J0DAT2V08E) | COVER | — |
 | 1968 | [Gibson Les Paul vs Epiphone Les Paul - Is it Worth The Money?](https://www.youtube.com/watch?v=pEOnUxj9Esg) |  | — |
 | 1969 | [Tom Petty "Wildflowers" Guitar Lesson, How to Play](https://www.youtube.com/watch?v=KcpEYUrxIGM) | COVER | — |
@@ -2018,7 +2018,7 @@
 | 2010 | [The Black Keys - Tighten Up - Acoustic Cover by Jamie Allensworth and Marty Schwartz](https://www.youtube.com/watch?v=giJirfqjDVw) | COVER | — |
 | 2011 | [Learning Lead Guitar? Don't Overlook This! (Phrase Technique)](https://www.youtube.com/watch?v=NwX8oIWXi7M) |  | — |
 | 2012 | [Gear Thursday: Fender vs Squier Strat Comparison \| Marty Schwartz](https://www.youtube.com/watch?v=aKN6S2I4EQ4) |  | — |
-| 2013 | [Nirvana - On a Plain - Guitar Lesson, How to Play](https://www.youtube.com/watch?v=ZfYQx3eFta4) | GRUNGE ALT COVER | — |
+| 2013 | [Nirvana - On a Plain - Guitar Lesson, How to Play](https://www.youtube.com/watch?v=ZfYQx3eFta4) | GRUNGE ALT COVER | ✅ Nirvana — On A Plain |
 | 2014 | [Top 10 Aerosmith Songs \| Marty Schwartz](https://www.youtube.com/watch?v=EYPOOutxDfE) | METAL CLASSIC | — |
 | 2015 | [Depeche Mode - Just Can't Get Enough - Guitar Lesson](https://www.youtube.com/watch?v=Ej6QpZNmPf4) | ALT COVER | — |
 | 2016 | [5 Shapes of Major Scale and Modes](https://www.youtube.com/watch?v=00fHMNiINN8) |  | — |
@@ -2046,7 +2046,7 @@
 | 2038 | [Buying Your First Acoustic Guitar](https://www.youtube.com/watch?v=aWg1npXyuXQ) |  | — |
 | 2039 | [Elton John "Amoreena" Guitar Lesson](https://www.youtube.com/watch?v=gp4_nA9inhM) | COVER | — |
 | 2040 | [Top 9 Legendary Drummers](https://www.youtube.com/watch?v=AFlFkGfHS7Q) |  | — |
-| 2041 | [Nirvana "All Apologies" Guitar Lesson](https://www.youtube.com/watch?v=Z9LJqtc-RQw) | GRUNGE ALT COVER | — |
+| 2041 | [Nirvana "All Apologies" Guitar Lesson](https://www.youtube.com/watch?v=Z9LJqtc-RQw) | GRUNGE ALT COVER | ✅ Nirvana — All Apologies |
 | 2042 | [Country Blues Scale Stylings - Jerry Garcia Inspired Lead Guitar Lesson](https://www.youtube.com/watch?v=dg--fZRgJ_I) | COVER | — |
 | 2043 | [MXR Phase 90 Pedal](https://www.youtube.com/watch?v=-GzHSFOYRPM) |  | — |
 | 2044 | [4 Non Blondes "What's Up" Guitar Lesson - "What's Going On" 90's Songs](https://www.youtube.com/watch?v=sBC9vHxhw_o) | COVER | ✅ 4 Non Blondes — What's Up |
@@ -2100,7 +2100,7 @@
 | 2092 | [Queen Bohemian Rhapsody - Part 1 - Guitar Chords and Song Tutorial](https://www.youtube.com/watch?v=fkU3pZJzun0) | CLASSIC COVER | ✅ Queen — Bohemian Rhapsody |
 | 2093 | [Acoustic Guitar Embellishment Lesson Using Major Pentatonic Scale](https://www.youtube.com/watch?v=911hiZQgWHM) | COVER | — |
 | 2094 | [Guitar Effects Pedals: Overdrive - Danelectro Cash Cow](https://www.youtube.com/watch?v=VjjILeE46PU) |  | — |
-| 2095 | [Guitar Lesson For Nirvana "Stay Away" - Nirvana Guitar Lessons](https://www.youtube.com/watch?v=TClFM-9Y7pA) | GRUNGE ALT COVER | — |
+| 2095 | [Guitar Lesson For Nirvana "Stay Away" - Nirvana Guitar Lessons](https://www.youtube.com/watch?v=TClFM-9Y7pA) | GRUNGE ALT COVER | ✅ Nirvana — Stay Away |
 | 2096 | [Top 10 Greatest Rock Bassists \| Marty Schwartz](https://www.youtube.com/watch?v=4mlGti2d36U) |  | — |
 | 2097 | [Calum Scott You Are The Reason](https://www.youtube.com/watch?v=yfCbHZ1arB0) |  | ✅ Calum Scott — You Are The Reason |
 | 2098 | [Joe Glaser's Luthier Shop \| Marty's Guitar Tours](https://www.youtube.com/watch?v=v_KBRLRPaXs) |  | — |
@@ -2152,7 +2152,7 @@
 | 2144 | [Eric Clapton "Wonderful Tonight" Guitar Lesson (Easy Acoustic)](https://www.youtube.com/watch?v=TTssx12aTpQ) | COVER | ✅ Eric Clapton — Wonderful Tonight |
 | 2145 | [How to Play Jimi Hendrix Style Double Stops on Guitar - Lead Guitar Lesson](https://www.youtube.com/watch?v=QdbYhT_P0s4) | CLASSIC COVER | — |
 | 2146 | [Gibson Guitars Files For Bankruptcy - What's the Future of Gibson Guitars ?](https://www.youtube.com/watch?v=hWIl--lA4GY) |  | — |
-| 2147 | [How to Play "Lounge Act" by Nirvana on Guitar - Guitar Lesson](https://www.youtube.com/watch?v=V1xVn5Iwxpg) | GRUNGE ALT COVER | — |
+| 2147 | [How to Play "Lounge Act" by Nirvana on Guitar - Guitar Lesson](https://www.youtube.com/watch?v=V1xVn5Iwxpg) | GRUNGE ALT COVER | ✅ Nirvana — Lounge Act |
 | 2148 | [7 Greatest Reggae Songs](https://www.youtube.com/watch?v=H383vIhB9Ak) |  | — |
 | 2149 | [Dave Mathews Band - Ants Marching - Guitar lesson, how to play on Acoustic Guitar](https://www.youtube.com/watch?v=UYnzqV7mZr8) | COVER | — |
 | 2150 | [Funk Rhythm Guitar Lesson - Learn The Most Useful Funk Chords](https://www.youtube.com/watch?v=g8MuOyYToBk) | COVER | — |
@@ -2186,7 +2186,7 @@
 | 2178 | [Southern Rock - Country Blues Jam Track in E](https://www.youtube.com/watch?v=FsapJKc0cW8) |  | — |
 | 2179 | [Blues Rock Rhythm Guitar Lesson - Tasty Chords For Blues and Rock](https://www.youtube.com/watch?v=JjNRDoDnj64) | COVER | — |
 | 2180 | [Fender Stratocaster vs Suhr Pro \|\| Guitar Demo](https://www.youtube.com/watch?v=5VrD2APNiHc) |  | — |
-| 2181 | [How to Play "Breed" By Nirvana on Guitar](https://www.youtube.com/watch?v=1fRIpVLsMIk) | GRUNGE ALT COVER | — |
+| 2181 | [How to Play "Breed" By Nirvana on Guitar](https://www.youtube.com/watch?v=1fRIpVLsMIk) | GRUNGE ALT COVER | ✅ Nirvana — Breed |
 | 2182 | [Top 7 Left Handed Guitar Players \| Marty Schwartz](https://www.youtube.com/watch?v=bai50aFPGmA) |  | — |
 | 2183 | [The Rolling Stones "You Can't Always Get What You want" Guitar Lesson (EASY) w Capo](https://www.youtube.com/watch?v=oPy3suZSeS0) | COVER | — |
 | 2184 | [Acoustic Blues Guitar Lesson - 1 Easy Triad To Spice Up Your Blues!](https://www.youtube.com/watch?v=8nRXtOCIylc) | COVER | — |
@@ -2300,7 +2300,7 @@
 | 2292 | [Guitar Lesson for "More Than a Feeling" by Boston](https://www.youtube.com/watch?v=SXbcJUXASII) | CLASSIC COVER | ✅ Boston — More Than A Feeling |
 | 2293 | [Blues Licks and Alternate Picking Exercise - Blues Rock Lead Guitar Lesson](https://www.youtube.com/watch?v=YAzxumB0wC8) | COVER | — |
 | 2294 | [How I Record Sound For My Videos - BTS for MartyMusic - Thursday Gear](https://www.youtube.com/watch?v=YTQ6EP8-Ejk) | POP | — |
-| 2295 | [Nirvana "Drain You" Guitar Lesson](https://www.youtube.com/watch?v=crKNBAX4XUQ) | GRUNGE ALT COVER | — |
+| 2295 | [Nirvana "Drain You" Guitar Lesson](https://www.youtube.com/watch?v=crKNBAX4XUQ) | GRUNGE ALT COVER | ✅ Nirvana — Drain You |
 | 2296 | [Top 10 Live Guitar Solos](https://www.youtube.com/watch?v=-fKiDCIdJyI) |  | — |
 | 2297 | [How to Play "Mama I'm Coming Home" by Ozzy Osbourne Guitar Lesson](https://www.youtube.com/watch?v=_-KeQ1lIl8Y) | METAL COVER | — |
 | 2298 | [Blues Rock Lead Guitar Nuances of Billy Gibbons From ZZ Top](https://www.youtube.com/watch?v=X7Dns7scZxY) | CLASSIC | — |
@@ -2400,8 +2400,8 @@
 | 2392 | [How to Play "What I Got" by Sublime on Guitar](https://www.youtube.com/watch?v=WXmomjgN0Xg) | COVER | — |
 | 2393 | [Pearl Jam - Mike McCready Signature Licks - Guitar Lesson](https://www.youtube.com/watch?v=GDkm5eCty8U) | GRUNGE ALT COVER | — |
 | 2394 | [Guitar Pickups - Shooutout - Gear Comparison](https://www.youtube.com/watch?v=VzdumPOtW3M) |  | — |
-| 2395 | [How to Play "Dumb" by Nirvana on guitar - Guitar Lesson](https://www.youtube.com/watch?v=sxvoAR5Mzrg) | GRUNGE ALT COVER | — |
-| 2396 | [How to Play "Territorial Pissings" by Nirvana on Guitar - Guitar Lesson](https://www.youtube.com/watch?v=DZT0XbDHZsk) | GRUNGE ALT COVER | — |
+| 2395 | [How to Play "Dumb" by Nirvana on guitar - Guitar Lesson](https://www.youtube.com/watch?v=sxvoAR5Mzrg) | GRUNGE ALT COVER | ✅ Nirvana — Dumb |
+| 2396 | [How to Play "Territorial Pissings" by Nirvana on Guitar - Guitar Lesson](https://www.youtube.com/watch?v=DZT0XbDHZsk) | GRUNGE ALT COVER | ✅ Nirvana — Territorial Pissings |
 | 2397 | [7 Actors Who Can Play Guitar](https://www.youtube.com/watch?v=LfWVnBdgixg) |  | — |
 | 2398 | [Tom Petty - Learning to Fly - Easy 4 Chord Acoustic Song](https://www.youtube.com/watch?v=B00W8uzM-xA) |  | — |
 | 2399 | [Blues Double Stops Guitar Lesson](https://www.youtube.com/watch?v=WO0JJKvM2C8) | COVER | — |
@@ -2444,7 +2444,7 @@
 | 2436 | [Stratocaster VS Jazzmaster Which Guitar Do You Like More ? Marty Schwartz Shows his Guitars](https://www.youtube.com/watch?v=p8WA0pPzBjE) |  | — |
 | 2437 | [The Red Hot Chili Peppers "Scar Tissue" Guitar Lesson](https://www.youtube.com/watch?v=ShS361RdApM) | ALT COVER | — |
 | 2438 | [Top 5 Largest Concerts](https://www.youtube.com/watch?v=A6bw5ykJEg4) |  | — |
-| 2439 | [Nirvana - Lake of Fire - Acoustic Guitar Lesson - Meat Puppets - Nirvana Unplugged](https://www.youtube.com/watch?v=_w1mAfYk_Us) | GRUNGE ALT COVER | — |
+| 2439 | [Nirvana - Lake of Fire - Acoustic Guitar Lesson - Meat Puppets - Nirvana Unplugged](https://www.youtube.com/watch?v=_w1mAfYk_Us) | GRUNGE ALT COVER | ✅ Nirvana — Lake Of Fire |
 | 2440 | [Comfortably Numb Second Solo Guitar Lesson (Pt1) David Gilmour](https://www.youtube.com/watch?v=NCP-y7IE9zI) | COVER | — |
 | 2441 | [Looper Pedal Tips - Useful Practice Tips for Guitar](https://www.youtube.com/watch?v=ms9LFnXzz7A) |  | — |
 | 2442 | [Led Zeppelin Ramble On Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=-tvOx1Fl8Js) | METAL COVER | — |
@@ -2527,7 +2527,7 @@
 | 2519 | [How to Play "Born Under a Bad Sign" - Cream, Eric Clapton Version - Blues Rock Guitar Lesson](https://www.youtube.com/watch?v=AYMrFlfLVTw) | COVER | — |
 | 2520 | [Ed Sheeran Shape Of You Guitar Lesson - Barre Chords and Capo version](https://www.youtube.com/watch?v=AQGGxPdUui0) | POP COVER | — |
 | 2521 | [Ed Sheeran Castle On The Hill Guitar Lesson - Easy Chords Acoustic](https://www.youtube.com/watch?v=mG-1VUiIIh8) | POP COVER | — |
-| 2522 | [Nirvana Serve the Servants Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=vj9Kg9eW-WA) | GRUNGE ALT COVER | — |
+| 2522 | [Nirvana Serve the Servants Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=vj9Kg9eW-WA) | GRUNGE ALT COVER | ✅ Nirvana — Serve the Servants |
 | 2523 | [Marty Schwartz Shows His Guitar Collection - Facebook Live ReBroadcast](https://www.youtube.com/watch?v=1KpWJRZ-zH0) |  | — |
 | 2524 | [Blues Rock Lead Guitar Lesson - Unison Bends For EPIC Sounds](https://www.youtube.com/watch?v=FBBbuvBu3wc) | COVER | — |
 | 2525 | [Marty Schwartz Guitars - Heritage Prospect - Semi Hollowbody Archtop Guitar - Gear Video](https://www.youtube.com/watch?v=CrT0U4UmV9Y) |  | — |
@@ -2543,7 +2543,7 @@
 | 2535 | [Backing Track Bluesy Funk In Key of G - Jamtracks - G Blues, Mixolydian](https://www.youtube.com/watch?v=dZbyY4-juok) |  | — |
 | 2536 | [Guitar Scales Lesson - Box 3 of the Minor Pentatonic Scale - Blues Scale](https://www.youtube.com/watch?v=IY2ANxPazsA) | COVER | — |
 | 2537 | [Guitar Gear Videos - Line6 M9 Demo multi effects unit for guitar - Marty Schwartz Gear](https://www.youtube.com/watch?v=m_MhB-_CVJE) |  | — |
-| 2538 | [Nirvana - In Bloom - How to Play on guitar - Guitar Lesson](https://www.youtube.com/watch?v=QUFMzG3xtcI) | GRUNGE ALT COVER | — |
+| 2538 | [Nirvana - In Bloom - How to Play on guitar - Guitar Lesson](https://www.youtube.com/watch?v=QUFMzG3xtcI) | GRUNGE ALT COVER | ✅ Nirvana — In Bloom |
 | 2539 | [Green Day 21 Guns Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=YUw1eQUArTc) | PUNK COVER | ✅ Green Day — 21 Guns |
 | 2540 | [Guitar Scales Lesson - Box 2 of the Minor Pentatonic Scale - Blues Scale](https://www.youtube.com/watch?v=w_7JYRhLUgA) | COVER | — |
 | 2541 | [Jamtrack A minor - A Blues - A Dorian](https://www.youtube.com/watch?v=nAL4gN8rCi4) |  | — |

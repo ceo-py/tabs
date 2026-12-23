@@ -1,0 +1,17 @@
+{
+ "title": "SCHOOL",
+ "subtitle": "Nirvana  ·  Tabs  ·  Kevin Balke",
+ "out": "out_gz/Nirvana-School.png",
+ "source": "Kevin Balke",
+ "tag": "Tabs",
+ "panels": [
+  {"label": "INTRO  ·  TEMPO = 162  ·  BARS 1-6", "t": 10, "bbox": [0, 768, 1920, 312], "png": "frames/b25a_fVNt43sx33I/p_intro.png"},
+  {"label": "VERSE  ·  BARS 18-21", "t": 30, "bbox": [0, 768, 1920, 312], "png": "frames/b25a_fVNt43sx33I/p_verse.png"},
+  {"label": "CHORUS  ·  TEMPO = 152  ·  BARS 27-30", "t": 45, "bbox": [0, 768, 1920, 312], "png": "frames/b25a_fVNt43sx33I/p_chorus.png"},
+  {"label": "INTERLUDE  ·  TEMPO = 162  ·  BARS 34-37", "t": 55, "bbox": [0, 768, 1920, 312], "png": "frames/b25a_fVNt43sx33I/p_interlude.png"},
+  {"label": "SOLO  ·  TEMPO = 170  ·  BARS 50-54", "t": 80, "bbox": [0, 768, 1920, 312], "png": "frames/b25a_fVNt43sx33I/p_solo.png"},
+  {"label": "BRIDGE  ·  TEMPO = 169  ·  BARS 74-78", "t": 115, "bbox": [0, 768, 1920, 312], "png": "frames/b25a_fVNt43sx33I/p_bridge.png"}
+ ],
+ "note": "Chords: not shown in the video - TAB notation only   Strumming: not shown in the video   On screen: section titles Intro, Verse, Chorus, Interlude, Solo and Bridge with the tempos 162, 164, 152, 162, 170 and 169, 4/4 time signature, palm mute marked 'P.M.', bends marked 3/4   Layout: the performance video plays in the upper half of the frame, the TAB sheet scrolls across the bottom, the section titles scroll with it",
+ "diagram": "DIAGRAM"
+}

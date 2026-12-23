@@ -271,7 +271,7 @@
 | 263 | [Until I Found You Guitar Tutorial Stephen Sanchez Guitar Lesson \|Chords + TAB\|](https://www.youtube.com/watch?v=oKWQMkV2Lvg) | TAB COVER | — |
 | 264 | [Fender Acoustasonic Player Telecaster Unboxing & Full Review](https://www.youtube.com/watch?v=eWt9azoQFqc) |  | — |
 | 265 | [Smells Like Teen Spirit Guitar Tutorial Nirvana Guitar Lesson \|Chords + Solo\|](https://www.youtube.com/watch?v=vlt0V3p31D8) | GRUNGE ALT COVER | ✅ Nirvana — Smells Like Teen Spirit |
-| 266 | [Something In The Way Guitar Tutorial Nirvana Guitar Lesson \|Standard Tuning + Studio Tuning\|](https://www.youtube.com/watch?v=pfi6ouYSb_Q) | GRUNGE ALT COVER | — |
+| 266 | [Something In The Way Guitar Tutorial Nirvana Guitar Lesson \|Standard Tuning + Studio Tuning\|](https://www.youtube.com/watch?v=pfi6ouYSb_Q) | GRUNGE ALT COVER | ✅ Nirvana — Something In The Way |
 | 267 | [Sun & Moon Guitar Tutorial Anees Guitar Lesson \|Chords + Fingerpicking\|](https://www.youtube.com/watch?v=H5jPzXDvsdU) | COVER | — |
 | 268 | [Fender's Most Expensive Acoustic Guitar... Fender Paramount Review PO-220E](https://www.youtube.com/watch?v=wEvBr6GLDnY) |  | — |
 | 269 | [About A Girl (Unplugged) Guitar Tutorial Nirvana Guitar Lesson \|Chords + Solo\|](https://www.youtube.com/watch?v=On-_4AppmL8) | GRUNGE ALT COVER | ✅ Nirvana — About A Girl |

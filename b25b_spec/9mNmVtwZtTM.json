@@ -1,0 +1,35 @@
+{
+ "title": "DRAIN YOU",
+ "subtitle": "Nirvana  ·  Tabs  ·  Marc Sanz Guitar",
+ "source": "Marc Sanz Guitar",
+ "tag": "Tabs",
+ "out": "out_gz/Nirvana-Drain-You.png",
+ "panels": [
+  {
+   "label": "TAB  ·  MEASURES 1–5",
+   "t": 0,
+   "bbox": [0, 696, 1672, 348],
+   "png": "frames/b25b_9mNmVtwZtTM/p_m1.png"
+  },
+  {
+   "label": "TAB  ·  MEASURES 24–29",
+   "t": 45,
+   "bbox": [0, 696, 1672, 348],
+   "png": "frames/b25b_9mNmVtwZtTM/p_m25.png"
+  },
+  {
+   "label": "TAB  ·  MEASURES 74–79",
+   "t": 140,
+   "bbox": [0, 696, 1672, 348],
+   "png": "frames/b25b_9mNmVtwZtTM/p_m75.png"
+  },
+  {
+   "label": "TAB  ·  MEASURES 115–119",
+   "t": 210,
+   "bbox": [0, 696, 1672, 348],
+   "png": "frames/b25b_9mNmVtwZtTM/p_m115.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   TAB: tempo 130–134, markings ‘let ring’, ‘P.S.’, ‘sl.’",
+ "diagram": "DIAGRAM"
+}

@@ -37,7 +37,7 @@
 | 29 | [Lordi - Hard Rock Hallelujah (for 5-string bass with TABS)](https://www.youtube.com/watch?v=5TWOnUcq7ns) | TAB BASS | — |
 | 30 | [Despacito - Bass cover with TABS (Luis Fonsi ft. Daddy Yankee)](https://www.youtube.com/watch?v=jWOftd-4w9I) | TAB BASS COVER | — |
 | 31 | [Bon Jovi - It's my life (bass cover with TABS)](https://www.youtube.com/watch?v=pRtzYkTQEMI) | TAB METAL CLASSIC BASS COVER | — |
-| 32 | [Nirvana - In bloom (Bass cover with Tabs)](https://www.youtube.com/watch?v=xfNzBdu0fjQ) | TAB GRUNGE ALT BASS COVER | — |
+| 32 | [Nirvana - In bloom (Bass cover with Tabs)](https://www.youtube.com/watch?v=xfNzBdu0fjQ) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — In Bloom |
 | 33 | [Lady Gaga - Bad Romance (Bass cover with Tabs)](https://www.youtube.com/watch?v=zY902qvy5-A) | TAB BASS COVER | — |
 | 34 | [Duran Duran - A View To A Kill (Bass cover with Tabs)](https://www.youtube.com/watch?v=kQ8JwEu6wIw) | TAB BASS COVER | — |
 | 35 | [Katy Perry - Hot N Cold (Bass cover with Tabs)](https://www.youtube.com/watch?v=WXQEBF9zdhs) | TAB POP BASS COVER | — |

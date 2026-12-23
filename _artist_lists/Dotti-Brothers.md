@@ -13,7 +13,7 @@
 | 7 | METALLICA | 25 | ✅ 4 |
 | 8 | FOO FIGHTERS | 24 | ✅ 6 |
 | 9 | GHOST | 23 | — |
-| 10 | NIRVANA | 19 | ✅ 10 |
+| 10 | NIRVANA | 19 | ✅ 17 |
 | 11 | AC/DC | 16 | ✅ 2 |
 | 12 | MEGADETH | 12 | — |
 | 13 | GREEN DAY | 12 | ✅ 3 |
@@ -107,7 +107,7 @@
 | 101 | KINGS OF LEON | 1 | — |
 | 102 | “Don’t Cry” – | 1 | ✅ 1 |
 | 103 | Rage Against Machine | 1 | ✅ 1 |
-| 104 | Nirvana | 1 | — |
+| 104 | Nirvana | 1 | ✅ 1 |
 | 105 | PERIPHERY | 1 | — |
 | 106 | Slipknot | 1 | — |
 | 107 | Linkin Park | 1 | — |

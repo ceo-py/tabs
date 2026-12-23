@@ -14,7 +14,7 @@
 | 8 | Draconian | 7 | — |
 | 9 | Rammstein | 7 | — |
 | 10 | Bloodhound Gang | 7 | — |
-| 11 | Nirvana | 7 | ✅ 4 |
+| 11 | Nirvana | 7 | ✅ 6 |
 | 12 | Sleep | 6 | — |
 | 13 | Chevelle | 6 | — |
 | 14 | Trivium | 6 | — |

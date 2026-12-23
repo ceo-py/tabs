@@ -352,7 +352,7 @@
 | 344 | [Radiohead Might Have Written THE PERFECT Acoustic Riff](https://www.youtube.com/watch?v=k_V5VyDzvts) | ALT | — |
 | 345 | [Radiohead - Just (Guitar lesson with TAB)](https://www.youtube.com/watch?v=bjtUil4lGTc) | TAB ALT COVER | — |
 | 346 | [Red Hot Chili Peppers - Eddie Ending Solo (with TAB)](https://www.youtube.com/watch?v=nGMKPy_peIQ) | TAB ALT | — |
-| 347 | [Nirvana - All Apologies (Guitar lesson with TAB)](https://www.youtube.com/watch?v=ojbOnznWljc) | TAB GRUNGE ALT COVER | — |
+| 347 | [Nirvana - All Apologies (Guitar lesson with TAB)](https://www.youtube.com/watch?v=ojbOnznWljc) | TAB GRUNGE ALT COVER | ✅ Nirvana — All Apologies |
 | 348 | [If Snow And The Zephyr Song Had A Baby](https://www.youtube.com/watch?v=HKibWa_vXug) |  | — |
 | 349 | [The Beatles - Michelle (Guitar lesson with TAB)](https://www.youtube.com/watch?v=q95PqORwFdE) | TAB COVER | — |
 | 350 | [Red Hot Chili Peppers - Eddie (Guitar lesson with TAB) *No solo*](https://www.youtube.com/watch?v=S4eXO8Qvr8I) | TAB ALT COVER | — |
@@ -377,7 +377,7 @@
 | 369 | [This Beatles riff is almost 60 years old and we still play it wrong](https://www.youtube.com/watch?v=fliaPb15bIY) |  | — |
 | 370 | [Radiohead - No Surprises (Guitar lesson with TAB)](https://www.youtube.com/watch?v=gX0Riu8yngE) | TAB ALT COVER | ✅ Radiohead — No Surprises |
 | 371 | [How did I even come up with this riff 3 years ago?!](https://www.youtube.com/watch?v=gL3L7J07GaM) |  | — |
-| 372 | [Nirvana - Something In The Way (Guitar lesson with TAB)](https://www.youtube.com/watch?v=9IkrXfvIQdc) | TAB GRUNGE ALT COVER | — |
+| 372 | [Nirvana - Something In The Way (Guitar lesson with TAB)](https://www.youtube.com/watch?v=9IkrXfvIQdc) | TAB GRUNGE ALT COVER | ✅ Nirvana — Something In The Way |
 | 373 | [Red Hot Chili Peppers - Nerve Flip (Guitar lesson with TAB)](https://www.youtube.com/watch?v=lQq0ggDGuAk) | TAB ALT COVER | — |
 | 374 | [10 Awesome Acoustic Metal Riffs](https://www.youtube.com/watch?v=Yb87z02tVb0) |  | — |
 | 375 | [This riff is 10 years old, yet still sounds so fresh](https://www.youtube.com/watch?v=HU0DxlVDwk4) |  | — |

@@ -9,7 +9,7 @@
 | 3 | Joy Division | 10 | — |
 | 4 | Blur | 6 | — |
 | 5 | New Order | 6 | — |
-| 6 | Nirvana | 5 | ✅ 2 |
+| 6 | Nirvana | 5 | ✅ 5 |
 | 7 | Pixies | 4 | — |
 | 8 | Siouxsie | 3 | — |
 | 9 | Молчат Дома Molchat Doma | 3 | — |

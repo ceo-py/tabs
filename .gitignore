@@ -100,3 +100,11 @@ audit_b23flag/
 audit_b23trim/
 audit_gnr/
 
+# scratch of batch 23 (the Nirvana top 25)
+audit_b25/
+_b25_*.txt
+_b25_state13.md
+_b25_gitstatus.txt
+_artist_lists.zip
+_channel_lists.zip
+

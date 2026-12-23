@@ -86,7 +86,7 @@
 | 78 | [Drunk Drivers/Killer Whales - Car Seat Headrest (Guitar Cover #300)](https://www.youtube.com/watch?v=Nc8shev9Cek) | COVER | — |
 | 79 | [Disorder - Joy Division (Guitar Cover & Tab)](https://www.youtube.com/watch?v=evaaJLKlECE) | TAB COVER | — |
 | 80 | [Wonderwall - Oasis (Guitar Cover #225 with Tab) …I missed out on tickets again!](https://www.youtube.com/watch?v=Ti91kS5CAfY) | TAB ALT COVER | ✅ Oasis — Wonderwall |
-| 81 | [Territorial Pissings - Nirvana (Guitar Cover #314)](https://www.youtube.com/watch?v=XKRfonlVwZI) | GRUNGE ALT COVER | — |
+| 81 | [Territorial Pissings - Nirvana (Guitar Cover #314)](https://www.youtube.com/watch?v=XKRfonlVwZI) | GRUNGE ALT COVER | ✅ Nirvana — Territorial Pissings |
 | 82 | [Some Might Say - Oasis (Guitar Cover & Tab) for everyone (like me) that didn’t get tickets :-(](https://www.youtube.com/watch?v=Pjjw0_6lHOc) | TAB ALT COVER | ✅ Oasis — Some Might Say |
 | 83 | [Supersonic - Oasis - Learn to Play! (Guitar Cover & Tab)](https://www.youtube.com/watch?v=cLoT9goXsn0) | TAB ALT COVER | ✅ Oasis — Supersonic |
 | 84 | [Desire Lines - Deerhunter (Guitar Cover #316)](https://www.youtube.com/watch?v=yLWTDXQQZ-c) | COVER | — |
@@ -97,7 +97,7 @@
 | 89 | [Feelin' - The La's (Guitar Cover #309)](https://www.youtube.com/watch?v=stBVSZ9-1OE) | COVER | — |
 | 90 | [Let Down - Radiohead (Guitar Cover #308)](https://www.youtube.com/watch?v=rFuvwhYkdWA) | ALT COVER | — |
 | 91 | [Creep - Radiohead (Guitar Cover #239 with Tabs)](https://www.youtube.com/watch?v=kCbjhjLWPl8) | TAB ALT COVER | — |
-| 92 | [Drain You - Nirvana (Guitar Cover #302)](https://www.youtube.com/watch?v=z1h13-LJnZU) | GRUNGE ALT COVER | — |
+| 92 | [Drain You - Nirvana (Guitar Cover #302)](https://www.youtube.com/watch?v=z1h13-LJnZU) | GRUNGE ALT COVER | ✅ Nirvana — Drain You |
 | 93 | [Happy House - Siouxsie and the Banshees (Guitar Cover #115 with Tabs)](https://www.youtube.com/watch?v=feARBP3pEHA) | TAB COVER | — |
 | 94 | [Wish You Were Here - Pink Floyd (Guitar Cover #251)](https://www.youtube.com/watch?v=E3Oc_b9seXI) | CLASSIC COVER | ✅ Pink Floyd — Wish You Were Here |
 | 95 | [Bad Ambassador - The Divine Comedy (Guitar Cover #305)](https://www.youtube.com/watch?v=ixbQmrQ-4Xc) | COVER | — |
@@ -107,14 +107,14 @@
 | 99 | [Cherub Rock - Smashing Pumpkins (Guitar Cover #84 with Tabs) - Now with both guitars!](https://www.youtube.com/watch?v=OwVeJ1B_VB0) | TAB ALT COVER | — |
 | 100 | [Walkaway - Cast (Guitar Cover #295)](https://www.youtube.com/watch?v=oP-dz6DpkrQ) | COVER | — |
 | 101 | [Schizophrenia - Sonic Youth (Guitar Cover #303)](https://www.youtube.com/watch?v=uErzkHNxadg) | COVER | — |
-| 102 | [Lounge Act - Nirvana (Guitar Cover #301)](https://www.youtube.com/watch?v=Y1HnxVY6h-I) | GRUNGE ALT COVER | — |
+| 102 | [Lounge Act - Nirvana (Guitar Cover #301)](https://www.youtube.com/watch?v=Y1HnxVY6h-I) | GRUNGE ALT COVER | ✅ Nirvana — Lounge Act |
 | 103 | [Take It Or Leave It - The Strokes (Guitar Cover #288)](https://www.youtube.com/watch?v=RrCWPp7w04U) | ALT COVER | — |
 | 104 | [Sex on Fire - Kings of Leon (Guitar Cover & Tab)](https://www.youtube.com/watch?v=Q2MUE1Z7C4M) | TAB COVER | — |
 | 105 | [Trying Your Luck - The Strokes (Guitar Cover #287)](https://www.youtube.com/watch?v=OI9ToakvbiI) | ALT COVER | — |
 | 106 | [Start! - The Jam (Guitar Cover #114 with Tabs)](https://www.youtube.com/watch?v=FKfXb4WqhHE) | TAB COVER | — |
-| 107 | [Stay Away - Nirvana (Guitar Cover #298)](https://www.youtube.com/watch?v=XDR2NwY2my0) | GRUNGE ALT COVER | — |
+| 107 | [Stay Away - Nirvana (Guitar Cover #298)](https://www.youtube.com/watch?v=XDR2NwY2my0) | GRUNGE ALT COVER | ✅ Nirvana — Stay Away |
 | 108 | [Everlong - Foo Fighters - Learn to Play! (Guitar Cover & Tabs)](https://www.youtube.com/watch?v=y-RRqHjaEns) | TAB ALT COVER | ✅ Foo Fighters — Everlong |
-| 109 | [On A Plain - Nirvana (Guitar Cover #297)](https://www.youtube.com/watch?v=6j3PqA77SJo) | GRUNGE ALT COVER | — |
+| 109 | [On A Plain - Nirvana (Guitar Cover #297)](https://www.youtube.com/watch?v=6j3PqA77SJo) | GRUNGE ALT COVER | ✅ Nirvana — On A Plain |
 | 110 | [Reel Around The Fountain - The Smiths (Guitar Cover #113 with Tabs)](https://www.youtube.com/watch?v=WJSi_OSfx9M) | TAB ALT COVER | — |
 | 111 | [One Armed Scissor - At The Drive In (Guitar Cover #299)](https://www.youtube.com/watch?v=L3YtXVSbxJ8) | COVER | — |
 | 112 | [Californication - Red Hot Chili Peppers (Guitar Cover #112 with Tabs)](https://www.youtube.com/watch?v=lXhzS_OD7ro) | TAB ALT COVER | ✅ Red Hot Chili Peppers — Californication |
@@ -201,7 +201,7 @@
 | 193 | [Rebel Yell - Billy Idol (Guitar Cover #54 with Tabs)](https://www.youtube.com/watch?v=gkklSFtK7mM) | TAB COVER | — |
 | 194 | [Strung Out Again - Elliott Smith (Guitar Cover #242)](https://www.youtube.com/watch?v=XfVR8aDS8J4) | COVER | — |
 | 195 | [Gentlemen - The Afghan Whigs (Guitar Cover #53 with Tabs)](https://www.youtube.com/watch?v=bQS7p6gEAHw) | TAB COVER | — |
-| 196 | [Serve The Servants - Nirvana (Guitar Cover #238)](https://www.youtube.com/watch?v=s2D5SZvoQik) | GRUNGE ALT COVER | — |
+| 196 | [Serve The Servants - Nirvana (Guitar Cover #238)](https://www.youtube.com/watch?v=s2D5SZvoQik) | GRUNGE ALT COVER | ✅ Nirvana — Serve the Servants |
 | 197 | [Gentlemen - The Afghan Whigs (Guitar Cover #53 with Tabs)](https://www.youtube.com/watch?v=ZhsFMfD7ZHw) | TAB COVER | — |
 | 198 | [Ruby Sees All - Cake (Guitar Cover #237)](https://www.youtube.com/watch?v=4gJbIim8SSg) | COVER | — |
 | 199 | [Pacifier - Catfish And The Bottlemen (Guitar Cover & Tab)](https://www.youtube.com/watch?v=mzKcemiV4RU) | TAB COVER | — |
@@ -240,7 +240,7 @@
 | 232 | [What You Know - Two Door Cinema Club (Guitar Cover #221)](https://www.youtube.com/watch?v=H7U7iJQIJgs) | COVER | — |
 | 233 | [Without You I'm Nothing - Placebo (Guitar Cover #29 with Tabs)](https://www.youtube.com/watch?v=3WEhY644jtM) | TAB COVER | — |
 | 234 | [So Alive - Ryan Adams (Guitar Cover #28 with Tabs)](https://www.youtube.com/watch?v=Xr3RTgw63EE) | TAB COVER | — |
-| 235 | [In Bloom - Nirvana (Guitar Cover #222)](https://www.youtube.com/watch?v=DZsP7Z6sSPU) | GRUNGE ALT COVER | — |
+| 235 | [In Bloom - Nirvana (Guitar Cover #222)](https://www.youtube.com/watch?v=DZsP7Z6sSPU) | GRUNGE ALT COVER | ✅ Nirvana — In Bloom |
 | 236 | [Rave Down - Swervedriver (Guitar Cover #27 with Tabs)](https://www.youtube.com/watch?v=B63IazAEy60) | TAB COVER | — |
 | 237 | [Stand Inside Your Love - Smashing Pumpkins (Guitar Cover #25 with Tabs)](https://www.youtube.com/watch?v=H0uTwWDR3A8) | TAB ALT COVER | — |
 | 238 | [Drive Blind - Ride (Guitar Cover #220)](https://www.youtube.com/watch?v=2uScoGA6234) | COVER | — |

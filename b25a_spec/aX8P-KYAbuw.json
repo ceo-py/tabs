@@ -1,0 +1,15 @@
+{
+ "title": "OH ME",
+ "subtitle": "Nirvana  ·  Tabs + Chords  ·  GuitarForce.Com",
+ "out": "out_gz/Nirvana-Oh-Me.png",
+ "source": "GuitarForce.Com",
+ "tag": "Tabs + Chords",
+ "panels": [
+  {"label": "INTRO / VERSES  ·  E  Dsus4add9", "t": 150, "bbox": [306, 0, 974, 234], "png": "frames/b25a_aX8P-KYAbuw/p_intro.png"},
+  {"label": "PRE-CHORUS  ·  CHORUS  ·  C5 D5 E5 G5", "t": 385, "bbox": [306, 0, 974, 224], "png": "frames/b25a_aX8P-KYAbuw/p_chorus.png"},
+  {"label": "CHORD CHART  ·  C5 D5 E5", "t": 555, "bbox": [306, 0, 974, 208], "png": "frames/b25a_aX8P-KYAbuw/p_chart.png"},
+  {"label": "SOLO", "t": 625, "bbox": [306, 0, 974, 196], "png": "frames/b25a_aX8P-KYAbuw/p_solo.png"}
+ ],
+ "note": "Chords: E Dsus4add9 (Intro/Verses)   C5 D5 E5 G5 (Pre-Chorus and Chorus)   C5 D5 E5 (chord chart)   Strumming: not shown in the video   On screen: section titles Intro/Verses, Pre-Chorus, Chorus and Solo, 4/4 time signature, chord names printed above the staff   Layout: a notation panel is overlaid on the upper part of the performance video and scrolls horizontally, it is shown in short intervals during the lesson   Note: the video shows no strumming pattern panel",
+ "diagram": "LETTERS"
+}

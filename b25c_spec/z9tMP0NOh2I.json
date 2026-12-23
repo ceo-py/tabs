@@ -1,0 +1,36 @@
+{
+  "title": "SCENTLESS APPRENTICE",
+  "subtitle": "Nirvana  ·  Tabs  ·  East Village Guitar Method",
+  "source": "East Village Guitar Method",
+  "tag": "Tabs",
+  "out": "out_gz/Nirvana-Scentless-Apprentice.png",
+  "panels": [
+    {
+     "label": "TUNING NOTE  ·  DROPPED D TUNE DOWN 1/2 STEP",
+     "t": 0,
+     "bbox": [0, 458, 572, 238],
+     "zoom": 2,
+     "png": "frames/b25c_z9tMP0NOh2I/p_tuning.png"
+    },
+    {
+     "label": "SCORE + TAB  ·  BAR 3  ·  SL. / 4x",
+     "t": 0,
+     "bbox": [0, 696, 1910, 384],
+     "png": "frames/b25c_z9tMP0NOh2I/p_bar3.png"
+    },
+    {
+     "label": "SCORE + TAB  ·  HOLD BEND THROUGHOUT",
+     "t": 100,
+     "bbox": [0, 720, 1910, 360],
+     "png": "frames/b25c_z9tMP0NOh2I/p_bend.png"
+    },
+    {
+     "label": "SCORE + TAB  ·  8x ENDING",
+     "t": 195,
+     "bbox": [0, 740, 1910, 340],
+     "png": "frames/b25c_z9tMP0NOh2I/p_end.png"
+    }
+  ],
+  "note": "Chords: not shown in the video   Strumming: not shown in the video   Tuning shown on screen: dropped D tune down 1/2 step, strings 1-6 = Eb, Bb, Gb, Db, Ab, Db",
+  "diagram": "DIAGRAM"
+}

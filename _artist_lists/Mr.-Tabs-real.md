@@ -11,7 +11,7 @@
 | 5 | Led Zeppelin | 11 | — |
 | 6 | Megadeth | 10 | — |
 | 7 | Van Halen | 9 | — |
-| 8 | Nirvana | 8 | ✅ 5 |
+| 8 | Nirvana | 8 | ✅ 8 |
 | 9 | Jimi Hendrix | 8 | — |
 | 10 | Pantera | 8 | — |
 | 11 | Stevie Ray Vaughan | 6 | — |

@@ -55,7 +55,7 @@
 | 47 | [(Melody) Penny Lane - The Beatles \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=oyIGEdBsCrA) | TAB COVER | — |
 | 48 | [Penny Lane - The Beatles \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=tE57QVu50JU) | TAB COVER | — |
 | 49 | [Slow Tempo ‼️ Lovin' You - Minnie Riperton \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=RnxzhcXRylI) | TAB COVER | — |
-| 50 | [Slow Tempo ‼️ All Apologies - Nirvana \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=b4ZSX0a_ouo) | TAB GRUNGE ALT COVER | — |
+| 50 | [Slow Tempo ‼️ All Apologies - Nirvana \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=b4ZSX0a_ouo) | TAB GRUNGE ALT COVER | ✅ Nirvana — All Apologies |
 | 51 | [Slow Tempo ‼️ November Rain - Guns N' Roses \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=PwEJZdgrMnY) | TAB COVER | — |
 | 52 | [Slow Tempo ‼️ Hopelessly Devoted to You - Olivia Newton-John \| EASY Guitar Lessons TAB - Tutorial](https://www.youtube.com/watch?v=ZS_aaaL0LBM) | TAB COVER | — |
 | 53 | [Slow Tempo ‼️ Fade To Black - Metallica \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=KqKGXYZzLpA) | TAB METAL COVER | — |
@@ -108,9 +108,9 @@
 | 100 | [( Backing Track ) Hopelessly Devoted to You - Olivia Newton-John \| EASY Guitar Lessons TAB](https://www.youtube.com/watch?v=xHcrxz9YMUE) | TAB COVER | — |
 | 101 | [(Melody) Hopelessly Devoted to You - Olivia Newton-John \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=yK6nqGijbpU) | TAB COVER | — |
 | 102 | [Hopelessly Devoted to You - Olivia Newton-John \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=pysdEwoD0CY) | TAB COVER | — |
-| 103 | [( Backing Track ) All Apologies - Nirvana \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=U6ig9EWT7Kk) | TAB GRUNGE ALT COVER | — |
-| 104 | [(Melody) All Apologies - Nirvana \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=2INSpRGu-s0) | TAB GRUNGE ALT COVER | — |
-| 105 | [All Apologies - Nirvana \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=rgxvqpY1mLo) | TAB GRUNGE ALT COVER | — |
+| 103 | [( Backing Track ) All Apologies - Nirvana \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=U6ig9EWT7Kk) | TAB GRUNGE ALT COVER | ✅ Nirvana — All Apologies |
+| 104 | [(Melody) All Apologies - Nirvana \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=2INSpRGu-s0) | TAB GRUNGE ALT COVER | ✅ Nirvana — All Apologies |
+| 105 | [All Apologies - Nirvana \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=rgxvqpY1mLo) | TAB GRUNGE ALT COVER | ✅ Nirvana — All Apologies |
 | 106 | [( Backing Track ) Hard To Say I'm Sorry - Chicago \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=DjB-i54250U) | TAB COVER | — |
 | 107 | [(Melody) Hard To Say I'm Sorry - Chicago \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=tvd99xIBjxY) | TAB COVER | — |
 | 108 | [Hard To Say I'm Sorry - Chicago \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=9eYqHmAByP4) | TAB COVER | — |

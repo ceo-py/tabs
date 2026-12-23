@@ -1,0 +1,68 @@
+[
+ {
+  "song": "Drain You",
+  "id": "9mNmVtwZtTM",
+  "title": "Drain You Nirvana Guitar Tab Cover Lesson Tutorial",
+  "channel": "Marc Sanz Guitar",
+  "views": 150165,
+  "flags": "TAB GRUNGE ALT COVER",
+  "out": "out_gz/Nirvana-Drain-You.png",
+  "ns": "b",
+  "spec": "b25b_spec/9mNmVtwZtTM.json"
+ },
+ {
+  "song": "On A Plain",
+  "id": "bfYkN_lgCH8",
+  "title": "On A Plain Nirvana Guitar Tab Cover Lesson Tutorial",
+  "channel": "Marc Sanz Guitar",
+  "views": 21686,
+  "flags": "TAB GRUNGE ALT COVER",
+  "out": "out_gz/Nirvana-On-A-Plain.png",
+  "ns": "b",
+  "spec": "b25b_spec/bfYkN_lgCH8.json"
+ },
+ {
+  "song": "Stay Away",
+  "id": "4MfV7YfFYA8",
+  "title": "Stay Away Nirvana Guitar Tab Cover Lesson Tutorial",
+  "channel": "Marc Sanz Guitar",
+  "views": 12127,
+  "flags": "TAB GRUNGE ALT COVER",
+  "out": "out_gz/Nirvana-Stay-Away.png",
+  "ns": "b",
+  "spec": "b25b_spec/4MfV7YfFYA8.json"
+ },
+ {
+  "song": "Sliver",
+  "id": "u-Xqb5LyAAY",
+  "title": "Sliver Nirvana Guitar Tab Cover Lesson Tutorial",
+  "channel": "Marc Sanz Guitar",
+  "views": 8256,
+  "flags": "TAB GRUNGE ALT COVER",
+  "out": "out_gz/Nirvana-Sliver.png",
+  "ns": "b",
+  "spec": "b25b_spec/u-Xqb5LyAAY.json"
+ },
+ {
+  "song": "Territorial Pissings",
+  "id": "cjqw1AhUHWs",
+  "title": "Nirvana - Territorial Pissings |Guitar Cover| |Tab|",
+  "channel": "Steven Perrone",
+  "views": 62401,
+  "flags": "TAB GRUNGE ALT COVER",
+  "out": "out_gz/Nirvana-Territorial-Pissings.png",
+  "ns": "b",
+  "spec": "b25b_spec/cjqw1AhUHWs.json"
+ },
+ {
+  "song": "Lounge Act",
+  "id": "5YhbFNv4hes",
+  "title": "Nirvana - Lounge Act (guitar cover with tabs & chords)",
+  "channel": "guitar cover with tabs & chords",
+  "views": 29423,
+  "flags": "TAB GRUNGE ALT COVER",
+  "out": "out_gz/Nirvana-Lounge-Act.png",
+  "ns": "b",
+  "spec": "b25b_spec/5YhbFNv4hes.json"
+ }
+]

@@ -1,0 +1,33 @@
+{
+ "title": "DIVE",
+ "subtitle": "Nirvana  ·  Tabs  ·  Jacopo Stella | Nirvana Legacy",
+ "source": "Jacopo Stella | Nirvana Legacy",
+ "tag": "Tabs",
+ "out": "out_gz/Nirvana-Dive.png",
+ "panels": [
+  {
+   "label": "DIVE  ·  Standard Tuning",
+   "t": 70,
+   "bbox": [
+    30,
+    326,
+    1398,
+    176
+   ],
+   "png": "frames/b25d_VZH4oap94O8/p_a.png"
+  },
+  {
+   "label": "DIVE  ·  Standard Tuning  ·  CONTINUED",
+   "t": 150,
+   "bbox": [
+    30,
+    326,
+    1398,
+    176
+   ],
+   "png": "frames/b25d_VZH4oap94O8/p_b.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video",
+ "diagram": "DIAGRAM"
+}

@@ -1,10 +1,10 @@
 # TABS 90 — състояние на проекта
 
-**23 декември 2026.** Жив сайт: **https://tabs.ceo-py.eu/**. Каталогът е **442 песни**
-(416 → 442 с партида 22: 25 нови урока + Guns N' Roses „Don't Cry“ от канала **SAW**).
-Партида 22 е построена, комитната и pushната; деплойът на VPS-а се прави с
+**23 декември 2026.** Жив сайт: **https://tabs.ceo-py.eu/**. Каталогът е **467 песни**
+(442 → 467 с партида 23: **25 нови Nirvana урока** — топ 25 по брой гледания).
+Партида 23 е построена, комитната и pushната; деплойът на VPS-а се прави с
 `tabs-deploy.sh` (авто-деплой на всеки 5 мин по cron).
-Виж **раздел 12** (партида 22), **раздел 11** (партида 21) и **раздел 9** (партида 20).
+Виж **раздел 13** (партида 23), **раздел 12** (партида 22) и **раздел 11** (партида 21).
 Документът се обновява след всеки деплой — виж раздел 1 за текущите числа.
 
 ---
@@ -13,11 +13,11 @@
 
 | Слой | Състояние |
 |---|---|
-| Жив сайт | <https://tabs.ceo-py.eu/> — **442 карти**, 11 канала, 259 rock, легенда на акордите |
+| Жив сайт | <https://tabs.ceo-py.eu/> — **467 карти**, 22 канала, 284 rock, легенда на акордите |
 | Локален preview | http://127.0.0.1:8765/ — изключен (стартира се с `Start-Process`, виж т. 6) |
 | Репо | `github.com/ceo-py/tabs`, branch `main`, авто-деплой на VPS-а на всеки 5 мин |
-| Карти в архива | `out/` (22 карти на Bernadette) + `out_gz/` (420 PNG-та) |
-| Легенда на акордите | 266 форми в речника; 0 неразрешени |
+| Карти в архива | `out/` (22 карти на Bernadette) + `out_gz/` (445 PNG-та) |
+| Легенда на акордите | 267 форми в речника; 0 неразрешени |
 
 ### Функционалност на сайта
 - Рендер на каталог от JSON манифест, търсене, чипове по канал/рок
@@ -741,3 +741,117 @@ build/compose скрипт. Общите помощни файлове **не с
 * 🟡 `chord_extract.py` е **case-sensitive** за „качеството“: `AM7`/`AM` мълчат. Ако някой
   агент запише главна M, акордът отпада от легендата — пишете `Am7`.
 
+
+---
+
+## 13. ПАРТИДА 23 — Nirvana: топ 25 клипа по гледания (23 декември 2026)
+
+Каталогът: **442 → 467 песни**. Публикувани са **25 нови Nirvana урока** — картите,
+подредени по **брой гледания** на изходното видео, **без повтарящи се песни** и без
+песните, които вече имат карта.
+
+### Как е избрана вълната
+
+* Скан на целия корпус (**112 канала / 50 490 видео**) → **272 Nirvana видеа с TAB**
+  от **55 канала** (`_b25_views.py` → `_b25_nirvana.json`).
+* `view_count`-ите са изтеглени за **272/272** видеа (по `android_vr` / `android_creator`).
+* Регулярното извличане на имената се оказа ненадежден за 9-те шаблона на заглавията
+  (`Nirvana - Song - Guitar Tab | Lesson | Cover | Tutorial`, `【NIRVANA】[ Song ] cover by
+  Masuka | LESSON | GUITAR TAB`, `Top 10 Nirvana Songs for Acoustic Guitar …` → **не е песен**),
+  затова списъкът е **ръчно избран** (`_b25_manifest.py` → `_b25_manifest.json`).
+* Отпаднали: **76 бас** видеа (сайтът публикува само китарни уроци) и **7 песни с вече
+  публикувана карта** (About A Girl, Come As You Are, Heart Shaped Box, Lithium, Polly,
+  Smells Like Teen Spirit, The Man Who Sold The World MTV Unplugged).
+* Правило: **една карта на песен** — при повторение печели най-гледаното видео;
+  „The Man Who Sold The World“ от Yoni Schlesinger отпадна като дубль на вече
+  публикуваната unplugged карта.
+
+| # | Песен | Гледания | Източник | Канал |
+|---|---|---|---|---|
+| 1 | In Bloom | 1 138 430 | Mr. Tabs (real) | `kdfQ6pUWjn4` |
+| 2 | Something In The Way | 820 156 | christianvib | `RZKd2vc5Wg0` |
+| 3 | You Know You're Right | 535 073 | Mr. Tabs (real) | `S9v-1jFle1I` |
+| 4 | Breed | 412 575 | Mr. Tabs (real) | `aSnqgew4Z2w` |
+| 5 | All Apologies | 307 152 | Nikola Gugoski | `ojbOnznWljc` |
+| 6 | Rape Me | 234 751 | Dotti Brothers | `1YvujWJZh-0` |
+| 7 | Oh Me | 196 542 | GuitarForce.Com | `aX8P-KYAbuw` |
+| 8 | Lake Of Fire | 195 298 | GuitarForce.Com | `M8-iFUS_i3U` |
+| 9 | Blew | 168 941 | GuitarForce.Com | `YjQd6dIMFuA` |
+| 10 | Drain You | 150 165 | Marc Sanz Guitar | `9mNmVtwZtTM` |
+| 11 | Plateau | 127 522 | CWZ Guitar | `S4zCxNSoglU` |
+| 12 | Territorial Pissings | 62 401 | Steven Perrone | `cjqw1AhUHWs` |
+| 13 | Serve the Servants | 46 914 | East Village Guitar Method | `-yOk8kKo2Yg` |
+| 14 | School | 31 351 | Kevin Balke | `fVNt43sx33I` |
+| 15 | Lounge Act | 29 423 | guitar cover with tabs & chords | `5YhbFNv4hes` |
+| 16 | On A Plain | 21 686 | Marc Sanz Guitar | `bfYkN_lgCH8` |
+| 17 | Dumb | 19 410 | Dotti Brothers | `VJtqYNZl9P0` |
+| 18 | Scentless Apprentice | 18 760 | East Village Guitar Method | `z9tMP0NOh2I` |
+| 19 | Mexican Seafood | 15 378 | CWZ Guitar | `MldgfuDwKVU` |
+| 20 | Sappy | 12 169 | Jacopo Stella \| Nirvana Legacy | `mEzvB6Ss5tw` |
+| 21 | Stay Away | 12 127 | Marc Sanz Guitar | `4MfV7YfFYA8` |
+| 22 | Negative Creep | 11 312 | CWZ Guitar | `gHcjfTo4wB0` |
+| 23 | Dive | 9 016 | Jacopo Stella \| Nirvana Legacy | `VZH4oap94O8` |
+| 24 | Aneurysm | 8 835 | CWZ Guitar | `TAo5SsQUFJs` |
+| 25 | Sliver | 8 256 | Marc Sanz Guitar | `u-Xqb5LyAAY` |
+
+### Как е построена вълната
+
+Строена е от **4 агента** в отделни namespace-и (`b25a`–`b25d`), всеки със собствен
+probe/build/compose. Общите помощни файлове **не са пипани**.
+
+| namespace | уроци | канали |
+|---|---|---|
+| `b25a` | In Bloom, You Know You're Right, Breed, Oh Me, Lake Of Fire, Blew, School | Mr. Tabs (real), GuitarForce.Com, Kevin Balke |
+| `b25b` | Drain You, On A Plain, Stay Away, Sliver, Territorial Pissings, Lounge Act | Marc Sanz Guitar, Steven Perrone, guitar cover with tabs & chords |
+| `b25c` | Plateau, Mexican Seafood, Negative Creep, Aneurysm, Serve the Servants, Scentless Apprentice | CWZ Guitar, East Village Guitar Method |
+| `b25d` | Something In The Way, All Apologies, Rape Me, Dumb, Sappy, Dive | christianvib, Nikola Gugoski, Dotti Brothers, Jacopo Stella \| Nirvana Legacy |
+
+12-те канала имат **12 различни layout-а** — всеки е измерван **по видео**, не по канал.
+
+### Изтегляне
+
+25/25 видео в `dl/`. Седем паднаха с `HTTP 403` → повторени с алтернативни player
+клиенти (`_b25_retry.py`, `_b25_hunt.py`). `Mexican Seafood` и `Negative Creep` съществуват
+**само в 360p** (640×356) — YouTube не предлага по-висок формат; панелите са уголемени
+×2 и ×4 (`zoom` в spec-а), за да остане TAB-ът четлив.
+
+### Класификация
+
+`chords_diagram_p25.json`: **7 LETTERS** (In Bloom, Breed, Aneurysm, Oh Me, Lake Of Fire,
+Lounge Act, Something In The Way) и **18 DIAGRAM** (само TAB, без букви).
+`chord_extract.py` → 267 форми в `chord_shapes.json`, **0 неразрешени**.
+
+### Проверки
+
+* `_b25_check_all.py` → **25 spec-а, 0 проблема** (четни bbox-и, размер на панел = bbox
+  × zoom, без тъмни редове, note-ът налич).
+* `_b25_verify.py` → **467 входа, 0 дублирани пътища, 0 липсващи файла, 0 дублирани Nirvana
+  песни** (32 карти = 7 + 25).
+* `_b22_legendcheck.py` → **0 NONE карти с акорди, 0 LETTERS карти без акорди, 0 акорда без гриф**.
+* `site_build` → **467 cards + 467 thumbs webp**, 78.1 MB, 0 счупени.
+
+### Поправки в тази партида
+
+1. **7 нечетни bbox-а в 4 spec-а на `b25d`** → закръглени надолу (`_b25_fixbbox.py`).
+   ffmpeg подравнява началото и размера на crop-а по chroma мрежата, така че нечетна
+   ширина дава 1 px по-тесен панел, а нечетно `y` — тъмен ред в горния ръб.
+2. **`site_build.py`** → 11 нови канала в `CHANNEL_URLS` (иначе няма линк в сайта).
+3. **`import_cards.py`** → `range(1,23)` → `range(1,24)` (batch23).
+4. **`_b25_check_all.py`** → отчита `zoom` при проверката на размера на панела.
+
+### Списъкът с написаните табове е обновен
+
+* `_mark_have.py` → `_have_map.json` (**3 267** маркирани видеа), `_channel_lists/` (112 файла),
+  `_artist_lists/` (95 файла), `_artists_per_channel.md/.csv`, `_oasis_by_song.md`.
+* `list_remaining.py` → `REMAINING-LESSONS.md` (остават 214 от 606 GZ2H урока — не са Nirvana).
+* **Nirvana вече е №1 в покритието** — 627 от 1 049 Nirvana видеа в корпуса са покрити.
+
+### Отворени въпроси
+
+* 🟡 18 от 25-те карти са **DIAGRAM** — видеата наистина показват само TAB/номенклатура,
+  без букви. Легендата за тях е празна, но картата си струва.
+* 🟡 **GuitarForce** панелите се появяват само за секунди в движещо се лист — съдържанието
+  вдясно е отрязано от самото видео. Панелите са вярни, но не са пълни музикални секции.
+* 🟡 `Mexican Seafood` / `Negative Creep` са 360p — TAB-блоковете на Negative Creep остават
+  отрязани вдясно, защото страницата на източника е по-широка от 640-те пиксела.
+* 🟡 `chord_extract.py` е все още **case-sensitive** за „качеството“ (`AM7`/`AM` мълчат).

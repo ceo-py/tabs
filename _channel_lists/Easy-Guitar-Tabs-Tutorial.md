@@ -947,7 +947,7 @@
 | 939 | [BoyWithUke ft. blackbear - IDGAF (Easy Guitar Tabs Tutorial)](https://www.youtube.com/watch?v=tEHhgMw7mQ4) | TAB COVER | — |
 | 940 | [Stray Kids - MANIAC (Easy Guitar Tabs Tutorial)](https://www.youtube.com/watch?v=6rNRrX8ifIo) | TAB POP COVER | — |
 | 941 | [Air Supply - Every Woman in the World - Guitar Tabs \| Cover \| Melody \| EASY](https://www.youtube.com/watch?v=1itZHaxBssw) | TAB COVER | — |
-| 942 | [The Batman (2022) - Something in the Way (Nirvana) (Easy Guitar Tabs Tutorial)](https://www.youtube.com/watch?v=wsOB7xb1ZjE) | TAB GRUNGE ALT COVER | — |
+| 942 | [The Batman (2022) - Something in the Way (Nirvana) (Easy Guitar Tabs Tutorial)](https://www.youtube.com/watch?v=wsOB7xb1ZjE) | TAB GRUNGE ALT COVER | ✅ Nirvana — Something In The Way |
 | 943 | [The Batman (2022) - Main Theme (Michael Giacchino) (Easy Guitar Tabs Tutorial)](https://www.youtube.com/watch?v=neWf0l5jUSY) | TAB COVER | — |
 | 944 | [Turning Red - Nobody Like U (Easy Guitar Tabs Tutorial)](https://www.youtube.com/watch?v=Ea4htbh_vRU) | TAB COVER | — |
 | 945 | [Haechan (NCT) - Good Person (Friends OST) (Easy Guitar Tabs Tutorial)](https://www.youtube.com/watch?v=mdvEoFjxquY) | TAB COVER | — |

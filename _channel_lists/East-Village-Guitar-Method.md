@@ -53,7 +53,7 @@
 | 45 | [11 Epic Radiohead Riffs (with Guitar TAB)](https://www.youtube.com/watch?v=kRHUBeSvht0) | TAB ALT | — |
 | 46 | [10 Iconic Metallica + Megadeth Riffs (with TAB)](https://www.youtube.com/watch?v=tgfs6ptmwIM) | TAB METAL | — |
 | 47 | [Gojira - The Heaviest Matter Of The Universe (Guitar Cover with TAB)](https://www.youtube.com/watch?v=4N65NnzM3-I) | TAB COVER | — |
-| 48 | [Nirvana - Breed (Guitar Cover with TABS)](https://www.youtube.com/watch?v=oZRYnURNiUw) | TAB GRUNGE ALT COVER | — |
+| 48 | [Nirvana - Breed (Guitar Cover with TABS)](https://www.youtube.com/watch?v=oZRYnURNiUw) | TAB GRUNGE ALT COVER | ✅ Nirvana — Breed |
 | 49 | [Nine Inch Nails - Last (Guitar Cover with TAB)](https://www.youtube.com/watch?v=NfpbXqTxDkM) | TAB METAL ALT COVER | — |
 | 50 | [10 Killer 80s Metal Riffs (with TAB)](https://www.youtube.com/watch?v=pJkhIbFf-YE) | TAB | — |
 | 51 | [Smashing Pumpkins - Cherub Rock (Guitar Cover with TAB)](https://www.youtube.com/watch?v=GjHqs7yPj5I) | TAB ALT COVER | — |
@@ -69,7 +69,7 @@
 | 61 | [16 Classic Metallica + Megadeth Riffs (with TAB) - Test Your Skills!](https://www.youtube.com/watch?v=7fF-ukDeWMU) | TAB METAL | — |
 | 62 | [Korn - Freak on a Leash (Guitar Cover with TAB)](https://www.youtube.com/watch?v=5gf65FJMOoM) | TAB METAL COVER | — |
 | 63 | [Linkin Park - One Step Closer (with Guitar Tab)](https://www.youtube.com/watch?v=RnD6J5utNxQ) | TAB ALT | — |
-| 64 | [Nirvana - Scentless Apprentice (Guitar Cover with TAB)](https://www.youtube.com/watch?v=z9tMP0NOh2I) | TAB GRUNGE ALT COVER | — |
+| 64 | [Nirvana - Scentless Apprentice (Guitar Cover with TAB)](https://www.youtube.com/watch?v=z9tMP0NOh2I) | TAB GRUNGE ALT COVER | ✅ Nirvana — Scentless Apprentice |
 | 65 | [Alice in Chains - Dam That River (Guitar Cover with TAB)](https://www.youtube.com/watch?v=EcEoZC3isZc) | TAB GRUNGE ALT COVER | — |
 | 66 | [10 Iron Maiden Riffs (with TAB) to Tighten Your Rhythm Skills](https://www.youtube.com/watch?v=tme1wsNFtY4) | TAB METAL | — |
 | 67 | [12 Bar Blues - in the style of NIRVANA + SOUNDGARDEN 🎸](https://www.youtube.com/watch?v=Xm3fvuLlrgQ) | GRUNGE ALT | — |
@@ -77,7 +77,7 @@
 | 69 | [Radiohead - Just (Guitar Cover with TAB)](https://www.youtube.com/watch?v=OVED82DyK7k) | TAB ALT COVER | — |
 | 70 | [Master the C Major Scale Across the Fretboard \| Play-Along Tutorial 🎸](https://www.youtube.com/watch?v=NsVOnzSY39Q) | COVER | — |
 | 71 | [Television - Venus (Playthrough with TAB)](https://www.youtube.com/watch?v=YDdxxUaRN6o) | TAB | — |
-| 72 | [How To Play Nirvana - “Serve the Servants” The RIGHT Way (with Guitar Tab)](https://www.youtube.com/watch?v=-yOk8kKo2Yg) | TAB GRUNGE ALT COVER | — |
+| 72 | [How To Play Nirvana - “Serve the Servants” The RIGHT Way (with Guitar Tab)](https://www.youtube.com/watch?v=-yOk8kKo2Yg) | TAB GRUNGE ALT COVER | ✅ Nirvana — Serve the Servants |
 | 73 | [How To Play David Bowie's "The Man Who Sold The World" (with Guitar Tab!)](https://www.youtube.com/watch?v=Xdjr2ydwXRw) | TAB COVER | — |
 | 74 | [How to Play Green Day's "Welcome To Paradise" CORRECTLY (with Guitar Tab)](https://www.youtube.com/watch?v=0CwDjerxYBQ) | TAB PUNK COVER | — |
 | 75 | [Follow These 5 Steps to Elevate Your Blues Solos (with Guitar Tab)](https://www.youtube.com/watch?v=B--JoWExJZg) | TAB | — |

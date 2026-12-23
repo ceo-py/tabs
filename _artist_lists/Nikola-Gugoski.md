@@ -18,7 +18,7 @@
 | 12 | Strokes | 8 | — |
 | 13 | System Of A Down | 7 | — |
 | 14 | Deftones | 7 | — |
-| 15 | Nirvana | 6 | ✅ 3 |
+| 15 | Nirvana | 6 | ✅ 5 |
 | 16 | Ichika Nito | 6 | — |
 | 17 | Weezer | 5 | — |
 | 18 | Stone Temple Pilots | 5 | — |

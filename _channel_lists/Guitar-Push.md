@@ -290,7 +290,7 @@
 | 282 | [The Beatles - Now And Then (Fingerstyle Guitar) - FREE TAB](https://www.youtube.com/watch?v=P3sC9-r5iwg) | TAB | — |
 | 283 | [Owner of A Lonely Heart (Yes) - Fingerstyle Guitar](https://www.youtube.com/watch?v=VNcVnDdo-wo) | CLASSIC | — |
 | 284 | [I Can See Clearly Now (Johnny Nash) - Fingerstyle Guitar](https://www.youtube.com/watch?v=EGOGhIuhA7c) |  | — |
-| 285 | [Dumb (Nirvana) - Fingerstyle Guitar](https://www.youtube.com/watch?v=XECbjQejTu4) | GRUNGE ALT | — |
+| 285 | [Dumb (Nirvana) - Fingerstyle Guitar](https://www.youtube.com/watch?v=XECbjQejTu4) | GRUNGE ALT | ✅ Nirvana — Dumb |
 | 286 | [Ohio - Fingerstyle Guitar](https://www.youtube.com/watch?v=VPD4ziL0Yrc) |  | — |
 | 287 | [Sunny Afternoon - Fingerstyle Guitar](https://www.youtube.com/watch?v=zhoMy_UIKAk) |  | — |
 | 288 | [Eleanor Rigby - Fingerstyle Guitar](https://www.youtube.com/watch?v=2E_4_y9QNPo) |  | — |

@@ -23,7 +23,7 @@
 | 17 | yes | 9 | — |
 | 18 | Kiss | 9 | — |
 | 19 | Carcass | 9 | — |
-| 20 | Nirvana | 8 | ✅ 4 |
+| 20 | Nirvana | 8 | ✅ 8 |
 | 21 | Me | 8 | ✅ 8 |
 | 22 | Simon & Garfunkel \| EASY Lessons | 8 | — |
 | 23 | ash | 8 | — |

@@ -1,0 +1,15 @@
+{
+ "title": "YOU KNOW YOU'RE RIGHT",
+ "subtitle": "Nirvana  ·  Tabs  ·  Mr. Tabs (real)",
+ "out": "out_gz/Nirvana-You-Know-You-re-Right.png",
+ "source": "Mr. Tabs (real)",
+ "tag": "Tabs",
+ "panels": [
+  {"label": "TAB  ·  TEMPO = 77  ·  TUNE DOWN 1/2 STEP", "t": 3, "bbox": [0, 736, 1920, 344], "png": "frames/b25a_S9v-1jFle1I/p_intro.png"},
+  {"label": "TAB  ·  *FEEDBACK  ·  BARS 27-32", "t": 75, "bbox": [0, 736, 1920, 344], "png": "frames/b25a_S9v-1jFle1I/p_feedback.png"},
+  {"label": "TAB  ·  BARS 52-55", "t": 150, "bbox": [0, 736, 1920, 344], "png": "frames/b25a_S9v-1jFle1I/p_bars52.png"},
+  {"label": "TAB  ·  FULL  ·  BARS 67-72", "t": 185, "bbox": [0, 736, 1920, 344], "png": "frames/b25a_S9v-1jFle1I/p_bars67.png"}
+ ],
+ "note": "Chords: not shown in the video - TAB notation only   Strumming: not shown in the video - TAB notation only   On screen: tempo = 77, TAB clef with 4/4 time signature, the note 'Tune down 1/2 step. All X's are picked behind bridge and fretted notes are tapped with left hand', '*Feedback', let ring marked 'full', 1/4 and 1/2 bends   Layout: the performance video plays in the upper half of the frame, the TAB sheet scrolls across the bottom   Note: the video shows no section titles, the panels are labelled with the tempo, the printed annotations and the bar numbers",
+ "diagram": "DIAGRAM"
+}

@@ -204,6 +204,18 @@ def main():
         'Top Guitar Players': 'https://www.youtube.com/channel/UCpMKt1zAnRPjwpk3RLr439g',
         # batch 22 - the SAW channel ships the Guns N' Roses lesson
         'SAW': 'https://www.youtube.com/channel/UCpoE9dIyuddiKUXoYYEFGpw',
+        # batch 23 - the Nirvana top 25 comes from 12 source channels
+        'Mr. Tabs (real)': 'https://www.youtube.com/@Mr.Tabs.Guitar.Lessons',
+        'christianvib': 'https://www.youtube.com/channel/UC2VKCoZND5PENxAXLl8r6Jw',
+        'Nikola Gugoski': 'https://www.youtube.com/channel/UCLdCUDlzx4qmwVlyVfUHxdg',
+        'Dotti Brothers': 'https://www.youtube.com/channel/UCq5nkfMiOkek7s9j6c_Ao6g',
+        'GuitarForce.Com': 'https://www.youtube.com/@GuitarForceCom',
+        'Marc Sanz Guitar': 'https://www.youtube.com/@MarcSanzGuitar',
+        'CWZ Guitar': 'https://www.youtube.com/channel/UCSzJagetA7eVNc7ZQwXJVHg',
+        'Steven Perrone': 'https://www.youtube.com/channel/UCqCAOEhhW6scLqcjbWKlspA',
+        'East Village Guitar Method': 'https://www.youtube.com/channel/UCwsWbyUgY6C_HLmxbGj3oWw',
+        'Kevin Balke': 'https://www.youtube.com/channel/UCG5rlznCSDMEpbZ0FEdIaKA',
+        'Jacopo Stella | Nirvana Legacy': 'https://www.youtube.com/@NirvanaGuitarCovers',
     }
     used_channels = []
     for s in songs:

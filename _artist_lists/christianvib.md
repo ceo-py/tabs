@@ -10,7 +10,7 @@
 | 4 | dio | 2 | — |
 | 5 | Linkin Park | 2 | ✅ 2 |
 | 6 | Man Who Sold World | 2 | — |
-| 7 | Nirvana | 2 | ✅ 1 |
+| 7 | Nirvana | 2 | ✅ 2 |
 | 8 | Squid Game OST | 2 | — |
 | 9 | Green Day | 2 | ✅ 2 |
 | 10 | Heart | 2 | ✅ 1 |

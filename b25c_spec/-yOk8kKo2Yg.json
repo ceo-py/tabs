@@ -1,0 +1,36 @@
+{
+  "title": "SERVE THE SERVANTS",
+  "subtitle": "Nirvana  ·  Tabs  ·  East Village Guitar Method",
+  "source": "East Village Guitar Method",
+  "tag": "Tabs",
+  "out": "out_gz/Nirvana-Serve-the-Servants.png",
+  "panels": [
+    {
+     "label": "TUNING NOTE  ·  TUNE DOWN 1/2 STEP",
+     "t": 0,
+     "bbox": [0, 556, 214, 122],
+     "zoom": 3,
+     "png": "frames/b25c_-yOk8kKo2Yg/p_tuning.png"
+    },
+    {
+     "label": "SCORE + TAB  ·  BARS 4-6",
+     "t": 10,
+     "bbox": [0, 650, 1920, 430],
+     "png": "frames/b25c_-yOk8kKo2Yg/p_bars1.png"
+    },
+    {
+     "label": "SCORE + TAB  ·  BARS 7-10",
+     "t": 95,
+     "bbox": [0, 688, 1920, 392],
+     "png": "frames/b25c_-yOk8kKo2Yg/p_bars7.png"
+    },
+    {
+     "label": "NOISE! (PINCH HARMONICS, SCRAPES, ETC)",
+     "t": 205,
+     "bbox": [0, 708, 1920, 372],
+     "png": "frames/b25c_-yOk8kKo2Yg/p_noise.png"
+    }
+  ],
+  "note": "Chords: not shown in the video   Strumming: not shown in the video   Tuning shown on screen: tune down 1/2 step, strings 1-6 = Eb, Bb, Gb, Db, Ab, Eb",
+  "diagram": "DIAGRAM"
+}

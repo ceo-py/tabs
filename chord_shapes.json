@@ -2874,6 +2874,19 @@
   "bass": null,
   "auto": true
  },
+ "Dsus4add9": {
+  "frets": [
+   3,
+   0,
+   0,
+   0,
+   3,
+   3
+  ],
+  "base": "Dsus4add9",
+  "bass": null,
+  "auto": true
+ },
  "Fmaj7/C": {
   "frets": [
    1,

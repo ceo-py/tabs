@@ -1,0 +1,32 @@
+{
+  "title": "NEGATIVE CREEP",
+  "subtitle": "Nirvana  ·  Tabs  ·  CWZ Guitar",
+  "source": "CWZ Guitar",
+  "tag": "Tabs",
+  "out": "out_gz/Nirvana-Negative-Creep.png",
+  "panels": [
+    {
+     "label": "INTRO",
+     "t": 10,
+     "bbox": [38, 208, 138, 122],
+     "zoom": 4,
+     "png": "frames/b25c_gHcjfTo4wB0/p_intro.png"
+    },
+    {
+     "label": "VERSE  ·  MAIN RIFF",
+     "t": 45,
+     "bbox": [38, 204, 296, 126],
+     "zoom": 4,
+     "png": "frames/b25c_gHcjfTo4wB0/p_verse.png"
+    },
+    {
+     "label": "CHORUS x4",
+     "t": 70,
+     "bbox": [38, 208, 296, 122],
+     "zoom": 4,
+     "png": "frames/b25c_gHcjfTo4wB0/p_chorus.png"
+    }
+  ],
+  "note": "Chords: not shown in the video   Strumming: not shown in the video",
+  "diagram": "DIAGRAM"
+}

@@ -1,0 +1,16 @@
+{
+ "title": "BREED",
+ "subtitle": "Nirvana  ·  Tabs + Chords  ·  Mr. Tabs (real)",
+ "out": "out_gz/Nirvana-Breed.png",
+ "source": "Mr. Tabs (real)",
+ "tag": "Tabs + Chords",
+ "panels": [
+  {"label": "TAB  ·  BARS 9-12  ·  A5 F#5", "t": 20, "bbox": [0, 712, 1920, 368], "png": "frames/b25a_aSnqgew4Z2w/p_bars9.png"},
+  {"label": "TAB  ·  BARS 23-26  ·  N.C F#", "t": 40, "bbox": [0, 712, 1920, 368], "png": "frames/b25a_aSnqgew4Z2w/p_bars23.png"},
+  {"label": "TAB  ·  BARS 35-38  ·  F#5 D5 A5 C B", "t": 60, "bbox": [0, 712, 1920, 368], "png": "frames/b25a_aSnqgew4Z2w/p_bars35.png"},
+  {"label": "TAB  ·  BARS 68-71  ·  F#5 D5 A5 C B", "t": 105, "bbox": [0, 712, 1920, 368], "png": "frames/b25a_aSnqgew4Z2w/p_bars68.png"},
+  {"label": "TAB  ·  BARS 108-111  ·  A5 C B F#5(b5)", "t": 165, "bbox": [0, 712, 1920, 368], "png": "frames/b25a_aSnqgew4Z2w/p_bars108.png"}
+ ],
+ "note": "Chords: A5 F#5 (bars 9-12)   N.C F# (bars 23-26)   F#5 D5 A5 C B (bars 35-38)   F#5 D5 A5 C B (bars 68-71)   A5 C B F#5(b5) (bars 108-111)   Strumming: not shown in the video   On screen: tempo = 160, TAB clef with 4/4 time signature, the notes 'Tap back of fretboard to create feedback.' and '*Occasionally strike the 2nd string during downstrokes for authentic...'   Layout: the performance video plays in the upper half of the frame, the TAB sheet scrolls across the bottom   Note: the video shows no section titles, the panels are labelled with the bar numbers printed on the TAB",
+ "diagram": "LETTERS"
+}

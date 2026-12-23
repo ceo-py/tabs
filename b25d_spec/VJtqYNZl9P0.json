@@ -1,0 +1,33 @@
+{
+ "title": "DUMB",
+ "subtitle": "Nirvana  ·  Tabs  ·  Dotti Brothers",
+ "source": "Dotti Brothers",
+ "tag": "Tabs",
+ "out": "out_gz/Nirvana-Dumb.png",
+ "panels": [
+  {
+   "label": "TAB  ·  TAB SHEET",
+   "t": 60,
+   "bbox": [
+    0,
+    838,
+    1318,
+    224
+   ],
+   "png": "frames/b25d_VJtqYNZl9P0/p_a.png"
+  },
+  {
+   "label": "TAB  ·  TAB SHEET  ·  CONTINUED",
+   "t": 120,
+   "bbox": [
+    0,
+    838,
+    1318,
+    224
+   ],
+   "png": "frames/b25d_VJtqYNZl9P0/p_b.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video",
+ "diagram": "DIAGRAM"
+}

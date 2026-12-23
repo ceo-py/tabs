@@ -12,7 +12,7 @@
 | 6 | Slayer | 14 | — |
 | 7 | Led Zeppelin | 12 | — |
 | 8 | Bad Company | 7 | — |
-| 9 | Nirvana | 6 | ✅ 2 |
+| 9 | Nirvana | 6 | ✅ 6 |
 | 10 | Ozzy Osbourne | 6 | — |
 | 11 | Stone Temple Pilots | 6 | — |
 | 12 | Sepultura | 5 | — |

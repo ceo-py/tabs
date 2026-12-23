@@ -422,8 +422,8 @@
 | 414 | [Alter Bridge - Clear Horizon (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=NYep8QL9g5A) | TAB BASS COVER | — |
 | 415 | [Vaundy - 裸の勇者 (Ranking Of Kings Op 2) (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=gZn3M9mQp8E) | TAB BASS COVER | — |
 | 416 | [Vaundy - 裸の勇者 (Ranking Of Kings Op 2) (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=Y3OquC_x2YI) | TAB BASS COVER | — |
-| 417 | [Nirvana - In Bloom (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=zW4sIOaEPkA) | TAB GRUNGE ALT BASS COVER | — |
-| 418 | [Nirvana - In Bloom (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=E6iXRdTKtV4) | TAB GRUNGE ALT BASS COVER | — |
+| 417 | [Nirvana - In Bloom (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=zW4sIOaEPkA) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — In Bloom |
+| 418 | [Nirvana - In Bloom (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=E6iXRdTKtV4) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — In Bloom |
 | 419 | [Osker - Anchor (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=56x03-Zm1jk) | TAB BASS COVER | — |
 | 420 | [Osker - Anchor (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=iiL_bocbkBc) | TAB BASS COVER | — |
 | 421 | [Randy Newman - Monsters, Inc. Main Theme (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=3rIi_VJyIzs) | TAB BASS COVER | — |
@@ -432,8 +432,8 @@
 | 424 | [Red Hot Chili Peppers - Aquatic Mouth Dance (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=x5Ww6ioNefM) | TAB ALT BASS COVER | — |
 | 425 | [Goldfinger - Superman (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=kvO0RKq7vlA) | TAB BASS COVER | — |
 | 426 | [Goldfinger - Superman (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=RsVTE9HWvjM) | TAB BASS COVER | — |
-| 427 | [Nirvana - Something In The Way (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=rjYGXfgCIn0) | TAB GRUNGE ALT BASS COVER | — |
-| 428 | [Nirvana - Something In The Way (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=VfwHDM9DSpw) | TAB GRUNGE ALT BASS COVER | — |
+| 427 | [Nirvana - Something In The Way (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=rjYGXfgCIn0) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — Something In The Way |
+| 428 | [Nirvana - Something In The Way (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=VfwHDM9DSpw) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — Something In The Way |
 | 429 | [Tears For Fears - Head Over Heels (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=QV31t1oabgI) | TAB BASS COVER | — |
 | 430 | [Tears For Fears - Head Over Heels (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=2li9BrpiEqU) | TAB BASS COVER | — |
 | 431 | [Alanis Morissette - You Oughta Know (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=6TqppdigbPE) | TAB BASS COVER | — |
@@ -767,8 +767,8 @@
 | 759 | [青蛙乐队 - 小跳蛙 (Leap Frog) (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=4yYL0qGvSRA) | TAB BASS COVER | — |
 | 760 | [Green Day - She (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=H8vRAhUu8so) | TAB PUNK BASS COVER | — |
 | 761 | [Green Day - She (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=zXckOwKNpBM) | TAB PUNK BASS COVER | — |
-| 762 | [Nirvana - You Know You're Right (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=4CnlRyYctk8) | TAB GRUNGE ALT BASS COVER | — |
-| 763 | [Nirvana - You Know You're Right (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=2zgtMS6jt_I) | TAB GRUNGE ALT BASS COVER | — |
+| 762 | [Nirvana - You Know You're Right (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=4CnlRyYctk8) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — You Know You're Right |
+| 763 | [Nirvana - You Know You're Right (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=2zgtMS6jt_I) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — You Know You're Right |
 | 764 | [Metallica - One (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=KFb4Xn17228) | TAB METAL BASS COVER | — |
 | 765 | [Metallica - One (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=vZR0w7t1ZMs) | TAB METAL BASS COVER | — |
 | 766 | [Metallica - Fade To Black (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=wGx4X38Gv7o) | TAB METAL BASS COVER | — |
@@ -1442,7 +1442,7 @@
 | 1434 | [Foo Fighters - Wheels (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=KuQvvukND6c) | TAB ALT BASS COVER | — |
 | 1435 | [Jamiroquai - Dynamite (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=7P1a2Fmi-dc) | TAB BASS COVER | — |
 | 1436 | [NoMeansNo - Big Dick (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=hgrKtCkVsKc) | TAB BASS COVER | — |
-| 1437 | [Nirvana - Lounge Act (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=BMZsYSbHna0) | TAB GRUNGE ALT BASS COVER | — |
+| 1437 | [Nirvana - Lounge Act (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=BMZsYSbHna0) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — Lounge Act |
 | 1438 | [Michael Jackson - Rock With You (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=T0E_LSOKDck) | TAB POP BASS COVER | — |
 | 1439 | [Pantera - 13 Steps To Nowhere (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=wQLouIilcYo) | TAB METAL BASS COVER | — |
 | 1440 | [Stevie Wonder - Master Blaster (Jammin') (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=iFFGoy_FMDM) | TAB BASS COVER | — |
