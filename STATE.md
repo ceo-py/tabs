@@ -51,6 +51,11 @@
 | **18** | **25** | Metallica 3 · Queen 3 · Rolling Stones 3 · Smashing Pumpkins 3 · U2 3 · Oasis 2 · Pearl Jam 2 · Stone Sour 2 · The Police 2 · Radiohead 2 | **✅ 25/25 готови — комитната (`c9d99d5`), непубликувана (VPS изключен)** |
 | **19** | **16** | Lady Gaga 2 · Lady Gaga & Bradley Cooper 1 · Phil Collins · Pink Floyd · R.E.M. · REM · Rage Against The Machine · Santana · Shania Twain · Slipknot · The Cranberries · The Offspring · The Verve · Tracy Chapman · Wheatus | **✅ 16/16 готови — комитната, непубликувана (VPS изключен)** |
 
+Партидите **20–23** не са от GuitarZero2HeroExpress, затова не са в таблицата:
+20 (вълна с 24 урока + The Strokes), 21 (G.S.N. Tabs, Behnam, Wayne R, Fretboard
+Fundamentals, Top Guitar Players), 22 (25 урока + Guns N' Roses „Don't Cry“ от **SAW**)
+и **23 (Nirvana — топ 25 по гледания)**. Виж раздели 9, 11, 12 и 13.
+
 ### Партида 19 — готова, комитната, чака деплой (18 ноември, ~11:50)
 
 Манифест: `gz_batches/batch19.json` + `batch19_ids.txt` (**16 песни**).
