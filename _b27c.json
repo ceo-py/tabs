@@ -1,0 +1,68 @@
+[
+ {
+  "song": "Breaking The Habit",
+  "id": "qqDG7DzJF6o",
+  "title": "【LINKIN PARK】[ Breaking The Habit ] cover by Masuka | LESSON | GUITAR TAB",
+  "channel": "Dotti Brothers",
+  "views": 107250,
+  "flags": "TAB ALT COVER",
+  "out": "out_gz/Linkin-Park-Breaking-The-Habit.png",
+  "ns": "c",
+  "spec": "b27c_spec/qqDG7DzJF6o.json"
+ },
+ {
+  "song": "Runaway",
+  "id": "Dld3vjlYw7o",
+  "title": "【LINKIN PARK】[ Runaway ] cover by Masuka | LESSON | GUITAR TAB",
+  "channel": "Dotti Brothers",
+  "views": 101520,
+  "flags": "TAB ALT COVER",
+  "out": "out_gz/Linkin-Park-Runaway.png",
+  "ns": "c",
+  "spec": "b27c_spec/Dld3vjlYw7o.json"
+ },
+ {
+  "song": "By Myself",
+  "id": "QmYWQVYwFWM",
+  "title": "【LINKIN PARK】[ By Myself ] cover by Masuka | LESSON | GUITAR TAB",
+  "channel": "Dotti Brothers",
+  "views": 97924,
+  "flags": "TAB ALT COVER",
+  "out": "out_gz/Linkin-Park-By-Myself.png",
+  "ns": "c",
+  "spec": "b27c_spec/QmYWQVYwFWM.json"
+ },
+ {
+  "song": "Pushing Me Away",
+  "id": "4C4SgJacZ-M",
+  "title": "【LINKIN PARK】[ Pushing Me Away ] cover by Masuka | LESSON | GUITAR TAB",
+  "channel": "Dotti Brothers",
+  "views": 83167,
+  "flags": "TAB ALT COVER",
+  "out": "out_gz/Linkin-Park-Pushing-Me-Away.png",
+  "ns": "c",
+  "spec": "b27c_spec/4C4SgJacZ-M.json"
+ },
+ {
+  "song": "Hit The Floor",
+  "id": "oOb9oqj2DmI",
+  "title": "【LINKIN PARK】[ Hit The Floor ] cover by Masuka | LESSON | GUITAR TAB",
+  "channel": "Dotti Brothers",
+  "views": 77715,
+  "flags": "TAB ALT COVER",
+  "out": "out_gz/Linkin-Park-Hit-The-Floor.png",
+  "ns": "c",
+  "spec": "b27c_spec/oOb9oqj2DmI.json"
+ },
+ {
+  "song": "Forgotten",
+  "id": "k4YU9uPNI30",
+  "title": "【LINKIN PARK】[ Forgotten ] cover by Masuka | LESSON | GUITAR TAB",
+  "channel": "Dotti Brothers",
+  "views": 77349,
+  "flags": "TAB ALT COVER",
+  "out": "out_gz/Linkin-Park-Forgotten.png",
+  "ns": "c",
+  "spec": "b27c_spec/k4YU9uPNI30.json"
+ }
+]

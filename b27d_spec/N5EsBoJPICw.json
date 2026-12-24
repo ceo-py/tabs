@@ -1,0 +1,23 @@
+{
+ "title": "PAPERCUT",
+ "subtitle": "Linkin Park  ·  Tabs  ·  Nik Nocturnal",
+ "source": "Nik Nocturnal",
+ "tag": "Tabs",
+ "out": "out_gz/Linkin-Park-Papercut.png",
+ "panels": [
+  {
+   "label": "TAB  ·  MEASURES 2-7",
+   "t": 12,
+   "bbox": [0, 890, 1920, 184],
+   "png": "frames/b27d_N5EsBoJPICw/p_a.png"
+  },
+  {
+   "label": "TAB  ·  MEASURES 55-60",
+   "t": 100,
+   "bbox": [0, 890, 1920, 184],
+   "png": "frames/b27d_N5EsBoJPICw/p_b.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a TAB sheet with bar numbers above the staff, fret numbers on the staff and rhythm stems under it, no chord names anywhere in the video",
+ "diagram": "DIAGRAM"
+}

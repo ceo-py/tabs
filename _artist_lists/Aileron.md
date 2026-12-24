@@ -4,7 +4,7 @@
 
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
-| 1 | Linkin Park | 12 | — |
+| 1 | Linkin Park | 12 | ✅ 3 |
 | 2 | Turnstile | 7 | — |
 | 3 | Paramore | 5 | — |
 | 4 | Papa Roach | 2 | — |

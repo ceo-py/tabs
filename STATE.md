@@ -1,10 +1,10 @@
 # TABS 90 — състояние на проекта
 
-**23 декември 2026.** Жив сайт: **https://tabs.ceo-py.eu/**. Каталогът е **492 песни**
-(467 → 492 с партида 24: **25 нови Green Day урока** — топ 25 по брой гледания).
-Партида 24 е построена, комитната и pushната; деплойът на VPS-а се прави с
+**24 декември 2026.** Жив сайт: **https://tabs.ceo-py.eu/**. Каталогът е **517 песни**
+(492 → 517 с партида 25: **25 нови Linkin Park урока** — топ 25 по брой гледания).
+Партида 25 е построена, комитната и pushната; деплойът на VPS-а се прави с
 `tabs-deploy.sh` (авто-деплой на всеки 5 мин по cron).
-Виж **раздел 14** (партида 24), **раздел 13** (партида 23) и **раздел 12** (партида 22).
+Виж **раздел 15** (партида 25), **раздел 14** (партида 24) и **раздел 13** (партида 23).
 Документът се обновява след всеки деплой — виж раздел 1 за текущите числа.
 
 ---
@@ -13,10 +13,10 @@
 
 | Слой | Състояние |
 |---|---|
-| Жив сайт | <https://tabs.ceo-py.eu/> — **492 карти**, 30 канала, 309 rock, легенда на акордите |
+| Жив сайт | <https://tabs.ceo-py.eu/> — **517 карти**, 32 канала, 334 rock, легенда на акордите |
 | Локален preview | http://127.0.0.1:8765/ — изключен (стартира се с `Start-Process`, виж т. 6) |
 | Репо | `github.com/ceo-py/tabs`, branch `main`, авто-деплой на VPS-а на всеки 5 мин |
-| Карти в архива | `out/` (22 карти на Bernadette) + `out_gz/` (470 PNG-та) |
+| Карти в архива | `out/` (22 карти на Bernadette) + `out_gz/` (495 PNG-та) |
 | Легенда на акордите | 269 форми в речника; 0 неразрешени |
 
 ### Функционалност на сайта
@@ -25,6 +25,28 @@
 - Лента **CHORD SHAPES** под картата — SVG грифни диаграми, само за картите с букви (без вече налични грифни диаграми)
 - Cache busting с `?v=<hash>` на всеки URL (Cloudflare кешира по URL)
 - Пейзаж режим, оптимизиран скрол (без `mix-blend-mode` / `backdrop-filter` / `drop-shadow`)
+
+### Правила за работа (пълни в `AGENTS.md`)
+
+* Независимите подзадачи вървят **паралелно в child агенти**, не последователно —
+  лимитът на репото е **4 едновременно активни агента** и всичките се държат
+  заети, докато има независима работа (всяка карта, всяко измерване и всяка
+  проверка е независима задача). Максимална бързина и ефективност.
+* Четирите слота **винаги носят едни и същи имена**, за да се различава кой
+  агент с какво се занимава и кой как се спира:
+
+  | агент | namespace | асигнира |
+  |---|---|---|
+  | **Радо** | `bNNa_*` | a |
+  | **Коки** | `bNNb_*` | b |
+  | **Миро** | `bNNc_*` | c |
+  | **Зеленко** | `bNNd_*` | d |
+
+  Всеки агент подписва отчета си с `Агент: <име> (<namespace>) — <брой> урока`.
+  За да се спре един агент се спира само неговата задача — останалите три
+  продължават.
+* Агентските namespace-и не се пресичат; **агентите не правят git операции** —
+  комитва и пушва parent сесията.
 
 ---
 
@@ -979,3 +1001,109 @@ Going To Pasalacqua, Jesus Of Suburbia) и **21 DIAGRAM** (само TAB, без 
   по-висока от обичайните, но front-end-ът я мащабира по ширина.
 * 🟡 `Bang Bang` — outro-то на видеото (t≈1830–1856) е **друга песен**
   („Time of Your Life“, `Em D Cadd9 G`) → изрично използвано.
+
+---
+
+## 15. Партида 25 — Linkin Park (топ 25 по брой гледания)
+
+**24 декември 2026.** 25 нови урока. Каталогът 492 → **517 песни**.
+
+### Изборът
+
+* **188** Linkin Park видеа с TAB в корпуса; `view_count` свален за **188/188**.
+* Топ 25 е избран **ръчно** (`_b27_manifest.py` → `_b27_manifest.json`) — 25 песен,
+  0 повторени, 0 бас видеа.
+* Манифестът е записан **по video id**, не по заглавие: няколко канала са
+  качили един и същ урок дважды под едно заглавие и id държи избора точен.
+* Отпанали: 6 вече публикувани Linkin Park песни (Crawling, In The End, Numb,
+  Shadow Of The Day, What I've Done — акустичната и електрическата версия са
+  една песен), чисто бас видеата (в-Linkin-Park има много) и „10 Iconic Riffs“ /
+  „20 Guitar Riffs“ / „TOP 10 …“ (не са една песен).
+
+| # | Песен | Гледания | Канал | YouTube id |
+|---|---|---|---|---|
+| 1 | Faint | 996 665 | Dotti Brothers | `tLwKSgq6b2I` |
+| 2 | One Step Closer | 644 845 | Nik Nocturnal | `8UCQ_KnStPo` |
+| 3 | One More Light | 581 523 | GuitarZero2Hero | `IYFoQFG_lwE` |
+| 4 | Papercut | 440 594 | Nik Nocturnal | `N5EsBoJPICw` |
+| 5 | A Place For My Head | 377 228 | Dotti Brothers | `S5sMw5cA6NY` |
+| 6 | New Divide | 358 477 | Dotti Brothers | `BtPULbwLvw4` |
+| 7 | Somewhere I Belong | 354 094 | Dotti Brothers | `7a8CDkHeBss` |
+| 8 | Given Up | 333 586 | Dotti Brothers | `QcaQO-BV_1s` |
+| 9 | Figure 09 | 256 713 | Dotti Brothers | `h_OLsxqw-lA` |
+| 10 | Lying From You | 240 642 | Nik Nocturnal | `l1yjoQL9XVE` |
+| 11 | From The Inside | 209 175 | Dotti Brothers | `CE6n0IUgKEo` |
+| 12 | Don't Stay | 204 768 | Dotti Brothers | `C7AZjqVR6IE` |
+| 13 | No More Sorrow | 166 247 | Dotti Brothers | `wBtRnbsg7f8` |
+| 14 | With You | 151 717 | Dotti Brothers | `_mrxb0eYUgE` |
+| 15 | Points Of Authority | 148 598 | Dotti Brothers | `qqdCss5K96I` |
+| 16 | Bleed It Out | 117 865 | Dotti Brothers | `qX-loEBDCCU` |
+| 17 | Two Faced | 115 478 | Marcus Andersen | `HSK9hwkWE-8` |
+| 18 | Qwerty | 110 346 | Dotti Brothers | `gEYzpSaefg4` |
+| 19 | Breaking The Habit | 107 250 | Dotti Brothers | `qqDG7DzJF6o` |
+| 20 | Heavy Is The Crown | 101 901 | Marcus Andersen | `IxWZTIFX1kc` |
+| 21 | Runaway | 101 520 | Dotti Brothers | `Dld3vjlYw7o` |
+| 22 | By Myself | 97 924 | Dotti Brothers | `QmYWQVYwFWM` |
+| 23 | Pushing Me Away | 83 167 | Dotti Brothers | `4C4SgJacZ-M` |
+| 24 | Hit The Floor | 77 715 | Dotti Brothers | `oOb9oqj2DmI` |
+| 25 | Forgotten | 77 349 | Dotti Brothers | `k4YU9uPNI30` |
+
+### Как е построена вълната
+
+Строена е от **4 агента** в отделни namespace-и (`b27a`–`b27d`), всеки със собствен
+probe/build/compose. Общите помощни файлове **не са пипани**.
+
+| agent | namespace | уроци | канали |
+|---|---|---|---|
+| Радо | `b27a` | Faint, A Place For My Head, New Divide, Somewhere I Belong, Given Up, Figure 09, From The Inside | Dotti Brothers |
+| Коки | `b27b` | Don't Stay, No More Sorrow, With You, Points Of Authority, Bleed It Out, Qwerty, One More Light | Dotti Brothers, GuitarZero2Hero |
+| Миро | `b27c` | Breaking The Habit, Runaway, By Myself, Pushing Me Away, Hit The Floor, Forgotten | Dotti Brothers |
+| Зеленко | `b27d` | One Step Closer, Papercut, Lying From You, Two Faced, Heavy Is The Crown | Nik Nocturnal, Marcus Andersen |
+
+Четирите канала имат **4 различни layout-а** — всеки е измерван **по видео**.
+
+### Изтегляне
+
+25/25 видео в `dl/`. Осем паднаха (`HTTP 403` или липсващ прогресивен формат) →
+повторени с алтернативни player клиенти (`_b27_retry.py`); **Bleed It Out** се
+свали през m3u8 `311+140`, защото при него YouTube предлага само 720p50 и
+няма 1080p прогресив. 24 са 1920×1080, само Bleed It Out е 1280×720.
+
+### Класификация
+
+`chords_diagram_p27.json`: **1 LETTERS**, **24 DIAGRAM**.
+
+### Проверки
+
+* `_b27_check_all.py` → **25 spec-а**, 0 проблема.
+* `_b27_verify.py` → **517 входа, 0 дублирани пътища, 0 липсващи файла, 0 дублирани
+  id-та, 31 Linkin Park карти, 0 дублирани песни**.
+* `_b22_legendcheck.py` → **0 NONE карти с акорди, 0 LETTERS карти без акорди,
+  0 некласифицирани карти, 0 акорда без гриф**.
+* `site_build` → **517 cards + 517 thumbs webp**.
+* Всичките 25 карти са отворени и прочетени с око.
+
+### Поправки в тази партида
+
+1. **`site_build.py`** → **+2 нови канала** в `CHANNEL_URLS` (Nik Nocturnal,
+   Marcus Andersen) — иначе няма линк в сайта.
+2. **`import_cards.py`** → `range(1,25)` → `range(1,26)` (batch25).
+3. **`AGENTS.md`** (нов файл) → правилата на репото за агентите, включително
+   фиксираните имена на четирите агента (Радо/Коки/Миро/Зеленко) и правилото
+   да се държат **4 едновременно активни агента** за максимална бързина.
+4. **`_b27_manifest.py`** → пише по video id вместо по заглавие (дублирани
+   качивания) и добавя проверка за повтаряща се песен.
+
+### Списъкът с написаните табове е обновен
+
+* `_mark_have.py` → `_have_map.json`, `_channel_lists/`, `_artist_lists/`,
+  `_artists_per_channel.md/.csv` — Linkin Park видеата се маркират с
+  „✅ Linkin Park — <песен>“ в колоната **Карта**.
+* `list_remaining.py` → `REMAINING-LESSONS.md`.
+
+### Отворени въпроси
+
+* 🟡 19 от 25-те урока идват от **Dotti Brothers** — един канал, един layout.
+  Изборът е ръчен по гледания, а не по канал.
+* 🟡 `Bleed It Out` е 1280×720 (няма 1080p при този видео) — панелите му са
+  уголемени, за да остане TAB-ът четлив.

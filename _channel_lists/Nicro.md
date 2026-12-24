@@ -13,7 +13,7 @@
 | 5 | [Sacred - Parkway Drive \| Guitar Cover](https://www.youtube.com/watch?v=Yc_g36Y-od0) | COVER | — |
 | 6 | [[TABS] STARSET - v 0 y a g e r (Intro) \| Guitar Cover with On-Screen Tabs](https://www.youtube.com/watch?v=1pDodrBfv_c) | TAB COVER | — |
 | 7 | [We Are the Wild - Powerwolf \| Guitar Cover](https://www.youtube.com/watch?v=9_DyxSQZcv0) | COVER | — |
-| 8 | [Given Up - Linkin Park \| Guitar Cover](https://www.youtube.com/watch?v=gv0mAWl4USQ) | ALT COVER | — |
+| 8 | [Given Up - Linkin Park \| Guitar Cover](https://www.youtube.com/watch?v=gv0mAWl4USQ) | ALT COVER | ✅ Linkin Park — Given Up |
 | 9 | [In My Sword I Trust - Ensiferum \| Guitar Cover](https://www.youtube.com/watch?v=Cm-F1FyS6jA) | COVER | — |
 | 10 | [Casualty - Linkin Park \| Guitar Cover](https://www.youtube.com/watch?v=GiBiYHLZ3Mc) | ALT COVER | — |
 | 11 | [King For A Day - Pierce The Veil \| Guitar Cover](https://www.youtube.com/watch?v=y0R5bSTwQc8) | COVER | — |
@@ -54,7 +54,7 @@
 | 46 | [When the Moon Shines Red - Powerwolf \| Guitar Cover](https://www.youtube.com/watch?v=0YLjfnRFJMU) | COVER | — |
 | 47 | [Limits - Bad Omens \| Guitar Cover](https://www.youtube.com/watch?v=3mbtA8oJKB0) | COVER | — |
 | 48 | [The Vengeful One - Disturbed \| Guitar Cover](https://www.youtube.com/watch?v=jsxpxrbtE5k) | METAL COVER | — |
-| 49 | [Hit the Floor - Linkin Park \| Guitar Cover](https://www.youtube.com/watch?v=6GZ2x8k9S3Q) | ALT COVER | — |
+| 49 | [Hit the Floor - Linkin Park \| Guitar Cover](https://www.youtube.com/watch?v=6GZ2x8k9S3Q) | ALT COVER | ✅ Linkin Park — Hit The Floor |
 | 50 | [The Ghost That's Haunting You - Trivium \| Guitar Cover](https://www.youtube.com/watch?v=ORo99xBOV5w) | METAL COVER | — |
 | 51 | [Deceiver - Soen \| Guitar Cover](https://www.youtube.com/watch?v=SjO4eW4usRk) | COVER | — |
 | 52 | [Lady Of The Dark - Sabaton \| Guitar Cover](https://www.youtube.com/watch?v=Y8wL-71veKw) | COVER | — |
@@ -64,7 +64,7 @@
 | 56 | [Shotgun Blues - Volbeat \| Guitar Cover](https://www.youtube.com/watch?v=IttN1dq_VHg) | COVER | — |
 | 57 | [Dying To Love - Bad Omens \| Guitar Cover](https://www.youtube.com/watch?v=zgkISbdbfNE) | COVER | — |
 | 58 | [Sacred & Wild - Powerwolf \| Guitar Cover](https://www.youtube.com/watch?v=LKWhBwoMlf8) | COVER | — |
-| 59 | [Somewhere I Belong - Linkin Park \| Guitar Cover](https://www.youtube.com/watch?v=DTMkXARA9PA) | ALT COVER | — |
+| 59 | [Somewhere I Belong - Linkin Park \| Guitar Cover](https://www.youtube.com/watch?v=DTMkXARA9PA) | ALT COVER | ✅ Linkin Park — Somewhere I Belong |
 | 60 | [Shogun - Trivium \| Guitar Cover](https://www.youtube.com/watch?v=fYPm3Qwdu8g) | COVER | — |
 | 61 | [The Outsider - Black Veil Brides \| Guitar Cover](https://www.youtube.com/watch?v=UhvBihVsdQs) | COVER | — |
 | 62 | [Enlighten the Disorder (By a Monster’s Hand Part 2) - Volbeat \| Guitar Cover](https://www.youtube.com/watch?v=5fmkY0KPA9A) | COVER | — |

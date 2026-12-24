@@ -137,7 +137,7 @@
 | 129 | [System Of A Down - Roulette \| Rhythm & Solo GUITAR TABS \| Cover \| Tutorial \| Lesson](https://www.youtube.com/watch?v=1CDJJ6idhiQ) | TAB METAL COVER | — |
 | 130 | [4 Non Blondes - What's Up \| Rhythm & Lead GUITAR TABS \| Cover \| Tutorial \| Lesson](https://www.youtube.com/watch?v=zJCJ4bheDps) | TAB COVER | ✅ 4 Non Blondes — What's Up |
 | 131 | [Vulfpeck - Darwin Derby BASS TABS \| Cover \| Tutorial \| Lesson](https://www.youtube.com/watch?v=4QwgPiVREwQ) | TAB BASS COVER | — |
-| 132 | [Linkin Park - Papercut GUITAR TABS \| Cover \| Tutorial \| Lesson](https://www.youtube.com/watch?v=v_kgHrTGLks) | TAB ALT COVER | — |
+| 132 | [Linkin Park - Papercut GUITAR TABS \| Cover \| Tutorial \| Lesson](https://www.youtube.com/watch?v=v_kgHrTGLks) | TAB ALT COVER | ✅ Linkin Park — Papercut |
 | 133 | [The Police - Message In A Bottle BASS TABS \| Cover \| Tutorial \| Lesson](https://www.youtube.com/watch?v=u_iHlkmWsmU) | TAB BASS COVER | — |
 | 134 | [Serious Sam 3 BFE - Hero \| Rhythm & Lead GUITAR TABS \| Cover \| Tutorial \| Lesson](https://www.youtube.com/watch?v=cgUUQz8Jqfc) | TAB COVER | — |
 | 135 | [Children Of Bodom - In Your Face BASS TABS \| Cover \| Tutorial \| Lesson](https://www.youtube.com/watch?v=bynrrQ_f_qo) | TAB METAL BASS COVER | — |
@@ -316,7 +316,7 @@
 | 308 | [Nirvana - Heart Shaped Box \| Play Along BASS TABS \| Tutorial \| Lesson](https://www.youtube.com/watch?v=GB9CdLo8Jnk) | TAB GRUNGE CLASSIC ALT BASS COVER | ✅ Nirvana — Heart Shaped Box |
 | 309 | [Spongebob Squarepants - Krusty Krab Theme GUITAR TABS \| Tutorial \| Lesson (Bob Esponja)](https://www.youtube.com/watch?v=YLHNRuSM5aE) | TAB COVER | — |
 | 310 | [Kaiser Chiefs - Ruby \| Play Along BASS TABS \| Tutorial \| Lesson](https://www.youtube.com/watch?v=fijkP3OCpH4) | TAB ALT BASS COVER | — |
-| 311 | [Linkin Park - One Step Closer \| Play Along BASS TABS \| Tutorial \| Lesson](https://www.youtube.com/watch?v=-0CU0CDO4j8) | TAB ALT BASS COVER | — |
+| 311 | [Linkin Park - One Step Closer \| Play Along BASS TABS \| Tutorial \| Lesson](https://www.youtube.com/watch?v=-0CU0CDO4j8) | TAB ALT BASS COVER | ✅ Linkin Park — One Step Closer |
 | 312 | [System of a Down - Lonely Day \| Play Along BASS TABS \| Tutorial \| Lesson](https://www.youtube.com/watch?v=cTNkMf4BKfQ) | TAB METAL BASS COVER | — |
 | 313 | [System of a Down - Lonely Day \| Play Along GUITAR TABS \| Tutorial \| Lesson](https://www.youtube.com/watch?v=8yYm54DB6gM) | TAB METAL COVER | — |
 | 314 | [Spongebob Squarepants - Hawaiian Cocktail GUITAR TABS \| Cover \| Tutorial \| Lesson (Bob Esponja)](https://www.youtube.com/watch?v=61sr8d9Urzc) | TAB COVER | — |
@@ -400,10 +400,10 @@
 | 392 | [Children Of Bodom - Are You Dead Yet? \| Lead & Rhythm GUITAR TABS \| Tutorial \| Lesson](https://www.youtube.com/watch?v=mRK7M09lrnM) | TAB METAL COVER | — |
 | 393 | [Rainbow - Long Live Rock 'N' Roll \| Rhythm & Solo GUITAR TABS \| Cover \| Tutorial \| Lesson](https://www.youtube.com/watch?v=JH06x9jtFtE) | TAB COVER | — |
 | 394 | [My Chemical Romance - Teenagers BASS TABS \| Tutorial \| Lesson](https://www.youtube.com/watch?v=DWPvuEhMNCI) | TAB BASS COVER | — |
-| 395 | [Linkin Park - No More Sorrow GUITAR TABS \| Tutorial \| Lesson](https://www.youtube.com/watch?v=PAge_f3AAZw) | TAB ALT COVER | — |
+| 395 | [Linkin Park - No More Sorrow GUITAR TABS \| Tutorial \| Lesson](https://www.youtube.com/watch?v=PAge_f3AAZw) | TAB ALT COVER | ✅ Linkin Park — No More Sorrow |
 | 396 | [Billy Talent - Fallen Leaves GUITAR TABS \| Tutorial \| Lesson](https://www.youtube.com/watch?v=xHk6sIjq_lE) | TAB METAL COVER | — |
 | 397 | [System of a Down - B.Y.O.B. BASS TABS \| Tutorial \| Lesson](https://www.youtube.com/watch?v=lSKZaYY1iRQ) | TAB METAL BASS COVER | — |
-| 398 | [Linkin Park - Faint GUITAR TABS \| Tutorial \| Lesson](https://www.youtube.com/watch?v=mv8A5lr8arA) | TAB ALT COVER | — |
+| 398 | [Linkin Park - Faint GUITAR TABS \| Tutorial \| Lesson](https://www.youtube.com/watch?v=mv8A5lr8arA) | TAB ALT COVER | ✅ Linkin Park — Faint |
 | 399 | [The Cure - Boys Don't Cry BASS TABS \| Tutorial \| Lesson](https://www.youtube.com/watch?v=o0ci6hfR7oo) | TAB BASS COVER | — |
 | 400 | [The Smashing Pumpkins - Tonight, Tonight GUITAR TABS \| Tutorial \| Lesson](https://www.youtube.com/watch?v=sArXlK9BlGk) | TAB ALT COVER | ✅ The Smashing Pumpkins — Tonight Tonight |
 | 401 | [The Killers - Somebody Told Me BASS TABS \| Tutorial \| Lesson](https://www.youtube.com/watch?v=AbVS9Rcv4vM) | TAB ALT BASS COVER | — |

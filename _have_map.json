@@ -20,6 +20,13 @@
   "card_artist": "Elton John",
   "card_title": "Tiny Dancer"
  },
+ "https://www.youtube.com/watch?v=BvsjSM9eXuw": {
+  "channel": "CWZ Guitar",
+  "title": "Linkin Park Figure 09 Guitar Tab Lesson & Chords Tabs",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Figure 09"
+ },
  "https://www.youtube.com/watch?v=74S9AT1VTSU": {
   "channel": "CWZ Guitar",
   "title": "Nirvana Heart Shaped Box 7 String Guitar Lesson / Guitar Tabs / Guitar Chords / Guitar Cover",
@@ -286,6 +293,13 @@
   "card_artist": "Foo Fighters",
   "card_title": "My Hero"
  },
+ "https://www.youtube.com/watch?v=FXZxzEdL7r0": {
+  "channel": "CWZ Guitar",
+  "title": "Linkin Park New Divide Guitar Chords Lesson & Tab Tutorial",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "New Divide"
+ },
  "https://www.youtube.com/watch?v=AloHeIVCzwQ": {
   "channel": "CWZ Guitar",
   "title": "U2 One Guitar Chords Lesson & Tab Tutorial",
@@ -425,6 +439,13 @@
   "match": "exact",
   "card_artist": "Creedence Clearwater Revival",
   "card_title": "Down on the Corner"
+ },
+ "https://www.youtube.com/watch?v=8MYXCf7mFCk": {
+  "channel": "CWZ Guitar",
+  "title": "Linkin Park One Step Closer Guitar Tab & Chords Lesson",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "One Step Closer"
  },
  "https://www.youtube.com/watch?v=T8OBpyVR8IY": {
   "channel": "CWZ Guitar",
@@ -803,6 +824,20 @@
   "match": "exact",
   "card_artist": "Radiohead",
   "card_title": "No Surprises"
+ },
+ "https://www.youtube.com/watch?v=38FuJyfvWdI": {
+  "channel": "CoverSolutions",
+  "title": "Linkin Park - Heavy Is The Crown (Bass Only) (Play Along Tabs In Video)",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Heavy Is The Crown"
+ },
+ "https://www.youtube.com/watch?v=IhIiZl7ZOk4": {
+  "channel": "CoverSolutions",
+  "title": "Linkin Park - Heavy Is The Crown (Bass Cover) (Play Along Tabs In Video)",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Heavy Is The Crown"
  },
  "https://www.youtube.com/watch?v=a6Nri8Vh-fc": {
   "channel": "CoverSolutions",
@@ -1308,6 +1343,13 @@
   "card_artist": "Red Hot Chili Peppers",
   "card_title": "Snow (Hey Oh)"
  },
+ "https://www.youtube.com/watch?v=f57MXRcpBSI": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ One Step Closer ] cover by Dotti Brothers | GUITAR/BASS LESSON",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "One Step Closer"
+ },
  "https://www.youtube.com/watch?v=tFXfLY2_OfU": {
   "channel": "Dotti Brothers",
   "title": "【GUNS N' ROSES】[ Don't Cry ] cover Dotti Brothers | LESSON | GUITAR TAB",
@@ -1357,6 +1399,13 @@
   "card_artist": "Green Day",
   "card_title": "Brain Stew"
  },
+ "https://www.youtube.com/watch?v=vFEDUYIFnUY": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ Papercut ] cover by Dotti Brothers | GUITAR LESSON",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Papercut"
+ },
  "https://www.youtube.com/watch?v=QXnlaw_3Mts": {
   "channel": "Dotti Brothers",
   "title": "【NIRVANA】[ Come As You Are ] cover by Masuka | LESSON | GUITAR TAB",
@@ -1370,6 +1419,27 @@
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Come As You Are"
+ },
+ "https://www.youtube.com/watch?v=QLXfIShE0z4": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ Two Faced ] cover by Dotti Brothers | GUITAR  #linkinpark #newsong #2024",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Two Faced"
+ },
+ "https://www.youtube.com/watch?v=nmCyc6jY6ds": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ Qwerty ] cover by Dotti Brothers | GUITAR  #linkinpark",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Qwerty"
+ },
+ "https://www.youtube.com/watch?v=c3ug42ndkC0": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ Heavy Is The Crown ] cover by Dotti Brothers | GUITAR  #linkinpark #newsong #2024",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Heavy Is The Crown"
  },
  "https://www.youtube.com/watch?v=JS4ri0qjDqg": {
   "channel": "Dotti Brothers",
@@ -1392,12 +1462,40 @@
   "card_artist": "Fall Out Boy",
   "card_title": "Dance Dance"
  },
+ "https://www.youtube.com/watch?v=tEC-EbBIvYQ": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ Points Of Authority ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Points Of Authority"
+ },
+ "https://www.youtube.com/watch?v=reiaOK-3kNs": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ Bleed It Out ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Bleed It Out"
+ },
+ "https://www.youtube.com/watch?v=NWxdj-itWGw": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ Faint ] cover by Dotti Brothers | GUITAR LESSON",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Faint"
+ },
  "https://www.youtube.com/watch?v=Vq326ol6Vro": {
   "channel": "Dotti Brothers",
   "title": "Green Day - American Idiot | Bass Cover (+ Tab) | Dotti Brothers #basscover #bassplayer",
   "match": "exact",
   "card_artist": "Green Day",
   "card_title": "American Idiot"
+ },
+ "https://www.youtube.com/watch?v=JmrC9VM3iWE": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ Somewhere I Belong ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Somewhere I Belong"
  },
  "https://www.youtube.com/watch?v=K_OmbNNtNKc": {
   "channel": "Dotti Brothers",
@@ -1427,6 +1525,27 @@
   "card_artist": "Creedence Clearwater Revival",
   "card_title": "Have You Ever Seen the Rain"
  },
+ "https://www.youtube.com/watch?v=Gc2HyM3nuGI": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ Given Up ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Given Up"
+ },
+ "https://www.youtube.com/watch?v=yA6y_oB8gLI": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ Lying From You ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Lying From You"
+ },
+ "https://www.youtube.com/watch?v=fYzqlMmazdA": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ By Myself ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "By Myself"
+ },
  "https://www.youtube.com/watch?v=L-uWOJLXPgI": {
   "channel": "Dotti Brothers",
   "title": "【LINKIN PARK】[ In The End ] cover by Masuka | LESSON | GUITAR TAB",
@@ -1441,12 +1560,26 @@
   "card_artist": "Linkin Park",
   "card_title": "Crawling"
  },
+ "https://www.youtube.com/watch?v=DzbdI9Li3Hg": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ From The Inside ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "From The Inside"
+ },
  "https://www.youtube.com/watch?v=ZaDIbQglXUo": {
   "channel": "Dotti Brothers",
   "title": "【GREEN DAY】[ She ] Bass Cover | LESSON | BASS TAB",
   "match": "exact",
   "card_artist": "Green Day",
   "card_title": "She"
+ },
+ "https://www.youtube.com/watch?v=EqsJBpbyvmY": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ Figure 09 ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Figure 09"
  },
  "https://www.youtube.com/watch?v=BL4K7n2JVKM": {
   "channel": "Dotti Brothers",
@@ -1455,6 +1588,20 @@
   "card_artist": "Linkin Park",
   "card_title": "Crawling"
  },
+ "https://www.youtube.com/watch?v=E801vimVP0U": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ A Place For My Head  ] Bass Cover | LESSON | BASS TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "A Place For My Head"
+ },
+ "https://www.youtube.com/watch?v=perWSh71cjo": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ A Place For My Head ] cover Dotti Brothers | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "A Place For My Head"
+ },
  "https://www.youtube.com/watch?v=Uz3X3kf_f0M": {
   "channel": "Dotti Brothers",
   "title": "【FOO FIGHTERS】[ Learn To Fly ] cover Dotti Brothers | LESSON | GUITAR TAB",
@@ -1462,12 +1609,47 @@
   "card_artist": "Foo Fighters",
   "card_title": "Learn To Fly"
  },
+ "https://www.youtube.com/watch?v=bl0G4w7qmN8": {
+  "channel": "Dotti Brothers",
+  "title": "LINKIN PARK \"Papercut\" ALL RIFFS WITH TABS | BASS LESSON",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Papercut"
+ },
  "https://www.youtube.com/watch?v=fLfyjA08jEU": {
   "channel": "Dotti Brothers",
   "title": "【RED HOT CHILI PEPPERS】[ Otherside ] cover Dotti Brothers | LESSON | GUITAR TAB",
   "match": "exact",
   "card_artist": "Red Hot Chili Peppers",
   "card_title": "Otherside"
+ },
+ "https://www.youtube.com/watch?v=4R43ejkDUbk": {
+  "channel": "Dotti Brothers",
+  "title": "LINKIN PARK - Papercut | Bass Cover With Tabs On Screen",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Papercut"
+ },
+ "https://www.youtube.com/watch?v=TxakGaCwlQU": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ No More Sorrow ] cover Dotti Brothers | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "No More Sorrow"
+ },
+ "https://www.youtube.com/watch?v=x7l9I0acKPY": {
+  "channel": "Dotti Brothers",
+  "title": "LINKIN PARK -  Faint  ALL RIFFS WITH TABS | BASS LESSON",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Faint"
+ },
+ "https://www.youtube.com/watch?v=NcHwLEyXiig": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ Faint ] cover by Dotti Brothers | LESSON | BASS TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Faint"
  },
  "https://www.youtube.com/watch?v=0SyWuMZONCI": {
   "channel": "Dotti Brothers",
@@ -1560,6 +1742,13 @@
   "card_artist": "Blink-182",
   "card_title": "Edging"
  },
+ "https://www.youtube.com/watch?v=pL3BeNYQxvs": {
+  "channel": "Dotti Brothers",
+  "title": "Linkin Park - One Step Closer 【BASS RIFFS | TABS】",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "One Step Closer"
+ },
  "https://www.youtube.com/watch?v=owEIRDlRFiE": {
   "channel": "Dotti Brothers",
   "title": "【NIRVANA】[ Lithium ] cover by Dotti Brothers | LESSON | BASS TAB",
@@ -1594,6 +1783,13 @@
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Come As You Are"
+ },
+ "https://www.youtube.com/watch?v=1dQ8Ltov67w": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ One Step Closer ] cover by Dotti Brothers | LESSON | BASS TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "One Step Closer"
  },
  "https://www.youtube.com/watch?v=bWK7QsD-hSE": {
   "channel": "Dotti Brothers",
@@ -1630,12 +1826,33 @@
   "card_artist": "AC/DC",
   "card_title": "Back in Black"
  },
+ "https://www.youtube.com/watch?v=x1OSY9gFH14": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ Papercut ] cover by Dotti Brothers | GUITAR/BASS LESSON",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Papercut"
+ },
  "https://www.youtube.com/watch?v=QcOJm65jt5w": {
   "channel": "Dotti Brothers",
   "title": "【NIRVANA】[ Smells Like Teen Spirit ] cover by Dotti Brothers | GUITAR/BASS LESSON",
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Smells Like Teen Spirit"
+ },
+ "https://www.youtube.com/watch?v=pjpGbjs-qMI": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ Faint ] cover by Dotti Brothers | GUITAR/BASS LESSON",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Faint"
+ },
+ "https://www.youtube.com/watch?v=-rq-l097Jp4": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ One Step Closer ] cover by Dotti Brothers | GUITAR/BASS LESSON",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "One Step Closer"
  },
  "https://www.youtube.com/watch?v=B7IS8QW3vaE": {
   "channel": "Dotti Brothers",
@@ -1784,6 +2001,13 @@
   "card_artist": "Green Day",
   "card_title": "Fire, Ready, Aim"
  },
+ "https://www.youtube.com/watch?v=gEYzpSaefg4": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ Qwerty ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Qwerty"
+ },
  "https://www.youtube.com/watch?v=trpMZfgBPSE": {
   "channel": "Dotti Brothers",
   "title": "【THE OFFSPRING】[ Gone Away ] cover by Masuka | LESSON | GUITAR TAB",
@@ -1797,6 +2021,27 @@
   "match": "exact",
   "card_artist": "R.E.M.",
   "card_title": "Losing My Religion"
+ },
+ "https://www.youtube.com/watch?v=C7AZjqVR6IE": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ Don´t Stay ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Don't Stay"
+ },
+ "https://www.youtube.com/watch?v=qqDG7DzJF6o": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ Breaking The Habit ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Breaking The Habit"
+ },
+ "https://www.youtube.com/watch?v=oOb9oqj2DmI": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ Hit The Floor ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Hit The Floor"
  },
  "https://www.youtube.com/watch?v=f7Gbb03bYAw": {
   "channel": "Dotti Brothers",
@@ -1812,12 +2057,54 @@
   "card_artist": "Foo Fighters",
   "card_title": "The Pretender"
  },
+ "https://www.youtube.com/watch?v=BtPULbwLvw4": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ New Divide ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "New Divide"
+ },
+ "https://www.youtube.com/watch?v=k4YU9uPNI30": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ Forgotten ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Forgotten"
+ },
+ "https://www.youtube.com/watch?v=4C4SgJacZ-M": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ Pushing Me Away ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Pushing Me Away"
+ },
+ "https://www.youtube.com/watch?v=qX-loEBDCCU": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ Bleed It Out ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Bleed It Out"
+ },
+ "https://www.youtube.com/watch?v=ifapSJqunAA": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ Lying From You ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Lying From You"
+ },
  "https://www.youtube.com/watch?v=-lCeIV0cwck": {
   "channel": "Dotti Brothers",
   "title": "【NIRVANA】[ Lithium ] cover by Masuka | LESSON | GUITAR TAB",
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Lithium"
+ },
+ "https://www.youtube.com/watch?v=QcaQO-BV_1s": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ Given Up ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Given Up"
  },
  "https://www.youtube.com/watch?v=ovBA8g2mhB4": {
   "channel": "Dotti Brothers",
@@ -1868,6 +2155,55 @@
   "card_artist": "Nirvana",
   "card_title": "In Bloom"
  },
+ "https://www.youtube.com/watch?v=_mrxb0eYUgE": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ With You ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "With You"
+ },
+ "https://www.youtube.com/watch?v=F1HZkaXWKTY": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ Papercut ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Papercut"
+ },
+ "https://www.youtube.com/watch?v=Dld3vjlYw7o": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ Runaway ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Runaway"
+ },
+ "https://www.youtube.com/watch?v=h_OLsxqw-lA": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ Figure 09 ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Figure 09"
+ },
+ "https://www.youtube.com/watch?v=wBtRnbsg7f8": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ No More Sorrow ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "No More Sorrow"
+ },
+ "https://www.youtube.com/watch?v=QmYWQVYwFWM": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ By Myself ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "By Myself"
+ },
+ "https://www.youtube.com/watch?v=kGhg56VfKGY": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ One Step Closer ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "One Step Closer"
+ },
  "https://www.youtube.com/watch?v=Q1E-EI9cA_A": {
   "channel": "Dotti Brothers",
   "title": "【LINKIN PARK】[ Crawling ] cover by Masuka | LESSON | GUITAR TAB",
@@ -1882,12 +2218,47 @@
   "card_artist": "Linkin Park",
   "card_title": "Numb"
  },
+ "https://www.youtube.com/watch?v=tLwKSgq6b2I": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ Faint ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Faint"
+ },
  "https://www.youtube.com/watch?v=0dytH1lzeWg": {
   "channel": "Dotti Brothers",
   "title": "【LINKIN PARK】[ In The End ] cover by Masuka | LESSON | GUITAR TAB",
   "match": "exact",
   "card_artist": "Linkin Park",
   "card_title": "In The End"
+ },
+ "https://www.youtube.com/watch?v=qqdCss5K96I": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ Points Of Authority ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Points Of Authority"
+ },
+ "https://www.youtube.com/watch?v=S5sMw5cA6NY": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ A Place For My Head ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "A Place For My Head"
+ },
+ "https://www.youtube.com/watch?v=CE6n0IUgKEo": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ From The Inside ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "From The Inside"
+ },
+ "https://www.youtube.com/watch?v=7a8CDkHeBss": {
+  "channel": "Dotti Brothers",
+  "title": "【LINKIN PARK】[ Somewhere I Belong ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Somewhere I Belong"
  },
  "https://www.youtube.com/watch?v=hKyuIqxiKQA": {
   "channel": "Nikola Gugoski",
@@ -2239,12 +2610,26 @@
   "card_artist": "Oasis",
   "card_title": "Slide Away"
  },
+ "https://www.youtube.com/watch?v=qyjCgfBuBdI": {
+  "channel": "guitar cover with tabs & chords",
+  "title": "Linkin Park - Somewhere I Belong (guitar cover with tabs & chords)",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Somewhere I Belong"
+ },
  "https://www.youtube.com/watch?v=lR-81dPzAuc": {
   "channel": "guitar cover with tabs & chords",
   "title": "Bee Gees - How Deep Is Your Love (guitar cover with tabs & chords)",
   "match": "exact",
   "card_artist": "Bee Gees",
   "card_title": "How Deep Is Your Love"
+ },
+ "https://www.youtube.com/watch?v=ZqGWJVkSDjY": {
+  "channel": "guitar cover with tabs & chords",
+  "title": "Linkin Park - One Step Closer (guitar cover with tabs & chords)",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "One Step Closer"
  },
  "https://www.youtube.com/watch?v=SiM3WSc2a5U": {
   "channel": "guitar cover with tabs & chords",
@@ -2274,6 +2659,13 @@
   "card_artist": "Bruno Mars & Lady Gaga",
   "card_title": "Die With A Smile"
  },
+ "https://www.youtube.com/watch?v=9FKRP4AMncQ": {
+  "channel": "guitar cover with tabs & chords",
+  "title": "Linkin Park - Faint (guitar cover with tabs & chords)",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Faint"
+ },
  "https://www.youtube.com/watch?v=5plNhQEAzxM": {
   "channel": "guitar cover with tabs & chords",
   "title": "Bon Jovi - You Give Love A Bad Name (guitar cover with tabs & chords)",
@@ -2294,6 +2686,13 @@
   "match": "exact",
   "card_artist": "John Mayer",
   "card_title": "Neon"
+ },
+ "https://www.youtube.com/watch?v=AE9HwNMlre4": {
+  "channel": "guitar cover with tabs & chords",
+  "title": "Linkin Park - Heavy Is the Crown (guitar cover with tabs & chords)",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Heavy Is The Crown"
  },
  "https://www.youtube.com/watch?v=YCNMmpraEs8": {
   "channel": "guitar cover with tabs & chords",
@@ -2575,6 +2974,62 @@
   "card_artist": "Red Hot Chili Peppers",
   "card_title": "Can't Stop"
  },
+ "https://www.youtube.com/watch?v=FZK2Zgd-VFs": {
+  "channel": "Steven Perrone",
+  "title": "Linkin Park - Pushing Me Away |Guitar Cover| |Tab|",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Pushing Me Away"
+ },
+ "https://www.youtube.com/watch?v=4QDDgQzsSFk": {
+  "channel": "Steven Perrone",
+  "title": "Linkin Park - Forgotten |Guitar Cover| |Tab|",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Forgotten"
+ },
+ "https://www.youtube.com/watch?v=DIhTJGRRbcY": {
+  "channel": "Steven Perrone",
+  "title": "Linkin Park - By Myself |Guitar Cover| |Tab|",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "By Myself"
+ },
+ "https://www.youtube.com/watch?v=9xbUKZ6U5yU": {
+  "channel": "Steven Perrone",
+  "title": "Linkin Park - Lying From You | Guitar & Bass Cover | Tab",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Lying From You"
+ },
+ "https://www.youtube.com/watch?v=ZXlPFWFnkwc": {
+  "channel": "Steven Perrone",
+  "title": "Linkin Park – Runaway | Full Guitar Cover + TAB",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Runaway"
+ },
+ "https://www.youtube.com/watch?v=F1ChvkHabcI": {
+  "channel": "Steven Perrone",
+  "title": "Linkin Park – With You | Full Guitar & Bass Cover + TAB (7 String B tuning)",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "With You"
+ },
+ "https://www.youtube.com/watch?v=wRItq2lyOQA": {
+  "channel": "Steven Perrone",
+  "title": "Linkin Park – A Place for My Head | Guitar & Bass Cover + TAB (Drop C#)",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "A Place For My Head"
+ },
+ "https://www.youtube.com/watch?v=fNvb6DvUBi0": {
+  "channel": "Steven Perrone",
+  "title": "Linkin Park – One Step Closer | Guitar + Bass Cover |Tab|",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "One Step Closer"
+ },
  "https://www.youtube.com/watch?v=jgifyoRYFzw": {
   "channel": "Steven Perrone",
   "title": "Learn Green Day's \"Having a Blast\" on Guitar! (Tab Included)",
@@ -2610,6 +3065,13 @@
   "card_artist": "Linkin Park",
   "card_title": "Crawling"
  },
+ "https://www.youtube.com/watch?v=xJlsGtqOhyU": {
+  "channel": "Steven Perrone",
+  "title": "Linkin Park - Given Up |Guitar Cover| |Tab|",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Given Up"
+ },
  "https://www.youtube.com/watch?v=i1rg72EAazc": {
   "channel": "Steven Perrone",
   "title": "Green Day - Nice Guys Finish Last |Guitar Cover| |Tab|",
@@ -2617,12 +3079,26 @@
   "card_artist": "Green Day",
   "card_title": "Nice Guys Finish Last"
  },
+ "https://www.youtube.com/watch?v=OTs1v4_QgWU": {
+  "channel": "Steven Perrone",
+  "title": "Linkin Park - Somewhere I Belong |Guitar Cover| |Tab|",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Somewhere I Belong"
+ },
  "https://www.youtube.com/watch?v=vlrZJ4dr-XA": {
   "channel": "Steven Perrone",
   "title": "Linkin Park - In The End (Guitar Cover with TABs on Screen)",
   "match": "exact",
   "card_artist": "Linkin Park",
   "card_title": "In The End"
+ },
+ "https://www.youtube.com/watch?v=oW88at3jTsA": {
+  "channel": "Steven Perrone",
+  "title": "Linkin Park - Faint |Guitar Cover| |Tab|",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Faint"
  },
  "https://www.youtube.com/watch?v=QnXYMzDK7jM": {
   "channel": "Steven Perrone",
@@ -2673,6 +3149,13 @@
   "card_artist": "Nirvana",
   "card_title": "In Bloom"
  },
+ "https://www.youtube.com/watch?v=0ro96zTuN5I": {
+  "channel": "Steven Perrone",
+  "title": "Linkin Park - Papercut |Guitar cover| |Tab|",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Papercut"
+ },
  "https://www.youtube.com/watch?v=CWTxYryPwHg": {
   "channel": "Steven Perrone",
   "title": "Nirvana - Lounge Act |Guitar Cover| |Tab|",
@@ -2686,6 +3169,13 @@
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Territorial Pissings"
+ },
+ "https://www.youtube.com/watch?v=ECTG_8L4jsE": {
+  "channel": "Steven Perrone",
+  "title": "Linkin Park - Points of Authority |Guitar cover| |Tabs|",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Points Of Authority"
  },
  "https://www.youtube.com/watch?v=f83fpwGWJxQ": {
   "channel": "Steven Perrone",
@@ -2742,6 +3232,13 @@
   "match": "exact",
   "card_artist": "4 Non Blondes",
   "card_title": "What's Up"
+ },
+ "https://www.youtube.com/watch?v=v_kgHrTGLks": {
+  "channel": "Godderdy Tabs",
+  "title": "Linkin Park - Papercut GUITAR TABS | Cover | Tutorial | Lesson",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Papercut"
  },
  "https://www.youtube.com/watch?v=opSxP4lGwtE": {
   "channel": "Godderdy Tabs",
@@ -2848,6 +3345,13 @@
   "card_artist": "Nirvana",
   "card_title": "Heart Shaped Box"
  },
+ "https://www.youtube.com/watch?v=-0CU0CDO4j8": {
+  "channel": "Godderdy Tabs",
+  "title": "Linkin Park - One Step Closer | Play Along BASS TABS | Tutorial | Lesson",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "One Step Closer"
+ },
  "https://www.youtube.com/watch?v=4RVZ4Iwkdt0": {
   "channel": "Godderdy Tabs",
   "title": "Green Day - Holiday BASS TABS | Cover | Tutorial | Lesson",
@@ -2882,6 +3386,20 @@
   "match": "exact",
   "card_artist": "Blink-182",
   "card_title": "What's My Age Again"
+ },
+ "https://www.youtube.com/watch?v=PAge_f3AAZw": {
+  "channel": "Godderdy Tabs",
+  "title": "Linkin Park - No More Sorrow GUITAR TABS | Tutorial | Lesson",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "No More Sorrow"
+ },
+ "https://www.youtube.com/watch?v=mv8A5lr8arA": {
+  "channel": "Godderdy Tabs",
+  "title": "Linkin Park - Faint GUITAR TABS | Tutorial | Lesson",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Faint"
  },
  "https://www.youtube.com/watch?v=sArXlK9BlGk": {
   "channel": "Godderdy Tabs",
@@ -6082,6 +6600,13 @@
   "card_artist": "Justin Bieber",
   "card_title": "As Long As You Love Me"
  },
+ "https://www.youtube.com/watch?v=xykQ_CfEvEA": {
+  "channel": "GuitarZero2Hero Express",
+  "title": "One More Light Guitar Cover Acoustic - Linkin Park + Onscreen Chords",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "One More Light"
+ },
  "https://www.youtube.com/watch?v=aDkVvf9q-70": {
   "channel": "Lex Guitar Tabs",
   "title": "Basket Case - Green Day | Tabs | Guitar Lesson | Cover | Tutorial | All Guitar Parts",
@@ -6340,6 +6865,13 @@
   "match": "exact",
   "card_artist": "Slipknot",
   "card_title": "Snuff"
+ },
+ "https://www.youtube.com/watch?v=_15MyKXj9U8": {
+  "channel": "Sightline Guitar",
+  "title": "Linkin Park – Two Faced POV Guitar Cover | SCREEN TABS | NEW SONG 2024",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Two Faced"
  },
  "https://www.youtube.com/watch?v=csfuvPPbsS0": {
   "channel": "Sightline Guitar",
@@ -8812,6 +9344,13 @@
   "card_artist": "Imagine Dragons",
   "card_title": "Thunder"
  },
+ "https://www.youtube.com/watch?v=IYFoQFG_lwE": {
+  "channel": "GuitarZero2Hero",
+  "title": "One More Light Guitar Tutorial - Linkin Park Guitar Lesson 🎸 |Chords + Tabs + Cover|",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "One More Light"
+ },
  "https://www.youtube.com/watch?v=3_P27ZV9ofw": {
   "channel": "GuitarZero2Hero",
   "title": "Shadow Of The Day Guitar Tutorial - Linkin Park Guitar Lesson 🎸 |Chords + Solo + Cover|",
@@ -9225,6 +9764,13 @@
   "card_artist": "Green Day",
   "card_title": "Dilemma"
  },
+ "https://www.youtube.com/watch?v=ycxoJIuBsJI": {
+  "channel": "Rockin Tabs",
+  "title": "Linkin Park - A Place For My Head - Guitar and Bass Cover",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "A Place For My Head"
+ },
  "https://www.youtube.com/watch?v=M3Iu2MxdDSA": {
   "channel": "Rockin Tabs",
   "title": "Green Day - Bobby Sox - Bass Tab | Lesson | Cover | Tutorial",
@@ -9252,6 +9798,20 @@
   "match": "exact",
   "card_artist": "Green Day",
   "card_title": "Dilemma"
+ },
+ "https://www.youtube.com/watch?v=qpRs_IZJftw": {
+  "channel": "Rockin Tabs",
+  "title": "Linkin Park - A Place for my Head - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "A Place For My Head"
+ },
+ "https://www.youtube.com/watch?v=YOPWnzvUWEk": {
+  "channel": "Rockin Tabs",
+  "title": "Linkin Park - Given Up - Guitar and Bass Cover",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Given Up"
  },
  "https://www.youtube.com/watch?v=SmVGYXLSxL8": {
   "channel": "Rockin Tabs",
@@ -9281,12 +9841,26 @@
   "card_artist": "Rage Against The Machine",
   "card_title": "Killing In The Name"
  },
+ "https://www.youtube.com/watch?v=xQjUTcw4CXQ": {
+  "channel": "Rockin Tabs",
+  "title": "Linkin Park - Given Up - Bass Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Given Up"
+ },
  "https://www.youtube.com/watch?v=4LSFKc0x6Hc": {
   "channel": "Rockin Tabs",
   "title": "Green Day - 86 - Bass Tab | Lesson | Cover | Tutorial",
   "match": "exact",
   "card_artist": "Green Day",
   "card_title": "86"
+ },
+ "https://www.youtube.com/watch?v=eRJHj_cMIbE": {
+  "channel": "Rockin Tabs",
+  "title": "Linkin Park - Given Up - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Given Up"
  },
  "https://www.youtube.com/watch?v=-KZThAz9foY": {
   "channel": "Rockin Tabs",
@@ -9938,6 +10512,13 @@
   "match": "exact",
   "card_artist": "The Smashing Pumpkins",
   "card_title": "1979"
+ },
+ "https://www.youtube.com/watch?v=RnD6J5utNxQ": {
+  "channel": "East Village Guitar Method",
+  "title": "Linkin Park - One Step Closer (with Guitar Tab)",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "One Step Closer"
  },
  "https://www.youtube.com/watch?v=z9tMP0NOh2I": {
   "channel": "East Village Guitar Method",
@@ -10709,6 +11290,13 @@
   "card_artist": "Blink-182",
   "card_title": "What's My Age Again"
  },
+ "https://www.youtube.com/watch?v=0DAtWQCi34A": {
+  "channel": "Kevin Balke",
+  "title": "Linkin Park - Lying from You | Guitar Tabs Tutorial",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Lying From You"
+ },
  "https://www.youtube.com/watch?v=DOJ5F_ZkEFA": {
   "channel": "Kevin Balke",
   "title": "Linkin Park - Crawling | Guitar Tabs Tutorial",
@@ -10779,6 +11367,20 @@
   "card_artist": "Nirvana",
   "card_title": "Smells Like Teen Spirit"
  },
+ "https://www.youtube.com/watch?v=j6Z8-9jOmt8": {
+  "channel": "Kevin Balke",
+  "title": "Linkin Park - One Step Closer | Guitar Tabs Tutorial",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "One Step Closer"
+ },
+ "https://www.youtube.com/watch?v=bEafpxieyss": {
+  "channel": "Kevin Balke",
+  "title": "Linkin Park - Papercut | Guitar Tabs Tutorial",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Papercut"
+ },
  "https://www.youtube.com/watch?v=AmBGMcne8Is": {
   "channel": "Kevin Balke",
   "title": "Green Day - American Idiot | Guitar Tabs Tutorial",
@@ -10799,6 +11401,13 @@
   "match": "exact",
   "card_artist": "Wheatus",
   "card_title": "Teenage Dirtbag"
+ },
+ "https://www.youtube.com/watch?v=Lv6UV-8Qr6I": {
+  "channel": "Kevin Balke",
+  "title": "Linkin Park - Given Up | Guitar Tabs Tutorial",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Given Up"
  },
  "https://www.youtube.com/watch?v=lAuIWGsVgg4": {
   "channel": "Kevin Balke",
@@ -12584,6 +13193,13 @@
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Sappy"
+ },
+ "https://www.youtube.com/watch?v=QdXYzGImTTE": {
+  "channel": "Ernesto Schnack",
+  "title": "Linkin Park - Faint for Solo Acoustic Guitar",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Faint"
  },
  "https://www.youtube.com/watch?v=JyeAZXM6dmo": {
   "channel": "Ernesto Schnack",
@@ -16442,6 +17058,13 @@
   "card_artist": "Blink-182",
   "card_title": "I Miss You"
  },
+ "https://www.youtube.com/watch?v=xLQLrYSUbAc": {
+  "channel": "1cover 1shot",
+  "title": "Don't Stay Guitar cover Tabs Linkin Park",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Don't Stay"
+ },
  "https://www.youtube.com/watch?v=wapFcinOvJI": {
   "channel": "1cover 1shot",
   "title": "Numb - Linkin Park - Easy Metal Guitar Cover (tabs)",
@@ -16455,6 +17078,13 @@
   "match": "exact",
   "card_artist": "Eddie Vedder",
   "card_title": "Society"
+ },
+ "https://www.youtube.com/watch?v=zhVcLFfOXE0": {
+  "channel": "1cover 1shot",
+  "title": "Faint - Linkin Park - Guitar Cover Tabs",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Faint"
  },
  "https://www.youtube.com/watch?v=g8wWjQDZF8A": {
   "channel": "Benson Brothers",
@@ -18332,12 +18962,33 @@
   "card_artist": "Elvis Presley",
   "card_title": "Can't Help Falling In Love"
  },
+ "https://www.youtube.com/watch?v=gv0mAWl4USQ": {
+  "channel": "Nicro",
+  "title": "Given Up - Linkin Park | Guitar Cover",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Given Up"
+ },
  "https://www.youtube.com/watch?v=rJLgS6m2usM": {
   "channel": "Nicro",
   "title": "The Pretender - Foo Fighters | Guitar Cover",
   "match": "exact",
   "card_artist": "Foo Fighters",
   "card_title": "The Pretender"
+ },
+ "https://www.youtube.com/watch?v=6GZ2x8k9S3Q": {
+  "channel": "Nicro",
+  "title": "Hit the Floor - Linkin Park | Guitar Cover",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Hit The Floor"
+ },
+ "https://www.youtube.com/watch?v=DTMkXARA9PA": {
+  "channel": "Nicro",
+  "title": "Somewhere I Belong - Linkin Park | Guitar Cover",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Somewhere I Belong"
  },
  "https://www.youtube.com/watch?v=C2nWJkchG3o": {
   "channel": "Yuuki Tsujimura",
@@ -19823,6 +20474,13 @@
   "card_artist": "Creed",
   "card_title": "One Last Breath"
  },
+ "https://www.youtube.com/watch?v=5eCr2HU9KB4": {
+  "channel": "Marty Music",
+  "title": "Learn to Play Linkin Park Don't Stay • Guitar Lesson + Tutorial",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Don't Stay"
+ },
  "https://www.youtube.com/watch?v=M65jFI2qrbM": {
   "channel": "Marty Music",
   "title": "Learn The Smashing Pumpkins Tonight, Tonight • Guitar Lesson + Tutorial",
@@ -20124,6 +20782,13 @@
   "card_artist": "Pearl Jam",
   "card_title": "Just Breathe"
  },
+ "https://www.youtube.com/watch?v=2mYWM-gjczg": {
+  "channel": "Marty Music",
+  "title": "Linkin Park One Step Closer Guitar Lesson + Tutorial",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "One Step Closer"
+ },
  "https://www.youtube.com/watch?v=89BOOvZbXsQ": {
   "channel": "Marty Music",
   "title": "Eric Clapton Wonderful Tonight Guitar Lesson + Tutorial",
@@ -20403,6 +21068,13 @@
   "match": "exact",
   "card_artist": "Dave Matthews Band",
   "card_title": "Crash Into Me"
+ },
+ "https://www.youtube.com/watch?v=NuSnJ44j1m4": {
+  "channel": "Marty Music",
+  "title": "Linkin Park Papercut Guitar Lesson + Tutorial",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Papercut"
  },
  "https://www.youtube.com/watch?v=N-xFBzN27lk": {
   "channel": "Marty Music",
@@ -21811,6 +22483,55 @@
   "card_artist": "Metallica",
   "card_title": "Enter Sandman"
  },
+ "https://www.youtube.com/watch?v=jAOK_8K7dmI": {
+  "channel": "Marcus Andersen",
+  "title": "One Step Closer - Linkin Park (ON-SCREEN TAB) (ONE-TAKE COVER)",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "One Step Closer"
+ },
+ "https://www.youtube.com/watch?v=HSK9hwkWE-8": {
+  "channel": "Marcus Andersen",
+  "title": "Two Faced - Linkin Park (ON-SCREEN TAB) (ONE-TAKE COVER) (NEW SONG 2024)",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Two Faced"
+ },
+ "https://www.youtube.com/watch?v=IxWZTIFX1kc": {
+  "channel": "Marcus Andersen",
+  "title": "Heavy Is The Crown - Linkin Park (ON-SCREEN TAB) (ONE-TAKE COVER)",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Heavy Is The Crown"
+ },
+ "https://www.youtube.com/watch?v=gRH4zSvJMIU": {
+  "channel": "Nik Nocturnal",
+  "title": "ONE STEP CLOSER 2.0??! Linkin Park \"Two Faced\" Reaction",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "One Step Closer"
+ },
+ "https://www.youtube.com/watch?v=7eZLop9-luY": {
+  "channel": "Nik Nocturnal",
+  "title": "LINKIN PARK \"Heavy Is The Crown\" Review",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Heavy Is The Crown"
+ },
+ "https://www.youtube.com/watch?v=ngQ6eSWOvO8": {
+  "channel": "Nik Nocturnal",
+  "title": "GIVEN UP SCREAM 2.0??! LINKIN PARK \"Heavy Is The Crown\" Reaction",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Given Up"
+ },
+ "https://www.youtube.com/watch?v=Qonrl44thoU": {
+  "channel": "Nik Nocturnal",
+  "title": "If LINKIN PARK \"One Step Closer\" Was Made in 2023",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "One Step Closer"
+ },
  "https://www.youtube.com/watch?v=56QyA5GRBes": {
   "channel": "Nik Nocturnal",
   "title": "Bring Me The Horizon | DiE4u | Metal Musician Reaction",
@@ -21818,12 +22539,33 @@
   "card_artist": "Bring Me The Horizon",
   "card_title": "DiE4U"
  },
+ "https://www.youtube.com/watch?v=l1yjoQL9XVE": {
+  "channel": "Nik Nocturnal",
+  "title": "Linkin Park | Lying From You | Nik Nocturnal GUITAR COVER + Screen Tabs",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Lying From You"
+ },
  "https://www.youtube.com/watch?v=LfMrZJKUsc0": {
   "channel": "Nik Nocturnal",
   "title": "If Metallica \"Enter Sandman\" Was Made In 2021",
   "match": "exact",
   "card_artist": "Metallica",
   "card_title": "Enter Sandman"
+ },
+ "https://www.youtube.com/watch?v=N5EsBoJPICw": {
+  "channel": "Nik Nocturnal",
+  "title": "Linkin Park | Papercut | GUITAR COVER (2020) + Screen Tabs",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Papercut"
+ },
+ "https://www.youtube.com/watch?v=8UCQ_KnStPo": {
+  "channel": "Nik Nocturnal",
+  "title": "Linkin Park - One Step Closer | Guitar Cover + Screen Tabs",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "One Step Closer"
  },
  "https://www.youtube.com/watch?v=KwYyTEb34xY": {
   "channel": "Nik Nocturnal",
@@ -21979,12 +22721,33 @@
   "card_artist": "Green Day",
   "card_title": "Welcome To Paradise"
  },
+ "https://www.youtube.com/watch?v=u5CUV9Gd2eQ": {
+  "channel": "Aileron",
+  "title": "Linkin Park - Given Up | Guitar Cover with Guitar Tabs",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Given Up"
+ },
+ "https://www.youtube.com/watch?v=7knaBviWBaQ": {
+  "channel": "Aileron",
+  "title": "Linkin Park - Two Faced | Guitar Cover with Guitar Tabs",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Two Faced"
+ },
  "https://www.youtube.com/watch?v=qINm9fD3llE": {
   "channel": "Aileron",
   "title": "Green Day - Dilemma ( Guitar Cover + Tabs + Lyric)",
   "match": "exact",
   "card_artist": "Green Day",
   "card_title": "Dilemma"
+ },
+ "https://www.youtube.com/watch?v=dKaPucozOkw": {
+  "channel": "Aileron",
+  "title": "Linkin Park - Heavy Is The Crown Guitar Cover (Tabs) Standard Tuning",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Heavy Is The Crown"
  },
  "https://www.youtube.com/watch?v=ppOyvHpHBnA": {
   "channel": "Anyone Can Play Guitar",
@@ -22056,6 +22819,27 @@
   "card_artist": "Nirvana",
   "card_title": "Smells Like Teen Spirit"
  },
+ "https://www.youtube.com/watch?v=2HfCTJPeJ1I": {
+  "channel": "Coverine",
+  "title": "Linkin Park - Figure.09 Bass Cover (Tabs)",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Figure 09"
+ },
+ "https://www.youtube.com/watch?v=wzHTL695OU4": {
+  "channel": "Coverine",
+  "title": "Linkin Park - Two Faced Bass Cover (Tabs)",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Two Faced"
+ },
+ "https://www.youtube.com/watch?v=iBI_IOa7xCc": {
+  "channel": "Coverine",
+  "title": "Linkin Park - Heavy Is the Crown Bass Cover (Tabs)",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Heavy Is The Crown"
+ },
  "https://www.youtube.com/watch?v=RM-5MxtFRG0": {
   "channel": "Coverine",
   "title": "blink-182 - I Miss You Bass Cover (Tabs)",
@@ -22077,6 +22861,13 @@
   "card_artist": "Green Day",
   "card_title": "Hitchin' A Ride"
  },
+ "https://www.youtube.com/watch?v=fAWRbRkfY8g": {
+  "channel": "Coverine",
+  "title": "Linkin Park - One Step Closer Bass Cover (Tabs)",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "One Step Closer"
+ },
  "https://www.youtube.com/watch?v=XWG4x0aGfv4": {
   "channel": "Coverine",
   "title": "Foo Fighters - Everlong Bass Cover (Tabs)",
@@ -22084,12 +22875,26 @@
   "card_artist": "Foo Fighters",
   "card_title": "Everlong"
  },
+ "https://www.youtube.com/watch?v=B_WZene0s2w": {
+  "channel": "Coverine",
+  "title": "Linkin Park - Given Up Bass Cover (Tabs)",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Given Up"
+ },
  "https://www.youtube.com/watch?v=0KHvQC54eUg": {
   "channel": "Coverine",
   "title": "blink-182 - What's My Age Again? Bass Cover (Tabs)",
   "match": "exact",
   "card_artist": "Blink-182",
   "card_title": "What's My Age Again"
+ },
+ "https://www.youtube.com/watch?v=Vm5PJNMNRrs": {
+  "channel": "Coverine",
+  "title": "Linkin Park - Papercut Bass Cover (Tabs)",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Papercut"
  },
  "https://www.youtube.com/watch?v=XkHD3x6-KjE": {
   "channel": "Coverine",
@@ -22104,6 +22909,34 @@
   "match": "exact",
   "card_artist": "Metallica",
   "card_title": "Enter Sandman"
+ },
+ "https://www.youtube.com/watch?v=0E5O5UgpzrE": {
+  "channel": "Coverine",
+  "title": "Linkin Park - Hit The Floor Bass Cover (Tabs)",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Hit The Floor"
+ },
+ "https://www.youtube.com/watch?v=y1-UZrzd3YI": {
+  "channel": "Coverine",
+  "title": "Linkin Park - New Divide Bass Cover (Tabs)",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "New Divide"
+ },
+ "https://www.youtube.com/watch?v=v6cyP81azRA": {
+  "channel": "Coverine",
+  "title": "Linkin Park - Bleed It Out Bass Cover (Tabs)",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Bleed It Out"
+ },
+ "https://www.youtube.com/watch?v=Xt_5Z9xaN5w": {
+  "channel": "Coverine",
+  "title": "Linkin Park - Lying From You Bass Cover (Tabs)",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Lying From You"
  },
  "https://www.youtube.com/watch?v=-Ojs5h4w1Q0": {
   "channel": "Coverine",
@@ -22126,6 +22959,27 @@
   "card_artist": "Nirvana",
   "card_title": "Heart Shaped Box"
  },
+ "https://www.youtube.com/watch?v=EBpbfjF6VHk": {
+  "channel": "Coverine",
+  "title": "Linkin Park - Forgotten Bass Cover (Tabs)",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Forgotten"
+ },
+ "https://www.youtube.com/watch?v=Pj4tBMIy0bU": {
+  "channel": "Coverine",
+  "title": "Linkin Park - A Place For My Head Bass Cover (Tabs)",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "A Place For My Head"
+ },
+ "https://www.youtube.com/watch?v=NRmS1yyE1rE": {
+  "channel": "Coverine",
+  "title": "Linkin Park - Don't Stay Bass Cover (Tabs)",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Don't Stay"
+ },
  "https://www.youtube.com/watch?v=nJLS4YINbNI": {
   "channel": "Coverine",
   "title": "The Cranberries - Linger Bass Cover (Tabs)",
@@ -22146,6 +23000,13 @@
   "match": "exact",
   "card_artist": "Slipknot",
   "card_title": "Snuff"
+ },
+ "https://www.youtube.com/watch?v=QynF61Ee7fk": {
+  "channel": "Coverine",
+  "title": "Linkin Park - Faint Bass Cover (Tabs)",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Faint"
  },
  "https://www.youtube.com/watch?v=niijKeQ12Vg": {
   "channel": "Coverine",
@@ -22230,6 +23091,13 @@
   "match": "exact",
   "card_artist": "Green Day",
   "card_title": "Bobby Sox"
+ },
+ "https://www.youtube.com/watch?v=CW_m38lXekQ": {
+  "channel": "MLC - MidLifeCrisis | Guitars & Stuff",
+  "title": "Linkin Park - Faint (Guitar Cover + TABS)",
+  "match": "exact",
+  "card_artist": "Linkin Park",
+  "card_title": "Faint"
  },
  "https://www.youtube.com/watch?v=hI_rgX5_-sc": {
   "channel": "MLC - MidLifeCrisis | Guitars & Stuff",

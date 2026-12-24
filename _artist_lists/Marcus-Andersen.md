@@ -11,7 +11,7 @@
 | 5 | Muse | 4 | — |
 | 6 | Lamb of God | 4 | — |
 | 7 | Disturbed | 4 | — |
-| 8 | Linkin Park | 3 | — |
+| 8 | Linkin Park | 3 | ✅ 3 |
 | 9 | yes | 2 | — |
 | 10 | Love? | 2 | — |
 | 11 | Sum | 2 | — |

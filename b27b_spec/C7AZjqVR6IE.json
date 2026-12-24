@@ -1,0 +1,23 @@
+{
+ "title": "DON'T STAY",
+ "subtitle": "Linkin Park  ·  Tabs  ·  Dotti Brothers",
+ "source": "Dotti Brothers",
+ "tag": "Tabs",
+ "out": "out_gz/Linkin-Park-Don-t-Stay.png",
+ "panels": [
+  {
+   "label": "TAB  ·  C# G# E B F# B",
+   "t": 100,
+   "bbox": [0, 846, 1920, 234],
+   "png": "frames/b27b_C7AZjqVR6IE/p_a.png"
+  },
+  {
+   "label": "TAB  ·  C# G# E B F# B  ·  CONTINUED",
+   "t": 178,
+   "bbox": [0, 846, 1920, 234],
+   "png": "frames/b27b_C7AZjqVR6IE/p_b.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: tuning column C# G# E B F# B, TAB frets 0 7 8 10 5 7 3 1 and 0 0 0 7 3 3 3 5 5 5 8 7 7 7 on the B F# B strings",
+ "diagram": "DIAGRAM"
+}

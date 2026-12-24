@@ -9,7 +9,7 @@
 | 1 | [Ernesto Schnack - Suspicious Tendencies: Covers Vol. 5 (FULL ALBUM)](https://www.youtube.com/watch?v=P6Pqtdg6UDg) | COVER | — |
 | 2 | [GOJIRA - Silvera 12-String Acoustic Guitar Cover](https://www.youtube.com/watch?v=i2dv0Bz-mRQ) | COVER | — |
 | 3 | [MUSE - Uprising for Solo Acoustic Guitar](https://www.youtube.com/watch?v=e2ffTmxO0jk) | ALT | — |
-| 4 | [Linkin Park - Faint for Solo Acoustic Guitar](https://www.youtube.com/watch?v=QdXYzGImTTE) | ALT | — |
+| 4 | [Linkin Park - Faint for Solo Acoustic Guitar](https://www.youtube.com/watch?v=QdXYzGImTTE) | ALT | ✅ Linkin Park — Faint |
 | 5 | [We Need To Talk About My Arm](https://www.youtube.com/watch?v=MOZyVHPUN3E) |  | — |
 | 6 | [I started a new band...](https://www.youtube.com/watch?v=MzzabtKvb68) |  | — |
 | 7 | [Game Of Thrones on a 12-string guitar](https://www.youtube.com/watch?v=7uRredyKdG4) |  | — |

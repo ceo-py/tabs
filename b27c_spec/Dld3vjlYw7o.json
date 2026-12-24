@@ -1,0 +1,29 @@
+{
+ "title": "RUNAWAY",
+ "subtitle": "Linkin Park  ·  Tabs  ·  Dotti Brothers",
+ "source": "Dotti Brothers",
+ "tag": "Tabs",
+ "out": "out_gz/Linkin-Park-Runaway.png",
+ "panels": [
+  {
+   "label": "TAB  ·  b G D A E B",
+   "t": 15,
+   "bbox": [0, 890, 1568, 172],
+   "png": "frames/b27c_Dld3vjlYw7o/p_a.png"
+  },
+  {
+   "label": "TAB  ·  b G D A E B  ·  CONTINUED",
+   "t": 60,
+   "bbox": [0, 890, 1568, 172],
+   "png": "frames/b27c_Dld3vjlYw7o/p_b.png"
+  },
+  {
+   "label": "TAB  ·  b G D A E B  ·  CONTINUED",
+   "t": 140,
+   "bbox": [0, 890, 1568, 172],
+   "png": "frames/b27c_Dld3vjlYw7o/p_c.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a 6-line TAB strip in b G D A E B tuning with fret numbers and bracketed (9) ghost notes - panel 1 shows D 4 4 4 7 7 7 7 over A 2 2 2 5 5 5 5 with (9) notes on the G and D lines, panel 2 shows D 7 7 7 7 7 7 7 over A 2 2 2 5 5 5 5 5 5 5 7 7 7 7 with E 2 2 2 5 5 5 5 3 3 3 5 5 5 5 and B 0 0 0 3 3 3 3, panel 3 shows A 2 2 2 3 2 2 2 2 5 with E 2 2 2 3 2 2 2 2 3 and B 0 0 0 1 0 0 0 0 1 - no letter chord names and no strumming diagram",
+ "diagram": "DIAGRAM"
+}

@@ -1,0 +1,23 @@
+{
+ "title": "ONE STEP CLOSER",
+ "subtitle": "Linkin Park  ·  Tabs  ·  Nik Nocturnal",
+ "source": "Nik Nocturnal",
+ "tag": "Tabs",
+ "out": "out_gz/Linkin-Park-One-Step-Closer.png",
+ "panels": [
+  {
+   "label": "TAB  ·  4/4 OPENING",
+   "t": 11,
+   "bbox": [0, 884, 1920, 148],
+   "png": "frames/b27d_8UCQ_KnStPo/p_open.png"
+  },
+  {
+   "label": "TAB  ·  MUTED X FIGURES",
+   "t": 128,
+   "bbox": [0, 884, 1920, 148],
+   "png": "frames/b27d_8UCQ_KnStPo/p_mid.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a TAB staff in 4/4 with fret numbers only, no chord names anywhere in the video",
+ "diagram": "DIAGRAM"
+}

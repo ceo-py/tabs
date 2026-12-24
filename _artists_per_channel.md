@@ -334,7 +334,7 @@
 | 53 | Pearl Jam | 5 | ✅ 1 |
 | 54 | Foreigner | 5 | — |
 | 55 | Cold | 4 | — |
-| 56 | Linkin Park | 4 | ✅ 1 |
+| 56 | Linkin Park | 4 | ✅ 4 |
 | 57 | Incubus | 4 | — |
 | 58 | Disturbed | 4 | — |
 | 59 | Rage Against Machine | 4 | — |
@@ -3133,7 +3133,7 @@
 | 32 | Gorillaz | 7 | — |
 | 33 | Earth, Wind & Fire | 7 | — |
 | 34 | Jackson 5 | 7 | — |
-| 35 | Linkin Park | 6 | ✅ 4 |
+| 35 | Linkin Park | 6 | ✅ 6 |
 | 36 | Alice Cooper | 6 | — |
 | 37 | Killers | 6 | — |
 | 38 | SLIPKNOT | 6 | — |
@@ -5712,7 +5712,7 @@
 | 7 | Bruno Mars | 12 | ✅ 2 |
 | 8 | Oasis | 11 | ✅ 11 |
 | 9 | K-ON! | 10 | — |
-| 10 | Linkin Park | 9 | ✅ 3 |
+| 10 | Linkin Park | 9 | ✅ 7 |
 | 11 | Nirvana | 8 | ✅ 8 |
 | 12 | Måneskin | 8 | — |
 | 13 | Vacations | 8 | — |
@@ -6019,7 +6019,7 @@
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
 | 1 | SLIPKNOT | 56 | — |
-| 2 | Linkin Park | 55 | ✅ 7 |
+| 2 | Linkin Park | 55 | ✅ 46 |
 | 3 | Iron Maiden | 52 | — |
 | 4 | KISS | 38 | — |
 | 5 | System of a Down | 29 | — |
@@ -7032,7 +7032,7 @@
 | 3 | Marilyn Manson | 26 | — |
 | 4 | Daron Malakian | 19 | — |
 | 5 | Korn | 19 | — |
-| 6 | Linkin Park | 18 | ✅ 3 |
+| 6 | Linkin Park | 18 | ✅ 15 |
 | 7 | Lindemann | 17 | — |
 | 8 | Till Lindemann | 11 | — |
 | 9 | Metallica | 10 | — |
@@ -7063,7 +7063,7 @@
 | 34 | Dig | 1 | — |
 | 35 | Drowning Pool | 1 | — |
 | 36 | Alien Ant Farm | 1 | — |
-| 37 | Myself | 1 | — |
+| 37 | Myself | 1 | ✅ 1 |
 | 38 | Nailbomb | 1 | — |
 | 39 | Alice In Chains | 1 | — |
 | 40 | Cry | 1 | — |
@@ -7122,7 +7122,7 @@
 
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
-| 1 | Linkin Park | 22 | ✅ 3 |
+| 1 | Linkin Park | 22 | ✅ 17 |
 | 2 | Marilyn Manson | 21 | — |
 | 3 | HIM | 13 | — |
 | 4 | Charon | 10 | — |
@@ -7358,7 +7358,7 @@
 | 16 | Pantera | 4 | — |
 | 17 | Lamb of God | 4 | — |
 | 18 | Billy Talent | 4 | — |
-| 19 | Linkin Park | 4 | — |
+| 19 | Linkin Park | 4 | ✅ 4 |
 | 20 | Killers | 4 | — |
 | 21 | Queen | 4 | — |
 | 22 | South Park | 4 | — |
@@ -8541,7 +8541,7 @@
 | 3 | Red Hot Chili Peppers | 7 | ✅ 6 |
 | 4 | Beatles | 5 | — |
 | 5 | Queen | 5 | ✅ 5 |
-| 6 | Linkin Park | 4 | ✅ 3 |
+| 6 | Linkin Park | 4 | ✅ 4 |
 | 7 | My Chemical Romance | 4 | — |
 | 8 | Foo Fighters | 3 | ✅ 3 |
 | 9 | Lit | 3 | ✅ 2 |
@@ -8793,7 +8793,7 @@
 | 4 | Metallica | 8 | ✅ 1 |
 | 5 | Misfits | 8 | — |
 | 6 | Ramones | 8 | — |
-| 7 | Linkin Park | 7 | ✅ 1 |
+| 7 | Linkin Park | 7 | ✅ 5 |
 | 8 | Iron Maiden | 6 | — |
 | 9 | AC/DC | 6 | ✅ 1 |
 | 10 | System of a Down | 5 | — |
@@ -9619,7 +9619,7 @@
 | 19 | Changing Genres AGAIN?! \| | 1 | — |
 | 20 | PARKWAY DRIVE – SACRED | 1 | — |
 | 21 | Architects – Brain Dead | 1 | — |
-| 22 | Linkin Park | 1 | — |
+| 22 | Linkin Park | 1 | ✅ 1 |
 | 23 | mgk, Jelly Roll – | 1 | — |
 | 24 | Trivium | 1 | — |
 | 25 | ash | 1 | — |
@@ -9878,7 +9878,7 @@
 | 11 | System of a Down | 4 | — |
 | 12 | Audioslave | 4 | — |
 | 13 | White Stripes | 3 | — |
-| 14 | Linkin Park | 3 | — |
+| 14 | Linkin Park | 3 | ✅ 3 |
 | 15 | True Believers | 3 | — |
 | 16 | Freakin' Out | 2 | — |
 | 17 | Miracle Man | 2 | — |
@@ -10026,7 +10026,7 @@
 | 5 | Muse | 4 | — |
 | 6 | Lamb of God | 4 | — |
 | 7 | Disturbed | 4 | — |
-| 8 | Linkin Park | 3 | — |
+| 8 | Linkin Park | 3 | ✅ 3 |
 | 9 | yes | 2 | — |
 | 10 | Love? | 2 | — |
 | 11 | Sum | 2 | — |
@@ -10724,7 +10724,7 @@
 | 4 | SLIPKNOT | 4 | — |
 | 5 | Gojira | 3 | — |
 | 6 | Avenged Sevenfold | 3 | — |
-| 7 | Linkin Park | 3 | — |
+| 7 | Linkin Park | 3 | ✅ 3 |
 | 8 | System of a Down | 3 | — |
 | 9 | As I Lay Dying | 3 | — |
 | 10 | All That Remains | 2 | — |
@@ -11227,7 +11227,7 @@
 | 51 | 20 Classic Metal Riffs | 1 | — |
 | 52 | Sonic Youth | 1 | — |
 | 53 | Weezer | 1 | — |
-| 54 | Linkin Park | 1 | — |
+| 54 | Linkin Park | 1 | ✅ 1 |
 | 55 | Alice In Chains | 1 | — |
 | 56 | Iron Maiden | 1 | — |
 | 57 | "Fast Car" Tracy Chapman | 1 | ✅ 1 |
@@ -11476,7 +11476,7 @@
 | 30 | Yellowcard | 1 | — |
 | 31 | Marilyn Manson | 1 | — |
 | 32 | Deftones | 1 | — |
-| 33 | Linkin Park | 1 | — |
+| 33 | Linkin Park | 1 | ✅ 1 |
 | 34 | yes | 1 | — |
 
 ## Gareth Evans — 48 видеа с tab, 44 различни артисти
@@ -11657,7 +11657,7 @@
 
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
-| 1 | Linkin Park | 12 | — |
+| 1 | Linkin Park | 12 | ✅ 3 |
 | 2 | Turnstile | 7 | — |
 | 3 | Paramore | 5 | — |
 | 4 | Papa Roach | 2 | — |
@@ -11793,7 +11793,7 @@
 | 1 | Rammstein | 4 | — |
 | 2 | Seether | 3 | — |
 | 3 | Three Days Grace | 3 | — |
-| 4 | Linkin Park | 3 | ✅ 1 |
+| 4 | Linkin Park | 3 | ✅ 3 |
 | 5 | Papa Roach | 2 | — |
 | 6 | Skillet | 2 | — |
 | 7 | Yellowcard | 1 | — |

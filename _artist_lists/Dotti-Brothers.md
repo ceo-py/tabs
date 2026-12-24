@@ -5,7 +5,7 @@
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
 | 1 | SLIPKNOT | 55 | — |
-| 2 | LINKIN PARK | 54 | ✅ 7 |
+| 2 | LINKIN PARK | 54 | ✅ 45 |
 | 3 | IRON MAIDEN | 40 | — |
 | 4 | KISS | 38 | — |
 | 5 | SYSTEM OF A DOWN | 27 | — |
@@ -110,7 +110,7 @@
 | 104 | Nirvana | 1 | ✅ 1 |
 | 105 | PERIPHERY | 1 | — |
 | 106 | Slipknot | 1 | — |
-| 107 | Linkin Park | 1 | — |
+| 107 | Linkin Park | 1 | ✅ 1 |
 | 108 | ALIEN ANT FARM | 1 | — |
 | 109 | Muse | 1 | — |
 | 110 | MR. BIG | 1 | — |

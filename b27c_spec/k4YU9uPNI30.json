@@ -1,0 +1,29 @@
+{
+ "title": "FORGOTTEN",
+ "subtitle": "Linkin Park  ·  Tabs  ·  Dotti Brothers",
+ "source": "Dotti Brothers",
+ "tag": "Tabs",
+ "out": "out_gz/Linkin-Park-Forgotten.png",
+ "panels": [
+  {
+   "label": "TAB  ·  eb Bb Gb Db Ab Db",
+   "t": 96,
+   "bbox": [0, 844, 1568, 218],
+   "png": "frames/b27c_k4YU9uPNI30/p_a.png"
+  },
+  {
+   "label": "TAB  ·  eb Bb Gb Db Ab Db  ·  CONTINUED",
+   "t": 33,
+   "bbox": [0, 844, 1568, 218],
+   "png": "frames/b27c_k4YU9uPNI30/p_b.png"
+  },
+  {
+   "label": "TAB  ·  eb Bb Gb Db Ab Db  ·  CONTINUED",
+   "t": 113,
+   "bbox": [0, 844, 1568, 218],
+   "png": "frames/b27c_k4YU9uPNI30/p_c.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a 6-line TAB strip in eb Bb Gb Db Ab Db tuning with fret numbers and bend marks - panel 1 shows Db Ab Db 3 2 2 2 2 2 2 3 2 2, panel 2 shows Gb 16 then 14 then 12 with Db 14 14 14 14 12 and Ab 12 then 15 and panel 3 shows Gb 9/10 10 10 10 over Db 7 7 7 9/10 10 10 10 10 10 10 9/10 10 with Ab 7 7 7 7/8 8 8 8 10 10 10 9/10 10 - no letter chord names and no strumming diagram",
+ "diagram": "DIAGRAM"
+}

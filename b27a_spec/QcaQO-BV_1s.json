@@ -1,0 +1,29 @@
+{
+ "title": "GIVEN UP",
+ "subtitle": "Linkin Park  ·  Tabs  ·  Dotti Brothers",
+ "source": "Dotti Brothers",
+ "tag": "Tabs",
+ "out": "out_gz/Linkin-Park-Given-Up.png",
+ "panels": [
+  {
+   "label": "TAB  ·  e B G D A D",
+   "t": 68,
+   "bbox": [0, 894, 1400, 176],
+   "png": "frames/b27a_QcaQO-BV_1s/p_a.png"
+  },
+  {
+   "label": "TAB  ·  e B G D A D  ·  CONTINUED",
+   "t": 120,
+   "bbox": [0, 894, 1400, 176],
+   "png": "frames/b27a_QcaQO-BV_1s/p_b.png"
+  },
+  {
+   "label": "TAB  ·  e B G D A D  ·  CONTINUED",
+   "t": 168,
+   "bbox": [0, 894, 1400, 176],
+   "png": "frames/b27a_QcaQO-BV_1s/p_c.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a scrolling 6-line TAB strip in e B G D A D tuning with fret numbers, a 3b* bend mark and muted-note x marks - panel 1 shows D/A/D 2-2-2-2-5-5-5-5 then 0s, panel 2 a G 3b* bend over D 0-1-2-0-4-3 and panel 3 D 3-2 with x ghost notes and an 8 - no letter chord names and no strumming diagram",
+ "diagram": "DIAGRAM"
+}

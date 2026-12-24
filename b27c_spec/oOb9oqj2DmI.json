@@ -1,0 +1,29 @@
+{
+ "title": "HIT THE FLOOR",
+ "subtitle": "Linkin Park  ·  Tabs  ·  Dotti Brothers",
+ "source": "Dotti Brothers",
+ "tag": "Tabs",
+ "out": "out_gz/Linkin-Park-Hit-The-Floor.png",
+ "panels": [
+  {
+   "label": "TAB  ·  Eb Bb Gb Db Ab Db",
+   "t": 30,
+   "bbox": [0, 852, 1568, 212],
+   "png": "frames/b27c_oOb9oqj2DmI/p_a.png"
+  },
+  {
+   "label": "TAB  ·  Eb Bb Gb Db Ab Db  ·  CONTINUED",
+   "t": 60,
+   "bbox": [0, 852, 1568, 212],
+   "png": "frames/b27c_oOb9oqj2DmI/p_b.png"
+  },
+  {
+   "label": "TAB  ·  Eb Bb Gb Db Ab Db  ·  CONTINUED",
+   "t": 120,
+   "bbox": [0, 852, 1568, 212],
+   "png": "frames/b27c_oOb9oqj2DmI/p_c.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a 6-line TAB strip in Eb Bb Gb Db Ab Db tuning with fret numbers - panel 1 shows only the lowest Db line with 0 4 0 1 1 1 0 then 0 4 0 1 1 1 0, panel 2 shows Db Ab Db 0 4 0 1 1 1 0 then 0 8 8 8 7 and panel 3 shows Gb 4 with Db Ab Db 0 0 0 3 3 then 0 0 0 4 and 0 0 0 3 3 then 0 0 0 1 - no letter chord names and no strumming diagram",
+ "diagram": "DIAGRAM"
+}

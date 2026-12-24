@@ -61,7 +61,7 @@
 | 55 | Cold | 4 | — |
 | 56 | dio | 4 | — |
 | 57 | Rob Zombie | 4 | — |
-| 58 | Linkin Park | 4 | ✅ 1 |
+| 58 | Linkin Park | 4 | ✅ 4 |
 | 59 | Incubus | 4 | — |
 | 60 | Disturbed | 4 | — |
 | 61 | Rage Against Machine | 4 | — |

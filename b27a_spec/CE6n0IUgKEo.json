@@ -1,0 +1,29 @@
+{
+ "title": "FROM THE INSIDE",
+ "subtitle": "Linkin Park  ·  Tabs  ·  Dotti Brothers",
+ "source": "Dotti Brothers",
+ "tag": "Tabs",
+ "out": "out_gz/Linkin-Park-From-The-Inside.png",
+ "panels": [
+  {
+   "label": "TAB  ·  Eb Bb Gb Db Ab Db",
+   "t": 30,
+   "bbox": [0, 878, 1400, 176],
+   "png": "frames/b27a_CE6n0IUgKEo/p_a.png"
+  },
+  {
+   "label": "TAB  ·  Eb Bb Gb Db Ab Db  ·  CONTINUED",
+   "t": 140,
+   "bbox": [0, 878, 1400, 176],
+   "png": "frames/b27a_CE6n0IUgKEo/p_b.png"
+  },
+  {
+   "label": "TAB  ·  Eb Bb Gb Db Ab Db  ·  CONTINUED",
+   "t": 165,
+   "bbox": [0, 878, 1400, 176],
+   "png": "frames/b27a_CE6n0IUgKEo/p_c.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a scrolling 6-line TAB strip in Eb Bb Gb Db Ab Db tuning with fret numbers and a bracketed (7) note - panel 1 shows Eb 5 with Bb 8-8-5 and Gb 7s, panel 2 Gb 4s with Db/Ab/Db 0-0-0-0, a (7) and then 1-1-1-1 and panel 3 Db/Ab/Db 0s, 3s and 8s - no letter chord names and no strumming diagram",
+ "diagram": "DIAGRAM"
+}

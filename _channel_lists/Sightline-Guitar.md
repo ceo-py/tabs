@@ -86,7 +86,7 @@
 | 78 | [Metallica – Creeping Death POV Guitar Cover \| SCREEN TABS](https://www.youtube.com/watch?v=VEKzq4JFTxU) | TAB METAL COVER | — |
 | 79 | [Metallica – Fade to Black POV Guitar Cover \| SCREEN TABS](https://www.youtube.com/watch?v=lg0SO1SDucM) | TAB METAL COVER | — |
 | 80 | [Avenged Sevenfold – Afterlife Full POV Guitar Cover 2024 \| SCREEN TABS](https://www.youtube.com/watch?v=cmKIawsM5Wg) | TAB METAL COVER | — |
-| 81 | [Linkin Park – Two Faced POV Guitar Cover \| SCREEN TABS \| NEW SONG 2024](https://www.youtube.com/watch?v=_15MyKXj9U8) | TAB ALT COVER | — |
+| 81 | [Linkin Park – Two Faced POV Guitar Cover \| SCREEN TABS \| NEW SONG 2024](https://www.youtube.com/watch?v=_15MyKXj9U8) | TAB ALT COVER | ✅ Linkin Park — Two Faced |
 | 82 | [Avenged Sevenfold – Chapter Four POV Guitar Cover 2024 \| SCREEN TABS \| + GUITAR HARMONIES](https://www.youtube.com/watch?v=GctJfSlfBnk) | TAB METAL COVER | — |
 | 83 | [Avenged Sevenfold – So Far Away POV Guitar Cover 2024 \| Acoustic and Electric Guitar \| SCREEN TABS](https://www.youtube.com/watch?v=y5wDF-vXDQ0) | TAB METAL COVER | — |
 | 84 | [Slipknot – Liberate POV Guitar Cover \| SCREEN TABS](https://www.youtube.com/watch?v=---LfxKYY10) | TAB METAL COVER | — |

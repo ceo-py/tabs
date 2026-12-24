@@ -8,7 +8,7 @@
 | 2 | Bring Me Horizon | 6 | — |
 | 3 | Slipknot | 4 | — |
 | 4 | Avenged Sevenfold | 3 | — |
-| 5 | Linkin Park | 3 | — |
+| 5 | Linkin Park | 3 | ✅ 3 |
 | 6 | System Of A Down | 3 | — |
 | 7 | As I Lay Dying | 3 | — |
 | 8 | IN FLAMES | 2 | — |

@@ -68,7 +68,7 @@
 | 60 | [Heavy Metal (E Minor) - in the style of Iron Maiden & Judas Priest](https://www.youtube.com/watch?v=SuQ8A2y2s4Q) | METAL | — |
 | 61 | [16 Classic Metallica + Megadeth Riffs (with TAB) - Test Your Skills!](https://www.youtube.com/watch?v=7fF-ukDeWMU) | TAB METAL | — |
 | 62 | [Korn - Freak on a Leash (Guitar Cover with TAB)](https://www.youtube.com/watch?v=5gf65FJMOoM) | TAB METAL COVER | — |
-| 63 | [Linkin Park - One Step Closer (with Guitar Tab)](https://www.youtube.com/watch?v=RnD6J5utNxQ) | TAB ALT | — |
+| 63 | [Linkin Park - One Step Closer (with Guitar Tab)](https://www.youtube.com/watch?v=RnD6J5utNxQ) | TAB ALT | ✅ Linkin Park — One Step Closer |
 | 64 | [Nirvana - Scentless Apprentice (Guitar Cover with TAB)](https://www.youtube.com/watch?v=z9tMP0NOh2I) | TAB GRUNGE ALT COVER | ✅ Nirvana — Scentless Apprentice |
 | 65 | [Alice in Chains - Dam That River (Guitar Cover with TAB)](https://www.youtube.com/watch?v=EcEoZC3isZc) | TAB GRUNGE ALT COVER | — |
 | 66 | [10 Iron Maiden Riffs (with TAB) to Tighten Your Rhythm Skills](https://www.youtube.com/watch?v=tme1wsNFtY4) | TAB METAL | — |

@@ -127,7 +127,7 @@
 | 119 | [Hawthorne Heights - Ohio is for Lovers - Guitar and Bass Cover](https://www.youtube.com/watch?v=FMaRLOqK7ko) | BASS COVER | — |
 | 120 | [Green Day - Dilemma - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=pm8Weo9qF1k) | TAB PUNK COVER | ✅ Green Day — Dilemma |
 | 121 | [System of a Down - Toxicity - Guitar and Bass Cover - S.O.A.D.](https://www.youtube.com/watch?v=w_cpZ6Ssibg) | METAL BASS COVER | — |
-| 122 | [Linkin Park - A Place For My Head - Guitar and Bass Cover](https://www.youtube.com/watch?v=ycxoJIuBsJI) | ALT BASS COVER | — |
+| 122 | [Linkin Park - A Place For My Head - Guitar and Bass Cover](https://www.youtube.com/watch?v=ycxoJIuBsJI) | ALT BASS COVER | ✅ Linkin Park — A Place For My Head |
 | 123 | [NOFX - Bob - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=p2K3t0bGofo) | TAB PUNK BASS COVER | — |
 | 124 | [TOOL - Lateralus - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=J-StLrKQB1Q) | TAB METAL COVER | — |
 | 125 | [Hawthorne Heights - Ohio is for Lovers - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=j-tf2OIiFow) | TAB BASS COVER | — |
@@ -142,7 +142,7 @@
 | 134 | [System of a Down - Toxicity - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=ijGjhRyCe_E) | TAB METAL COVER | — |
 | 135 | [Local H - Bound for the Floor (Copacetic) - Guitar and Bass Cover](https://www.youtube.com/watch?v=JfkiISfGQ_E) | BASS COVER | — |
 | 136 | [P.O.D. - Southtown - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=7XuiPSBDYPM) | TAB BASS COVER | — |
-| 137 | [Linkin Park - A Place for my Head - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=qpRs_IZJftw) | TAB ALT COVER | — |
+| 137 | [Linkin Park - A Place for my Head - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=qpRs_IZJftw) | TAB ALT COVER | ✅ Linkin Park — A Place For My Head |
 | 138 | [Motion City Soundtrack - Everything is Alright - Guitar and Bass Cover](https://www.youtube.com/watch?v=wjLlS9EZx6c) | BASS COVER | — |
 | 139 | [System of a Down - Toxicity - Bass Tab \| Lesson \| Cover \| Tutorial (S.O.A.D.)](https://www.youtube.com/watch?v=tTx_YYy4Kl8) | TAB METAL BASS COVER | — |
 | 140 | [Blink-182 - Carousel - Guitar and Bass Cover](https://www.youtube.com/watch?v=b9DO_a0wUDY) | ALT BASS COVER | — |
@@ -152,7 +152,7 @@
 | 144 | [The Used - All That I've Got - Guitar and Bass Cover](https://www.youtube.com/watch?v=2fDAJgzdGU0) | POSTHC BASS COVER | — |
 | 145 | [Hawthorne Heights - Ohio is for Lovers - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=Kllp2MkSR3c) | TAB COVER | — |
 | 146 | [Blink-182 - Enthused - Guitar and Bass Cover](https://www.youtube.com/watch?v=BWPSkeyvuv8) | ALT BASS COVER | — |
-| 147 | [Linkin Park - Given Up - Guitar and Bass Cover](https://www.youtube.com/watch?v=YOPWnzvUWEk) | ALT BASS COVER | — |
+| 147 | [Linkin Park - Given Up - Guitar and Bass Cover](https://www.youtube.com/watch?v=YOPWnzvUWEk) | ALT BASS COVER | ✅ Linkin Park — Given Up |
 | 148 | [Green Day - 86 - Guitar and Bass Cover](https://www.youtube.com/watch?v=SmVGYXLSxL8) | PUNK BASS COVER | ✅ Green Day — 86 |
 | 149 | [Paul Russell - Lil Boo Thang - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=AWuBieWsIck) | TAB BASS COVER | — |
 | 150 | [The Bouncing Souls - True Believers - Guitar Cover with Guitar Tabs](https://www.youtube.com/watch?v=zl69gQ8NE5U) | TAB COVER | — |
@@ -193,7 +193,7 @@
 | 185 | [The Bouncing Souls - True Believers - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=Yc9V7PvIz-4) | TAB BASS COVER | — |
 | 186 | [Rise Against - Give it All - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=Hn7cbowYtV0) | TAB COVER | — |
 | 187 | [Blur - Song 2 - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=HMqXwI_h5_I) | TAB ALT BASS COVER | — |
-| 188 | [Linkin Park - Given Up - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=xQjUTcw4CXQ) | TAB ALT BASS COVER | — |
+| 188 | [Linkin Park - Given Up - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=xQjUTcw4CXQ) | TAB ALT BASS COVER | ✅ Linkin Park — Given Up |
 | 189 | [The Bouncing Souls - True Believers - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=88vMVGfo2u8) | TAB COVER | — |
 | 190 | [Arctic Monkeys - Do I Wanna Know? - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=jgEQ3PeDugk) | TAB ALT BASS COVER | — |
 | 191 | [Death Cab For Cutie - Transatlanticism - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=449OkklTgj0) | TAB COVER | — |
@@ -205,7 +205,7 @@
 | 197 | [Arctic Monkeys - Do I Wanna Know? - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=2U7x1g5mdZM) | TAB ALT COVER | — |
 | 198 | [Warren G - Regulate - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=7z1maaqSIkQ) | TAB BASS COVER | — |
 | 199 | [Blink-182 - Carousel - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=_xsj0JnRl78) | TAB ALT BASS COVER | — |
-| 200 | [Linkin Park - Given Up - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=eRJHj_cMIbE) | TAB ALT COVER | — |
+| 200 | [Linkin Park - Given Up - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=eRJHj_cMIbE) | TAB ALT COVER | ✅ Linkin Park — Given Up |
 | 201 | [Audioslave - Show Me How to Live - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=0BRNuzHgiL4) | TAB BASS COVER | — |
 | 202 | [TOOL - Swamp Song - Guitar Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=CR-AvVi0Xaw) | TAB METAL COVER | — |
 | 203 | [Deftones - My Own Summer (Shove It) - Bass Tab \| Lesson \| Cover \| Tutorial](https://www.youtube.com/watch?v=SGxCtDfqbQc) | TAB METAL BASS COVER | — |

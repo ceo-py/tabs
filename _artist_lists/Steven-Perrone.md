@@ -9,7 +9,7 @@
 | 3 | Marilyn Manson | 26 | — |
 | 4 | Daron Malakian | 19 | — |
 | 5 | Korn | 19 | — |
-| 6 | Linkin Park | 17 | ✅ 3 |
+| 6 | Linkin Park | 17 | ✅ 15 |
 | 7 | Lindemann | 17 | — |
 | 8 | Metallica | 10 | — |
 | 9 | Till Lindemann | 9 | — |
@@ -47,7 +47,7 @@
 | 41 | LINKIN PARK | 1 | — |
 | 42 | HATEBREED | 1 | — |
 | 43 | ROB ZOMBIE | 1 | — |
-| 44 | Myself | 1 | — |
+| 44 | Myself | 1 | ✅ 1 |
 | 45 | Nailbomb | 1 | — |
 | 46 | Alice in Chains | 1 | — |
 | 47 | Cry | 1 | — |

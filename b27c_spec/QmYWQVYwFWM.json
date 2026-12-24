@@ -1,0 +1,29 @@
+{
+ "title": "BY MYSELF",
+ "subtitle": "Linkin Park  ·  Tabs  ·  Dotti Brothers",
+ "source": "Dotti Brothers",
+ "tag": "Tabs",
+ "out": "out_gz/Linkin-Park-By-Myself.png",
+ "panels": [
+  {
+   "label": "TAB  ·  eb Bb Gb Db Ab Db",
+   "t": 8,
+   "bbox": [0, 888, 1568, 174],
+   "png": "frames/b27c_QmYWQVYwFWM/p_a.png"
+  },
+  {
+   "label": "TAB  ·  eb Bb Gb Db Ab Db  ·  CONTINUED",
+   "t": 93,
+   "bbox": [0, 888, 1568, 174],
+   "png": "frames/b27c_QmYWQVYwFWM/p_b.png"
+  },
+  {
+   "label": "TAB  ·  eb Bb Gb Db Ab Db  ·  CONTINUED",
+   "t": 106,
+   "bbox": [0, 888, 1568, 174],
+   "png": "frames/b27c_QmYWQVYwFWM/p_c.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a 6-line TAB strip in eb Bb Gb Db Ab Db tuning with fret numbers, a bracketed (6) note and muted-note x marks - panels 1 and 2 show Db 1 1 1 1 7 7 then 1 1 1 1 7 7 with Ab 1 1 1 1 7 7 and a (6) on the lowest Db line, panel 3 shows Db Ab Db 7 then 3 x x x then 0 x x x - no letter chord names and no strumming diagram",
+ "diagram": "DIAGRAM"
+}

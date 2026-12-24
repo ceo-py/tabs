@@ -1,0 +1,57 @@
+[
+ {
+  "song": "One Step Closer",
+  "id": "8UCQ_KnStPo",
+  "title": "Linkin Park - One Step Closer | Guitar Cover + Screen Tabs",
+  "channel": "Nik Nocturnal",
+  "views": 644845,
+  "flags": "TAB ALT COVER",
+  "out": "out_gz/Linkin-Park-One-Step-Closer.png",
+  "ns": "d",
+  "spec": "b27d_spec/8UCQ_KnStPo.json"
+ },
+ {
+  "song": "Papercut",
+  "id": "N5EsBoJPICw",
+  "title": "Linkin Park | Papercut | GUITAR COVER (2020) + Screen Tabs",
+  "channel": "Nik Nocturnal",
+  "views": 440594,
+  "flags": "TAB ALT COVER",
+  "out": "out_gz/Linkin-Park-Papercut.png",
+  "ns": "d",
+  "spec": "b27d_spec/N5EsBoJPICw.json"
+ },
+ {
+  "song": "Lying From You",
+  "id": "l1yjoQL9XVE",
+  "title": "Linkin Park | Lying From You | Nik Nocturnal GUITAR COVER + Screen Tabs",
+  "channel": "Nik Nocturnal",
+  "views": 240642,
+  "flags": "TAB ALT COVER",
+  "out": "out_gz/Linkin-Park-Lying-From-You.png",
+  "ns": "d",
+  "spec": "b27d_spec/l1yjoQL9XVE.json"
+ },
+ {
+  "song": "Two Faced",
+  "id": "HSK9hwkWE-8",
+  "title": "Two Faced - Linkin Park (ON-SCREEN TAB) (ONE-TAKE COVER) (NEW SONG 2024)",
+  "channel": "Marcus Andersen",
+  "views": 115478,
+  "flags": "TAB ALT COVER",
+  "out": "out_gz/Linkin-Park-Two-Faced.png",
+  "ns": "d",
+  "spec": "b27d_spec/HSK9hwkWE-8.json"
+ },
+ {
+  "song": "Heavy Is The Crown",
+  "id": "IxWZTIFX1kc",
+  "title": "Heavy Is The Crown - Linkin Park (ON-SCREEN TAB) (ONE-TAKE COVER)",
+  "channel": "Marcus Andersen",
+  "views": 101901,
+  "flags": "TAB ALT COVER",
+  "out": "out_gz/Linkin-Park-Heavy-Is-The-Crown.png",
+  "ns": "d",
+  "spec": "b27d_spec/IxWZTIFX1kc.json"
+ }
+]

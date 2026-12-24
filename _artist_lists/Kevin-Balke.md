@@ -10,7 +10,7 @@
 | 4 | Metallica | 8 | ✅ 1 |
 | 5 | Misfits | 8 | — |
 | 6 | Ramones | 8 | — |
-| 7 | Linkin Park | 7 | ✅ 1 |
+| 7 | Linkin Park | 7 | ✅ 5 |
 | 8 | AC/DC | 6 | ✅ 1 |
 | 9 | Iron Maiden | 5 | — |
 | 10 | Red Hot Chili Peppers | 5 | ✅ 3 |

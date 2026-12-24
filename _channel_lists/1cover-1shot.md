@@ -19,7 +19,7 @@
 | 11 | [Animals - Nickelback - Guitar Cover & Tabs](https://www.youtube.com/watch?v=uc_5on_jiK0) | TAB COVER | — |
 | 12 | [Monster - Skillet - Acoustic Cover tabs](https://www.youtube.com/watch?v=ZkMK5lR8Apg) | TAB COVER | — |
 | 13 | [I Miss You - Blink 182- Acoustic Cover](https://www.youtube.com/watch?v=Y0SGLPHwrLw) | COVER | ✅ Blink-182 — I Miss You |
-| 14 | [Don't Stay Guitar cover Tabs Linkin Park](https://www.youtube.com/watch?v=xLQLrYSUbAc) | TAB ALT COVER | — |
+| 14 | [Don't Stay Guitar cover Tabs Linkin Park](https://www.youtube.com/watch?v=xLQLrYSUbAc) | TAB ALT COVER | ✅ Linkin Park — Don't Stay |
 | 15 | [The Red Chevelle Guitar Cover Tabs](https://www.youtube.com/watch?v=Ztwp3kgh5Zg) | TAB METAL COVER | — |
 | 16 | [Never Too Late Acoustic cover](https://www.youtube.com/watch?v=OS4Czyh-f7M) | COVER | — |
 | 17 | [Your Betrayal - BFMV - Guitar cover (tabs)](https://www.youtube.com/watch?v=XR6sFb5cRgI) | TAB COVER | — |
@@ -39,5 +39,5 @@
 | 31 | [Society - Eddie Vedder - Guitar Cover with Tabs](https://www.youtube.com/watch?v=LU5B1xmFb2s) | TAB COVER | ✅ Eddie Vedder — Society |
 | 32 | [Better Call Saul - Opening - Guitar Cover with Tabs](https://www.youtube.com/watch?v=lIcDp1R4wnE) | TAB COVER | — |
 | 33 | [Sonne - Rammstein - Guitar Cover with Tabs](https://www.youtube.com/watch?v=7zFKxgrd2Uc) | TAB METAL COVER | — |
-| 34 | [Faint - Linkin Park - Guitar Cover Tabs](https://www.youtube.com/watch?v=zhVcLFfOXE0) | TAB ALT COVER | — |
+| 34 | [Faint - Linkin Park - Guitar Cover Tabs](https://www.youtube.com/watch?v=zhVcLFfOXE0) | TAB ALT COVER | ✅ Linkin Park — Faint |
 | 35 | [Never Too Late - Three Days Grace - Guitar Cover with Tabs](https://www.youtube.com/watch?v=VMy1wu0rHdM) | TAB COVER | — |

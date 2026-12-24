@@ -1,0 +1,29 @@
+{
+ "title": "NO MORE SORROW",
+ "subtitle": "Linkin Park  ·  Tabs  ·  Dotti Brothers",
+ "source": "Dotti Brothers",
+ "tag": "Tabs",
+ "out": "out_gz/Linkin-Park-No-More-Sorrow.png",
+ "panels": [
+  {
+   "label": "TAB  ·  eb Bb Gb Db Ab Db",
+   "t": 30,
+   "bbox": [0, 878, 1920, 202],
+   "png": "frames/b27b_wBtRnbsg7f8/p_a.png"
+  },
+  {
+   "label": "TAB  ·  eb Bb Gb Db Ab Db  ·  CONTINUED",
+   "t": 155,
+   "bbox": [0, 878, 1920, 202],
+   "png": "frames/b27b_wBtRnbsg7f8/p_b.png"
+  },
+  {
+   "label": "TAB  ·  eb Bb Gb Db Ab Db  ·  END",
+   "t": 190,
+   "bbox": [0, 878, 1920, 202],
+   "png": "frames/b27b_wBtRnbsg7f8/p_c.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: tuning column eb Bb Gb Db Ab Db, TAB frets 2 on the Db Ab Db strings, later 10 9 2 and 0 1 4 3 6",
+ "diagram": "DIAGRAM"
+}

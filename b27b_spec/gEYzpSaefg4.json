@@ -1,0 +1,29 @@
+{
+ "title": "QWERTY",
+ "subtitle": "Linkin Park  ·  Tabs  ·  Dotti Brothers",
+ "source": "Dotti Brothers",
+ "tag": "Tabs",
+ "out": "out_gz/Linkin-Park-Qwerty.png",
+ "panels": [
+  {
+   "label": "TAB  ·  d# A# F# C# G# C#",
+   "t": 20,
+   "bbox": [0, 858, 1920, 222],
+   "png": "frames/b27b_gEYzpSaefg4/p_a.png"
+  },
+  {
+   "label": "TAB  ·  d# A# F# C# G# C#  ·  CONTINUED",
+   "t": 125,
+   "bbox": [0, 858, 1920, 222],
+   "png": "frames/b27b_gEYzpSaefg4/p_b.png"
+  },
+  {
+   "label": "TAB  ·  d# A# F# C# G# C#  ·  END",
+   "t": 190,
+   "bbox": [0, 858, 1920, 222],
+   "png": "frames/b27b_gEYzpSaefg4/p_c.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: tuning column d# A# F# C# G# C#, TAB frets 0 1 4 7 6 3 2 2 1 on the G# and C# strings, later 12 12 12 12 3 5 5 5 5",
+ "diagram": "DIAGRAM"
+}

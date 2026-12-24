@@ -1,0 +1,23 @@
+{
+ "title": "LYING FROM YOU",
+ "subtitle": "Linkin Park  ·  Tabs  ·  Nik Nocturnal",
+ "source": "Nik Nocturnal",
+ "tag": "Tabs",
+ "out": "out_gz/Linkin-Park-Lying-From-You.png",
+ "panels": [
+  {
+   "label": "TAB  ·  LOW FRET FIGURES",
+   "t": 100,
+   "bbox": [0, 896, 1920, 180],
+   "png": "frames/b27d_l1yjoQL9XVE/p_a.png"
+  },
+  {
+   "label": "TAB  ·  HIGH FRET FIGURES",
+   "t": 200,
+   "bbox": [0, 896, 1920, 180],
+   "png": "frames/b27d_l1yjoQL9XVE/p_b.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a TAB staff with fret numbers, palm-mute and hammer-on marks, no chord names anywhere in the video",
+ "diagram": "DIAGRAM"
+}

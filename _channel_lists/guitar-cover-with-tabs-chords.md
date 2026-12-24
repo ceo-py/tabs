@@ -84,7 +84,7 @@
 | 76 | [Jerry C - Canon Rock (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=2YNa_fzFfFU) | TAB COVER | — |
 | 77 | [Naruto OP5 - 青春狂騒曲 Seishun Kyousoukyoku (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=CrXvcmryxQk) | TAB COVER | — |
 | 78 | [JOJO Part3 Jotaro's Theme - Stardust Crusaders (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=SMx6mQW8pAY) | TAB COVER | — |
-| 79 | [Linkin Park - Somewhere I Belong (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=qyjCgfBuBdI) | TAB ALT COVER | — |
+| 79 | [Linkin Park - Somewhere I Belong (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=qyjCgfBuBdI) | TAB ALT COVER | ✅ Linkin Park — Somewhere I Belong |
 | 80 | [Yorushika - 又三郎 Matasaburo (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=ecKAym68y5c) | TAB POP COVER | — |
 | 81 | [The Smashing Pumpkins - Today (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=ZpuQTURXHrQ) | TAB ALT COVER | — |
 | 82 | [John Mayer - Helpless (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=gMzcfZXO318) | TAB COVER | — |
@@ -118,7 +118,7 @@
 | 110 | [Toto - Hold The Line (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=ZjAHp2ToWbY) | TAB COVER | — |
 | 111 | [Ray Parker Jr. - Ghostbusters (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=E2Wj94F2ckQ) | TAB COVER | — |
 | 112 | [Michael Jackson - Don't Stop 'Til You Get Enough (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=lkmHrbJMvFw) | TAB POP COVER | — |
-| 113 | [Linkin Park - One Step Closer (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=ZqGWJVkSDjY) | TAB ALT COVER | — |
+| 113 | [Linkin Park - One Step Closer (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=ZqGWJVkSDjY) | TAB ALT COVER | ✅ Linkin Park — One Step Closer |
 | 114 | [Kenshi Yonezu, Hikaru Utada - JANE DOE (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=nVZx1FLWX4A) | TAB COVER | — |
 | 115 | [NANA starring MIKA NAKASHIMA - GLAMOROUS SKY (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=WR6BC5-8eJ8) | TAB COVER | — |
 | 116 | [NARUTO OP4 - GO!!! (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=xmf5FHg_xh0) | TAB COVER | — |
@@ -209,7 +209,7 @@
 | 201 | [Steppenwolf - Born To Be Wild (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=FVEv1By1dhg) | TAB COVER | — |
 | 202 | [Gary Moore - The Loner (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=wPk-2L3OCMk) | TAB CLASSIC COVER | — |
 | 203 | [Ozzy Osbourne - Bark at the Moon (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=-l_HRSDo3tY) | TAB METAL COVER | — |
-| 204 | [Linkin Park - Faint (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=9FKRP4AMncQ) | TAB ALT COVER | — |
+| 204 | [Linkin Park - Faint (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=9FKRP4AMncQ) | TAB ALT COVER | ✅ Linkin Park — Faint |
 | 205 | [ナイト・オブ・ナイツ Night of knights (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=fRkaDRUjr_A) | TAB COVER | — |
 | 206 | [Ozzy Osbourne - Crazy Train (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=0a_x_iuMAYo) | TAB METAL COVER | — |
 | 207 | [Stevie Wonder - Superstition (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=1I9M4KwlFqs) | TAB COVER | — |
@@ -247,7 +247,7 @@
 | 239 | [Lizzo - About Damn Time (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=f6sFrma_JOU) | TAB COVER | — |
 | 240 | [Michael Jackson - Black Or White (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=txUVEQgwvC0) | TAB POP COVER | — |
 | 241 | [Linkin Park - The Emptiness Machine (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=eAnglciBHAQ) | TAB ALT COVER | — |
-| 242 | [Linkin Park - Heavy Is the Crown (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=AE9HwNMlre4) | TAB ALT COVER | — |
+| 242 | [Linkin Park - Heavy Is the Crown (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=AE9HwNMlre4) | TAB ALT COVER | ✅ Linkin Park — Heavy Is The Crown |
 | 243 | [natori - Overdose (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=RiiivbK4zKg) | TAB COVER | — |
 | 244 | [Sabrina Carpenter - Espresso (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=GTR-LJx1F2M) | TAB COVER | — |
 | 245 | [millennium parade x Sheena Ringo - W●RK (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=HVKIERU-74A) | TAB COVER | — |

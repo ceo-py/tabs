@@ -775,7 +775,7 @@
 | 767 | [Hearts Don't Break Around Here Live Guitar Tutorial - Ed Sheeran Guitar Lesson 🎸 \|Chords + Tabs\|](https://www.youtube.com/watch?v=CPulh4HHcCs) | TAB POP COVER | ✅ Ed Sheeran — Hearts Don't Break Around Here |
 | 768 | [As Long As You Love Me Acoustic Guitar Tutorial - Justin Bieber Guitar Lesson 🎸 \|Chords + Tabs\|](https://www.youtube.com/watch?v=irsiUww12tA) | TAB COVER | ✅ Justin Bieber — As Long As You Love Me |
 | 769 | [Thunder Guitar Tutorial - Imagine Dragons Guitar Lesson 🎸 \|Chords + Tabs + Cover\|](https://www.youtube.com/watch?v=0AzS6I05qDk) | TAB COVER | ✅ Imagine Dragons — Thunder |
-| 770 | [One More Light Guitar Tutorial - Linkin Park Guitar Lesson 🎸 \|Chords + Tabs + Cover\|](https://www.youtube.com/watch?v=IYFoQFG_lwE) | TAB ALT COVER | — |
+| 770 | [One More Light Guitar Tutorial - Linkin Park Guitar Lesson 🎸 \|Chords + Tabs + Cover\|](https://www.youtube.com/watch?v=IYFoQFG_lwE) | TAB ALT COVER | ✅ Linkin Park — One More Light |
 | 771 | [Shadow Of The Day Guitar Tutorial - Linkin Park Guitar Lesson 🎸 \|Chords + Solo + Cover\|](https://www.youtube.com/watch?v=3_P27ZV9ofw) | ALT COVER | ✅ Linkin Park — Shadow Of The Day |
 | 772 | [Brother Guitar Tutorial - Kodaline Guitar Lesson 🎸 \|Chords + Guitar Cover\|](https://www.youtube.com/watch?v=4FW1nVB6zow) | COVER | ✅ Kodaline — Brother |
 | 773 | [Numb Guitar Tutorial - Linkin Park Guitar Lesson 🎸 \|Chords + Tabs + Cover\|](https://www.youtube.com/watch?v=fFbDvmZ7XWo) | TAB ALT COVER | ✅ Linkin Park — Numb |

@@ -1,0 +1,29 @@
+{
+ "title": "A PLACE FOR MY HEAD",
+ "subtitle": "Linkin Park  ·  Tabs  ·  Dotti Brothers",
+ "source": "Dotti Brothers",
+ "tag": "Tabs",
+ "out": "out_gz/Linkin-Park-A-Place-For-My-Head.png",
+ "panels": [
+  {
+   "label": "TAB  ·  Eb Bb Gb Db Ab Db",
+   "t": 40,
+   "bbox": [0, 884, 1400, 176],
+   "png": "frames/b27a_S5sMw5cA6NY/p_a.png"
+  },
+  {
+   "label": "TAB  ·  Eb Bb Gb Db Ab Db  ·  CONTINUED",
+   "t": 140,
+   "bbox": [0, 884, 1400, 176],
+   "png": "frames/b27a_S5sMw5cA6NY/p_b.png"
+  },
+  {
+   "label": "TAB  ·  Eb Bb Gb Db Ab Db  ·  CONTINUED",
+   "t": 170,
+   "bbox": [0, 884, 1400, 176],
+   "png": "frames/b27a_S5sMw5cA6NY/p_c.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a scrolling 6-line TAB strip in Eb Bb Gb Db Ab Db tuning with fret numbers only - panel 1 shows Db 9-9-9-10-9-7 over Ab 7-7-10-10-8-8, panel 2 a Db/Ab/Db unison of 2-2-9-9-10-9-7 and panel 3 a Db/Ab/Db unison of 2s with a 7 on Gb - no letter chord names and no strumming diagram",
+ "diagram": "DIAGRAM"
+}

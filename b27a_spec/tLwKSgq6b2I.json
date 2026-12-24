@@ -1,0 +1,29 @@
+{
+ "title": "FAINT",
+ "subtitle": "Linkin Park  ·  Tabs  ·  Dotti Brothers",
+ "source": "Dotti Brothers",
+ "tag": "Tabs",
+ "out": "out_gz/Linkin-Park-Faint.png",
+ "panels": [
+  {
+   "label": "TAB  ·  eb Bb Gb Db Ab Db",
+   "t": 30,
+   "bbox": [0, 890, 1400, 176],
+   "png": "frames/b27a_tLwKSgq6b2I/p_a.png"
+  },
+  {
+   "label": "TAB  ·  eb Bb Gb Db Ab Db  ·  CONTINUED",
+   "t": 90,
+   "bbox": [0, 890, 1400, 176],
+   "png": "frames/b27a_tLwKSgq6b2I/p_b.png"
+  },
+  {
+   "label": "TAB  ·  eb Bb Gb Db Ab Db  ·  CONTINUED",
+   "t": 115,
+   "bbox": [0, 890, 1400, 176],
+   "png": "frames/b27a_tLwKSgq6b2I/p_c.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a scrolling 6-line TAB strip in eb Bb Gb Db Ab Db tuning with fret numbers only - panel 1 is the opening riff (Gb 7-7-7 over Ab 5-5-5), panel 2 a unison of 0-0-0-0-0-8-8-10 on Db/Ab/Db and panel 3 a 0-7-3-2-3-2 figure - no letter chord names and no strumming diagram",
+ "diagram": "DIAGRAM"
+}

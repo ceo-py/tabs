@@ -6,7 +6,7 @@
 |---|---|---|---|
 | 1 | Seether | 3 | — |
 | 2 | Three Days Grace | 3 | — |
-| 3 | Linkin Park | 3 | ✅ 1 |
+| 3 | Linkin Park | 3 | ✅ 3 |
 | 4 | Papa Roach | 2 | — |
 | 5 | Rammstein | 2 | — |
 | 6 | Skillet | 2 | — |

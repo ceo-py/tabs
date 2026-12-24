@@ -1,0 +1,23 @@
+{
+ "title": "TWO FACED",
+ "subtitle": "Linkin Park  ·  Tabs  ·  Marcus Andersen",
+ "source": "Marcus Andersen",
+ "tag": "Tabs",
+ "out": "out_gz/Linkin-Park-Two-Faced.png",
+ "panels": [
+  {
+   "label": "TAB  ·  MEASURES 16-21",
+   "t": 20,
+   "bbox": [0, 854, 1920, 200],
+   "png": "frames/b27d_HSK9hwkWE-8/p_a.png"
+  },
+  {
+   "label": "TAB  ·  MEASURES 86-92",
+   "t": 110,
+   "bbox": [0, 854, 1920, 200],
+   "png": "frames/b27d_HSK9hwkWE-8/p_b.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a TAB staff with bar numbers above it, fret numbers on the staff and rhythm stems under it, no chord names anywhere in the video",
+ "diagram": "DIAGRAM"
+}

@@ -1,0 +1,32 @@
+{
+ "title": "BLEED IT OUT",
+ "subtitle": "Linkin Park  ·  Tabs  ·  Dotti Brothers",
+ "source": "Dotti Brothers",
+ "tag": "Tabs",
+ "out": "out_gz/Linkin-Park-Bleed-It-Out.png",
+ "panels": [
+  {
+   "label": "TAB  ·  e B G D A D",
+   "t": 30,
+   "bbox": [0, 564, 1280, 156],
+   "png": "frames/b27b_qX-loEBDCCU/p_a.png",
+   "zoom": 2
+  },
+  {
+   "label": "TAB  ·  e B G D A D  ·  CONTINUED",
+   "t": 90,
+   "bbox": [0, 564, 1280, 156],
+   "png": "frames/b27b_qX-loEBDCCU/p_b.png",
+   "zoom": 2
+  },
+  {
+   "label": "TAB  ·  e B G D A D  ·  END",
+   "t": 150,
+   "bbox": [0, 564, 1280, 156],
+   "png": "frames/b27b_qX-loEBDCCU/p_c.png",
+   "zoom": 2
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: tuning column e B G D A D, TAB frets 7 7 7 7 7 7 7 7 9 9 9 9 9 9 9 9 on the B and G strings, later 4 6 and 11 13 14 18",
+ "diagram": "DIAGRAM"
+}

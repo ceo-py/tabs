@@ -156,7 +156,7 @@
 | 148 | [New ARCHITECTS is Angry!](https://www.youtube.com/watch?v=aF1YlKpFWnE) |  | — |
 | 149 | [*WARNING* POPPY's new album is WILD](https://www.youtube.com/watch?v=16IX_nrWCxs) |  | — |
 | 150 | [LINKIN PARK "From Zero" Album Review](https://www.youtube.com/watch?v=OYAqxcbGzs0) | ALT | — |
-| 151 | [ONE STEP CLOSER 2.0??! Linkin Park "Two Faced" Reaction](https://www.youtube.com/watch?v=gRH4zSvJMIU) | ALT | — |
+| 151 | [ONE STEP CLOSER 2.0??! Linkin Park "Two Faced" Reaction](https://www.youtube.com/watch?v=gRH4zSvJMIU) | ALT | ✅ Linkin Park — One Step Closer |
 | 152 | [I FINALLY listened to this crazy new band](https://www.youtube.com/watch?v=60laVLq5SxE) |  | — |
 | 153 | [2025 Metal & Rock Grammy Nominations *SURPRISING*](https://www.youtube.com/watch?v=o0BWifNqLcw) |  | — |
 | 154 | [Metal Musician Reacts to Modern Hard Rock](https://www.youtube.com/watch?v=GSjveP4oU6A) |  | — |
@@ -177,9 +177,9 @@
 | 169 | [SPIRITBOX x JINJER Live Collab is WILD!](https://www.youtube.com/watch?v=aZtoRi4WijE) |  | — |
 | 170 | [Metalcore is RUINED?!](https://www.youtube.com/watch?v=ORo2iAtM81Y) |  | — |
 | 171 | [Slipknot's "Hot Ones" Episode is WILD!](https://www.youtube.com/watch?v=-jKMpiqDa6o) | METAL | — |
-| 172 | [LINKIN PARK "Heavy Is The Crown" Review](https://www.youtube.com/watch?v=7eZLop9-luY) | ALT | — |
+| 172 | [LINKIN PARK "Heavy Is The Crown" Review](https://www.youtube.com/watch?v=7eZLop9-luY) | ALT | ✅ Linkin Park — Heavy Is The Crown |
 | 173 | [LINKIN PARK "The Emptiness Machine" NU-METAL Cover](https://www.youtube.com/watch?v=fXDs10jU4KI) | ALT COVER | — |
-| 174 | [GIVEN UP SCREAM 2.0??! LINKIN PARK "Heavy Is The Crown" Reaction](https://www.youtube.com/watch?v=ngQ6eSWOvO8) | ALT | — |
+| 174 | [GIVEN UP SCREAM 2.0??! LINKIN PARK "Heavy Is The Crown" Reaction](https://www.youtube.com/watch?v=ngQ6eSWOvO8) | ALT | ✅ Linkin Park — Given Up |
 | 175 | [I Can't Laugh! (METAL/MUSIC Edition) YLYL 12](https://www.youtube.com/watch?v=s5lYuqLMmzY) |  | — |
 | 176 | [Spotify's Heaviest New Songs Playlist...](https://www.youtube.com/watch?v=cHuBGAKQpwc) |  | — |
 | 177 | [The Metal Musician Who Did The Impossible](https://www.youtube.com/watch?v=wSQPc10nzUk) |  | — |
@@ -428,7 +428,7 @@
 | 420 | [Funniest Metal Memes](https://www.youtube.com/watch?v=HzwoUarEwDs) |  | — |
 | 421 | [New LINKIN PARK! "Lost"](https://www.youtube.com/watch?v=6zl64knQcAQ) | ALT | — |
 | 422 | [The Truth About SLEEP TOKEN](https://www.youtube.com/watch?v=I7ZX2DWFmWg) |  | — |
-| 423 | [If LINKIN PARK "One Step Closer" Was Made in 2023](https://www.youtube.com/watch?v=Qonrl44thoU) | ALT | — |
+| 423 | [If LINKIN PARK "One Step Closer" Was Made in 2023](https://www.youtube.com/watch?v=Qonrl44thoU) | ALT | ✅ Linkin Park — One Step Closer |
 | 424 | [This is the Future of METALCORE?](https://www.youtube.com/watch?v=ODVQRJxbYFg) |  | — |
 | 425 | [FALLING IN REVERSE "Watch The World Burn" is INSANE!](https://www.youtube.com/watch?v=F1D5EEY9cWg) |  | — |
 | 426 | [The Modern Metal Scene in 7 Minutes](https://www.youtube.com/watch?v=xtMkM9oewC4) |  | — |
@@ -733,7 +733,7 @@
 | 725 | [Metal Musician Reacts to Ov Sulfur \| Oblivion (feat. Tim Lambesis of As I Lay Dying) \|](https://www.youtube.com/watch?v=gdLevvsrk4E) | METAL | — |
 | 726 | [The Math Rock Scene In 5 Minutes](https://www.youtube.com/watch?v=lIo1ryexYE4) |  | — |
 | 727 | [Metal Musician Reacts to LORNA SHORE \| To the Hellfire \|](https://www.youtube.com/watch?v=JLNEZp3srt4) |  | — |
-| 728 | [Linkin Park \| Lying From You \| Nik Nocturnal GUITAR COVER + Screen Tabs](https://www.youtube.com/watch?v=l1yjoQL9XVE) | TAB ALT COVER | — |
+| 728 | [Linkin Park \| Lying From You \| Nik Nocturnal GUITAR COVER + Screen Tabs](https://www.youtube.com/watch?v=l1yjoQL9XVE) | TAB ALT COVER | ✅ Linkin Park — Lying From You |
 | 729 | [Metal Musician Reacts to STRUCTURES \| Planet of Garbage \|](https://www.youtube.com/watch?v=Hgaz_4ea6lI) | GRUNGE | — |
 | 730 | [Pro Metal Guitarist V.S Clone Hero](https://www.youtube.com/watch?v=i0Kr10b2CvM) |  | — |
 | 731 | [Metal Musician Reacts to Memphis May Fire \| Blood & Water \|](https://www.youtube.com/watch?v=9gczxQVO9DM) |  | — |
@@ -854,7 +854,7 @@
 | 846 | [Best Metal Questions of 2020](https://www.youtube.com/watch?v=q5Ur6XPQeYA) |  | — |
 | 847 | [All I Want For Christmas Is Deathcore (Nik Nocturnal & Dickie Allen)](https://www.youtube.com/watch?v=S6fs5qTRhYE) |  | — |
 | 848 | [30 Best Breakdowns of 2020](https://www.youtube.com/watch?v=o3qzfgJ1PiA) |  | — |
-| 849 | [Linkin Park \| Papercut \| GUITAR COVER (2020) + Screen Tabs](https://www.youtube.com/watch?v=N5EsBoJPICw) | TAB ALT COVER | — |
+| 849 | [Linkin Park \| Papercut \| GUITAR COVER (2020) + Screen Tabs](https://www.youtube.com/watch?v=N5EsBoJPICw) | TAB ALT COVER | ✅ Linkin Park — Papercut |
 | 850 | [30 Best Riffs of 2020](https://www.youtube.com/watch?v=HQidhn0JAjM) |  | — |
 | 851 | [Metal Musician Reacts to SYLOSIS \| Worship Decay \|](https://www.youtube.com/watch?v=MBxkpkyXaUQ) |  | — |
 | 852 | [Spiritbox \| Holy Roller feat. Ryo Kinoshita \| Nik Nocturnal & Josh Manuel COVER](https://www.youtube.com/watch?v=hmv2UaFXbfA) | COVER | — |
@@ -1024,7 +1024,7 @@
 | 1016 | [Pierce The Veil \| Hell Above \| GUITAR COVER (2020) + Screen Tabs](https://www.youtube.com/watch?v=QltHZ0yLgqo) | TAB COVER | — |
 | 1017 | [The Most Used Post-Hardcore Stereotypes (FEAT. Andrew Baena)](https://www.youtube.com/watch?v=1BGI3PkCd_U) |  | — |
 | 1018 | [Nik Nocturnal \| EPOCH \|](https://www.youtube.com/watch?v=stk9n718mGk) |  | — |
-| 1019 | [Linkin Park - One Step Closer \| Guitar Cover + Screen Tabs](https://www.youtube.com/watch?v=8UCQ_KnStPo) | TAB ALT COVER | — |
+| 1019 | [Linkin Park - One Step Closer \| Guitar Cover + Screen Tabs](https://www.youtube.com/watch?v=8UCQ_KnStPo) | TAB ALT COVER | ✅ Linkin Park — One Step Closer |
 | 1020 | [250 Heaviest Standard Tuned Riffs](https://www.youtube.com/watch?v=X62PCcH8HWw) |  | — |
 | 1021 | [Heaviest Riffs: AADGBE Tuning](https://www.youtube.com/watch?v=Om7kd72Hj-k) |  | — |
 | 1022 | [Metal Musician Reacts to INVENT ANIMATE \| Halcyon \|](https://www.youtube.com/watch?v=9V91Brt6McU) |  | — |

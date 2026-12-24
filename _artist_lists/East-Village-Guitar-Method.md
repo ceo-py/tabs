@@ -59,7 +59,7 @@
 | 53 | Sonic Youth | 1 | — |
 | 54 | Weezer | 1 | — |
 | 55 | Korn | 1 | — |
-| 56 | Linkin Park | 1 | — |
+| 56 | Linkin Park | 1 | ✅ 1 |
 | 57 | Alice in Chains | 1 | — |
 | 58 | Iron Maiden | 1 | — |
 | 59 | "Fast Car" Tracy Chapman | 1 | ✅ 1 |

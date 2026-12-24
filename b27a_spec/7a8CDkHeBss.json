@@ -1,0 +1,29 @@
+{
+ "title": "SOMEWHERE I BELONG",
+ "subtitle": "Linkin Park  ·  Tabs  ·  Dotti Brothers",
+ "source": "Dotti Brothers",
+ "tag": "Tabs",
+ "out": "out_gz/Linkin-Park-Somewhere-I-Belong.png",
+ "panels": [
+  {
+   "label": "TAB  ·  Eb Bb Gb Db Ab Eb",
+   "t": 30,
+   "bbox": [0, 882, 1400, 176],
+   "png": "frames/b27a_7a8CDkHeBss/p_a.png"
+  },
+  {
+   "label": "TAB  ·  Eb Bb Gb Db Ab Eb  ·  CONTINUED",
+   "t": 90,
+   "bbox": [0, 882, 1400, 176],
+   "png": "frames/b27a_7a8CDkHeBss/p_b.png"
+  },
+  {
+   "label": "TAB  ·  Eb Bb Gb Db Ab Eb  ·  CONTINUED",
+   "t": 200,
+   "bbox": [0, 882, 1400, 176],
+   "png": "frames/b27a_7a8CDkHeBss/p_c.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a scrolling 6-line TAB strip in Eb Bb Gb Db Ab Eb tuning with fret numbers only - panel 1 shows Gb 8-8-8 and 9-9-9 over Ab 6-6-6 and 7-7-7, panel 2 Bb 10 over Gb 11 and Db 9 and panel 3 Gb 8-9-6-6 with Ab 6-7-4 - no letter chord names and no strumming diagram",
+ "diagram": "DIAGRAM"
+}

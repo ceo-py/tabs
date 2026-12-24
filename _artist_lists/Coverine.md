@@ -4,7 +4,7 @@
 
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
-| 1 | Linkin Park | 22 | ✅ 3 |
+| 1 | Linkin Park | 22 | ✅ 17 |
 | 2 | Marilyn Manson | 19 | — |
 | 3 | HIM | 13 | — |
 | 4 | Charon | 10 | — |

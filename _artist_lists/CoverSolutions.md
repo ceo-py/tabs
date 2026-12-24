@@ -38,7 +38,7 @@
 | 32 | ash | 7 | — |
 | 33 | Earth, Wind & Fire | 7 | — |
 | 34 | Jackson 5 | 7 | — |
-| 35 | Linkin Park | 6 | ✅ 4 |
+| 35 | Linkin Park | 6 | ✅ 6 |
 | 36 | Alice Cooper | 6 | — |
 | 37 | Killers | 6 | — |
 | 38 | Slipknot | 6 | — |

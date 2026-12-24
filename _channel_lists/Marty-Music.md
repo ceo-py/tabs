@@ -222,7 +222,7 @@
 | 214 | [Stop Overthinking Lead Guitar! Guitar Solo Hack for Beginners](https://www.youtube.com/watch?v=T5F_i0_JJu0) |  | — |
 | 215 | [Learn to Play The Beatles Blackbird • Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=oezlSpMQ6d4) | COVER | — |
 | 216 | [Top 5 Easy Nirvana Riffs You Can Play Right Now](https://www.youtube.com/watch?v=PCDIwfHk4ec) | GRUNGE ALT | — |
-| 217 | [Learn to Play Linkin Park Don't Stay • Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=5eCr2HU9KB4) | ALT COVER | — |
+| 217 | [Learn to Play Linkin Park Don't Stay • Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=5eCr2HU9KB4) | ALT COVER | ✅ Linkin Park — Don't Stay |
 | 218 | [How to Play Toto Rosanna • Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=Xe71JB4zDfw) | COVER | — |
 | 219 | [Top 10 Iconic Drum and Guitar Intros (w/ @AaronPaulsen )](https://www.youtube.com/watch?v=PMIU-d9dpns) |  | — |
 | 220 | [Beginner Electric Lesson 1.2: The 3 Chords Every Beginner Should Learn](https://www.youtube.com/watch?v=Z6E7SK3aQIg) | COVER | — |
@@ -1183,7 +1183,7 @@
 | 1175 | [I Checked Out @BoyzIIMenOfficial's CUSTOM Guitar](https://www.youtube.com/watch?v=fB1isBmh6O0) |  | — |
 | 1176 | [Just Breathe Pearl Jam Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=Khok2Z5W4jA) | GRUNGE ALT COVER | ✅ Pearl Jam — Just Breathe |
 | 1177 | [Bruce Springsteen Born In The U.S.A. Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=Hyd2Pt3_eNo) | COVER | — |
-| 1178 | [Linkin Park One Step Closer Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=2mYWM-gjczg) | ALT COVER | — |
+| 1178 | [Linkin Park One Step Closer Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=2mYWM-gjczg) | ALT COVER | ✅ Linkin Park — One Step Closer |
 | 1179 | [Dave Matthews Band Satellite Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=EjNem9hjb-A) | COVER | — |
 | 1180 | [Guitar ISN'T Dead (It's Just CHANGED)](https://www.youtube.com/watch?v=HUBF3kL3Uis) |  | — |
 | 1181 | [The Marshall Tucker Band Can't You See Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=JnAdmXt_0sU) | COVER | — |
@@ -1716,7 +1716,7 @@
 | 1708 | [Rick And Morty Goodbye Moonmen Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=YPhKxwW4wBU) | COVER | — |
 | 1709 | [Marshall and Vox In One Amp - Every Tube Sound You Want In Todd Sharp Amps](https://www.youtube.com/watch?v=zDY6-0J6kyo) |  | — |
 | 1710 | [Rick And Morty Theme Song Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=hLuczNkxcUc) | COVER | — |
-| 1711 | [Linkin Park Papercut Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=NuSnJ44j1m4) | ALT COVER | — |
+| 1711 | [Linkin Park Papercut Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=NuSnJ44j1m4) | ALT COVER | ✅ Linkin Park — Papercut |
 | 1712 | [Coldplay Clocks Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=uOiqqzjW5V4) | ALT COVER | — |
 | 1713 | [BUYING Your FIRST GUITAR - Beginner Guitar Shopping w/ Phillip McKnight](https://www.youtube.com/watch?v=oAX4vGuONl8) |  | — |
 | 1714 | [Jimi Hendrix Power to Love (Power of Soul) Guitar Lesson (Essential Hendrix Licks)](https://www.youtube.com/watch?v=9w3bsEj0Gs0) | CLASSIC COVER | — |

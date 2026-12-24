@@ -24,7 +24,7 @@
 | 16 | [So Cold - Breaking Benjamin (ON-SCREEN TAB) (ONE-TAKE COVER)](https://www.youtube.com/watch?v=nMGiPCseRlM) | TAB COVER | — |
 | 17 | [further eden - ERRA (NEW SONG 2026) (ON-SCREEN TABS) (HIGH-PRODUCTION) (ONE-TAKE COVER)](https://www.youtube.com/watch?v=KgDQ5pwAThM) | TAB COVER | — |
 | 18 | [Born In Winter - Gojira (ON-SCREEN TAB) (ONE-TAKE COVER)](https://www.youtube.com/watch?v=Wua9eqDxy5w) | TAB COVER | — |
-| 19 | [One Step Closer - Linkin Park (ON-SCREEN TAB) (ONE-TAKE COVER)](https://www.youtube.com/watch?v=jAOK_8K7dmI) | TAB ALT COVER | — |
+| 19 | [One Step Closer - Linkin Park (ON-SCREEN TAB) (ONE-TAKE COVER)](https://www.youtube.com/watch?v=jAOK_8K7dmI) | TAB ALT COVER | ✅ Linkin Park — One Step Closer |
 | 20 | [Breathe](https://www.youtube.com/watch?v=iRFbXjnWGmo) |  | — |
 | 21 | [Lost In The Static - After The Burial (ON-SCREEN TABS) (ONE-TAKE COVER)](https://www.youtube.com/watch?v=62hT0wggaGY) | TAB COVER | — |
 | 22 | [H.A.T.E. - Any Given Day & Annisokay (ON-SCREEN TABS) (ONE-TAKE COVER)](https://www.youtube.com/watch?v=LnOYSCAwguE) | TAB COVER | — |
@@ -72,12 +72,12 @@
 | 64 | [push go - Poppy (ON-SCREEN TABS) (ONE-TAKE COVER)](https://www.youtube.com/watch?v=ku-PuAz3N9s) | TAB COVER | — |
 | 65 | [new way out - Poppy (ON-SCREEN TABS) (ONE-TAKE COVER)](https://www.youtube.com/watch?v=Vs_rCdplDIM) | TAB COVER | — |
 | 66 | [Powernerd - Devin Townsend (ON-SCREEN TABS) (ONE-TAKE COVER)](https://www.youtube.com/watch?v=gMmhcJc77xw) | TAB COVER | — |
-| 67 | [Two Faced - Linkin Park (ON-SCREEN TAB) (ONE-TAKE COVER) (NEW SONG 2024)](https://www.youtube.com/watch?v=HSK9hwkWE-8) | TAB ALT COVER | — |
+| 67 | [Two Faced - Linkin Park (ON-SCREEN TAB) (ONE-TAKE COVER) (NEW SONG 2024)](https://www.youtube.com/watch?v=HSK9hwkWE-8) | TAB ALT COVER | ✅ Linkin Park — Two Faced |
 | 68 | [Jainism - Devin Townsend (ON-SCREEN TABS) (ONE-TAKE COVER)](https://www.youtube.com/watch?v=QPTNyonkkvI) | TAB COVER | — |
 | 69 | [Rinse And Repeat - Earlyrise (ON-SCREEN TABS) (ONE-TAKE COVER)](https://www.youtube.com/watch?v=0IfGDozcaf4) | TAB COVER | — |
 | 70 | [Cannibal - VOLA (ON-SCREEN TABS) (ONE-TAKE COVER)](https://www.youtube.com/watch?v=5LW8iO6NvfQ) | TAB COVER | — |
 | 71 | [Forgotten - Korn (ON-SCREEN TABS) (ONE-TAKE COVER) (REMAKE)](https://www.youtube.com/watch?v=l1dh4kqwukk) | TAB METAL COVER | — |
-| 72 | [Heavy Is The Crown - Linkin Park (ON-SCREEN TAB) (ONE-TAKE COVER)](https://www.youtube.com/watch?v=IxWZTIFX1kc) | TAB ALT COVER | — |
+| 72 | [Heavy Is The Crown - Linkin Park (ON-SCREEN TAB) (ONE-TAKE COVER)](https://www.youtube.com/watch?v=IxWZTIFX1kc) | TAB ALT COVER | ✅ Linkin Park — Heavy Is The Crown |
 | 73 | [Rim Tim Tagi Dim - Baby Lasagna (Croatia ESC 2024) (ON-SCREEN TAB) (ONE-TAKE COVER)](https://www.youtube.com/watch?v=n5CZwczqPwI) | TAB COVER | — |
 | 74 | [Addicted To Chaos - Megadeth (ON-SCREEN TABS) (ONE-TAKE COVER)](https://www.youtube.com/watch?v=TFeSkskh1ow) | TAB METAL COVER | — |
 | 75 | [Almost Again - Strapping Young Lad (ON-SCREEN TABS) (ONE-TAKE COVER)](https://www.youtube.com/watch?v=qqp1ZQHYMIo) | TAB COVER | — |

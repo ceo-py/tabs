@@ -1,0 +1,35 @@
+{
+ "title": "NEW DIVIDE",
+ "subtitle": "Linkin Park  ·  Tabs  ·  Dotti Brothers",
+ "source": "Dotti Brothers",
+ "tag": "Tabs",
+ "out": "out_gz/Linkin-Park-New-Divide.png",
+ "panels": [
+  {
+   "label": "TAB  ·  e B G D A D",
+   "t": 164,
+   "bbox": [0, 876, 1400, 192],
+   "png": "frames/b27a_BtPULbwLvw4/p_a.png"
+  },
+  {
+   "label": "TAB  ·  e B G D A D  ·  CONTINUED",
+   "t": 200,
+   "bbox": [0, 876, 1400, 192],
+   "png": "frames/b27a_BtPULbwLvw4/p_b.png"
+  },
+  {
+   "label": "TAB  ·  e B G D A D  ·  CONTINUED",
+   "t": 225,
+   "bbox": [0, 876, 1400, 192],
+   "png": "frames/b27a_BtPULbwLvw4/p_c.png"
+  },
+  {
+   "label": "TAB  ·  e B G D A D  ·  CONTINUED",
+   "t": 250,
+   "bbox": [0, 876, 1400, 192],
+   "png": "frames/b27a_BtPULbwLvw4/p_d.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a scrolling 6-line TAB strip in e B G D A D tuning with fret numbers, bend marks (5b, 6bxr) and muted-note x marks - panel 1 shows G 3-4 over A 3-3-3-3-5-3-8 plus the bends, panel 2 G 10s over A 8s, panel 3 G 13s over A 11s and panel 4 G 8 with D 6-10-8-10 over A 8-8-8 - no letter chord names and no strumming diagram",
+ "diagram": "DIAGRAM"
+}

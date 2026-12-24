@@ -187,7 +187,7 @@
 | 179 | [Here Comes Santa Claus \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=dmSDGTUypQA) | TAB COVER | — |
 | 180 | [Rockin' Around The Christmas Tree \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=0vyqTuuWDVk) | TAB COVER | — |
 | 181 | [Rudolph The Red Nosed Reindeer \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=wnon68dtUT4) | TAB COVER | — |
-| 182 | [Linkin Park - Lying from You \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=0DAtWQCi34A) | TAB ALT COVER | — |
+| 182 | [Linkin Park - Lying from You \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=0DAtWQCi34A) | TAB ALT COVER | ✅ Linkin Park — Lying From You |
 | 183 | [Linkin Park - Crawling \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=DOJ5F_ZkEFA) | TAB ALT COVER | ✅ Linkin Park — Crawling |
 | 184 | [Ramones - Teenage Lobotomy \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=Zj5JU_0gdsY) | TAB PUNK COVER | — |
 | 185 | [Adventure Time Theme \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=IeFX0rLWtr0) | TAB COVER | — |
@@ -293,8 +293,8 @@
 | 285 | [Ramones - Rockaway Beach \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=hE9zPjB1Ris) | TAB PUNK COVER | — |
 | 286 | [Black Sabbath - Paranoid \| Bass Tabs Tutorial](https://www.youtube.com/watch?v=ENe0C20vrLE) | TAB METAL BASS COVER | — |
 | 287 | [Nirvana - Smells Like Teen Spirit \| Bass Tabs Tutorial](https://www.youtube.com/watch?v=7yaSUtAXxE4) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — Smells Like Teen Spirit |
-| 288 | [Linkin Park - One Step Closer \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=j6Z8-9jOmt8) | TAB ALT COVER | — |
-| 289 | [Linkin Park - Papercut \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=bEafpxieyss) | TAB ALT COVER | — |
+| 288 | [Linkin Park - One Step Closer \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=j6Z8-9jOmt8) | TAB ALT COVER | ✅ Linkin Park — One Step Closer |
+| 289 | [Linkin Park - Papercut \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=bEafpxieyss) | TAB ALT COVER | ✅ Linkin Park — Papercut |
 | 290 | [Sweet - Ballroom Blitz \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=2K7t_5b4E7Y) | TAB COVER | — |
 | 291 | [Black Sabbath - Paranoid \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=xId7jj8cnLc) | TAB METAL COVER | — |
 | 292 | [Mando Diao - Down in the Past \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=AjH-tTY8D1k) | TAB COVER | — |
@@ -340,7 +340,7 @@
 | 332 | [Pirates of the Caribbean - He's a Pirate (Guitar Tutorial + Tab)](https://www.youtube.com/watch?v=hsg3hw_EDQQ) | TAB COVER | — |
 | 333 | [Marshmello ft. Bastille - Happier (Guitar Tutorial + Tab)](https://www.youtube.com/watch?v=HReWyG1r18o) | TAB COVER | — |
 | 334 | [Marilyn Manson - The Beautiful People \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=ougU1t2cq3E) | TAB METAL COVER | — |
-| 335 | [Linkin Park - Given Up \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=Lv6UV-8Qr6I) | TAB ALT COVER | — |
+| 335 | [Linkin Park - Given Up \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=Lv6UV-8Qr6I) | TAB ALT COVER | ✅ Linkin Park — Given Up |
 | 336 | [Nirvana - Smells Like Teen Spirit \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=lAuIWGsVgg4) | TAB GRUNGE ALT COVER | ✅ Nirvana — Smells Like Teen Spirit |
 | 337 | [Blink-182 - All The Small Things \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=FQmLfRhyDGI) | TAB ALT COVER | — |
 | 338 | [Radiohead - Creep \| Guitar Tabs Tutorial](https://www.youtube.com/watch?v=znceKiN3ugE) | TAB ALT COVER | — |

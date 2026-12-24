@@ -179,9 +179,9 @@
 | 171 | [Official HIGE DANdism - Mixed Nuts (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=XYIh33rj5Rc) | TAB BASS COVER | — |
 | 172 | [Red Hot Chili Peppers - Savior (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=EWz8mV6sVt4) | TAB ALT BASS COVER | — |
 | 173 | [Red Hot Chili Peppers - Savior (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=-vMHF7jqlnQ) | TAB ALT BASS COVER | — |
-| 174 | [Linkin Park - Heavy Is The Crown (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=38FuJyfvWdI) | TAB ALT BASS COVER | — |
+| 174 | [Linkin Park - Heavy Is The Crown (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=38FuJyfvWdI) | TAB ALT BASS COVER | ✅ Linkin Park — Heavy Is The Crown |
 | 175 | [Cheryl Lynn - Got To Be Real (Bass Only) Sponsored By @journeyinstruments](https://www.youtube.com/watch?v=4vzPJZKnfvY) | CLASSIC BASS | — |
-| 176 | [Linkin Park - Heavy Is The Crown (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=IhIiZl7ZOk4) | TAB ALT BASS COVER | — |
+| 176 | [Linkin Park - Heavy Is The Crown (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=IhIiZl7ZOk4) | TAB ALT BASS COVER | ✅ Linkin Park — Heavy Is The Crown |
 | 177 | [Cheryl Lynn - Got To Be Real (Bass Cover With Tabs) Sponsored By @journeyinstruments](https://www.youtube.com/watch?v=C2d9dZskZtg) | TAB CLASSIC BASS COVER | — |
 | 178 | [Stone Temple Pilots - Silvergun Superman (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=arzmEK8gx5A) | TAB GRUNGE ALT BASS COVER | — |
 | 179 | [Jamming With Friends ft. @nicolasreyesludin](https://www.youtube.com/watch?v=Dj7LhzeAAWk) |  | — |

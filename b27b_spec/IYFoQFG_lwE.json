@@ -1,0 +1,88 @@
+{
+ "title": "ONE MORE LIGHT",
+ "subtitle": "Linkin Park  ·  Tabs + Chords  ·  GuitarZero2Hero",
+ "source": "GuitarZero2Hero",
+ "tag": "Tabs + Chords",
+ "out": "out_gz/Linkin-Park-One-More-Light.png",
+ "panels": [
+  {
+   "label": "TAB  ·  VERSE",
+   "t": 150,
+   "bbox": [
+    580,
+    144,
+    1340,
+    238
+   ],
+   "png": "frames/b27b_IYFoQFG_lwE/p_verse.png"
+  },
+  {
+   "label": "TAB  ·  CHORUS",
+   "t": 390,
+   "bbox": [
+    522,
+    144,
+    1398,
+    430
+   ],
+   "png": "frames/b27b_IYFoQFG_lwE/p_chorus.png"
+  },
+  {
+   "label": "TAB  ·  SOLO",
+   "t": 660,
+   "bbox": [
+    970,
+    0,
+    950,
+    628
+   ],
+   "png": "frames/b27b_IYFoQFG_lwE/p_solo.png"
+  },
+  {
+   "label": "CHORD NAMES  ·  VERSE",
+   "t": 750,
+   "bbox": [
+    1160,
+    134,
+    710,
+    136
+   ],
+   "png": "frames/b27b_IYFoQFG_lwE/p_ch_v.png"
+  },
+  {
+   "label": "CHORD NAMES  ·  PRECHORUS",
+   "t": 855,
+   "bbox": [
+    1160,
+    134,
+    710,
+    136
+   ],
+   "png": "frames/b27b_IYFoQFG_lwE/p_ch_pre.png"
+  },
+  {
+   "label": "CHORD NAMES  ·  CHORUS",
+   "t": 870,
+   "bbox": [
+    1160,
+    134,
+    710,
+    206
+   ],
+   "png": "frames/b27b_IYFoQFG_lwE/p_ch_ch.png"
+  },
+  {
+   "label": "STRUMMING PATTERN",
+   "t": 810,
+   "bbox": [
+    1160,
+    414,
+    660,
+    160
+   ],
+   "png": "frames/b27b_IYFoQFG_lwE/p_strum.png"
+  }
+ ],
+ "note": "Chords: VERSE | Em | C | G | G D/F# |   PRECHORUS | Em | C | D | D |   CHORUS | Em | C | G | G D/F# | x2 and | Em | Am | G | G D/F# |   Strumming: D D D D D D D D D - nine downstrokes, change chords on the highlighted strum   On screen: CAPO ON 1ST FRET, section labels VERSE, PRECHORUS, CHORUS and SOLO",
+ "diagram": "LETTERS"
+}

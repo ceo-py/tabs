@@ -12,7 +12,7 @@
 | 4 | [Temstanti Vasara](https://www.youtube.com/watch?v=f4OH4PRll9Q) |  | — |
 | 5 | [Pulse Of Perseids 4](https://www.youtube.com/watch?v=B7xjKgwisxs) |  | — |
 | 6 | [Coverine - Griausmo Palaiminti (Full Album)](https://www.youtube.com/watch?v=Cl-cenhCn2U) | COVER | — |
-| 7 | [Linkin Park - Figure.09 Bass Cover (Tabs)](https://www.youtube.com/watch?v=2HfCTJPeJ1I) | TAB ALT BASS COVER | — |
+| 7 | [Linkin Park - Figure.09 Bass Cover (Tabs)](https://www.youtube.com/watch?v=2HfCTJPeJ1I) | TAB ALT BASS COVER | ✅ Linkin Park — Figure 09 |
 | 8 | [Lacrimas Profundere - My Release In Pain Guitar Cover (Tabs)](https://www.youtube.com/watch?v=IQpWlf2VUcQ) | TAB COVER | — |
 | 9 | [Remedy - Cannot Sleep Bass Cover (Tabs)](https://www.youtube.com/watch?v=w2F4RJor_ls) | TAB BASS COVER | — |
 | 10 | [Every 2000s kid knows this feeling](https://www.youtube.com/watch?v=BjQ5zS3w2bM) |  | — |
@@ -72,10 +72,10 @@
 | 64 | [Marilyn Manson - As Sick As The Secrets Within Bass Cover (Tabs)](https://www.youtube.com/watch?v=c463Ra6JQq8) | TAB METAL BASS COVER | — |
 | 65 | [Darkseed - Forever Darkness Bass Cover (Tabs)](https://www.youtube.com/watch?v=pgNepMKs778) | TAB BASS COVER | — |
 | 66 | [DARK TRANQUILLITY - Forward Momentum Bass Cover (Tabs)](https://www.youtube.com/watch?v=nwFxEgekoiI) | TAB BASS COVER | — |
-| 67 | [Linkin Park - Two Faced Bass Cover (Tabs)](https://www.youtube.com/watch?v=wzHTL695OU4) | TAB ALT BASS COVER | — |
+| 67 | [Linkin Park - Two Faced Bass Cover (Tabs)](https://www.youtube.com/watch?v=wzHTL695OU4) | TAB ALT BASS COVER | ✅ Linkin Park — Two Faced |
 | 68 | [1914 - FN .380 Bass Cover (Tabs)](https://www.youtube.com/watch?v=GAWLFobaloA) | TAB BASS COVER | — |
 | 69 | [Draconian - Heavy Lies the Crown Bass Cover (Tabs)](https://www.youtube.com/watch?v=ZyToPVY0Ryo) | TAB BASS COVER | — |
-| 70 | [Linkin Park - Heavy Is the Crown Bass Cover (Tabs)](https://www.youtube.com/watch?v=iBI_IOa7xCc) | TAB ALT BASS COVER | — |
+| 70 | [Linkin Park - Heavy Is the Crown Bass Cover (Tabs)](https://www.youtube.com/watch?v=iBI_IOa7xCc) | TAB ALT BASS COVER | ✅ Linkin Park — Heavy Is The Crown |
 | 71 | [Unholy Death](https://www.youtube.com/watch?v=Q0KKL4CGX4U) |  | — |
 | 72 | [Linkin Park - The Emptiness Machine Bass Cover (Tabs)](https://www.youtube.com/watch?v=lrAY12Kzz4U) | TAB ALT BASS COVER | — |
 | 73 | [The Gates - Alone Bass Cover (Tabs)](https://www.youtube.com/watch?v=M0IPWiRno_c) | TAB BASS COVER | — |
@@ -194,7 +194,7 @@
 | 186 | [Eluveitie - Omnos Bass Cover (Tabs)](https://www.youtube.com/watch?v=C6SZZUuqb3w) | TAB BASS COVER | — |
 | 187 | [Агата Кристи - Как на войне Bass Cover (Tabs)](https://www.youtube.com/watch?v=iUdI15l20dc) | TAB BASS COVER | — |
 | 188 | [Slipknot - Spit It Out Bass Cover (Tabs)](https://www.youtube.com/watch?v=FhvdGwDx9Tc) | TAB METAL BASS COVER | — |
-| 189 | [Linkin Park - One Step Closer Bass Cover (Tabs)](https://www.youtube.com/watch?v=fAWRbRkfY8g) | TAB ALT BASS COVER | — |
+| 189 | [Linkin Park - One Step Closer Bass Cover (Tabs)](https://www.youtube.com/watch?v=fAWRbRkfY8g) | TAB ALT BASS COVER | ✅ Linkin Park — One Step Closer |
 | 190 | [Adema - Close Friends Bass Cover (Tabs)](https://www.youtube.com/watch?v=MJ4ajaRauwI) | TAB BASS COVER | — |
 | 191 | [Ploho - Прости Bass Cover (Tabs)](https://www.youtube.com/watch?v=lYu5PlMJxWU) | TAB BASS COVER | — |
 | 192 | [The Rasmus - Jezebel Bass Cover (Tabs)](https://www.youtube.com/watch?v=3fJ9K8wK6MQ) | TAB BASS COVER | — |
@@ -230,7 +230,7 @@
 | 222 | [While She Sleeps - Silence Speaks Bass Cover (Tabs)](https://www.youtube.com/watch?v=ldn5MN3QWq8) | TAB BASS COVER | — |
 | 223 | [For My Pain... - Autumn Harmony Bass Cover (Tabs)](https://www.youtube.com/watch?v=9QvadMJXXtM) | TAB BASS COVER | — |
 | 224 | [Mudvayne - Happy? Bass Cover (Tabs)](https://www.youtube.com/watch?v=f7wClZc_Gl4) | TAB BASS COVER | — |
-| 225 | [Linkin Park - Given Up Bass Cover (Tabs)](https://www.youtube.com/watch?v=B_WZene0s2w) | TAB ALT BASS COVER | — |
+| 225 | [Linkin Park - Given Up Bass Cover (Tabs)](https://www.youtube.com/watch?v=B_WZene0s2w) | TAB ALT BASS COVER | ✅ Linkin Park — Given Up |
 | 226 | [Darkseed - Where Will I Go Bass Cover (Tabs)](https://www.youtube.com/watch?v=onn7tQuVqnc) | TAB BASS COVER | — |
 | 227 | [Eluveitie - The Essence of the Ashes Bass Cover (Tabs)](https://www.youtube.com/watch?v=hwdTFsH-CZ0) | TAB BASS COVER | — |
 | 228 | [Disturbed - Another Way To Die Bass Cover (Tabs)](https://www.youtube.com/watch?v=2uLWzKqXHvo) | TAB METAL BASS COVER | — |
@@ -268,7 +268,7 @@
 | 260 | [КИНО - Пачка сигарет Bass Cover (Tabs)](https://www.youtube.com/watch?v=6yDtgNVsJfE) | TAB BASS COVER | — |
 | 261 | [LACUNA COIL - Heaven's A Lie Bass Cover (Tabs)](https://www.youtube.com/watch?v=R5dqyHsxtz4) | TAB BASS COVER | — |
 | 262 | [Bloodhound Gang - Altogether Ooky Bass Cover (Tabs)](https://www.youtube.com/watch?v=luYMXmVP9bk) | TAB BASS COVER | — |
-| 263 | [Linkin Park - Papercut Bass Cover (Tabs)](https://www.youtube.com/watch?v=Vm5PJNMNRrs) | TAB ALT BASS COVER | — |
+| 263 | [Linkin Park - Papercut Bass Cover (Tabs)](https://www.youtube.com/watch?v=Vm5PJNMNRrs) | TAB ALT BASS COVER | ✅ Linkin Park — Papercut |
 | 264 | [Bon Jovi - It's My Life Bass Cover (Tabs)](https://www.youtube.com/watch?v=RKt4fJaJxBc) | TAB METAL CLASSIC BASS COVER | — |
 | 265 | [Staind - Mudshovel Bass Cover (Tabs)](https://www.youtube.com/watch?v=GHz28h-RfoE) | TAB BASS COVER | — |
 | 266 | [HIM - Wings of A Butterfly Bass Cover (Tabs)](https://www.youtube.com/watch?v=sdzkx_8RiiI) | TAB METAL BASS COVER | — |
@@ -344,10 +344,10 @@
 | 336 | [Five Finger Death Punch - Wrong Side Of Heaven Bass Cover (Tabs)](https://www.youtube.com/watch?v=KUQ2g1TSgkY) | TAB BASS COVER | — |
 | 337 | [The 69 Eyes - Lost Boys Bass Cover (Tabs)](https://www.youtube.com/watch?v=sa6CYlzlEI0) | TAB BASS COVER | — |
 | 338 | [Korn - Blind Bass Cover (Tabs)](https://www.youtube.com/watch?v=Sn8KumshzfU) | TAB METAL BASS COVER | — |
-| 339 | [Linkin Park - Hit The Floor Bass Cover (Tabs)](https://www.youtube.com/watch?v=0E5O5UgpzrE) | TAB ALT BASS COVER | — |
+| 339 | [Linkin Park - Hit The Floor Bass Cover (Tabs)](https://www.youtube.com/watch?v=0E5O5UgpzrE) | TAB ALT BASS COVER | ✅ Linkin Park — Hit The Floor |
 | 340 | [System of a down - Toxicity Bass Cover (Tabs)](https://www.youtube.com/watch?v=H_6uMG8ztWk) | TAB METAL BASS COVER | — |
-| 341 | [Linkin Park - New Divide Bass Cover (Tabs)](https://www.youtube.com/watch?v=y1-UZrzd3YI) | TAB ALT BASS COVER | — |
-| 342 | [Linkin Park - Bleed It Out Bass Cover (Tabs)](https://www.youtube.com/watch?v=v6cyP81azRA) | TAB ALT BASS COVER | — |
+| 341 | [Linkin Park - New Divide Bass Cover (Tabs)](https://www.youtube.com/watch?v=y1-UZrzd3YI) | TAB ALT BASS COVER | ✅ Linkin Park — New Divide |
+| 342 | [Linkin Park - Bleed It Out Bass Cover (Tabs)](https://www.youtube.com/watch?v=v6cyP81azRA) | TAB ALT BASS COVER | ✅ Linkin Park — Bleed It Out |
 | 343 | [Nirvana - Frances Farmer Will Have Her Revenge On Seattle Bass Cover (Tabs)](https://www.youtube.com/watch?v=7Ig7t7KVnHs) | TAB GRUNGE ALT BASS COVER | — |
 | 344 | [Static-X - The Only Bass Cover (Tabs)](https://www.youtube.com/watch?v=h_pnkpSyeFQ) | TAB BASS COVER | — |
 | 345 | [Bloodhound Gang - The Ballad Of Chasey Lain Bass Cover (Tabs)](https://www.youtube.com/watch?v=v0YLRWHRbG0) | TAB BASS COVER | — |
@@ -357,7 +357,7 @@
 | 349 | [Marilyn Manson - This Is The New Shit Bass Cover (Tabs)](https://www.youtube.com/watch?v=NHbJb1Amhpg) | TAB METAL BASS COVER | — |
 | 350 | [Shinedown - DEVIL Bass Cover (Tabs)](https://www.youtube.com/watch?v=-xIbR9kAkP8) | TAB BASS COVER | — |
 | 351 | [Black Veil Brides - In The End Bass Cover (Tabs)](https://www.youtube.com/watch?v=OX2N4Gce8iA) | TAB BASS COVER | — |
-| 352 | [Linkin Park - Lying From You Bass Cover (Tabs)](https://www.youtube.com/watch?v=Xt_5Z9xaN5w) | TAB ALT BASS COVER | — |
+| 352 | [Linkin Park - Lying From You Bass Cover (Tabs)](https://www.youtube.com/watch?v=Xt_5Z9xaN5w) | TAB ALT BASS COVER | ✅ Linkin Park — Lying From You |
 | 353 | [Nirvana - Lithium Bass Cover (Tabs)](https://www.youtube.com/watch?v=-Ojs5h4w1Q0) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — Lithium |
 | 354 | [Rise Against - Satellite Bass Cover (Tabs)](https://www.youtube.com/watch?v=ktKb5Eqdo-I) | TAB BASS COVER | — |
 | 355 | [Nirvana - Breed Bass Cover (Tabs)](https://www.youtube.com/watch?v=dWim9V7ETAM) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — Breed |
@@ -383,7 +383,7 @@
 | 375 | [Slipknot - Unsainted Bass Cover (Tabs)](https://www.youtube.com/watch?v=63goTK5bUGU) | TAB METAL BASS COVER | — |
 | 376 | [ONLAP - The Awakening Bass Cover (Tabs)](https://www.youtube.com/watch?v=gEXj96DXreA) | TAB BASS COVER | — |
 | 377 | [LACRIMAS PROFUNDERE - My Release In Pain Bass Cover (Tabs)](https://www.youtube.com/watch?v=9Ta_MapnSSY) | TAB BASS COVER | — |
-| 378 | [Linkin Park - Forgotten Bass Cover (Tabs)](https://www.youtube.com/watch?v=EBpbfjF6VHk) | TAB ALT BASS COVER | — |
+| 378 | [Linkin Park - Forgotten Bass Cover (Tabs)](https://www.youtube.com/watch?v=EBpbfjF6VHk) | TAB ALT BASS COVER | ✅ Linkin Park — Forgotten |
 | 379 | [Muse - Undisclosed Desires Bass Cover (Tabs)](https://www.youtube.com/watch?v=7NDWXBXSaRQ) | TAB ALT BASS COVER | — |
 | 380 | [Korn - Falling Away From Me Bass Cover (Tabs)](https://www.youtube.com/watch?v=Kn3xYxE1n-U) | TAB METAL BASS COVER | — |
 | 381 | [LACUNA COIL - Spellbound Bass Cover (Tabs)](https://www.youtube.com/watch?v=b8mVXThbz7w) | TAB BASS COVER | — |
@@ -396,7 +396,7 @@
 | 388 | [Marilyn Manson - Deep Six Bass Cover (Tabs)](https://www.youtube.com/watch?v=yHOwD9RyPoE) | TAB METAL BASS COVER | — |
 | 389 | [Marilyn Manson - Wrapped In Plastic Bass Cover (Tabs)](https://www.youtube.com/watch?v=mcNKPfLTVIs) | TAB METAL BASS COVER | — |
 | 390 | [New Politics - Yeah Yeah Yeah Bass Cover (Tabs)](https://www.youtube.com/watch?v=8B3DtVD4he8) | TAB BASS COVER | — |
-| 391 | [Linkin Park - A Place For My Head Bass Cover (Tabs)](https://www.youtube.com/watch?v=Pj4tBMIy0bU) | TAB ALT BASS COVER | — |
+| 391 | [Linkin Park - A Place For My Head Bass Cover (Tabs)](https://www.youtube.com/watch?v=Pj4tBMIy0bU) | TAB ALT BASS COVER | ✅ Linkin Park — A Place For My Head |
 | 392 | [Linkin Park - Valentine's Day Bass Cover (Tabs)](https://www.youtube.com/watch?v=Z_vK42a-OcY) | TAB ALT BASS COVER | — |
 | 393 | [Three Days Grace - Riot Bass Cover (Tabs)](https://www.youtube.com/watch?v=ByaVOlfTpUY) | TAB BASS COVER | — |
 | 394 | [Three Days Grace - Drown Bass Cover (Tabs)](https://www.youtube.com/watch?v=sXPvqJqOlOg) | TAB BASS COVER | — |
@@ -414,7 +414,7 @@
 | 406 | [blink-182 - Down Bass Cover (Tabs)](https://www.youtube.com/watch?v=jEg_qA8YgGk) | TAB ALT BASS COVER | — |
 | 407 | [Trivium - Built To Fall Bass Cover (Tabs)](https://www.youtube.com/watch?v=Vs2VEH5ApxU) | TAB BASS COVER | — |
 | 408 | [HIM - When Love And Death Embrace Bass Cover (Tabs)](https://www.youtube.com/watch?v=emKSR8PZaoI) | TAB METAL BASS COVER | — |
-| 409 | [Linkin Park - Don't Stay Bass Cover (Tabs)](https://www.youtube.com/watch?v=NRmS1yyE1rE) | TAB ALT BASS COVER | — |
+| 409 | [Linkin Park - Don't Stay Bass Cover (Tabs)](https://www.youtube.com/watch?v=NRmS1yyE1rE) | TAB ALT BASS COVER | ✅ Linkin Park — Don't Stay |
 | 410 | [The Killers - Mr. Brightside Bass Cover (Tabs)](https://www.youtube.com/watch?v=AyAuarbfHog) | TAB ALT BASS COVER | — |
 | 411 | [The Cranberries - Linger Bass Cover (Tabs)](https://www.youtube.com/watch?v=nJLS4YINbNI) | TAB ALT BASS COVER | ✅ The Cranberries — Linger |
 | 412 | [SLAYER - I Hate You Bass Cover (Tabs)](https://www.youtube.com/watch?v=Vje-KLl_tek) | TAB METAL BASS COVER | — |
@@ -442,7 +442,7 @@
 | 434 | [Misfits - Helena Bass Cover (Tabs)](https://www.youtube.com/watch?v=d-ALLI60GDg) | TAB PUNK BASS COVER | — |
 | 435 | [Linkin Park - What I've Done Bass Cover (Tabs)](https://www.youtube.com/watch?v=OCyTouVsJU8) | TAB ALT BASS COVER | — |
 | 436 | [Slipknot - Snuff Bass Cover (Tabs)](https://www.youtube.com/watch?v=XszhFSEU8NU) | TAB METAL BASS COVER | ✅ Slipknot — Snuff |
-| 437 | [Linkin Park - Faint Bass Cover (Tabs)](https://www.youtube.com/watch?v=QynF61Ee7fk) | TAB ALT BASS COVER | — |
+| 437 | [Linkin Park - Faint Bass Cover (Tabs)](https://www.youtube.com/watch?v=QynF61Ee7fk) | TAB ALT BASS COVER | ✅ Linkin Park — Faint |
 | 438 | [Seether - Fine Again Bass Cover (Tabs)](https://www.youtube.com/watch?v=ZVK9wPcA-ic) | TAB BASS COVER | — |
 | 439 | [Chevelle - Closure Bass Cover (Tabs)](https://www.youtube.com/watch?v=CwE2ZpzQLNU) | TAB METAL BASS COVER | — |
 | 440 | [Linkin Park - Numb Bass Cover (Tabs)](https://www.youtube.com/watch?v=niijKeQ12Vg) | TAB ALT BASS COVER | ✅ Linkin Park — Numb |

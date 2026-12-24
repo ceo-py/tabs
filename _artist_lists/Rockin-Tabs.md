@@ -17,7 +17,7 @@
 | 11 | System of a Down | 4 | — |
 | 12 | Audioslave | 4 | — |
 | 13 | White Stripes | 3 | — |
-| 14 | Linkin Park | 3 | — |
+| 14 | Linkin Park | 3 | ✅ 3 |
 | 15 | True Believers | 3 | — |
 | 16 | Freakin' Out | 2 | — |
 | 17 | Miracle Man | 2 | — |

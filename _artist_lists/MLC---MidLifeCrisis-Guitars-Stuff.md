@@ -37,5 +37,5 @@
 | 31 | Yellowcard | 1 | — |
 | 32 | Marilyn Manson | 1 | — |
 | 33 | Deftones | 1 | — |
-| 34 | Linkin Park | 1 | — |
+| 34 | Linkin Park | 1 | ✅ 1 |
 | 35 | yes | 1 | — |

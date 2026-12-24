@@ -22,7 +22,7 @@
 | 16 | System Of A Down | 4 | — |
 | 17 | Billy Talent | 4 | — |
 | 18 | Children Of Bodom | 4 | — |
-| 19 | Linkin Park | 4 | — |
+| 19 | Linkin Park | 4 | ✅ 4 |
 | 20 | Killers | 4 | — |
 | 21 | Queen | 4 | — |
 | 22 | South Park | 4 | — |

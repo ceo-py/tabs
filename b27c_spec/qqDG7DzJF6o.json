@@ -1,0 +1,29 @@
+{
+ "title": "BREAKING THE HABIT",
+ "subtitle": "Linkin Park  ·  Tabs  ·  Dotti Brothers",
+ "source": "Dotti Brothers",
+ "tag": "Tabs",
+ "out": "out_gz/Linkin-Park-Breaking-The-Habit.png",
+ "panels": [
+  {
+   "label": "TAB  ·  Eb Bb Gb Db Ab Db",
+   "t": 30,
+   "bbox": [0, 856, 1568, 216],
+   "png": "frames/b27c_qqDG7DzJF6o/p_a.png"
+  },
+  {
+   "label": "TAB  ·  Eb Bb Gb Db Ab Db  ·  CONTINUED",
+   "t": 117,
+   "bbox": [0, 856, 1568, 216],
+   "png": "frames/b27c_qqDG7DzJF6o/p_b.png"
+  },
+  {
+   "label": "TAB  ·  Eb Bb Gb Db Ab Db  ·  CONTINUED",
+   "t": 145,
+   "bbox": [0, 856, 1568, 216],
+   "png": "frames/b27c_qqDG7DzJF6o/p_c.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a 6-line TAB strip in Eb Bb Gb Db Ab Db tuning with fret numbers and muted-note x marks - panel 1 shows Db 10 10 10 x 13 then 10 10 10 x 11, panel 2 shows Gb 8 8 10 then 8 8 10 over Ab 8 x then 8 x and panel 3 shows the same Gb and Ab figures later in the video - no letter chord names and no strumming diagram",
+ "diagram": "DIAGRAM"
+}

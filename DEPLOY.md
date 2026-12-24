@@ -14,8 +14,8 @@
 │   ├── chords.js
 │   ├── data/songs.json
 │   ├── data/chord_shapes.json
-│   ├── cards/*.webp   (72)
-│   └── thumbs/*.webp  (72)
+│   ├── cards/*.webp   (517)
+│   └── thumbs/*.webp  (517)
 ├── tabs-repo/         ← git clone на github.com/ceo-py/tabs.git
 ├── tabs-deploy.sh     ← скриптът, който дърпа репото и синхронизира site/ -> tabs/
 └── deploy.log         ← логът му
@@ -65,9 +65,9 @@ curl -sI https://tabs.ceo-py.eu/ | head -3
 
 ```powershell
 py -3.14 build_dist.py     # import_cards -> site_build -> dist/tabs90-site.zip
-git add -A
-git commit -m "new cards"
-git push
+git -C <repo> add -- <явни пътища>   # никога git add -A
+git -C <repo> commit -m "new cards"
+git -C <repo> push
 ```
 
 VPS-ът го вижда до 5 минути (cron) и обновява `~/production/tabs`.
@@ -94,7 +94,7 @@ ssh user@vps 'unzip -o /tmp/tabs90-site.zip -d /home/ceo/production/tabs'
 
 | файл | какво е |
 |---|---|
-| `chord_shapes.json` | речникът с формите на 87 акорда (6 струни, лад по струна) |
+| `chord_shapes.json` | речникът с формите на 269 акорда (6 струни, лад по струна) |
 | `chords.json` | акордите на всяка карта, извадени от `note` полетата на спецификациите |
 | `chords_manual.json` | ръчно прочетени акорди за картите, чиито note-и не са в скриптовете |
 | `chords_diagram_p1..p4.json` | класификация на всяка карта: `DIAGRAM` / `LETTERS` / `NONE` |

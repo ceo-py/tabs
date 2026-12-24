@@ -13,7 +13,7 @@
 | 7 | Bruno Mars | 12 | ✅ 2 |
 | 8 | Oasis | 11 | ✅ 11 |
 | 9 | K-ON! | 10 | — |
-| 10 | Linkin Park | 9 | ✅ 3 |
+| 10 | Linkin Park | 9 | ✅ 7 |
 | 11 | Nirvana | 8 | ✅ 8 |
 | 12 | Måneskin | 8 | — |
 | 13 | Vacations | 8 | — |

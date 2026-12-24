@@ -9,7 +9,7 @@
 | 3 | Red Hot Chili Peppers | 7 | ✅ 6 |
 | 4 | Beatles | 5 | — |
 | 5 | Queen | 5 | ✅ 5 |
-| 6 | Linkin Park | 4 | ✅ 3 |
+| 6 | Linkin Park | 4 | ✅ 4 |
 | 7 | My Chemical Romance | 4 | — |
 | 8 | Foo Fighters | 3 | ✅ 3 |
 | 9 | Lit | 3 | ✅ 2 |

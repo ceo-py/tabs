@@ -1,0 +1,29 @@
+{
+ "title": "PUSHING ME AWAY",
+ "subtitle": "Linkin Park  ·  Tabs  ·  Dotti Brothers",
+ "source": "Dotti Brothers",
+ "tag": "Tabs",
+ "out": "out_gz/Linkin-Park-Pushing-Me-Away.png",
+ "panels": [
+  {
+   "label": "TAB  ·  eb Bb Gb Db Ab Db",
+   "t": 10,
+   "bbox": [0, 856, 1568, 206],
+   "png": "frames/b27c_4C4SgJacZ-M/p_a.png"
+  },
+  {
+   "label": "TAB  ·  eb Bb Gb Db Ab Db  ·  CONTINUED",
+   "t": 16,
+   "bbox": [0, 856, 1568, 206],
+   "png": "frames/b27c_4C4SgJacZ-M/p_b.png"
+  },
+  {
+   "label": "TAB  ·  eb Bb Gb Db Ab Db  ·  CONTINUED",
+   "t": 170,
+   "bbox": [0, 856, 1568, 206],
+   "png": "frames/b27c_4C4SgJacZ-M/p_c.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a 6-line TAB strip in eb Bb Gb Db Ab Db tuning with fret numbers and bracketed ghost notes - panel 1 shows Bb (12) and (7), Gb (7) and (12), Db (7) and (7) and Ab (7), panel 2 shows Db Ab Db 2 2 2 2 2 2 2 2 then 10 10 10 10 10 and panel 3 shows Db Ab Db 5 5 5 5 5 5 5 5 then 7 7 7 9 9 9 0 0 - no letter chord names and no strumming diagram",
+ "diagram": "DIAGRAM"
+}

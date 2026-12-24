@@ -1,0 +1,29 @@
+{
+ "title": "FIGURE 09",
+ "subtitle": "Linkin Park  ·  Tabs  ·  Dotti Brothers",
+ "source": "Dotti Brothers",
+ "tag": "Tabs",
+ "out": "out_gz/Linkin-Park-Figure-09.png",
+ "panels": [
+  {
+   "label": "TAB  ·  eb Bb Gb Db Ab Db",
+   "t": 30,
+   "bbox": [0, 892, 1400, 176],
+   "png": "frames/b27a_h_OLsxqw-lA/p_a.png"
+  },
+  {
+   "label": "TAB  ·  eb Bb Gb Db Ab Db  ·  CONTINUED",
+   "t": 90,
+   "bbox": [0, 892, 1400, 176],
+   "png": "frames/b27a_h_OLsxqw-lA/p_b.png"
+  },
+  {
+   "label": "TAB  ·  eb Bb Gb Db Ab Db  ·  CONTINUED",
+   "t": 140,
+   "bbox": [0, 892, 1400, 176],
+   "png": "frames/b27a_h_OLsxqw-lA/p_c.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a scrolling 6-line TAB strip in eb Bb Gb Db Ab Db tuning with fret numbers, bracketed ghost notes (5) and a 4* bend mark - panel 1 shows Db/Ab/Db 0 and 1-1-1-1 with (5) notes, panel 2 a 0-5-0-5 figure and panel 3 a 1-0 figure with x ghost notes and a 4* bend - no letter chord names and no strumming diagram",
+ "diagram": "DIAGRAM"
+}

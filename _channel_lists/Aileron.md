@@ -24,7 +24,7 @@
 | 16 | [Linkin Park - Up From The Bottom \| Guitar Cover with Guitar Tabs](https://www.youtube.com/watch?v=V2qtjlsCqn8) | TAB ALT COVER | — |
 | 17 | [Architects - When We Were Young \| Guitar Cover with Guitar Tabs](https://www.youtube.com/watch?v=fxqq8wZCNWM) | TAB COVER | — |
 | 18 | [Killswitch Engage - Collusion \| Guitar Cover with Guitar Tabs](https://www.youtube.com/watch?v=Opy2jXNkbd8) | TAB COVER | — |
-| 19 | [Linkin Park - Given Up \| Guitar Cover with Guitar Tabs](https://www.youtube.com/watch?v=u5CUV9Gd2eQ) | TAB ALT COVER | — |
+| 19 | [Linkin Park - Given Up \| Guitar Cover with Guitar Tabs](https://www.youtube.com/watch?v=u5CUV9Gd2eQ) | TAB ALT COVER | ✅ Linkin Park — Given Up |
 | 20 | [Papa Roach - Even If It Kills Me \| Guitar Cover with Guitar Tabs](https://www.youtube.com/watch?v=ZP_7hYgCUlc) | TAB COVER | — |
 | 21 | [Muse - Plug In Baby \| Guitar Cover with Guitar Tabs](https://www.youtube.com/watch?v=fhBx-9kgPfs) | TAB ALT COVER | — |
 | 22 | [Turnstile - Blackout \| Guitar Cover with Guitar Tabs](https://www.youtube.com/watch?v=zSLRwUM8-Rc) | TAB COVER | — |
@@ -33,7 +33,7 @@
 | 25 | [Linkin Park - Good Things Go \| Guitar Cover with Guitar Tabs](https://www.youtube.com/watch?v=fU8-LzzMUeI) | TAB ALT COVER | — |
 | 26 | [Three Days Grace - Mayday \| Guitar Cover with Guitar Tabs](https://www.youtube.com/watch?v=GleVkh1Eh0s) | TAB COVER | — |
 | 27 | [Linkin Park - IGYEIH \| Guitar Cover with Guitar Tabs](https://www.youtube.com/watch?v=MHM3j3cBlVc) | TAB ALT COVER | — |
-| 28 | [Linkin Park - Two Faced \| Guitar Cover with Guitar Tabs](https://www.youtube.com/watch?v=7knaBviWBaQ) | TAB ALT COVER | — |
+| 28 | [Linkin Park - Two Faced \| Guitar Cover with Guitar Tabs](https://www.youtube.com/watch?v=7knaBviWBaQ) | TAB ALT COVER | ✅ Linkin Park — Two Faced |
 | 29 | [Sleep Theory - Fallout \| Guitar Cover with Guitar Tabs](https://www.youtube.com/watch?v=f3udz4_hW38) | TAB COVER | — |
 | 30 | [Outta My Head - Sueco \| Guitar Cover with Guitar Tabs](https://www.youtube.com/watch?v=s10djl6ca-c) | TAB COVER | — |
 | 31 | [ROSÉ & Bruno Mars - APT. \| Guitar Cover Rock Version](https://www.youtube.com/watch?v=1PoyOP1gK4Q) | POP COVER | — |
@@ -45,5 +45,5 @@
 | 37 | [Green Day - One Eyed Bastard \| Guitar Cover (Guitar Tabs)](https://www.youtube.com/watch?v=PKRkgILl_xg) | TAB PUNK COVER | — |
 | 38 | [Mike Shinoda - Already Over - Guitar Cover + Tabs + Lyric](https://www.youtube.com/watch?v=4_4qeMexvRA) | TAB COVER | — |
 | 39 | [Green Day - Dilemma ( Guitar Cover + Tabs + Lyric)](https://www.youtube.com/watch?v=qINm9fD3llE) | TAB PUNK COVER | ✅ Green Day — Dilemma |
-| 40 | [Linkin Park - Heavy Is The Crown Guitar Cover (Tabs) Standard Tuning](https://www.youtube.com/watch?v=dKaPucozOkw) | TAB ALT COVER | — |
+| 40 | [Linkin Park - Heavy Is The Crown Guitar Cover (Tabs) Standard Tuning](https://www.youtube.com/watch?v=dKaPucozOkw) | TAB ALT COVER | ✅ Linkin Park — Heavy Is The Crown |
 | 41 | [Linkin Park - The Emptiness Machine (Guitar Cover + Tabs + Lyric)](https://www.youtube.com/watch?v=ikn2_LPHvr0) | TAB ALT COVER | — |

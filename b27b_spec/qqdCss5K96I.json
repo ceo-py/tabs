@@ -1,0 +1,29 @@
+{
+ "title": "POINTS OF AUTHORITY",
+ "subtitle": "Linkin Park  ·  Tabs  ·  Dotti Brothers",
+ "source": "Dotti Brothers",
+ "tag": "Tabs",
+ "out": "out_gz/Linkin-Park-Points-Of-Authority.png",
+ "panels": [
+  {
+   "label": "TAB  ·  Eb Bb Gb Db Ab Db",
+   "t": 40,
+   "bbox": [0, 882, 1920, 198],
+   "png": "frames/b27b_qqdCss5K96I/p_a.png"
+  },
+  {
+   "label": "TAB  ·  Eb Bb Gb Db Ab Db  ·  CONTINUED",
+   "t": 120,
+   "bbox": [0, 882, 1920, 198],
+   "png": "frames/b27b_qqdCss5K96I/p_b.png"
+  },
+  {
+   "label": "TAB  ·  Eb Bb Gb Db Ab Db  ·  END",
+   "t": 160,
+   "bbox": [0, 882, 1920, 198],
+   "png": "frames/b27b_qqdCss5K96I/p_c.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: tuning column Eb Bb Gb Db Ab Db, TAB frets 2 (2)(3)(3) 0 2 0 3 on the Db Ab Db strings, later 5 3 2",
+ "diagram": "DIAGRAM"
+}

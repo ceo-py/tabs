@@ -1,0 +1,29 @@
+{
+ "title": "WITH YOU",
+ "subtitle": "Linkin Park  ·  Tabs  ·  Dotti Brothers",
+ "source": "Dotti Brothers",
+ "tag": "Tabs",
+ "out": "out_gz/Linkin-Park-With-You.png",
+ "panels": [
+  {
+   "label": "TAB  ·  b G D A E B",
+   "t": 20,
+   "bbox": [0, 884, 1920, 196],
+   "png": "frames/b27b__mrxb0eYUgE/p_a.png"
+  },
+  {
+   "label": "TAB  ·  b G D A E B  ·  CONTINUED",
+   "t": 100,
+   "bbox": [0, 884, 1920, 196],
+   "png": "frames/b27b__mrxb0eYUgE/p_b.png"
+  },
+  {
+   "label": "TAB  ·  b G D A E B  ·  END",
+   "t": 140,
+   "bbox": [0, 884, 1920, 196],
+   "png": "frames/b27b__mrxb0eYUgE/p_c.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: tuning column b G D A E B, TAB frets 2 3 0 on the A E B strings, later bracketed 5 7 12 and 0 2 5 3",
+ "diagram": "DIAGRAM"
+}

@@ -25,7 +25,7 @@
 | 19 | PARKWAY DRIVE – SACRED | 1 | — |
 | 20 | GHOST | 1 | — |
 | 21 | Architects – Brain Dead | 1 | — |
-| 22 | Linkin Park | 1 | — |
+| 22 | Linkin Park | 1 | ✅ 1 |
 | 23 | mgk, Jelly Roll – | 1 | — |
 | 24 | Trivium | 1 | — |
 | 25 | SUM 41 | 1 | — |

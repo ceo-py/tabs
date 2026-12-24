@@ -52,7 +52,7 @@
 | 44 | [Deftones - My Own Summer (Guitar Cover + TABS)](https://www.youtube.com/watch?v=SaUUOOKwpN8) | TAB METAL COVER | — |
 | 45 | [blink-182 - Dance With Me (Guitar Cover + TABS)](https://www.youtube.com/watch?v=EcmGEAXQl7c) | TAB ALT COVER | — |
 | 46 | [The Offspring - The Kids Aren't Alright (Guitar Cover + TABS)](https://www.youtube.com/watch?v=K4FLUGSMIQQ) | TAB PUNK COVER | — |
-| 47 | [Linkin Park - Faint (Guitar Cover + TABS)](https://www.youtube.com/watch?v=CW_m38lXekQ) | TAB ALT COVER | — |
+| 47 | [Linkin Park - Faint (Guitar Cover + TABS)](https://www.youtube.com/watch?v=CW_m38lXekQ) | TAB ALT COVER | ✅ Linkin Park — Faint |
 | 48 | [Green Day - Still Breathing (Guitar Cover + TABS)](https://www.youtube.com/watch?v=hI_rgX5_-sc) | TAB PUNK COVER | ✅ Green Day — Still Breathing |
 | 49 | [Sum 41 - The Hell Song (Guitar Cover + TABS)](https://www.youtube.com/watch?v=zgQKeyECrJE) | TAB ALT COVER | — |
 | 50 | [Guano Apes - Open Your Eyes (Guitar Cover + TABS)](https://www.youtube.com/watch?v=Bm2yWFe1srM) | TAB COVER | — |

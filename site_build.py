@@ -225,6 +225,9 @@ def main():
         'Yuuki Tsujimura': 'https://www.youtube.com/channel/UCqAkm0llwy0WTtOhbZcpaRA',
         'Rockin Tabs': 'https://www.youtube.com/channel/UCWPEi8ikVnAIu9h2XF8YrrA',
         'DadRock TABS': 'https://www.youtube.com/@DadRockYTOfficial',
+        # batch 25 - the Linkin Park top 25 comes from 4 source channels
+        'Nik Nocturnal': 'https://www.youtube.com/channel/UCLhcQ0bBZTLipRJ7D42Riow',
+        'Marcus Andersen': 'https://www.youtube.com/channel/UCYMXt_emX1zqa3Om1ClR-Dg',
     }
     used_channels = []
     for s in songs:

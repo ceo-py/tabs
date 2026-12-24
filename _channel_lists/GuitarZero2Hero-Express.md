@@ -655,7 +655,7 @@
 | 647 | [Shape Of You Guitar Cover Acoustic - Ed Sheeran + Onscreen Chords](https://www.youtube.com/watch?v=5i5xspr2Vkg) | POP COVER | — |
 | 648 | [Say You Won't Let Go Guitar Cover Acoustic - James Arthur + Onscreen Chords](https://www.youtube.com/watch?v=JJkeqa4MgNw) | COVER | — |
 | 649 | [Perfect Guitar Cover Acoustic - Ed Sheeran + Onscreen Chords + Solo](https://www.youtube.com/watch?v=zsRz8T6c9iI) | POP COVER | — |
-| 650 | [One More Light Guitar Cover Acoustic - Linkin Park + Onscreen Chords](https://www.youtube.com/watch?v=xykQ_CfEvEA) | ALT COVER | — |
+| 650 | [One More Light Guitar Cover Acoustic - Linkin Park + Onscreen Chords](https://www.youtube.com/watch?v=xykQ_CfEvEA) | ALT COVER | ✅ Linkin Park — One More Light |
 | 651 | [Million Reasons Guitar Cover Acoustic - Lady gaga + Onscreen Chords](https://www.youtube.com/watch?v=GuI42acLRfk) | COVER | — |
 | 652 | [Karma Police Guitar Cover Acoustic - Radiohead + Onscreen Chords](https://www.youtube.com/watch?v=DFsPxY5pgMw) | ALT COVER | — |
 | 653 | [I Fall Apart Guitar Cover Acoustic - Post Malone + Onscreen Chords](https://www.youtube.com/watch?v=tVSY0s3Gsbc) | COVER | — |

@@ -409,7 +409,7 @@
 | 401 | [Reasons Tierra Del Fuego Guitar Tab Lesson](https://www.youtube.com/watch?v=fhLssbupZ4I) | TAB COVER | — |
 | 402 | [Flat Tunings Rant](https://www.youtube.com/watch?v=c3X9exqh4uM) |  | — |
 | 403 | [The Cure Us Or Them Guitar Tab Lesson & Chords Tabs](https://www.youtube.com/watch?v=EdkI2765t8w) | TAB COVER | — |
-| 404 | [Linkin Park Figure 09 Guitar Tab Lesson & Chords Tabs](https://www.youtube.com/watch?v=BvsjSM9eXuw) | TAB ALT COVER | — |
+| 404 | [Linkin Park Figure 09 Guitar Tab Lesson & Chords Tabs](https://www.youtube.com/watch?v=BvsjSM9eXuw) | TAB ALT COVER | ✅ Linkin Park — Figure 09 |
 | 405 | [Fleshwater Linda Claire Guitar Tab Lesson & Tabs Cover](https://www.youtube.com/watch?v=70AvXdTV6t8) | TAB COVER | — |
 | 406 | [Deftones 7 Words Bass Guitar Tab Lesson / Tabs Cover](https://www.youtube.com/watch?v=oUr0g2K1_7Q) | TAB METAL BASS COVER | — |
 | 407 | [Trauma Ray Starve Bass Guitar Tab Lesson / Tabs Cover](https://www.youtube.com/watch?v=QpdqNemkwbk) | TAB BASS COVER | — |
@@ -1536,7 +1536,7 @@
 | 1528 | [Eiffel 65 Blue Guitar Chords Lesson & Tab Tutorial + Bass Tabs](https://www.youtube.com/watch?v=W5S1tbCY5-w) | TAB BASS COVER | — |
 | 1529 | [Queen & David Bowie Under Pressure Guitar Chords Lesson & Tab Tutorial also Ice Ice Baby Vanilla Ice](https://www.youtube.com/watch?v=oUWHNbzcwfg) | TAB CLASSIC COVER | — |
 | 1530 | [Patti Labelle Lady Marmalade Guitar Chords Lesson & Tab Also by Christina Aguilera Mýa Pink Lil Kim](https://www.youtube.com/watch?v=swsVRVkWjTA) | TAB COVER | — |
-| 1531 | [Linkin Park New Divide Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=FXZxzEdL7r0) | TAB ALT COVER | — |
+| 1531 | [Linkin Park New Divide Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=FXZxzEdL7r0) | TAB ALT COVER | ✅ Linkin Park — New Divide |
 | 1532 | [Spice Girls Wannabe Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=dMUzXHY4sRk) | TAB COVER | — |
 | 1533 | [Peter Gabriel Sledgehammer Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=07fi4OOwrC0) | TAB COVER | — |
 | 1534 | [Hot Chocolate You Sexy Thing Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=qK9AZd40k5Y) | TAB COVER | — |
@@ -1880,7 +1880,7 @@
 | 1872 | [Munsters Theme TV Intro Guitar Lesson with Chords and TAB Tutorial](https://www.youtube.com/watch?v=20QtChlfdUA) | TAB COVER | — |
 | 1873 | [Jane's Addiction Jane Says Guitar Lesson with Chords and TAB Tutorial](https://www.youtube.com/watch?v=hWossaL9NCA) | TAB COVER | — |
 | 1874 | [Steve Miller Band Keep On Rockin Me Guitar Lesson with Chords and TAB Tutorial](https://www.youtube.com/watch?v=ppoc9vGZYck) | TAB COVER | — |
-| 1875 | [Linkin Park One Step Closer Guitar Tab & Chords Lesson](https://www.youtube.com/watch?v=8MYXCf7mFCk) | TAB ALT COVER | — |
+| 1875 | [Linkin Park One Step Closer Guitar Tab & Chords Lesson](https://www.youtube.com/watch?v=8MYXCf7mFCk) | TAB ALT COVER | ✅ Linkin Park — One Step Closer |
 | 1876 | [Garbage Stupid Girl Guitar Lesson with Chords and TAB Tutorial](https://www.youtube.com/watch?v=nR0dbBK4xz0) | TAB GRUNGE COVER | — |
 | 1877 | [Secret Agent Man by Johnny Rivers Guitar Lesson with Chords and TAB Tutorial](https://www.youtube.com/watch?v=cNsSV-R9UGE) | TAB COVER | — |
 | 1878 | [Led Zeppelin Babe I'm Gonna Leave You Guitar Tab & Guitar Chords with Guitar Lesson](https://www.youtube.com/watch?v=BuXcYUTQaOA) | TAB METAL COVER | — |
