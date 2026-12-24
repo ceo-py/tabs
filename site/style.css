@@ -187,6 +187,27 @@ main{padding:var(--pad) var(--pad) 0}
 }
 /* a picked letter turns the grid into a stack of artist groups */
 .grid.is-groups{display:block}
+/* ... or into a list of artist names to drill into */
+.grid.is-list{
+  display:flex; flex-direction:column; gap:.4rem;
+  max-width:640px; margin:0 auto;
+}
+.artist{
+  display:flex; align-items:baseline; gap:.7rem; width:100%;
+  padding:.6rem .85rem; cursor:pointer; text-align:left;
+  background:rgba(16,16,24,.75); color:inherit;
+  border:2px solid rgba(0,229,255,.16); border-radius:var(--radius);
+  transition:.16s;
+}
+.artist:hover{border-color:var(--pink); background:rgba(255,47,176,.08); transform:translateX(4px)}
+.artist__n{font-family:var(--display); font-size:.85rem; letter-spacing:.05em; color:var(--cyan)}
+.artist:hover .artist__n{color:var(--pink)}
+.artist__c{font-family:var(--mono); font-size:.55rem; letter-spacing:.1em; color:rgba(244,244,248,.38)}
+.artist__t{
+  margin-left:auto; white-space:nowrap;
+  font-family:var(--mono); font-size:.62rem; letter-spacing:.12em;
+  color:rgba(244,244,248,.62);
+}
 .grp{margin:0 0 1.7rem}
 .grp__t{
   display:flex; align-items:baseline; gap:.6rem; flex-wrap:wrap;
@@ -194,6 +215,11 @@ main{padding:var(--pad) var(--pad) 0}
   color:var(--cyan); margin:0 0 .75rem; padding-bottom:.35rem;
   border-bottom:2px solid rgba(0,229,255,.22);
 }
+.grp__back{
+  font-family:var(--display); font-size:.8rem; letter-spacing:.08em;
+  background:transparent; border:0; padding:0; cursor:pointer; color:var(--cyan);
+}
+.grp__back:hover{color:var(--pink)}
 .grp__n{font-family:var(--mono); font-size:.6rem; letter-spacing:.12em; color:rgba(244,244,248,.55)}
 @media(min-width:520px){ .grid{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))} }
 @media(min-width:900px){ .grid{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))} }

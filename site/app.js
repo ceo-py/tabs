@@ -17,6 +17,7 @@ const state = {
   view: [],
   q: '',
   letter: '',
+  artist: '',
   mode: 'artist',
 };
 
@@ -64,9 +65,10 @@ function renderStats(data) {
 
 /* ---------- filtering -------------------------------------------- */
 /* The catalog is browsed by first letter.  In ARTIST mode the letter picks the
-   artists (the result is grouped by artist, most tabs first); in SONG mode it
-   picks the song titles.  Counts on the letter buttons always match what the
-   other filters (search) leave behind. */
+   artists: the result is a list of artist names with their tab count, and
+   clicking a name lists that artist's tabs.  In SONG mode the letter picks the
+   song titles and the songs are listed straight away.  Counts on the letter
+   buttons always match what the other filters (search) leave behind. */
 const LETTERS = '#ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
 
 /* the bucket a song belongs to: "3 Doors Down" -> D, "(Don't Cry)" -> D,
@@ -93,9 +95,17 @@ function matches(s) {
 
 function apply() {
   const base = state.all.filter(matches);
-  state.view = state.letter
+  const byLetter = state.letter
     ? base.filter(s => letterOf(keyOf(s)) === state.letter)
     : base;
+  let view = byLetter;
+  if (state.artist) {
+    const mine = byLetter.filter(s => s.artist === state.artist);
+    /* the artist may be gone after a search change -> fall back to the list */
+    if (mine.length) view = mine;
+    else state.artist = '';
+  }
+  state.view = view;
   const n = state.view.length;
   const artists = new Set(state.view.map(s => s.artist)).size;
   $('#count').textContent = n + (n === 1 ? ' CARD' : ' CARDS') +
@@ -148,33 +158,60 @@ function cardHtml(s, i) {
     </article>`;
 }
 
-function paint() {
-  const grid = $('#grid');
-  if (!grid) return;
-  /* a letter turns the flat grid into artist groups, biggest first */
-  grid.classList.toggle('is-groups', !!state.letter);
-  if (!state.letter) {
-    grid.innerHTML = state.view.map((s, i) => cardHtml(s, i)).join('');
-    return;
-  }
-  const idx = new Map(state.view.map((s, i) => [s, i]));
+/* the artists of the current result, biggest tab count first */
+function artistGroups(songs) {
   const groups = new Map();
-  for (const s of state.view) {
+  for (const s of songs) {
     const k = s.artist || '—';
     if (!groups.has(k)) groups.set(k, []);
     groups.get(k).push(s);
   }
-  const list = [...groups.entries()]
+  return [...groups.entries()]
     .map(([name, songs]) => ({
       name,
       songs: songs.sort((a, b) => a.title.localeCompare(b.title)),
+      channel: songs[0].channel || '',
     }))
     .sort((a, b) => b.songs.length - a.songs.length || a.name.localeCompare(b.name));
+}
+
+function paint() {
+  const grid = $('#grid');
+  if (!grid) return;
+  /* three layouts: the song grid (no letter / SONG mode), the list of artist
+     names (ARTIST mode + letter) and one artist's tabs (a name was picked) */
+  const isList = state.mode === 'artist' && state.letter && !state.artist;
+  grid.classList.toggle('is-list', isList);
+  grid.classList.toggle('is-groups', !!state.letter && !!state.artist);
+
+  /* no letter (or SONG mode): the songs straight away */
+  if (!state.letter || state.mode === 'title') {
+    grid.innerHTML = state.view.map((s, i) => cardHtml(s, i)).join('');
+    return;
+  }
+  const idx = new Map(state.view.map((s, i) => [s, i]));
+  const list = artistGroups(state.view);
+
+  /* one artist picked: its tabs only, with a way back to the list */
+  if (state.artist) {
+    grid.innerHTML = `
+      <section class="grp">
+        <h2 class="grp__t">
+          <button class="grp__back" data-a="">← ALL ${esc(state.letter)}</button>
+          <span class="grp__n">${esc(state.artist)} · ${state.view.length} ${state.view.length === 1 ? 'TAB' : 'TABS'}</span>
+        </h2>
+        <div class="grid">${state.view.map(s => cardHtml(s, idx.get(s))).join('')}</div>
+      </section>`;
+    return;
+  }
+
+  /* ARTIST mode: the list of artist names, each with its tab count */
   grid.innerHTML = list.map(g => `
-    <section class="grp">
-      <h2 class="grp__t">${esc(g.name)}<span class="grp__n">${g.songs.length}${g.songs.length === 1 ? ' TAB' : ' TABS'}</span></h2>
-      <div class="grid">${g.songs.map(s => cardHtml(s, idx.get(s))).join('')}</div>
-    </section>`).join('');
+    <button class="artist" data-a="${esc(g.name)}">
+      <span class="artist__n">${esc(g.name)}</span>
+      <span class="artist__c">${esc(g.channel)}</span>
+      <span class="artist__t">${g.songs.length} ${g.songs.length === 1 ? 'TAB' : 'TABS'} ▸</span>
+    </button>`).join('');
 }
 
 /* ---------- lightbox --------------------------------------------- */
@@ -269,6 +306,19 @@ function closeLB(back) {
 }
 
 document.addEventListener('click', e => {
+  /* an artist name in the list opens its tabs, the back arrow closes it */
+  const artist = e.target.closest('.artist');
+  if (artist) {
+    state.artist = artist.dataset.a || '';
+    apply();
+    return;
+  }
+  const back = e.target.closest('.grp__back');
+  if (back) {
+    state.artist = '';
+    apply();
+    return;
+  }
   const card = e.target.closest('.card');
   if (card) {
     lastCard = card;
@@ -322,6 +372,7 @@ on('#letters', 'click', e => {
   const b = e.target.closest('.alpha__btn');
   if (!b) return;
   state.letter = b.dataset.l || '';
+  state.artist = '';
   apply();
 });
 
@@ -330,6 +381,7 @@ on('#alphaModes', 'click', e => {
   if (!b) return;
   $$('.alpha__mode').forEach(c => c.classList.toggle('is-on', c === b));
   state.mode = b.dataset.m;
+  state.artist = '';
   apply();
 });
 
