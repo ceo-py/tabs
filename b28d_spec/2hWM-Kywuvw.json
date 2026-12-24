@@ -1,0 +1,29 @@
+{
+ "title": "PATIENCE",
+ "subtitle": "Guns N' Roses  ·  Tabs  ·  Mr. Tabs (real)",
+ "source": "Mr. Tabs (real)",
+ "tag": "Tabs",
+ "out": "out_gz/Guns-N-Roses-Patience.png",
+ "panels": [
+  {
+   "label": "TAB  ·  BARS 1-5",
+   "t": 5,
+   "bbox": [0, 732, 1920, 348],
+   "png": "frames/b28d_2hWM-Kywuvw/p_open.png"
+  },
+  {
+   "label": "TAB  ·  BARS 61-66",
+   "t": 120,
+   "bbox": [0, 732, 1920, 348],
+   "png": "frames/b28d_2hWM-Kywuvw/p_mid.png"
+  },
+  {
+   "label": "TAB  ·  BARS 119-124",
+   "t": 240,
+   "bbox": [0, 732, 1920, 348],
+   "png": "frames/b28d_2hWM-Kywuvw/p_end.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   tempo = 120   On screen: a TAB staff with fret numbers only, plus slide, pull-off, hammer-on and vibrato marks",
+ "diagram": "DIAGRAM"
+}

@@ -51,7 +51,7 @@
 | 45 | ZUTOMAYO | 3 | — |
 | 46 | natori | 3 | — |
 | 47 | Dareharu | 3 | — |
-| 48 | Guns N' Roses | 3 | ✅ 1 |
+| 48 | Guns N' Roses | 3 | ✅ 3 |
 | 49 | CHIC | 3 | — |
 | 50 | d4vd | 3 | — |
 | 51 | Miki Matsubara | 3 | — |

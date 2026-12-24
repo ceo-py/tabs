@@ -13,7 +13,7 @@
 | 7 | Bon Jovi | 13 | — |
 | 8 | Ed Sheeran | 13 | ✅ 6 |
 | 9 | Gary Moore | 12 | — |
-| 10 | Guns N' Roses | 12 | ✅ 3 |
+| 10 | Guns N' Roses | 12 | ✅ 8 |
 | 11 | John Denver \| EASY Lessons | 12 | ✅ 1 |
 | 12 | Metallica | 10 | ✅ 6 |
 | 13 | Journey | 10 | — |
@@ -51,7 +51,7 @@
 | 45 | Johnny Cash | 5 | ✅ 2 |
 | 46 | Backing Track | 5 | — |
 | 47 | Traditional | 5 | — |
-| 48 | Patience | 5 | — |
+| 48 | Patience | 5 | ✅ 5 |
 | 49 | Vangelis | 4 | — |
 | 50 | Rolling Stones | 4 | — |
 | 51 | Savage Garden | 4 | — |
@@ -294,7 +294,7 @@
 | 288 | Slow Tempo Arthur's Theme | 1 | — |
 | 289 | Slow Tempo Angie | 1 | ✅ 1 |
 | 290 | Slow Tempo Autumn Leaves | 1 | — |
-| 291 | Slow Tempo Patience | 1 | — |
+| 291 | Slow Tempo Patience | 1 | ✅ 1 |
 | 292 | Slow Tempo Say You Won't Let Go | 1 | — |
 | 293 | Slow Tempo Daydream Believer | 1 | — |
 | 294 | Chicago \| Fingerstyle | 1 | — |

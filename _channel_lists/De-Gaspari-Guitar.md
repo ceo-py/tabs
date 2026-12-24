@@ -65,7 +65,7 @@
 | 57 | [Sweet Home Alabama \| Guitar Cover Tab \| Guitar Solo Lesson \| BT with Vocals 🎸 LYNYRD SKYNYRD](https://www.youtube.com/watch?v=EQbNWfcT5dM) | TAB CLASSIC COVER | — |
 | 58 | [Killing in the Name \| Guitar Cover Tab \| Whammy Solo Lesson \| BT w/ Vocal 🎸 RAGE AGAINST THE MACHINE](https://www.youtube.com/watch?v=oes-qk-uN4k) | TAB COVER | ✅ Rage Against The Machine — Killing In The Name |
 | 59 | [Your Love \| Guitar Cover Tab \| Guitar Solo Lesson \| Backing Track with Vocals 🎸 THE OUTFIELD](https://www.youtube.com/watch?v=5Dn-QfnIlMI) | TAB COVER | — |
-| 60 | [Knockin on Heaven's Door \| Guitar Cover Tab \| Guitar Solo Lesson \| BT with Vocals 🎸 GUNS N' ROSES](https://www.youtube.com/watch?v=5nqJfRJinXQ) | TAB COVER | — |
+| 60 | [Knockin on Heaven's Door \| Guitar Cover Tab \| Guitar Solo Lesson \| BT with Vocals 🎸 GUNS N' ROSES](https://www.youtube.com/watch?v=5nqJfRJinXQ) | TAB COVER | ✅ Guns N' Roses — Knockin' On Heaven's Door |
 | 61 | [Funk #49 \| Guitar Cover Tab \| Guitar Solo Lesson \| Backing Track with Vocals 🎸 JAMES GANG](https://www.youtube.com/watch?v=OiHbCAv5pQQ) | TAB COVER | — |
 | 62 | [🔸Eye of the Tiger - Survivor (guitar cover)](https://www.youtube.com/watch?v=u1T7-y_eQck) | COVER | — |
 | 63 | [My Sacrifice \| Guitar Cover Tab \| Riff Lesson \| Alternative Tuning \| Backing Track w/ Vocals 🎸 CREED](https://www.youtube.com/watch?v=p6jahk3Q1qc) | TAB CLASSIC COVER | — |
@@ -81,7 +81,7 @@
 | 73 | [Born To Be Wild \| Guitar Cover Tab \| Guitar Solo Lesson \| Backing Track with Vocals 🎸 STEPPENWOLF](https://www.youtube.com/watch?v=fCcSZH-r6Zo) | TAB COVER | — |
 | 74 | [Vandalize 🆕 Guitar Cover \| Original Riff \| Backing Track with Vocals 🎸 ONE OK ROCK](https://www.youtube.com/watch?v=lDjkkpD2cno) | COVER | — |
 | 75 | [Paranoid \| Guitar Cover Tab \| Guitar Solo Lesson \| Backing Track with Vocals 🎸 BLACK SABBATH](https://www.youtube.com/watch?v=wTNWFU90NzI) | TAB METAL COVER | — |
-| 76 | [🔸November Rain - Guns n' Roses (guitar cover)](https://www.youtube.com/watch?v=YadNP7SBQ-A) | COVER | — |
+| 76 | [🔸November Rain - Guns n' Roses (guitar cover)](https://www.youtube.com/watch?v=YadNP7SBQ-A) | COVER | ✅ Guns N' Roses — November Rain |
 | 77 | [Is This Love? \| Guitar Cover Tab \| Guitar Solo Lesson \| Backing Track with Vocals 🎸 BOB MARLEY](https://www.youtube.com/watch?v=YaV9Qs3bJLo) | TAB COVER | — |
 | 78 | [Smells Like Teen Spirit \| Guitar Cover Tab \| Guitar Solo Lesson \| Backing Track w/ Vocals 🎸 NIRVANA](https://www.youtube.com/watch?v=eFfqDPGA3VM) | TAB GRUNGE ALT COVER | ✅ Nirvana — Smells Like Teen Spirit |
 | 79 | [🔸Black - Pearl Jam (guitar cover with original arrangement)](https://www.youtube.com/watch?v=VZWip1di7j4) | GRUNGE ALT COVER | — |
@@ -112,7 +112,7 @@
 | 104 | [Rock and Roll - Led Zeppelin (guitar cover with live riffs & original solo)](https://www.youtube.com/watch?v=qMeOKiJH9wM) | METAL COVER | — |
 | 105 | [Wish You Were Here \| Guitar Cover Tab \| Intro Solo Lesson \| Backing Track with Vocals 🎸 PINK FLOYD](https://www.youtube.com/watch?v=Zyz0K6rJgqI) | TAB CLASSIC COVER | ✅ Pink Floyd — Wish You Were Here |
 | 106 | [Johnny B. Goode - Chuck Berry (guitar cover with original riffs and solos)](https://www.youtube.com/watch?v=yfrqV8MJstA) | COVER | ✅ Chuck Berry — Johnny B. Goode |
-| 107 | [November Rain \| Guitar Cover Tab \| Guitar Solo Lesson \| Backing Track with Vocals 🎸 GUNS N' ROSES](https://www.youtube.com/watch?v=h9rVresyQz0) | TAB COVER | — |
+| 107 | [November Rain \| Guitar Cover Tab \| Guitar Solo Lesson \| Backing Track with Vocals 🎸 GUNS N' ROSES](https://www.youtube.com/watch?v=h9rVresyQz0) | TAB COVER | ✅ Guns N' Roses — November Rain |
 | 108 | [Panama - Van Halen (guitar cover with original riffs and solos)](https://www.youtube.com/watch?v=xtHCffg6xOc) | METAL CLASSIC COVER | — |
 | 109 | [Black \| Guitar Cover Tab \| Guitar Solo Lesson \| Backing Track with Vocals 🎸 PEARL JAM](https://www.youtube.com/watch?v=s8-gQouqPGA) | TAB GRUNGE ALT COVER | — |
 | 110 | [Money for Nothing - Dire Straits (guitar cover with original tone and riffs)](https://www.youtube.com/watch?v=Uvxm1Pk1wfI) | CLASSIC COVER | — |
@@ -178,7 +178,7 @@
 | 170 | [Rocky Theme / Gonna Fly Now \| Guitar Solo Cover \| Rocky Balboa Tribute](https://www.youtube.com/watch?v=gvgJwfPjluU) | COVER | — |
 | 171 | [Despacito \| Rock Guitar Instrumental Solo Cover](https://www.youtube.com/watch?v=6YIIkgrTsBE) | COVER | — |
 | 172 | [Bourrée in E minor \| Guitar, Bass & Drums \| Rock Version Cover \| J. S. Bach](https://www.youtube.com/watch?v=kJahNawPnE8) | BASS COVER | — |
-| 173 | [Welcome to the Jungle Baby \| Instrumental Crazy Version \| Guns N' Roses](https://www.youtube.com/watch?v=8WNqB_7RkI0) |  | — |
+| 173 | [Welcome to the Jungle Baby \| Instrumental Crazy Version \| Guns N' Roses](https://www.youtube.com/watch?v=8WNqB_7RkI0) |  | ✅ Guns N' Roses — Welcome To The Jungle |
 | 174 | [Tears in Heaven \| Acoustic Guitar Fingerstyle Instrumental Cover \| Eric Clapton](https://www.youtube.com/watch?v=Aos_CpcKMkY) | COVER | ✅ Eric Clapton — Tears In Heaven |
 | 175 | [Just Funky \| Guitar Cover 🎸TOMO FUJITA](https://www.youtube.com/watch?v=5IoZAGs2VJQ) | COVER | — |
 | 176 | [Ken Theme \| Guitar Solo Cover \| Street Fighter 2](https://www.youtube.com/watch?v=yLXbHDP8Imo) | COVER | — |

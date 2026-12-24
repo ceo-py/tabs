@@ -80,7 +80,7 @@
 | 72 | [Whatever - Oasis \| Tabs + Chords \| Guitar Lesson \| Cover \| Tutorial \| Solo \| All Guitar Parts](https://www.youtube.com/watch?v=6CVKC5LVAAs) | TAB ALT COVER | ✅ Oasis — Whatever |
 | 73 | [American Idiot - Green Day \| Tabs + Chords \| Guitar Lesson \| Cover \| Tutorial \| All Guitar Parts](https://www.youtube.com/watch?v=vKWakePuqQw) | TAB PUNK COVER | ✅ Green Day — American Idiot |
 | 74 | [Santeria - Sublime \| Tabs + Chords \| Guitar Lesson \| Cover \| Tutorial \| Solo \| All Guitar Parts](https://www.youtube.com/watch?v=V8iiAXaLHYo) | TAB COVER | — |
-| 75 | [Knockin' On Heaven's Door - Guns N' Roses \| Tabs \| Guitar Lesson \| Cover \| Solo \| Slash + Izzy](https://www.youtube.com/watch?v=OwkRs1QLaw8) | TAB COVER | — |
+| 75 | [Knockin' On Heaven's Door - Guns N' Roses \| Tabs \| Guitar Lesson \| Cover \| Solo \| Slash + Izzy](https://www.youtube.com/watch?v=OwkRs1QLaw8) | TAB COVER | ✅ Guns N' Roses — Knockin' On Heaven's Door |
 | 76 | [Live Forever - Oasis \| Tabs + Chords \| Guitar Lesson \| Cover \| Tutorial \| Solo \| All Guitar Parts](https://www.youtube.com/watch?v=d4xrDH4XVLY) | TAB ALT COVER | ✅ Oasis — Live Forever |
 | 77 | [Fall To Pieces - Velvet Revolver \| Tabs \| Guitar Lesson \| Cover \| Tutorial \| Solo \| All Guitar Parts](https://www.youtube.com/watch?v=xGscfX6lhNY) | TAB COVER | — |
 | 78 | [The Zephyr Song - Red Hot Chili Peppers \| Tabs \| Guitar Lesson \| Cover \| Tutorial \| Solo](https://www.youtube.com/watch?v=61pCQoOjf7I) | TAB ALT COVER | ✅ Red Hot Chili Peppers — The Zephyr Song |
@@ -115,7 +115,7 @@
 | 107 | [Burnin' For You - Blue Öyster Cult \| Tabs \| Guitar Lesson \| Cover \| Solo \| All Guitar Parts](https://www.youtube.com/watch?v=TI3nHoi2gjU) | TAB COVER | — |
 | 108 | [Chop Suey! - System Of A Down \| Tabs \| Guitar Lesson \| Cover \| Tutorial \| Enya Nova Go Sonic](https://www.youtube.com/watch?v=UEnd-O4wIEw) | TAB METAL COVER | — |
 | 109 | [Fuel - Metallica \| Tabs \| Guitar Lesson \| Cover \| Tutorial \| Solo \| All Parts \| Enya Nova Go Sonic](https://www.youtube.com/watch?v=zXzJiaod1sQ) | TAB METAL COVER | — |
-| 110 | [Welcome To The Jungle - Guns N' Roses \| Tabs \| Guitar Lesson \| Cover \| Slash + Izzy \| Nova Go Sonic](https://www.youtube.com/watch?v=s8P0VdhrMlQ) | TAB COVER | — |
+| 110 | [Welcome To The Jungle - Guns N' Roses \| Tabs \| Guitar Lesson \| Cover \| Slash + Izzy \| Nova Go Sonic](https://www.youtube.com/watch?v=s8P0VdhrMlQ) | TAB COVER | ✅ Guns N' Roses — Welcome To The Jungle |
 | 111 | [Wind Of Change - Scorpions \| Tabs \| Guitar Lesson \| Cover \| Tutorial \| Solo \| Enya Nova Go Sonic](https://www.youtube.com/watch?v=XqWpsgqq3Pg) | TAB METAL COVER | — |
 | 112 | [Eddie - Red Hot Chili Peppers \| Tabs \| Guitar Lesson \| Cover \| Tutorial \| Solo \| Backing Track](https://www.youtube.com/watch?v=9Uy8IA_DaUc) | TAB ALT COVER | — |
 | 113 | [Walk Of Life - Dire Straits \| Tabs + Chords \| Guitar Lesson \| Cover \| Tutorial \| All Guitar Parts](https://www.youtube.com/watch?v=pYsV2_k7_3E) | TAB CLASSIC COVER | — |
@@ -147,7 +147,7 @@
 | 139 | [Supersonic - Oasis \| Tabs \| Guitar Lesson \| Cover \| Tutorial \| Solo \| All Guitar Parts](https://www.youtube.com/watch?v=e7KCUxWBJj4) | TAB ALT COVER | ✅ Oasis — Supersonic |
 | 140 | [Cryin - Aerosmith \| Tabs \| Guitar Lesson \| Cover \| Tutorial \| Solo \| All Guitar Parts](https://www.youtube.com/watch?v=EMlpzA0boPg) | TAB METAL CLASSIC COVER | — |
 | 141 | [Bigmouth Strikes Again - The Smiths \| Tabs \| Guitar Lesson \| Cover \| Tutorial \| All Guitar Parts](https://www.youtube.com/watch?v=l7YEt45_kO4) | TAB ALT COVER | — |
-| 142 | [Since I Don't Have You - Guns N' Roses \| Tabs \| Guitar Lesson \| Cover \| Tutorial \| Solo](https://www.youtube.com/watch?v=2DzTOAy5AtI) | TAB COVER | — |
+| 142 | [Since I Don't Have You - Guns N' Roses \| Tabs \| Guitar Lesson \| Cover \| Tutorial \| Solo](https://www.youtube.com/watch?v=2DzTOAy5AtI) | TAB COVER | ✅ Guns N' Roses — Since I Don't Have You |
 | 143 | [Ramble On - Led Zeppelin \| Tabs \| Guitar Lesson \| Cover \| Tutorial \| Solo \| All Guitar Parts](https://www.youtube.com/watch?v=Q3GC6diJXZA) | TAB METAL COVER | — |
 | 144 | [Wet Sand - Red Hot Chili Peppers \| Tabs \| Guitar Lesson \| Cover \| Tutorial \| Solo \| All Guitar Parts](https://www.youtube.com/watch?v=Ds5XQO7tnR0) | TAB ALT COVER | — |
 | 145 | [A Tout Le Monde - Megadeth \| Tabs \| Guitar Lesson \| Cover \| Tutorial \| Solo \| All Guitar Parts](https://www.youtube.com/watch?v=oIBm4II-Vio) | TAB METAL COVER | — |

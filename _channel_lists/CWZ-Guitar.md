@@ -1098,7 +1098,7 @@
 | 1090 | [Heart Barracuda Guitar Lesson with Chords TAB and Solo Tutorial](https://www.youtube.com/watch?v=5NqzFycG2yc) | TAB CLASSIC COVER | — |
 | 1091 | [Pixies Here Comes Your Man Guitar Chords Lesson & Tab Tutorial + Solo](https://www.youtube.com/watch?v=KMG7GafwVUA) | TAB COVER | — |
 | 1092 | [Change Deftones Guitar Lesson / Change Deftones Tabs / How to Play In The House Of Flies Tab Drop C](https://www.youtube.com/watch?v=RdQxSX3vGUU) | TAB METAL COVER | — |
-| 1093 | [GNR Uke Could Be Mine Instrumental Ukulele Cover - You Could Be Mine Guns N Roses](https://www.youtube.com/watch?v=CoutKJ11zk4) | METAL COVER | — |
+| 1093 | [GNR Uke Could Be Mine Instrumental Ukulele Cover - You Could Be Mine Guns N Roses](https://www.youtube.com/watch?v=CoutKJ11zk4) | METAL COVER | ✅ Guns N' Roses — You Could Be Mine |
 | 1094 | [Michael Jackson Smooth Criminal Guitar Chords Lesson & Tab Tutorial also by Alien Ant Farm](https://www.youtube.com/watch?v=Ki1Fvd34_Ps) | TAB POP COVER | — |
 | 1095 | [Wham Wake Me Up Before You Go Go Guitar Lesson w/ Chords and TAB Tutorial Jitterbug George Michael](https://www.youtube.com/watch?v=mfX7SGNnU1k) | TAB COVER | — |
 | 1096 | [Peter Schilling Major Tom Coming Home Guitar Chords Lesson & Tab Tutorial völlig losgelöst](https://www.youtube.com/watch?v=_6Ez18-kPdo) | TAB COVER | — |
@@ -1253,7 +1253,7 @@
 | 1245 | [Sheena Easton Morning Train 9 to 5 Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=J6Rvr8jTZyw) | TAB COVER | — |
 | 1246 | [Huey Lewis and the News Hip To Be Square Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=jkfKsoq1nm4) | TAB COVER | — |
 | 1247 | [Sade Smooth Operator Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=q9topVWAF8o) | TAB COVER | — |
-| 1248 | [Guns N Roses My Michelle Guitar Chords Lesson & Tab Tutorial with Solo](https://www.youtube.com/watch?v=03chnRVH19w) | TAB METAL COVER | — |
+| 1248 | [Guns N Roses My Michelle Guitar Chords Lesson & Tab Tutorial with Solo](https://www.youtube.com/watch?v=03chnRVH19w) | TAB METAL COVER | ✅ Guns N' Roses — My Michelle |
 | 1249 | [Rupert Holmes Escape Pina Colada Song Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=0MnUMZpWwf4) | TAB COVER | — |
 | 1250 | [Steve Miller Jungle Love Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=TPIkMb_VwCI) | TAB COVER | — |
 | 1251 | [Michael Martin Murphey Wildfire Guitar Chords Lesson & Tab Tutorial](https://www.youtube.com/watch?v=Ch42krsTEG4) | TAB COVER | — |
@@ -1993,7 +1993,7 @@
 | 1985 | [Elvis Presley All Shook Up Bass Guitar Lesson with Tab](https://www.youtube.com/watch?v=4iEAwF3s2_s) | TAB BASS COVER | — |
 | 1986 | [Nirvana All Apologies Bass Guitar Lesson with TAB Tutorial](https://www.youtube.com/watch?v=pqSXoDDF718) | TAB GRUNGE ALT BASS COVER | ✅ Nirvana — All Apologies |
 | 1987 | [Folsom Prison Blues Chords & Guitar Tab with Guitar Lesson by Johnny Cash](https://www.youtube.com/watch?v=dv5GFzB8oC8) | TAB COVER | ✅ Johnny Cash — Folsom Prison Blues |
-| 1988 | [Guns N Roses Welcome to the Jungle Guitar Riffs Lesson Tab & Chords](https://www.youtube.com/watch?v=L0vrM7FPJx4) | TAB METAL COVER | — |
+| 1988 | [Guns N Roses Welcome to the Jungle Guitar Riffs Lesson Tab & Chords](https://www.youtube.com/watch?v=L0vrM7FPJx4) | TAB METAL COVER | ✅ Guns N' Roses — Welcome To The Jungle |
 | 1989 | [Foreigner Hot Blooded Guitar Lesson with Chords & Tab](https://www.youtube.com/watch?v=S9Ke0foqDAg) | TAB CLASSIC COVER | — |
 | 1990 | [Jimi Hendrix Wild Thing Main Riffs Guitar Chords Lesson Tutorial Troggs Cover](https://www.youtube.com/watch?v=LhOmjKYVcIo) | CLASSIC COVER | — |
 | 1991 | [Franz Ferdinand Take Me Out Main Riff Guitar Lesson Chords & Tab Tutorial](https://www.youtube.com/watch?v=A8tNjSP0gJc) | TAB COVER | ✅ Franz Ferdinand — Take Me Out |
@@ -2027,7 +2027,7 @@
 | 2019 | [Deep Purple Smoke On the Water Guitar Riff Lesson with Chords and Tab Tutorial](https://www.youtube.com/watch?v=QRMfOl0Uzlk) | TAB CLASSIC COVER | — |
 | 2020 | [Cream White Room Guitar Riff Lesson with Chords and Tab Tutorial](https://www.youtube.com/watch?v=gbqPFVeiWRU) | TAB COVER | — |
 | 2021 | [Poison Unskinny Bop Guitar Riff Lesson with Chords and Tab Tutorial](https://www.youtube.com/watch?v=26ICOdWjIW8) | TAB COVER | — |
-| 2022 | [Guns n Roses Mr Brownstone Guitar Riff Lesson with Chords and Tab Tutorial](https://www.youtube.com/watch?v=LYUBF8ppZ1w) | TAB METAL COVER | — |
+| 2022 | [Guns n Roses Mr Brownstone Guitar Riff Lesson with Chords and Tab Tutorial](https://www.youtube.com/watch?v=LYUBF8ppZ1w) | TAB METAL COVER | ✅ Guns N' Roses — Mr. Brownstone |
 | 2023 | [Motley Crue Girls Girls Girls Guitar Riff Lesson with CHords and Tab Tutorial](https://www.youtube.com/watch?v=vrbMP9mM-SA) | TAB METAL CLASSIC COVER | — |
 | 2024 | [Iron Butterfly Inagaddadavida Guitar Riff Lesson with Chords and Tab Tutorial](https://www.youtube.com/watch?v=T2HA-KwRwDs) | TAB COVER | — |
 | 2025 | [Guns n Roses Sweet Child of Mine Guitar Riff Lesson with Chords and Tab Tutorial](https://www.youtube.com/watch?v=a2HeubJNRoo) | TAB METAL COVER | — |

@@ -96,7 +96,7 @@
 | 88 | [Sweet Child Of Mine Easy Chords \| Easy Guns N Roses Songs To Play On Guitar](https://www.youtube.com/watch?v=mms94nxq0e8) | METAL | — |
 | 89 | [Free Fallin' Tom Petty Guitar Lesson No Capo \| Super Easy Guitar Chords \|](https://www.youtube.com/watch?v=JKwp2YeBwco) | COVER | — |
 | 90 | [The SECRET To Changing Chords & Strumming Smoothly](https://www.youtube.com/watch?v=p7lHhi6B0K8) |  | — |
-| 91 | [Easy Guns N Roses Songs On Guitar \| Paradise City Chords Acoustic](https://www.youtube.com/watch?v=BjbZB7dE0kM) | METAL | — |
+| 91 | [Easy Guns N Roses Songs On Guitar \| Paradise City Chords Acoustic](https://www.youtube.com/watch?v=BjbZB7dE0kM) | METAL | ✅ Guns N' Roses — Paradise City |
 | 92 | [Super Easy Guitar Chords \| Very Easy Guitar Chords For Beginners](https://www.youtube.com/watch?v=VSvbhGWcvCg) |  | — |
 | 93 | [How To Practice Guitar Chords For Beginners - Change Chords Fast!](https://www.youtube.com/watch?v=dDKAkViBvVs) |  | — |
 | 94 | [How To Play Guitar Chords For Beginners \| Best & Easiest Chords On Guitar!](https://www.youtube.com/watch?v=BdZqOfFvhRg) | COVER | — |

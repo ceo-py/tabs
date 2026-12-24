@@ -92,7 +92,7 @@
 | 84 | [ARCTIC MONKEYS - Why´d you only call me when you are high? [FULL BAND COVER]](https://www.youtube.com/watch?v=z5jhlIKytwA) | ALT COVER | — |
 | 85 | [LOS SECRETOS - Déjame [FULL BAND COVER]](https://www.youtube.com/watch?v=nyF9enGy6y4) | COVER | — |
 | 86 | [ACDC - You shook me all night long [FULL BAND INSTRUMENTAL COVER]](https://www.youtube.com/watch?v=cqAsxeQsJRA) | COVER | — |
-| 87 | [GUNS N ROSES - Knockin on heaven´s door [FULL BAND COVER]](https://www.youtube.com/watch?v=M3eQDeyjLS0) | METAL COVER | — |
+| 87 | [GUNS N ROSES - Knockin on heaven´s door [FULL BAND COVER]](https://www.youtube.com/watch?v=M3eQDeyjLS0) | METAL COVER | ✅ Guns N' Roses — Knockin' On Heaven's Door |
 | 88 | [OLD TRAPPERS - Lagunak [FULL BAND COVER]](https://www.youtube.com/watch?v=-V-abysnak4) | COVER | — |
 | 89 | [FITO & FITIPALDIS - Por la boca vive el pez [FULL BAND COVER]](https://www.youtube.com/watch?v=Yuco-iAmVBc) | COVER | — |
 | 90 | [BLACK SABBATH - Paranoid [FULL BAND COVER]](https://www.youtube.com/watch?v=G3ApnLEiZlk) | METAL COVER | — |

@@ -62,7 +62,7 @@
 | 54 | [10 Mysterious Guitar Riffs (with Tabs)](https://www.youtube.com/watch?v=0ZlKEetn7VE) | TAB | — |
 | 55 | [10 Easy Guitar Riffs That Sound Hard (with Tabs)](https://www.youtube.com/watch?v=TQe1ZRld9HU) | TAB | — |
 | 56 | [20 Badass Guitar Riffs (with Tabs)](https://www.youtube.com/watch?v=qHTqINPtxek) | TAB | — |
-| 57 | [Guns N' Roses - Civil War Solo Cover](https://www.youtube.com/watch?v=OtDLpbtWins) | COVER | — |
+| 57 | [Guns N' Roses - Civil War Solo Cover](https://www.youtube.com/watch?v=OtDLpbtWins) | COVER | ✅ Guns N' Roses — Civil War |
 | 58 | [10 Iconic THE CURE Guitar Riffs (with Tabs)](https://www.youtube.com/watch?v=ID8n7aPsEv8) | TAB | — |
 | 59 | [20 Drop C Guitar Riffs for Beginners (with Tabs)](https://www.youtube.com/watch?v=qNmiRp5T8Ug) | TAB | — |
 | 60 | [Happy Metal](https://www.youtube.com/watch?v=6oFpMxFlh8I) |  | — |

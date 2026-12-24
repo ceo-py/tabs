@@ -13,7 +13,7 @@
 | 7 | Careless Whisper – George | 1 | ✅ 1 |
 | 8 | Señorita Shawn Mendes & | 1 | — |
 | 9 | Kill Bill OST | 1 | — |
-| 10 | Guns N' Roses | 1 | — |
+| 10 | Guns N' Roses | 1 | ✅ 1 |
 | 11 | Wind of Change – | 1 | — |
 | 12 | Bon Jovi | 1 | ✅ 1 |
 | 13 | Fingerstyle | 1 | — |

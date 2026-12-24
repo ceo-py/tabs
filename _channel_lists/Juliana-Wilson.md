@@ -123,7 +123,7 @@
 | 115 | [RATA BLANCA - La Leyenda Del Hada Y El Mago Cover \| Juliana Wilson](https://www.youtube.com/watch?v=BBHbQ__qJMQ) | COVER | — |
 | 116 | [This Delay Pedal Is AMAZING \| Xvive V21 Echoman Analog Delay ✨](https://www.youtube.com/watch?v=thhCREsMA20) |  | — |
 | 117 | [JUDAS PRIEST - Painkiller Guitar Cover Xvive u4 \| Juliana Wilson](https://www.youtube.com/watch?v=O5N8kZAtIzY) | METAL COVER | — |
-| 118 | [GUNS N' ROSES - November Rain (ALL SOLOS) Xvive u2 \| Juliana Wilson](https://www.youtube.com/watch?v=zt2Ce9taIaw) |  | — |
+| 118 | [GUNS N' ROSES - November Rain (ALL SOLOS) Xvive u2 \| Juliana Wilson](https://www.youtube.com/watch?v=zt2Ce9taIaw) |  | ✅ Guns N' Roses — November Rain |
 | 119 | [JULIANA WILSON - Penumbra Playthrough (Original Song)](https://www.youtube.com/watch?v=xDG9v-4edrw) |  | — |
 | 120 | [Jared Dines Biggest Shred Collab V Entry \| Juliana Wilson](https://www.youtube.com/watch?v=3Y0771TWo_Q) |  | — |
 | 121 | [CANON ROCK - Juliana Wilson (Guitar Cover)](https://www.youtube.com/watch?v=qRUn7INgRtg) | COVER | — |
@@ -189,7 +189,7 @@
 | 181 | [AVENGED SEVENFOLD - Beast & The Harlot (Solo) \| Juliana Wilson](https://www.youtube.com/watch?v=nEY7PZ2hZak) | METAL | — |
 | 182 | [EXTREME - Play With Me (Solo) \| Juliana Wilson](https://www.youtube.com/watch?v=yy0neDKcb0o) |  | — |
 | 183 | [METALLICA - One Solo \| Juliana Wilson](https://www.youtube.com/watch?v=Rs148mHVxQM) | METAL | — |
-| 184 | [GUNS N' ROSES - November Rain Outro \| Juliana Wilson](https://www.youtube.com/watch?v=ja7lP3hDfVg) |  | — |
+| 184 | [GUNS N' ROSES - November Rain Outro \| Juliana Wilson](https://www.youtube.com/watch?v=ja7lP3hDfVg) |  | ✅ Guns N' Roses — November Rain |
 | 185 | [AVENGED SEVENFOLD - Scream Solo \| Juliana Wilson](https://www.youtube.com/watch?v=Gj2JnLxU-ws) | METAL | — |
 | 186 | [Avenged Sevenfold - Nightmare Solo \| Juliana Wilson](https://www.youtube.com/watch?v=qp4voBywDf0) | METAL | — |
 | 187 | [Delay Song - Juliana Wilson](https://www.youtube.com/watch?v=P-_X7AnpFH8) |  | — |
@@ -213,7 +213,7 @@
 | 205 | [GUITAR PROGRESS (2016 - 2018) The trooper Solo](https://www.youtube.com/watch?v=73Yhp_coITQ) |  | — |
 | 206 | [Iron Maiden - The Trooper Solo \| Juliana Wilson](https://www.youtube.com/watch?v=KKSnWTWJAEE) | METAL | — |
 | 207 | [Metallica - Fade To Black Solo \| Juliana Wilson](https://www.youtube.com/watch?v=EqUa6K7xcoA) | METAL | — |
-| 208 | [Guns N' Roses - November Rain solo \| Juliana Wilson](https://www.youtube.com/watch?v=jkpYG4zRnFE) |  | — |
+| 208 | [Guns N' Roses - November Rain solo \| Juliana Wilson](https://www.youtube.com/watch?v=jkpYG4zRnFE) |  | ✅ Guns N' Roses — November Rain |
 | 209 | [Avenged Sevenfold - Afterlife Cover (With solo and improvisations)\| Juliana Wilson](https://www.youtube.com/watch?v=PbYgRcX6Slg) | METAL COVER | — |
 | 210 | [Avenged Sevenfold - Unholy Confessions Dual Cover \| Juliana Wilson & Carolyn Barba](https://www.youtube.com/watch?v=DvVJLjJOQnk) | METAL COVER | — |
 | 211 | [Metallica - Master Of Puppets Solo \| Juliana Wilson](https://www.youtube.com/watch?v=uA6nXBp9O58) | METAL | — |

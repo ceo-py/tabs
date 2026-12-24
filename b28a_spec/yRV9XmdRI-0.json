@@ -1,0 +1,32 @@
+{
+  "title": "YOU COULD BE MINE",
+  "subtitle": "Guns N' Roses  ·  Tabs  ·  Mr. Tabs (real)",
+  "source": "Mr. Tabs (real)",
+  "tag": "Tabs",
+  "out": "out_gz/Guns-N-Roses-You-Could-Be-Mine.png",
+  "panels": [
+    {
+     "label": "TAB  ·  INTRO",
+     "t": 3,
+     "bbox": [0, 792, 1920, 288],
+     "png": "frames/b28a_yRV9XmdRI-0/p_intro.png",
+     "zoom": 1
+    },
+    {
+     "label": "TAB  ·  MAIN FIGURE",
+     "t": 95,
+     "bbox": [0, 792, 1920, 288],
+     "png": "frames/b28a_yRV9XmdRI-0/p_main.png",
+     "zoom": 1
+    },
+    {
+     "label": "TAB  ·  MAIN FIGURE (CONT.)",
+     "t": 240,
+     "bbox": [0, 792, 1920, 288],
+     "png": "frames/b28a_yRV9XmdRI-0/p_main2.png",
+     "zoom": 1
+    }
+  ],
+  "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a 4/4 TAB staff with fret numbers, tempo = 150 and marks for wah, bends, palm mute and vibrato",
+  "diagram": "DIAGRAM"
+}

@@ -1,0 +1,32 @@
+{
+  "title": "MY MICHELLE",
+  "subtitle": "Guns N' Roses  ·  Tabs  ·  Mr. Tabs (real)",
+  "source": "Mr. Tabs (real)",
+  "tag": "Tabs",
+  "out": "out_gz/Guns-N-Roses-My-Michelle.png",
+  "panels": [
+    {
+     "label": "TAB  ·  MAIN FIGURE",
+     "t": 45,
+     "bbox": [0, 726, 1920, 354],
+     "png": "frames/b28a_LMFxcaGizyk/p_main.png",
+     "zoom": 1
+    },
+    {
+     "label": "TAB  ·  TEMPO 206",
+     "t": 100,
+     "bbox": [0, 726, 1920, 354],
+     "png": "frames/b28a_LMFxcaGizyk/p_tempo.png",
+     "zoom": 1
+    },
+    {
+     "label": "TAB  ·  TEMPO 103",
+     "t": 144,
+     "bbox": [0, 726, 1920, 354],
+     "png": "frames/b28a_LMFxcaGizyk/p_tempo2.png",
+     "zoom": 1
+    }
+  ],
+  "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a TAB staff with fret numbers, tempo = 206 and a tempo change to 103, with palm-mute and vibrato marks",
+  "diagram": "DIAGRAM"
+}

@@ -7,7 +7,7 @@
 | # | Видео | Флагове | Карта |
 |---|---|---|---|
 | 1 | [We Drink Your Blood by Powerwolf with scrolling guitar TAB - Drop C#](https://www.youtube.com/watch?v=PigPclsr3zA) | TAB | — |
-| 2 | [Welcome to the Jungle – Guns N’ Roses \| Full Guitar Play Along with TAB](https://www.youtube.com/watch?v=DJfRz3XPyLM) | TAB COVER | — |
+| 2 | [Welcome to the Jungle – Guns N’ Roses \| Full Guitar Play Along with TAB](https://www.youtube.com/watch?v=DJfRz3XPyLM) | TAB COVER | ✅ Guns N' Roses — Welcome To The Jungle |
 | 3 | [The Thrill Is Gone – Guitar Backing Track + B Blues Scale \| B.B. King Style](https://www.youtube.com/watch?v=I31I8k89mFc) |  | — |
 | 4 | [Bullet For My Valentine - Say Goodnight \| Guitar Play Along with Tab + Original Audio](https://www.youtube.com/watch?v=uxrPiUKMyRU) | TAB METAL COVER | — |
 | 5 | [Rammstein – Ich Will \| Guitar Play Along with Tab + Original Audio](https://www.youtube.com/watch?v=Z_AwFQbjanw) | TAB METAL COVER | — |
@@ -33,7 +33,7 @@
 | 25 | [Motörhead – The Game (Triple H Theme) \| Guitar Play-Along with TAB \| E Flat](https://www.youtube.com/watch?v=c3qif5oksVg) | TAB METAL | — |
 | 26 | [Mr. Crowley – Ozzy Osbourne \| Guitar Play-Along with Tab](https://www.youtube.com/watch?v=ix2iCZkb_XI) | TAB METAL | — |
 | 27 | [Mama, I’m Coming Home – Guitar Play Along Tribute to Ozzy Osbourne](https://www.youtube.com/watch?v=AUz1FYv7AC8) | METAL COVER | — |
-| 28 | [🎸 You Could Be Mine – Guns N' Roses \| Guitar Play-Along with TAB + Original Audio 🎧 E Flat](https://www.youtube.com/watch?v=1aQBAAvB8lI) | TAB | — |
+| 28 | [🎸 You Could Be Mine – Guns N' Roses \| Guitar Play-Along with TAB + Original Audio 🎧 E Flat](https://www.youtube.com/watch?v=1aQBAAvB8lI) | TAB | ✅ Guns N' Roses — You Could Be Mine |
 | 29 | [Metallica – Master of Puppets \| Guitar Play-Along with TAB](https://www.youtube.com/watch?v=xG7_5sQbVoc) | TAB METAL | — |
 | 30 | [Alice in Chains – Man in the Box \| Guitar Play-Along with TAB 🎸 E Flat](https://www.youtube.com/watch?v=sooAnURCgFo) | TAB GRUNGE ALT | — |
 | 31 | [Eddie Van Halen "Panama" Lamborghini Miura Guitar Play-Along (E♭ Tuning + Tabs)](https://www.youtube.com/watch?v=NCCjB5Me1s0) | TAB METAL CLASSIC | — |

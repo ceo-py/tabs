@@ -12,7 +12,7 @@
 | 4 | [It's a Heartache - Bonnie Tyler \| BEGINNERS BASS \| Scrolling Tabs](https://www.youtube.com/watch?v=l4YIGqlQO-w) | TAB BASS | — |
 | 5 | [9 To 5 - Dolly Parton \| BEGINNERS BASS \| Scrolling Tabs](https://www.youtube.com/watch?v=jHyXrVNv1t4) | TAB BASS | — |
 | 6 | [Another Day In Paradise - Phil Collins \| BEGINNERS BASS \| Scrolling Tabs](https://www.youtube.com/watch?v=hgQGkkp-D4w) | TAB BASS | ✅ Phil Collins — Another Day In Paradise |
-| 7 | [November Rain - Guns N' Roses \| BEGINNERS BASS \| Scrolling Tabs](https://www.youtube.com/watch?v=jqvqnciA5Pc) | TAB BASS | — |
+| 7 | [November Rain - Guns N' Roses \| BEGINNERS BASS \| Scrolling Tabs](https://www.youtube.com/watch?v=jqvqnciA5Pc) | TAB BASS | ✅ Guns N' Roses — November Rain |
 | 8 | [Nothing Else Matters - Metallica \| BEGINNERS BASS \| Scrolling Tabs](https://www.youtube.com/watch?v=woEG9CD9wRE) | TAB METAL BASS | ✅ Metallica — Nothing Else Matters |
 | 9 | [Purple Rain - Prince \| BEGINNERS BASS \| Scrolling Tabs](https://www.youtube.com/watch?v=zWdwyf9nUz0) | TAB BASS | — |
 | 10 | [Friday I'm In Love - The Cure \| BEGINNERS BASS \| Scrolling Tabs](https://www.youtube.com/watch?v=pkkPMkBjf5s) | TAB BASS | — |
@@ -21,7 +21,7 @@
 | 13 | [All My Loving - The Beatles \| BEGINNERS BASS \| Scrolling Tabs](https://www.youtube.com/watch?v=IxsP76040ts) | TAB BASS | — |
 | 14 | [Crazy Little Thing Called Love - Queen \| BEGINNERS BASS \| Scrolling Tabs](https://www.youtube.com/watch?v=BmoAgR0aIMg) | TAB CLASSIC BASS | ✅ Queen — Crazy Little Thing Called Love |
 | 15 | [Drive - R.E.M. \| BEGINNERS BASS \| Scrolling Tabs](https://www.youtube.com/watch?v=jiqH1TTuylM) | TAB BASS | — |
-| 16 | [Knockin' On Heaven's Door - Guns N' Roses \| BEGINNERS BASS \| Scrolling Tabs](https://www.youtube.com/watch?v=ir2WGfXpjW4) | TAB BASS | — |
+| 16 | [Knockin' On Heaven's Door - Guns N' Roses \| BEGINNERS BASS \| Scrolling Tabs](https://www.youtube.com/watch?v=ir2WGfXpjW4) | TAB BASS | ✅ Guns N' Roses — Knockin' On Heaven's Door |
 | 17 | [Love Hurts - Nazareth \| BEGINNERS BASS \| Scrolling Tabs](https://www.youtube.com/watch?v=PRacgRe6qwk) | TAB BASS | — |
 | 18 | [Three Little Birds - Bob Marley \| BEGINNERS BASS \| Scrolling Tabs](https://www.youtube.com/watch?v=q5L8vSx3LSM) | TAB BASS | ✅ Bob Marley — Three Little Birds |
 | 19 | [Smooth Operator - Sade \| BEGINNERS BASS \| Scrolling Tabs](https://www.youtube.com/watch?v=FE3l_SsK2QM) | TAB BASS | — |

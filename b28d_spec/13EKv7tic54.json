@@ -1,0 +1,29 @@
+{
+ "title": "MR. BROWNSTONE",
+ "subtitle": "Guns N' Roses  ·  Tabs  ·  Mr. Tabs (real)",
+ "source": "Mr. Tabs (real)",
+ "tag": "Tabs",
+ "out": "out_gz/Guns-N-Roses-Mr-Brownstone.png",
+ "panels": [
+  {
+   "label": "TAB  ·  BARS 1-4",
+   "t": 5,
+   "bbox": [0, 760, 1920, 314],
+   "png": "frames/b28d_13EKv7tic54/p_open.png"
+  },
+  {
+   "label": "TAB  ·  BARS 53-55",
+   "t": 120,
+   "bbox": [0, 760, 1920, 314],
+   "png": "frames/b28d_13EKv7tic54/p_mid.png"
+  },
+  {
+   "label": "TAB  ·  BARS 95-99",
+   "t": 215,
+   "bbox": [0, 760, 1920, 314],
+   "png": "frames/b28d_13EKv7tic54/p_end.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   tempo = 106 (later 105 and 81)   On screen: a TAB staff with fret numbers only, plus wah-pedal, vibrato, hammer-on and pull-off marks",
+ "diagram": "DIAGRAM"
+}

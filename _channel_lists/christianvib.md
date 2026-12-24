@@ -528,7 +528,7 @@
 | 520 | [Enter Sandman - Metallica COMPLETE Guitar Best Tab \| Cover Guitarra Christianvib](https://www.youtube.com/watch?v=82n1uHhv-gU) | TAB METAL COVER | ✅ Metallica — Enter Sandman |
 | 521 | [Los Fabulosos Cadillacs - Manuel Santillán Tutorial \| Musical Notes PIANO LESSONS](https://www.youtube.com/watch?v=LwPrZvsC8Sg) | COVER | — |
 | 522 | [EN ALGUN LUGAR - Duncan Dhu Tutorial \| Musical Notes PIANO LESSONS](https://www.youtube.com/watch?v=4dRLka0sCgA) | COVER | — |
-| 523 | [November Rain GUNS N ROSES - COMPLETE Guitar Tab \| Cover Guitarra Christianvib](https://www.youtube.com/watch?v=J9dbAsGGxc0) | TAB METAL COVER | — |
+| 523 | [November Rain GUNS N ROSES - COMPLETE Guitar Tab \| Cover Guitarra Christianvib](https://www.youtube.com/watch?v=J9dbAsGGxc0) | TAB METAL COVER | ✅ Guns N' Roses — November Rain |
 | 524 | [Heart-Shaped Box Nirvana COMPLETE Guitar Tab \| Cover Guitarra Christianvib](https://www.youtube.com/watch?v=zgdJnh5R0Aw) | TAB GRUNGE CLASSIC ALT COVER | ✅ Nirvana — Heart Shaped Box |
 | 525 | [Christian Nodal Ft Ed Maverick - FUISTE TU \| Guitar Tutorial Chords Christianvib #shorts](https://www.youtube.com/watch?v=fei-fozxg7E) | COVER | — |
 | 526 | [YESTERDAY - The Beatles Guitar Tutorial TAB \| Cover Guitarra Christianvib](https://www.youtube.com/watch?v=cVHFOHRsGNc) | TAB COVER | — |
@@ -778,7 +778,7 @@
 | 770 | [MEMES GUITARRISTAS #1 \| Christianvib](https://www.youtube.com/watch?v=A22idp-_SMg) |  | — |
 | 771 | [Game Of Thrones PIANO Tutorial \| Notas Musicales Chrisianvib](https://www.youtube.com/watch?v=z2g1pv_5aE8) | COVER | — |
 | 772 | [Aladdin - A Whole New World Guitar TAB Tutorial \| Un Mundo Ideal Christianvib](https://www.youtube.com/watch?v=IrbMfbLM7z8) | TAB COVER | — |
-| 773 | [November Rain Solo - Guns 'N Roses - Acoustic Guitar Tutorial TABS \| Cover Christianvib](https://www.youtube.com/watch?v=OvS3UlBXkiI) | TAB COVER | — |
+| 773 | [November Rain Solo - Guns 'N Roses - Acoustic Guitar Tutorial TABS \| Cover Christianvib](https://www.youtube.com/watch?v=OvS3UlBXkiI) | TAB COVER | ✅ Guns N' Roses — November Rain |
 | 774 | [Avengers Piano Tutorial \| Notas Musicales Christianvib](https://www.youtube.com/watch?v=MmJGs5TFaLg) | COVER | — |
 | 775 | [Careless Whisper - George Michael Guitar Tutorial TABS \| Cover Guitarra Christianvib](https://www.youtube.com/watch?v=644cAyoKiNM) | TAB COVER | ✅ George Michael — Careless Whisper |
 | 776 | [Soviet Union Anthem Guitar Tutorial \| National Anthem of USSR \| Cover Guitarra Christianvib](https://www.youtube.com/watch?v=lBV584Qq-qk) | COVER | — |
@@ -823,7 +823,7 @@
 | 815 | [Boulevard Of Broken Dreams GREEN DAY Guitar Tutorial TABS \| Cover Guitarra Christianvib](https://www.youtube.com/watch?v=dpdNHMnZWNQ) | TAB PUNK COVER | — |
 | 816 | [Numb LINKIN PARK Guitar Tutorial TABS \| Guitarra Cover Christianvib](https://www.youtube.com/watch?v=GhCdzsv81lw) | TAB ALT COVER | ✅ Linkin Park — Numb |
 | 817 | [Billie Jean by Michael Jackson Piano Tutorial \| Musical Notes by Christianvib](https://www.youtube.com/watch?v=MfRR2HvJlOo) | POP COVER | — |
-| 818 | [November Rain GUNS N ROSES Piano Tutorial \| Notas Musicales Christianvib](https://www.youtube.com/watch?v=s9Dy7uWwMdk) | METAL COVER | — |
+| 818 | [November Rain GUNS N ROSES Piano Tutorial \| Notas Musicales Christianvib](https://www.youtube.com/watch?v=s9Dy7uWwMdk) | METAL COVER | ✅ Guns N' Roses — November Rain |
 | 819 | [Perfect - Ed Sheeran Guitar Tutorial \| TABS Guitarra Cover Christianvib](https://www.youtube.com/watch?v=ffkWiIIs1NE) | TAB POP COVER | — |
 | 820 | [How to sing in FALSETTO \| Singing Lessons \| Feer Paz Vocal Coach](https://www.youtube.com/watch?v=4hvKUP-TbeY) | COVER | — |
 | 821 | [Escuchando la VOZ REAL de JIN BTS sin AUTOTUNE \| VOCAL COACH REACCIONA FEER PAZ](https://www.youtube.com/watch?v=_nHaFTwxKJ0) | POP | — |
@@ -1396,7 +1396,7 @@
 | 1388 | [Cómo tocar "Soy de Rancho" de El Komander en Guitarra Acústica (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=RMnnjj0F_5Q) | COVER | — |
 | 1389 | [Cómo tocar "Me Quiero Enamorar" de Jesse & Joy en Guitarra Acústica (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=CipYTiN2X9U) | COVER | — |
 | 1390 | [How to play "Aunque No Sea Conmigo" by Celso Piña on Guitar (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=c-eiNapD3KA) | COVER | — |
-| 1391 | [Cómo tocar "November Rain" de Guns N' Roses en Guitarra (HD) PARTE 1 - Christianvib](https://www.youtube.com/watch?v=iElAJpwVPJ8) |  | — |
+| 1391 | [Cómo tocar "November Rain" de Guns N' Roses en Guitarra (HD) PARTE 1 - Christianvib](https://www.youtube.com/watch?v=iElAJpwVPJ8) |  | ✅ Guns N' Roses — November Rain |
 | 1392 | [How to play "Soy el Mismo" by Prince Royce on acoustic guitar (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=EO6_WLpYwOs) | COVER | — |
 | 1393 | [How to play "La Chispa Adecuada" by Héroes Del Silencio Original Version (HD) Tutorial - Christia...](https://www.youtube.com/watch?v=paiqXF9dziI) | COVER | — |
 | 1394 | [Cómo tocar STAR WARS en guitarra Acústica (HD) Punteo - Christianvib](https://www.youtube.com/watch?v=lOXdlwId5jg) |  | — |
@@ -1424,7 +1424,7 @@
 | 1416 | [Cómo tocar "Lithium" de Nirvana en Guitarra (HD) Tutorial COMPLETO - Christianvib](https://www.youtube.com/watch?v=X7ZE5JtMpmI) | GRUNGE ALT COVER | ✅ Nirvana — Lithium |
 | 1417 | [Cómo tocar "Corazón en la Maleta" de Luis Fonsi en Guitarra Acústica (HD) Acordes - Christianvib](https://www.youtube.com/watch?v=PAl8MarfToo) |  | — |
 | 1418 | [Cómo tocar "Paula" de Zoé en guitarra acústica (HD) Tutorial Acordes - Christianvib](https://www.youtube.com/watch?v=SApqFJmHCfY) | COVER | — |
-| 1419 | [How to play the "Knockin' On Heaven's Door" guitar SOLO by Guns N' Roses (HD) - Christianvib](https://www.youtube.com/watch?v=txX9s8RO7Nw) | COVER | — |
+| 1419 | [How to play the "Knockin' On Heaven's Door" guitar SOLO by Guns N' Roses (HD) - Christianvib](https://www.youtube.com/watch?v=txX9s8RO7Nw) | COVER | ✅ Guns N' Roses — Knockin' On Heaven's Door |
 | 1420 | [Cómo tocar "Decidiste Dejarme" de Camila en Guitarra Completo (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=IN-G-JxvZX0) | COVER | — |
 | 1421 | [Cómo tocar "Comfortably Numb" de Pink Floyd en guitarra SOLO 1 (HD) - Christianvib](https://www.youtube.com/watch?v=c4YCuKY7vtQ) | CLASSIC | — |
 | 1422 | [How to play "Yo Te Esperaré" by Cali y el Dandee on Acoustic Guitar (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=jGjbK8BvCNk) | COVER | — |
@@ -1674,7 +1674,7 @@
 | 1666 | [Canción de Piratas del Caribe / Cover en Guitarra Acústica (HD) - Christianvib](https://www.youtube.com/watch?v=KPm4w0euHOY) | COVER | — |
 | 1667 | [How to play "Devuélveme a mi Chica" by Hombres G on Guitar (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=9wTf3SSxMzI) | COVER | — |
 | 1668 | [Cómo tocar "Patience" Intro de Slash en Guitarra (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=FA75ek110k4) | COVER | — |
-| 1669 | [Cómo tocar "Patience" de Guns N' Roses en Guitarra Acústica (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=W7pmOoRki_4) | COVER | — |
+| 1669 | [Cómo tocar "Patience" de Guns N' Roses en Guitarra Acústica (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=W7pmOoRki_4) | COVER | ✅ Guns N' Roses — Patience |
 | 1670 | [Cómo tocar "Yellow" de Coldplay en Guitarra (HD) Tutorial Acordes - Christianvib](https://www.youtube.com/watch?v=NDVgDhxDRHk) | ALT COVER | ✅ Coldplay — Yellow |
 | 1671 | [Cover Acústico de "Fotosintesis" de Zoé - Christianvib](https://www.youtube.com/watch?v=zAP8jZ9m5k0) | COVER | — |
 | 1672 | [Cómo tocar "Losing My Religion" de R.E.M en Guitarra (HD) Tutorial - Christianvib](https://www.youtube.com/watch?v=c5Au7Ojz4F0) | COVER | ✅ R.E.M. — Losing My Religion |

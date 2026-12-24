@@ -1,0 +1,29 @@
+{
+ "title": "ROCKET QUEEN",
+ "subtitle": "Guns N' Roses  ·  Tabs  ·  Mr. Tabs (real)",
+ "source": "Mr. Tabs (real)",
+ "tag": "Tabs",
+ "out": "out_gz/Guns-N-Roses-Rocket-Queen.png",
+ "panels": [
+  {
+   "label": "TAB  ·  MAIN TAB",
+   "t": 40,
+   "bbox": [0, 714, 1920, 366],
+   "png": "frames/b28c_W0IzVPZ2dL4/p_rq1.png"
+  },
+  {
+   "label": "TAB  ·  PALM MUTE",
+   "t": 165,
+   "bbox": [0, 714, 1920, 366],
+   "png": "frames/b28c_W0IzVPZ2dL4/p_rq165.png"
+  },
+  {
+   "label": "TAB  ·  TEMPO 107",
+   "t": 200,
+   "bbox": [0, 714, 1920, 366],
+   "png": "frames/b28c_W0IzVPZ2dL4/p_rq2.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   Tempo = 107   On screen: a TAB staff with AH and P.M. palm mute marks",
+ "diagram": "DIAGRAM"
+}

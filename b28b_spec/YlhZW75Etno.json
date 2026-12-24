@@ -1,0 +1,23 @@
+{
+ "title": "DOUBLE TALKIN' JIVE",
+ "subtitle": "Guns N' Roses  ·  Tabs  ·  Mr. Tabs (real)",
+ "source": "Mr. Tabs (real)",
+ "tag": "Tabs",
+ "out": "out_gz/Guns-N-Roses-Double-Talkin-Jive.png",
+ "panels": [
+  {"label": "TAB  ·  HELD NOTES", "t": 20,
+   "bbox": [0, 716, 1920, 364], "png": "frames/b28b_YlhZW75Etno/p_held.png"},
+  {"label": "TAB  ·  PALM MUTE", "t": 90,
+   "bbox": [0, 716, 1920, 364], "png": "frames/b28b_YlhZW75Etno/p_pm.png"},
+  {"label": "TAB  ·  SLIDE & VIBRATO", "t": 160,
+   "bbox": [0, 716, 1920, 364], "png": "frames/b28b_YlhZW75Etno/p_slide.png"},
+  {"label": "TAB  ·  RHYTHM FIGURE", "t": 230,
+   "bbox": [0, 716, 1920, 364], "png": "frames/b28b_YlhZW75Etno/p_rhy.png"},
+  {"label": "TAB  ·  LOW FRETS", "t": 300,
+   "bbox": [0, 716, 1920, 364], "png": "frames/b28b_YlhZW75Etno/p_low.png"},
+  {"label": "TAB  ·  VIBRATO & BEND", "t": 440,
+   "bbox": [0, 716, 1920, 364], "png": "frames/b28b_YlhZW75Etno/p_vib.png"}
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a TAB staff with fret numbers, P.M. palm-mute marks, vibrato squiggles, triplet brackets and the note w/side of pick descending - no chord names anywhere in the video",
+ "diagram": "DIAGRAM"
+}

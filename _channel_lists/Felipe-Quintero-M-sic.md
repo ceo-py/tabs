@@ -104,7 +104,7 @@
 | 96 | [Ejercicio de conteo con palm mute en 4/4](https://www.youtube.com/watch?v=u-31NZzZTmI) |  | — |
 | 97 | [Jingle Bell Rock - Bobby Helms, progresión acordes D - Dmaj7 - D6](https://www.youtube.com/watch?v=1YYLpidoFzM) |  | ✅ Bobby Helms — Jingle Bell Rock |
 | 98 | [Gerudo Valley The legend of Zelda Guitar Pro 7](https://www.youtube.com/watch?v=RJsavsxzPuA) | POP | — |
-| 99 | [Guns N' Roses Patience Guitar Pro 7](https://www.youtube.com/watch?v=KbWARdW_mUM) |  | — |
+| 99 | [Guns N' Roses Patience Guitar Pro 7](https://www.youtube.com/watch?v=KbWARdW_mUM) |  | ✅ Guns N' Roses — Patience |
 | 100 | [Fly Me To The Moon en Em Guitar Pro 7](https://www.youtube.com/watch?v=MFa58KkRt8s) |  | — |
 | 101 | [Gerudo Valley The legend of Zelda Guitar Pro 7](https://www.youtube.com/watch?v=G7EiCdxfMMg) | POP | — |
 | 102 | [Dance Monkey Guitar pro 7](https://www.youtube.com/watch?v=H0JthGI0eoM) |  | — |

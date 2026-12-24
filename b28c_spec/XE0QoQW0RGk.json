@@ -1,0 +1,29 @@
+{
+ "title": "HARD SKOOL",
+ "subtitle": "Guns N' Roses  ·  Tabs  ·  Mr. Tabs (real)",
+ "source": "Mr. Tabs (real)",
+ "tag": "Tabs",
+ "out": "out_gz/Guns-N-Roses-Hard-Skool.png",
+ "panels": [
+  {
+   "label": "TAB  ·  TEMPO 168",
+   "t": 5,
+   "bbox": [0, 738, 1920, 342],
+   "png": "frames/b28c_XE0QoQW0RGk/p_hs1.png"
+  },
+  {
+   "label": "TAB  ·  FULL PALM MUTE",
+   "t": 104,
+   "bbox": [0, 738, 1920, 342],
+   "png": "frames/b28c_XE0QoQW0RGk/p_hs2.png"
+  },
+  {
+   "label": "TAB  ·  PALM MUTE",
+   "t": 140,
+   "bbox": [0, 738, 1920, 342],
+   "png": "frames/b28c_XE0QoQW0RGk/p_hs3.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   Tempo = 168   On screen: a TAB staff with full palm mute marks",
+ "diagram": "DIAGRAM"
+}

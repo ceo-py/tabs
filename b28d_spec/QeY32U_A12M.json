@@ -1,0 +1,35 @@
+{
+ "title": "APPETITE FOR DESTRUCTION",
+ "subtitle": "Guns N' Roses  ·  Tabs + Chords  ·  Mr. Tabs (real)",
+ "source": "Mr. Tabs (real)",
+ "tag": "Tabs + Chords",
+ "out": "out_gz/Guns-N-Roses-Appetite-For-Destruction.png",
+ "panels": [
+  {
+   "label": "TAB  ·  POWER CHORDS",
+   "t": 300,
+   "bbox": [0, 680, 1920, 400],
+   "png": "frames/b28d_QeY32U_A12M/p_riff.png"
+  },
+  {
+   "label": "TAB  ·  CHORD PASSAGE",
+   "t": 540,
+   "bbox": [0, 680, 1920, 400],
+   "png": "frames/b28d_QeY32U_A12M/p_chords.png"
+  },
+  {
+   "label": "TAB  ·  RIFF",
+   "t": 1020,
+   "bbox": [0, 680, 1920, 400],
+   "png": "frames/b28d_QeY32U_A12M/p_riff2.png"
+  },
+  {
+   "label": "TAB  ·  CHORD PASSAGE 2",
+   "t": 1380,
+   "bbox": [0, 680, 1920, 400],
+   "png": "frames/b28d_QeY32U_A12M/p_chords2.png"
+  }
+ ],
+ "note": "Chords: A5 G5 E5 Bb5 D A7 D/A C/A G F D5 B5 C#5 F5 C5 N.C   Strumming: not shown in the video   On screen: a TAB staff with power-chord and full-chord names above it, plus vibrato and bend marks",
+ "diagram": "LETTERS"
+}

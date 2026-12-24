@@ -1,0 +1,32 @@
+{
+  "title": "NIGHTRAIN",
+  "subtitle": "Guns N' Roses  ·  Tabs  ·  Mr. Tabs (real)",
+  "source": "Mr. Tabs (real)",
+  "tag": "Tabs",
+  "out": "out_gz/Guns-N-Roses-Nightrain.png",
+  "panels": [
+    {
+     "label": "TAB  ·  INTRO",
+     "t": 5,
+     "bbox": [0, 746, 1920, 334],
+     "png": "frames/b28a_xUQV6x0Hm2o/p_intro.png",
+     "zoom": 1
+    },
+    {
+     "label": "TAB  ·  MAIN FIGURE",
+     "t": 115,
+     "bbox": [0, 746, 1920, 334],
+     "png": "frames/b28a_xUQV6x0Hm2o/p_main.png",
+     "zoom": 1
+    },
+    {
+     "label": "TAB  ·  MAIN FIGURE (CONT.)",
+     "t": 230,
+     "bbox": [0, 746, 1920, 334],
+     "png": "frames/b28a_xUQV6x0Hm2o/p_main2.png",
+     "zoom": 1
+    }
+  ],
+  "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a 4/4 TAB staff with fret numbers, tempo = 150 and playing marks (P.M., P.S., vibrato, slides)",
+  "diagram": "DIAGRAM"
+}

@@ -1,0 +1,32 @@
+{
+  "title": "IT'S SO EASY",
+  "subtitle": "Guns N' Roses  ·  Tabs  ·  Mr. Tabs (real)",
+  "source": "Mr. Tabs (real)",
+  "tag": "Tabs",
+  "out": "out_gz/Guns-N-Roses-It-s-So-Easy.png",
+  "panels": [
+    {
+     "label": "TAB  ·  INTRO  ·  SLASH + IZZY",
+     "t": 5,
+     "bbox": [0, 574, 1920, 506],
+     "png": "frames/b28a_0ZaiApp4h-8/p_intro.png",
+     "zoom": 1
+    },
+    {
+     "label": "TAB  ·  MAIN FIGURE",
+     "t": 150,
+     "bbox": [0, 744, 1920, 336],
+     "png": "frames/b28a_0ZaiApp4h-8/p_main.png",
+     "zoom": 1
+    },
+    {
+     "label": "TAB  ·  MAIN FIGURE (CONT.)",
+     "t": 185,
+     "bbox": [0, 744, 1920, 336],
+     "png": "frames/b28a_0ZaiApp4h-8/p_main2.png",
+     "zoom": 1
+    }
+  ],
+  "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: two TAB staves named Slash and Izzy, tempo = 155, with palm-mute and vibrato marks",
+  "diagram": "DIAGRAM"
+}

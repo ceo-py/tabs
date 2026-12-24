@@ -1,0 +1,29 @@
+{
+ "title": "YOU'RE CRAZY",
+ "subtitle": "Guns N' Roses  ·  Tabs + Chords  ·  Mr. Tabs (real)",
+ "source": "Mr. Tabs (real)",
+ "tag": "Tabs + Chords",
+ "out": "out_gz/Guns-N-Roses-You-re-Crazy.png",
+ "panels": [
+  {
+   "label": "TAB  ·  POWER CHORDS",
+   "t": 5,
+   "bbox": [0, 656, 1920, 424],
+   "png": "frames/b28d_54k9t69ZJv0/p_open.png"
+  },
+  {
+   "label": "TAB  ·  CHORD PASSAGE",
+   "t": 110,
+   "bbox": [0, 656, 1920, 424],
+   "png": "frames/b28d_54k9t69ZJv0/p_mid.png"
+  },
+  {
+   "label": "TAB  ·  CHORD PASSAGE 2",
+   "t": 155,
+   "bbox": [0, 656, 1920, 424],
+   "png": "frames/b28d_54k9t69ZJv0/p_end.png"
+  }
+ ],
+ "note": "Chords: A5 E5 D5 C5 B5 G5 F#5 D#5 N.C   Strumming: not shown in the video   On screen: a TAB staff with power-chord names above it, plus palm-mute and vibrato marks",
+ "diagram": "LETTERS"
+}

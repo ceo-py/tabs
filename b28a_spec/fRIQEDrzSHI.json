@@ -1,0 +1,32 @@
+{
+  "title": "NOVEMBER RAIN",
+  "subtitle": "Guns N' Roses  ·  Tabs + Chords  ·  Mr. Tabs (real)",
+  "source": "Mr. Tabs (real)",
+  "tag": "Tabs + Chords",
+  "out": "out_gz/Guns-N-Roses-November-Rain.png",
+  "panels": [
+    {
+     "label": "TAB  ·  CHORD PATTERN",
+     "t": 5,
+     "bbox": [0, 684, 1920, 396],
+     "png": "frames/b28a_fRIQEDrzSHI/p_chords.png",
+     "zoom": 1
+    },
+    {
+     "label": "TAB  ·  CHORDS",
+     "t": 85,
+     "bbox": [0, 684, 1920, 396],
+     "png": "frames/b28a_fRIQEDrzSHI/p_chords2.png",
+     "zoom": 1
+    },
+    {
+     "label": "TAB  ·  POWER CHORDS",
+     "t": 220,
+     "bbox": [0, 684, 1920, 396],
+     "png": "frames/b28a_fRIQEDrzSHI/p_power.png",
+     "zoom": 1
+    }
+  ],
+  "note": "Chords: F Am Dm C G   Power chords: E5 F5 D5 C5 G5   tempo = 78   Strumming: not shown in the video",
+  "diagram": "LETTERS"
+}

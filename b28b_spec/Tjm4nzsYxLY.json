@@ -1,0 +1,23 @@
+{
+ "title": "COMA",
+ "subtitle": "Guns N' Roses  ·  Tabs  ·  Mr. Tabs (real)",
+ "source": "Mr. Tabs (real)",
+ "tag": "Tabs",
+ "out": "out_gz/Guns-N-Roses-Coma.png",
+ "panels": [
+  {"label": "TAB  ·  VIBRATO FIGURE", "t": 40,
+   "bbox": [0, 720, 1920, 360], "png": "frames/b28b_Tjm4nzsYxLY/p_vib.png"},
+  {"label": "TAB  ·  PALM MUTE", "t": 120,
+   "bbox": [0, 720, 1920, 360], "png": "frames/b28b_Tjm4nzsYxLY/p_pm.png"},
+  {"label": "TAB  ·  OPEN-FRET FIGURE", "t": 200,
+   "bbox": [0, 720, 1920, 360], "png": "frames/b28b_Tjm4nzsYxLY/p_open.png"},
+  {"label": "TAB  ·  TRILL FIGURE", "t": 300,
+   "bbox": [0, 720, 1920, 360], "png": "frames/b28b_Tjm4nzsYxLY/p_trill.png"},
+  {"label": "TAB  ·  FULL BENDS", "t": 420,
+   "bbox": [0, 720, 1920, 360], "png": "frames/b28b_Tjm4nzsYxLY/p_bend.png"},
+  {"label": "TAB  ·  W/FEEDBACK", "t": 585,
+   "bbox": [0, 720, 1920, 360], "png": "frames/b28b_Tjm4nzsYxLY/p_fb.png"}
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   tempo = 126   On screen: a TAB staff with fret numbers, trill (tr) marks, P.M. palm-mute marks, full bends and the header text gradual volume fade in w/feedback - no chord names anywhere in the video",
+ "diagram": "DIAGRAM"
+}

@@ -1,0 +1,23 @@
+{
+ "title": "CIVIL WAR",
+ "subtitle": "Guns N' Roses  ·  Tabs  ·  Mr. Tabs (real)",
+ "source": "Mr. Tabs (real)",
+ "tag": "Tabs",
+ "out": "out_gz/Guns-N-Roses-Civil-War.png",
+ "panels": [
+  {"label": "TAB  ·  SLIDE & HAMMER-ON", "t": 60,
+   "bbox": [0, 804, 1920, 276], "png": "frames/b28b_hhYUHaCxF-k/p_bend.png"},
+  {"label": "TAB  ·  FULL BENDS & VIBRATO", "t": 120,
+   "bbox": [0, 804, 1920, 276], "png": "frames/b28b_hhYUHaCxF-k/p_pm.png"},
+  {"label": "TAB  ·  BEND & PULL-UP FIGURE", "t": 200,
+   "bbox": [0, 804, 1920, 276], "png": "frames/b28b_hhYUHaCxF-k/p_rhy.png"},
+  {"label": "TAB  ·  PALM MUTE", "t": 280,
+   "bbox": [0, 804, 1920, 276], "png": "frames/b28b_hhYUHaCxF-k/p_open.png"},
+  {"label": "TAB  ·  P.M. RHYTHM FIGURE", "t": 340,
+   "bbox": [0, 804, 1920, 276], "png": "frames/b28b_hhYUHaCxF-k/p_vib.png"},
+  {"label": "TAB  ·  BEND & VIBRATO", "t": 400,
+   "bbox": [0, 804, 1920, 276], "png": "frames/b28b_hhYUHaCxF-k/p_end.png"}
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   tempo = 71   On screen: a TAB staff in 4/4 with fret numbers, P.M. palm-mute marks, slides, full bends and vibrato squiggles - no chord names anywhere in the video",
+ "diagram": "DIAGRAM"
+}

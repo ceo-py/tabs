@@ -14,8 +14,8 @@
 │   ├── chords.js
 │   ├── data/songs.json
 │   ├── data/chord_shapes.json
-│   ├── cards/*.webp   (517)
-│   └── thumbs/*.webp  (517)
+│   ├── cards/*.webp   (542)
+│   └── thumbs/*.webp  (542)
 ├── tabs-repo/         ← git clone на github.com/ceo-py/tabs.git
 ├── tabs-deploy.sh     ← скриптът, който дърпа репото и синхронизира site/ -> tabs/
 └── deploy.log         ← логът му

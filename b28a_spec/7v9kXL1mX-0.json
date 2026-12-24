@@ -1,0 +1,32 @@
+{
+  "title": "LOCOMOTIVE",
+  "subtitle": "Guns N' Roses  ·  Tabs  ·  Mr. Tabs (real)",
+  "source": "Mr. Tabs (real)",
+  "tag": "Tabs",
+  "out": "out_gz/Guns-N-Roses-Locomotive.png",
+  "panels": [
+    {
+     "label": "TAB  ·  INTRO",
+     "t": 8,
+     "bbox": [0, 798, 1920, 282],
+     "png": "frames/b28a_7v9kXL1mX-0/p_intro.png",
+     "zoom": 1
+    },
+    {
+     "label": "TAB  ·  MAIN FIGURE",
+     "t": 185,
+     "bbox": [0, 798, 1920, 282],
+     "png": "frames/b28a_7v9kXL1mX-0/p_main.png",
+     "zoom": 1
+    },
+    {
+     "label": "TAB  ·  MAIN FIGURE (CONT.)",
+     "t": 440,
+     "bbox": [0, 798, 1920, 282],
+     "png": "frames/b28a_7v9kXL1mX-0/p_main2.png",
+     "zoom": 1
+    }
+  ],
+  "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a 4/4 TAB staff with fret numbers and marks for palm mute, slides, bends and vibrato",
+  "diagram": "DIAGRAM"
+}

@@ -1,0 +1,23 @@
+{
+ "title": "ESTRANGED",
+ "subtitle": "Guns N' Roses  ·  Tabs  ·  Mr. Tabs (real)",
+ "source": "Mr. Tabs (real)",
+ "tag": "Tabs",
+ "out": "out_gz/Guns-N-Roses-Estranged.png",
+ "panels": [
+  {"label": "TAB  ·  FULL BENDS", "t": 30,
+   "bbox": [0, 746, 1920, 334], "png": "frames/b28b_Z9ltIPJme4E/p_bend.png"},
+  {"label": "TAB  ·  HALF BENDS & VIBRATO", "t": 140,
+   "bbox": [0, 746, 1920, 334], "png": "frames/b28b_Z9ltIPJme4E/p_bend2.png"},
+  {"label": "TAB  ·  FULL BENDS & VIBRATO", "t": 200,
+   "bbox": [0, 746, 1920, 334], "png": "frames/b28b_Z9ltIPJme4E/p_open.png"},
+  {"label": "TAB  ·  LOW FRETS", "t": 300,
+   "bbox": [0, 746, 1920, 334], "png": "frames/b28b_Z9ltIPJme4E/p_low.png"},
+  {"label": "TAB  ·  TIED NOTES", "t": 400,
+   "bbox": [0, 746, 1920, 334], "png": "frames/b28b_Z9ltIPJme4E/p_tie.png"},
+  {"label": "TAB  ·  ENDING", "t": 550,
+   "bbox": [0, 746, 1920, 334], "png": "frames/b28b_Z9ltIPJme4E/p_end.png"}
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a TAB staff with fret numbers, full bends, slides and vibrato squiggles; the header text reads Fade in Volume and w/Delay Pedal and Feedback. (Time: 1/2 Note) (Feedback: 1) (Mix: 10) - no chord names anywhere in the video",
+ "diagram": "DIAGRAM"
+}

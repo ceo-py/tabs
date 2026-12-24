@@ -1077,7 +1077,7 @@
 | 796 | Sheena Easton Morning Train | 1 | — |
 | 797 | Huey Lewis and News | 1 | — |
 | 798 | Sade Smooth Operator | 1 | — |
-| 799 | Guns N Roses My | 1 | — |
+| 799 | Guns N Roses My | 1 | ✅ 1 |
 | 800 | Rupert Holmes Escape Pina | 1 | — |
 | 801 | Steve Miller Jungle Love | 1 | — |
 | 802 | Michael Martin Murphey Wildfire | 1 | — |
@@ -1537,7 +1537,7 @@
 | 1256 | Kenny Wayne Shepherd Blue | 1 | — |
 | 1257 | Rolling Stones Beast Of | 1 | — |
 | 1258 | Cream Badge | 1 | — |
-| 1259 | Guns N Roses Welcome | 1 | — |
+| 1259 | Guns N Roses Welcome | 1 | ✅ 1 |
 | 1260 | Franz Ferdinand Take Me | 1 | ✅ 1 |
 | 1261 | Who I Can't Explain | 1 | — |
 | 1262 | Steppenwolf Born Be Wild | 1 | — |
@@ -1548,7 +1548,7 @@
 | 1267 | Derek and Dominos | 1 | — |
 | 1268 | U2 New Year's Day | 1 | — |
 | 1269 | Cream White Room | 1 | — |
-| 1270 | Guns n Roses Mr | 1 | — |
+| 1270 | Guns n Roses Mr | 1 | ✅ 1 |
 | 1271 | Iron Butterfly Inagaddadavida | 1 | — |
 | 1272 | Guns n Roses Sweet | 1 | — |
 | 1273 | PUSA | 1 | — |
@@ -2404,7 +2404,7 @@
 | 8 | Bon Jovi | 13 | — |
 | 9 | Ed Sheeran | 13 | ✅ 6 |
 | 10 | Gary Moore | 12 | — |
-| 11 | Guns N' Roses | 12 | ✅ 3 |
+| 11 | Guns N' Roses | 12 | ✅ 8 |
 | 12 | John Denver \| EASY Lessons | 12 | ✅ 1 |
 | 13 | Metallica | 10 | ✅ 6 |
 | 14 | Lit | 10 | ✅ 4 |
@@ -2441,7 +2441,7 @@
 | 45 | Radiohead | 5 | — |
 | 46 | Johnny Cash | 5 | ✅ 2 |
 | 47 | Traditional | 5 | — |
-| 48 | Patience | 5 | — |
+| 48 | Patience | 5 | ✅ 5 |
 | 49 | Vangelis | 4 | — |
 | 50 | Rolling Stones | 4 | — |
 | 51 | Savage Garden | 4 | — |
@@ -2680,7 +2680,7 @@
 | 284 | Slow Tempo Arthur's Theme | 1 | — |
 | 285 | Slow Tempo Angie | 1 | ✅ 1 |
 | 286 | Slow Tempo Autumn Leaves | 1 | — |
-| 287 | Slow Tempo Patience | 1 | — |
+| 287 | Slow Tempo Patience | 1 | ✅ 1 |
 | 288 | Slow Tempo Say You Won't Let Go | 1 | — |
 | 289 | Slow Tempo Daydream Believer | 1 | — |
 | 290 | Chicago \| Fingerstyle | 1 | — |
@@ -3179,7 +3179,7 @@
 | 78 | Mild High Club | 4 | — |
 | 79 | Ziggy Marley | 4 | — |
 | 80 | Green Day | 4 | ✅ 2 |
-| 81 | Guns N' Roses | 4 | ✅ 1 |
+| 81 | Guns N' Roses | 4 | ✅ 4 |
 | 82 | Who | 4 | — |
 | 83 | Hot Water Music | 4 | — |
 | 84 | Gaslight Anthem | 4 | — |
@@ -5751,7 +5751,7 @@
 | 46 | natori | 3 | — |
 | 47 | Dareharu | 3 | — |
 | 48 | NARUTO OP | 3 | — |
-| 49 | Guns N' Roses | 3 | ✅ 1 |
+| 49 | Guns N' Roses | 3 | ✅ 3 |
 | 50 | d4vd | 3 | — |
 | 51 | Miki Matsubara | 3 | — |
 | 52 | Coldplay | 3 | ✅ 2 |
@@ -6034,7 +6034,7 @@
 | 14 | Megadeth | 12 | — |
 | 15 | Muse | 12 | — |
 | 16 | Red Hot Chili Peppers | 11 | ✅ 5 |
-| 17 | Guns N' Roses | 10 | ✅ 3 |
+| 17 | Guns N' Roses | 10 | ✅ 10 |
 | 18 | Limp Bizkit | 8 | — |
 | 19 | Rammstein | 8 | — |
 | 20 | Ozzy Osbourne | 7 | — |
@@ -6950,7 +6950,7 @@
 | 40 | RUSH | 2 | — |
 | 41 | Rolling Stones | 2 | ✅ 1 |
 | 42 | Every Main Riff | 2 | — |
-| 43 | Guns N' Roses | 2 | ✅ 1 |
+| 43 | Guns N' Roses | 2 | ✅ 2 |
 | 44 | 10 EASY BEGINNER | 2 | — |
 | 45 | Nikola Gugoski | 2 | — |
 | 46 | Californication Solo Live | 2 | — |
@@ -8392,7 +8392,7 @@
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
 | 1 | Metallica | 21 | ✅ 3 |
-| 2 | Guns N' Roses | 15 | ✅ 2 |
+| 2 | Guns N' Roses | 15 | ✅ 14 |
 | 3 | Ozzy Osbourne | 14 | — |
 | 4 | AC/DC | 12 | ✅ 1 |
 | 5 | Led Zeppelin | 11 | — |
@@ -8407,8 +8407,8 @@
 | 14 | Iron Maiden | 5 | — |
 | 15 | Pink Floyd | 5 | ✅ 1 |
 | 16 | Lynyrd Skynyrd | 4 | — |
-| 17 | Queen | 4 | ✅ 1 |
-| 18 | Slash | 4 | — |
+| 17 | Queen | 4 | ✅ 2 |
+| 18 | Slash | 4 | ✅ 1 |
 | 19 | Backing Track No | 4 | — |
 | 20 | Eric Clapton | 4 | ✅ 2 |
 | 21 | Dokken | 3 | — |
@@ -8489,7 +8489,7 @@
 | 96 | Images | 1 | — |
 | 97 | Eagles | 1 | ✅ 1 |
 | 98 | No Rain | 1 | — |
-| 99 | Paradise City | 1 | — |
+| 99 | Paradise City | 1 | ✅ 1 |
 | 100 | Update from Mr. | 1 | — |
 | 101 | Gary Moore | 1 | — |
 | 102 | Weezer | 1 | — |
@@ -8506,21 +8506,21 @@
 | 113 | Jingle Bell Rock | 1 | — |
 | 114 | Hurts So Good | 1 | — |
 | 115 | Neal Hefti & his Orchestra & Chorus | 1 | — |
-| 116 | Hard Skool | 1 | — |
+| 116 | Hard Skool | 1 | ✅ 1 |
 | 117 | Are You Gonna Go My Way | 1 | — |
 | 118 | Black Betty | 1 | — |
-| 119 | Coma | 1 | — |
+| 119 | Coma | 1 | ✅ 1 |
 | 120 | ZZ Top | 1 | — |
 | 121 | Purple Rain | 1 | — |
-| 122 | Don't Damn Me | 1 | — |
-| 123 | Estranged | 1 | — |
-| 124 | It's So Easy | 1 | — |
+| 122 | Don't Damn Me | 1 | ✅ 1 |
+| 123 | Estranged | 1 | ✅ 1 |
+| 124 | It's So Easy | 1 | ✅ 1 |
 | 125 | Middle | 1 | — |
-| 126 | Locomotive Complicity | 1 | — |
-| 127 | Mr. Brownstone | 1 | — |
+| 126 | Locomotive Complicity | 1 | ✅ 1 |
+| 127 | Mr. Brownstone | 1 | ✅ 1 |
 | 128 | Ghost | 1 | — |
-| 129 | Civil War | 1 | — |
-| 130 | You Could Be Mine | 1 | — |
+| 129 | Civil War | 1 | ✅ 1 |
+| 130 | You Could Be Mine | 1 | ✅ 1 |
 | 131 | Johnny B. Goode | 1 | ✅ 1 |
 | 132 | Your Love | 1 | — |
 | 133 | 5 Great Power Songs | 1 | — |
@@ -9513,7 +9513,7 @@
 | 12 | Scorpions | 4 | — |
 | 13 | Iron Maiden | 4 | — |
 | 14 | KISS | 4 | ✅ 1 |
-| 15 | Guns N' Roses | 4 | — |
+| 15 | Guns N' Roses | 4 | ✅ 3 |
 | 16 | Red Hot Chili Peppers | 4 | ✅ 1 |
 | 17 | Green Day | 3 | ✅ 2 |
 | 18 | Radiohead | 3 | ✅ 1 |
@@ -9725,7 +9725,7 @@
 | 67 | Lamento Boliviano | 1 | — |
 | 68 | Rauw Alejandro | 1 | — |
 | 69 | AC/DC | 1 | ✅ 1 |
-| 70 | November Rain GUNS N ROSES | 1 | — |
+| 70 | November Rain GUNS N ROSES | 1 | ✅ 1 |
 | 71 | yes | 1 | — |
 | 72 | TELEPATIA | 1 | — |
 | 73 | Wellerman | 1 | — |
@@ -9772,7 +9772,7 @@
 | 114 | bad guy | 1 | — |
 | 115 | Guardians of Galaxy | 1 | — |
 | 116 | Hole | 1 | — |
-| 117 | Guns 'N Roses | 1 | — |
+| 117 | Guns 'N Roses | 1 | ✅ 1 |
 | 118 | Careless Whisper | 1 | ✅ 1 |
 | 119 | Avengers Endgame | 1 | — |
 | 120 | Imagine | 1 | — |
@@ -10125,7 +10125,7 @@
 | 5 | Beatles | 5 | — |
 | 6 | Heart | 4 | — |
 | 7 | Children Robert Miles - | 4 | — |
-| 8 | Guns N' Roses | 4 | ✅ 1 |
+| 8 | Guns N' Roses | 4 | ✅ 4 |
 | 9 | Nirvana | 3 | ✅ 1 |
 | 10 | Yoni + | 3 | ✅ 2 |
 | 11 | Africa Toto | 3 | — |
@@ -10353,7 +10353,7 @@
 | 14 | Whitesnake | 2 | — |
 | 15 | Gary Moore | 2 | — |
 | 16 | Ozzy Osbourne | 2 | — |
-| 17 | Guns N' Roses | 2 | ✅ 1 |
+| 17 | Guns N' Roses | 2 | ✅ 2 |
 | 18 | Stevie Ray Vaughan | 2 | — |
 | 19 | White Stripes | 2 | — |
 | 20 | Rage Against Machine | 2 | ✅ 1 |
@@ -10363,7 +10363,7 @@
 | 24 | Red Hot Chili Peppers | 2 | ✅ 2 |
 | 25 | Led Zeppelin | 2 | — |
 | 26 | Powerwolf with scrolling | 1 | — |
-| 27 | Welcome Jungle – Guns | 1 | — |
+| 27 | Welcome Jungle – Guns | 1 | ✅ 1 |
 | 28 | Rammstein | 1 | — |
 | 29 | Black Label Society – | 1 | — |
 | 30 | Sum | 1 | — |
@@ -10425,7 +10425,7 @@
 | 1 | Queen | 11 | ✅ 1 |
 | 2 | Pink Floyd | 6 | ✅ 1 |
 | 3 | Beatles | 5 | — |
-| 4 | Guns N' Roses | 5 | ✅ 3 |
+| 4 | Guns N' Roses | 5 | ✅ 5 |
 | 5 | Metallica | 4 | ✅ 3 |
 | 6 | Deep Purple | 3 | — |
 | 7 | Dire Straits | 3 | — |
@@ -11044,7 +11044,7 @@
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
 | 1 | Pink Floyd | 4 | — |
-| 2 | Guns N' Roses | 2 | — |
+| 2 | Guns N' Roses | 2 | ✅ 2 |
 | 3 | Beatles | 2 | — |
 | 4 | Lit | 2 | ✅ 2 |
 | 5 | Eric Clapton | 2 | — |
@@ -11245,7 +11245,7 @@
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
 | 1 | Metallica | 8 | ✅ 2 |
-| 2 | Guns N' Roses | 7 | ✅ 3 |
+| 2 | Guns N' Roses | 7 | ✅ 7 |
 | 3 | Dream Theater | 3 | — |
 | 4 | Scorpions | 3 | — |
 | 5 | Steve Vai | 3 | — |
@@ -11826,7 +11826,7 @@
 | 7 | Careless Whisper – George | 1 | ✅ 1 |
 | 8 | Señorita Shawn Mendes & | 1 | — |
 | 9 | Kill Bill OST | 1 | — |
-| 10 | Guns N' Roses | 1 | — |
+| 10 | Guns N' Roses | 1 | ✅ 1 |
 | 11 | Wind of Change – | 1 | — |
 | 12 | Bon Jovi | 1 | ✅ 1 |
 | 13 | Fingerstyle | 1 | — |

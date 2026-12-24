@@ -1,0 +1,29 @@
+{
+ "title": "THE GODFATHER",
+ "subtitle": "Guns N' Roses  ·  Tabs  ·  Mr. Tabs (real)",
+ "source": "Mr. Tabs (real)",
+ "tag": "Tabs",
+ "out": "out_gz/Guns-N-Roses-The-Godfather.png",
+ "panels": [
+  {
+   "label": "TAB  ·  OPENING",
+   "t": 5,
+   "bbox": [0, 744, 1920, 336],
+   "png": "frames/b28c_f3F16uD_0Ss/p_gf1.png"
+  },
+  {
+   "label": "TAB  ·  PALM MUTE",
+   "t": 95,
+   "bbox": [0, 744, 1920, 336],
+   "png": "frames/b28c_f3F16uD_0Ss/p_gf95.png"
+  },
+  {
+   "label": "TAB  ·  FLICK TOGGLE",
+   "t": 200,
+   "bbox": [0, 744, 1920, 336],
+   "png": "frames/b28c_f3F16uD_0Ss/p_gf2.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a TAB staff with P.M. and full palm mute marks",
+ "diagram": "DIAGRAM"
+}

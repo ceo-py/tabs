@@ -1,0 +1,29 @@
+{
+ "title": "DON'T DAMN ME",
+ "subtitle": "Guns N' Roses  ·  Tabs  ·  Mr. Tabs (real)",
+ "source": "Mr. Tabs (real)",
+ "tag": "Tabs",
+ "out": "out_gz/Guns-N-Roses-Don-t-Damn-Me.png",
+ "panels": [
+  {
+   "label": "TAB  ·  BARS 1-4",
+   "t": 2,
+   "bbox": [0, 754, 1920, 326],
+   "png": "frames/b28d_odLKbomK6zk/p_open.png"
+  },
+  {
+   "label": "TAB  ·  BARS 66-69",
+   "t": 100,
+   "bbox": [0, 754, 1920, 326],
+   "png": "frames/b28d_odLKbomK6zk/p_mid.png"
+  },
+  {
+   "label": "TAB  ·  BARS 81-85",
+   "t": 120,
+   "bbox": [0, 754, 1920, 326],
+   "png": "frames/b28d_odLKbomK6zk/p_end.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   tempo = 161 (later 119)   On screen: a TAB staff with fret numbers only, plus palm-mute, vibrato and bend marks",
+ "diagram": "DIAGRAM"
+}

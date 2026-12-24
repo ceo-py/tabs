@@ -13,7 +13,7 @@
 | 5 | [Play FASTER Instantly with These 8 Repetitive Pentatonic Quick Licks (With TABS!)](https://www.youtube.com/watch?v=d0qkbpAJd6A) | TAB | — |
 | 6 | [6 Pentatonic Quick Licks Every Guitarist Should Know (With TABS!)](https://www.youtube.com/watch?v=fuQH-8-xo2w) | TAB | — |
 | 7 | [Rage Against The Machine - Killing In The Name Guitar Lesson With Guitar Tab](https://www.youtube.com/watch?v=pWoWjpXLXi0) | TAB COVER | ✅ Rage Against The Machine — Killing In The Name |
-| 8 | [Guns N' Roses - Patience Guitar Instrumental Lesson With Guitar Tab](https://www.youtube.com/watch?v=oZIW5F9A_Oc) | TAB COVER | — |
+| 8 | [Guns N' Roses - Patience Guitar Instrumental Lesson With Guitar Tab](https://www.youtube.com/watch?v=oZIW5F9A_Oc) | TAB COVER | ✅ Guns N' Roses — Patience |
 | 9 | [Cold Play - Fix You Guitar Instrumental Lesson With Guitar Tab \| Cover \| Tutorial](https://www.youtube.com/watch?v=eYywNEpqw_c) | TAB COVER | — |
 | 10 | [3 Doors Down - Here Without You Guitar Instrumental Lesson With Guitar Tab \| Cover \| Tutorial](https://www.youtube.com/watch?v=IKrltBoDbJU) | TAB COVER | ✅ 3 Doors Down — Here Without You |
 | 11 | [Ed Sheeran - Photograph Guitar Instrumental Lesson With Guitar Tab \| Cover \| Tutorial](https://www.youtube.com/watch?v=yWa0stZSh3Y) | TAB POP COVER | — |
@@ -56,14 +56,14 @@
 | 48 | [Metallica - Fade To Black Intro Guitar Solo Lesson With Guitar Tab \| Cover \| Tutorial](https://www.youtube.com/watch?v=jrrKlpDE6KM) | TAB METAL COVER | — |
 | 49 | [Metallica - Fade To Black Guitar Solo Lesson With Guitar Tab \| Kirk Hammett Outro Solo \| Cover](https://www.youtube.com/watch?v=kEnPw8qkSE0) | TAB METAL COVER | — |
 | 50 | [Guns N' Roses - Sweet Child O' Mine - Guitar Solo Lesson With Guitar Tab \| Tutorial \| Cover](https://www.youtube.com/watch?v=5lFZ0T9xyfU) | TAB COVER | ✅ Guns N' Roses — Sweet Child O' Mine |
-| 51 | [Guns N' Roses - November Rain Outro Guitar Solo Lesson With Guitar Tab](https://www.youtube.com/watch?v=f2AiX6Io9zY) | TAB COVER | — |
+| 51 | [Guns N' Roses - November Rain Outro Guitar Solo Lesson With Guitar Tab](https://www.youtube.com/watch?v=f2AiX6Io9zY) | TAB COVER | ✅ Guns N' Roses — November Rain |
 | 52 | [Pantera - Cemetery Gates Guitar Solo Lesson With Guitar Tab](https://www.youtube.com/watch?v=G03ppdDXsh4) | TAB METAL COVER | — |
 | 53 | [Bon Jovi - Bed Of Roses Guitar Instrumental Lesson With Guitar Tab](https://www.youtube.com/watch?v=JgrEDa6cD5g) | TAB METAL CLASSIC COVER | — |
 | 54 | [Ozzy Osbourne - Crazy Train Guitar Solo Lesson With Guitar Tab \| Randy Rhoads Solo](https://www.youtube.com/watch?v=MtlRw7D_WJ0) | TAB METAL COVER | — |
 | 55 | [Metallica - Master Of Puppets Guitar Solo Lesson With Guitar Tab \| James Hetfield Solo](https://www.youtube.com/watch?v=XJQLQPoGQr8) | TAB METAL COVER | — |
 | 56 | [Metallica - Master Of Puppets Guitar Solo Lesson With Guitar Tab \| Kirk Hammett Solo](https://www.youtube.com/watch?v=paq_JGdz7Gw) | TAB METAL COVER | — |
 | 57 | [Steve Vai - Tender Surrender Guitar Lesson With Guitar Tab](https://www.youtube.com/watch?v=TnYYjYnxXdI) | TAB CLASSIC COVER | — |
-| 58 | [Guns N' Roses - November Rain Guitar Solo Lesson With Guitar Tab](https://www.youtube.com/watch?v=haVvPrCbb_A) | TAB COVER | — |
+| 58 | [Guns N' Roses - November Rain Guitar Solo Lesson With Guitar Tab](https://www.youtube.com/watch?v=haVvPrCbb_A) | TAB COVER | ✅ Guns N' Roses — November Rain |
 | 59 | [Bryan Adams - (Everything I Do) I Do It For You Guitar Instrumental Lesson With Guitar Tab](https://www.youtube.com/watch?v=XQ03S-V_cqM) | TAB COVER | — |
 | 60 | [Anuv Jain - HUSN \| Instrumental Electric Guitar Cover \| Soumyajit Bhattacharya](https://www.youtube.com/watch?v=943irGN7toc) | COVER | — |
 | 61 | [Scorpions - Wind Of Change Guitar Solo Lesson With Guitar Tab \| Cover \| Tutorial](https://www.youtube.com/watch?v=ZO8DM8Y4mag) | TAB METAL COVER | — |
@@ -71,7 +71,7 @@
 | 63 | [Eagles - Hotel California Guitar Solo Lesson With Guitar Tab](https://www.youtube.com/watch?v=QdRSlfA7WR0) | TAB CLASSIC COVER | ✅ The Eagles — Hotel California |
 | 64 | [Shawn Mendes, Camila Cabello - Señorita Guitar Instrumental Cover](https://www.youtube.com/watch?v=q8JmK4GcXDo) | COVER | — |
 | 65 | [Guns N' Roses - Don't Cry Guitar Solo Lesson With Guitar Tab](https://www.youtube.com/watch?v=s2vxfXAtaV0) | TAB COVER | ✅ Guns N' Roses — Don't Cry |
-| 66 | [Guns N' Roses - Knockin' On Heaven's Door Guitar Solo Lesson With Guitar Tab \| 1st Solo + 2nd Solo](https://www.youtube.com/watch?v=cgRTeMHUuT8) | TAB COVER | — |
+| 66 | [Guns N' Roses - Knockin' On Heaven's Door Guitar Solo Lesson With Guitar Tab \| 1st Solo + 2nd Solo](https://www.youtube.com/watch?v=cgRTeMHUuT8) | TAB COVER | ✅ Guns N' Roses — Knockin' On Heaven's Door |
 | 67 | [Ahsan Tera Hoga Mujh Par \| Instrumental Electric Guitar Cover \| Junglee \| Mohammed Rafi](https://www.youtube.com/watch?v=03GEAjC85dU) | COVER | — |
 | 68 | [Tere Naam Humne Kiya Hai Guitar Cover Instrumental & Lesson With Guitar Tabs](https://www.youtube.com/watch?v=mmeAHhqAaGQ) | TAB COVER | — |
 | 69 | [Dream Theater - Another Day - Guitar Solo Lesson with Guitar Tab](https://www.youtube.com/watch?v=Q4GTPh1mW0c) | TAB METAL COVER | — |

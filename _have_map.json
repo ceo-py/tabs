@@ -202,6 +202,13 @@
   "card_artist": "Johnny Cash",
   "card_title": "I Walk the Line"
  },
+ "https://www.youtube.com/watch?v=CoutKJ11zk4": {
+  "channel": "CWZ Guitar",
+  "title": "GNR Uke Could Be Mine Instrumental Ukulele Cover - You Could Be Mine Guns N Roses",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "You Could Be Mine"
+ },
  "https://www.youtube.com/watch?v=HDtKuH5E9S8": {
   "channel": "CWZ Guitar",
   "title": "Nirvana On A Plain Guitar Lesson with Chords and TAB Tutorial",
@@ -222,6 +229,13 @@
   "match": "exact",
   "card_artist": "REM",
   "card_title": "Everybody Hurts"
+ },
+ "https://www.youtube.com/watch?v=03chnRVH19w": {
+  "channel": "CWZ Guitar",
+  "title": "Guns N Roses My Michelle Guitar Chords Lesson & Tab Tutorial with Solo",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "My Michelle"
  },
  "https://www.youtube.com/watch?v=gHcjfTo4wB0": {
   "channel": "CWZ Guitar",
@@ -545,12 +559,26 @@
   "card_artist": "Johnny Cash",
   "card_title": "Folsom Prison Blues"
  },
+ "https://www.youtube.com/watch?v=L0vrM7FPJx4": {
+  "channel": "CWZ Guitar",
+  "title": "Guns N Roses Welcome to the Jungle Guitar Riffs Lesson Tab & Chords",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Welcome To The Jungle"
+ },
  "https://www.youtube.com/watch?v=A8tNjSP0gJc": {
   "channel": "CWZ Guitar",
   "title": "Franz Ferdinand Take Me Out Main Riff Guitar Lesson Chords & Tab Tutorial",
   "match": "exact",
   "card_artist": "Franz Ferdinand",
   "card_title": "Take Me Out"
+ },
+ "https://www.youtube.com/watch?v=LYUBF8ppZ1w": {
+  "channel": "CWZ Guitar",
+  "title": "Guns n Roses Mr Brownstone Guitar Riff Lesson with Chords and Tab Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Mr. Brownstone"
  },
  "https://www.youtube.com/watch?v=nioHLqP6IsA": {
   "channel": "CWZ Guitar",
@@ -1028,6 +1056,13 @@
   "card_artist": "Bill Withers",
   "card_title": "Ain't No Sunshine"
  },
+ "https://www.youtube.com/watch?v=Lt-JfhRXqis": {
+  "channel": "CoverSolutions",
+  "title": "Guns N' Roses - Rocket Queen (Bass Only) (Play Along Tabs In Video)",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Rocket Queen"
+ },
  "https://www.youtube.com/watch?v=H8vRAhUu8so": {
   "channel": "CoverSolutions",
   "title": "Green Day - She (Bass Only) (Play Along Tabs In Video)",
@@ -1055,6 +1090,13 @@
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "You Know You're Right"
+ },
+ "https://www.youtube.com/watch?v=UC1O1EWfmn4": {
+  "channel": "CoverSolutions",
+  "title": "Guns N' Roses - Welcome To The Jungle (Bass Only) (Play Along Tabs In Video)",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Welcome To The Jungle"
  },
  "https://www.youtube.com/watch?v=dK6v06Ia_V4": {
   "channel": "CoverSolutions",
@@ -1245,6 +1287,13 @@
   "card_artist": "Audioslave",
   "card_title": "Like A Stone"
  },
+ "https://www.youtube.com/watch?v=gRsX1zjTKIs": {
+  "channel": "CoverSolutions",
+  "title": "Guns N' Roses - Nightrain (Bass Only) (Play Along Tabs In Video)",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Nightrain"
+ },
  "https://www.youtube.com/watch?v=OTVNAQaSZi0": {
   "channel": "CoverSolutions",
   "title": "Red Hot Chili Peppers - Californication (Guitar Only) (Play Along Tabs In Video)",
@@ -1356,6 +1405,34 @@
   "match": "exact",
   "card_artist": "Guns N' Roses",
   "card_title": "Don't Cry"
+ },
+ "https://www.youtube.com/watch?v=Iwoxc-rgrMk": {
+  "channel": "Dotti Brothers",
+  "title": "【GUNS N' ROSES】[ Welcome To The Jungle ]  cover by Dotti Brothers | GUITAR LESSON",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Welcome To The Jungle"
+ },
+ "https://www.youtube.com/watch?v=8k6cpyKwC2w": {
+  "channel": "Dotti Brothers",
+  "title": "【GUNS N' ROSES】[ You Could Be Mine ]  cover by Dotti Brothers | GUITAR LESSON",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "You Could Be Mine"
+ },
+ "https://www.youtube.com/watch?v=VdMY84Ls1rU": {
+  "channel": "Dotti Brothers",
+  "title": "【GUNS N' ROSES】[ November Rain ]  cover by Dotti Brothers | GUITAR LESSON",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "November Rain"
+ },
+ "https://www.youtube.com/watch?v=3rEy_im3aQA": {
+  "channel": "Dotti Brothers",
+  "title": "【GUNS N' ROSES】[ Nightrain ] cover Dotti Brothers | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Nightrain"
  },
  "https://www.youtube.com/watch?v=_fi9AswLA24": {
   "channel": "Dotti Brothers",
@@ -1511,6 +1588,13 @@
   "card_artist": "Guns N' Roses",
   "card_title": "Sweet Child O' Mine"
  },
+ "https://www.youtube.com/watch?v=eK9-i-uD4SI": {
+  "channel": "Dotti Brothers",
+  "title": "It's So Easy - Guns N' Roses | Bass Cover (+ Tab) | Dotti Brothers #basscover #bassplayer #bassist",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "It's So Easy"
+ },
  "https://www.youtube.com/watch?v=JavfgBTTcQg": {
   "channel": "Dotti Brothers",
   "title": "The Pretender - Foo Fighters | Bass cover (+ Tab) | Dotti Brothers",
@@ -1665,6 +1749,20 @@
   "card_artist": "AC/DC",
   "card_title": "Back in Black"
  },
+ "https://www.youtube.com/watch?v=9XlCYcQ_GRk": {
+  "channel": "Dotti Brothers",
+  "title": "【GUNS N' ROSES】[ Knockin' On Heaven's Door ] cover Dotti Brothers | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Knockin' On Heaven's Door"
+ },
+ "https://www.youtube.com/watch?v=ki06dXk8sts": {
+  "channel": "Dotti Brothers",
+  "title": "Guns N' Roses -  It's So Easy【BASS RIFFS | TABS】",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "It's So Easy"
+ },
  "https://www.youtube.com/watch?v=dj71bXmvgcM": {
   "channel": "Dotti Brothers",
   "title": "【RED HOT CHILI PEPPERS】[ Californication ] cover Dotti Brothers | LESSON | GUITAR TAB",
@@ -1713,6 +1811,13 @@
   "match": "exact",
   "card_artist": "Red Hot Chili Peppers",
   "card_title": "Snow (Hey Oh)"
+ },
+ "https://www.youtube.com/watch?v=yfxpsarcVaI": {
+  "channel": "Dotti Brothers",
+  "title": "Guns N' Roses - Welcome To The Jungle【BASS RIFFS | TABS】",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Welcome To The Jungle"
  },
  "https://www.youtube.com/watch?v=CZ_7l4HFtyc": {
   "channel": "Dotti Brothers",
@@ -1854,6 +1959,13 @@
   "card_artist": "Linkin Park",
   "card_title": "One Step Closer"
  },
+ "https://www.youtube.com/watch?v=WcIAa7fp6bQ": {
+  "channel": "Dotti Brothers",
+  "title": "【GUNS N' ROSES】[ November Rain ]  cover by Dotti Brothers | GUITAR/BASS LESSON",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "November Rain"
+ },
  "https://www.youtube.com/watch?v=B7IS8QW3vaE": {
   "channel": "Dotti Brothers",
   "title": "【THE POLICE】[ Every Breath You Take ] cover by Dotti Brothers | GUITAR/BASS LESSON",
@@ -1881,6 +1993,13 @@
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "All Apologies"
+ },
+ "https://www.youtube.com/watch?v=TQ4LIol5mtQ": {
+  "channel": "Dotti Brothers",
+  "title": "【GUNS N' ROSES】[ Welcome To The Jungle ] cover by Cesar | LESSON | BASS TAB",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Welcome To The Jungle"
  },
  "https://www.youtube.com/watch?v=0agHIDQeim0": {
   "channel": "Dotti Brothers",
@@ -1986,6 +2105,13 @@
   "match": "exact",
   "card_artist": "Fall Out Boy",
   "card_title": "Dance Dance"
+ },
+ "https://www.youtube.com/watch?v=sIF1Lt0nNz8": {
+  "channel": "Dotti Brothers",
+  "title": "【GUNS N' ROSES】[ It's So Easy ] cover by Cesar | LESSON | BASS TAB",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "It's So Easy"
  },
  "https://www.youtube.com/watch?v=OUnDtlZ2IQQ": {
   "channel": "Dotti Brothers",
@@ -2470,6 +2596,13 @@
   "card_artist": "AC/DC",
   "card_title": "Back in Black"
  },
+ "https://www.youtube.com/watch?v=JEO6s0CPztA": {
+  "channel": "Nikola Gugoski",
+  "title": "Guns N' Roses - November Rain solos (Guitar lesson with TAB)",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "November Rain"
+ },
  "https://www.youtube.com/watch?v=NmERFLc7Ukg": {
   "channel": "Nikola Gugoski",
   "title": "Eagles - Hotel California solo (Guitar lesson with TAB)",
@@ -2736,6 +2869,13 @@
   "card_artist": "The Police",
   "card_title": "Every Breath You Take"
  },
+ "https://www.youtube.com/watch?v=ki3z3i4MUVI": {
+  "channel": "guitar cover with tabs & chords",
+  "title": "Guns N' Roses - November Rain (Guitar Only)(guitar cover with tabs & chords)",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "November Rain"
+ },
  "https://www.youtube.com/watch?v=z3iR8PjuWsc": {
   "channel": "guitar cover with tabs & chords",
   "title": "Metallica - Enter Sandman (Guitar Only)(guitar cover with tabs & chords)",
@@ -2875,6 +3015,13 @@
   "match": "exact",
   "card_artist": "Green Day",
   "card_title": "Basket Case"
+ },
+ "https://www.youtube.com/watch?v=327BpCykNC8": {
+  "channel": "guitar cover with tabs & chords",
+  "title": "Guns N' Roses - November Rain (guitar solo cover with tabs & chords)",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "November Rain"
  },
  "https://www.youtube.com/watch?v=M9KZ4URoYXI": {
   "channel": "guitar cover with tabs & chords",
@@ -3597,6 +3744,27 @@
   "card_artist": "Nirvana",
   "card_title": "Lithium"
  },
+ "https://www.youtube.com/watch?v=QeY32U_A12M": {
+  "channel": "Mr. Tabs (real)",
+  "title": "Guns N' Roses - Appetite For Destruction - Full (Izzy only) - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Appetite For Destruction"
+ },
+ "https://www.youtube.com/watch?v=SCv-tMDK7tM": {
+  "channel": "Mr. Tabs (real)",
+  "title": "Guns N' Roses - Anything Goes - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Anything Goes"
+ },
+ "https://www.youtube.com/watch?v=54k9t69ZJv0": {
+  "channel": "Mr. Tabs (real)",
+  "title": "Guns N' Roses - You're Crazy - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "You're Crazy"
+ },
  "https://www.youtube.com/watch?v=a-Ry4B4ul-E": {
   "channel": "Mr. Tabs (real)",
   "title": "Metallica - The Unforgiven - Guitar Tab | Lesson | Cover | Tutorial",
@@ -3604,12 +3772,26 @@
   "card_artist": "Metallica",
   "card_title": "The Unforgiven"
  },
+ "https://www.youtube.com/watch?v=Q1LioCfSLQk": {
+  "channel": "Mr. Tabs (real)",
+  "title": "Guns N' Roses - Welcome to the Jungle (Remake) - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Welcome To The Jungle"
+ },
  "https://www.youtube.com/watch?v=x_NGsTIJptw": {
   "channel": "Mr. Tabs (real)",
   "title": "AC/DC - Back in Black (remake) - Guitar Tab | Lesson | Cover | Tutorial",
   "match": "exact",
   "card_artist": "AC/DC",
   "card_title": "Back in Black"
+ },
+ "https://www.youtube.com/watch?v=PJKHLVa-EKM": {
+  "channel": "Mr. Tabs (real)",
+  "title": "Guns N' Roses - Think About You - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Think About You"
  },
  "https://www.youtube.com/watch?v=cB_eDlfyL9Y": {
   "channel": "Mr. Tabs (real)",
@@ -3624,6 +3806,13 @@
   "match": "exact",
   "card_artist": "Creed",
   "card_title": "Higher"
+ },
+ "https://www.youtube.com/watch?v=LMFxcaGizyk": {
+  "channel": "Mr. Tabs (real)",
+  "title": "Guns N' Roses - My Michelle (Slash) - Guitar Tab | Lesson | Cover | Tutorial (Enya Nova Go Sonic)",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "My Michelle"
  },
  "https://www.youtube.com/watch?v=kydM2Hk4fus": {
   "channel": "Mr. Tabs (real)",
@@ -3674,6 +3863,13 @@
   "card_artist": "Santana",
   "card_title": "Black Magic Woman"
  },
+ "https://www.youtube.com/watch?v=_8-VduMuFXw": {
+  "channel": "Mr. Tabs (real)",
+  "title": "Guns N’ Roses - Paradise City  - Guitar Tab (Remake) | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Paradise City"
+ },
  "https://www.youtube.com/watch?v=kdfQ6pUWjn4": {
   "channel": "Mr. Tabs (real)",
   "title": "Nirvana - In Bloom - Guitar Tab | Lesson | Cover | Tutorial",
@@ -3708,6 +3904,13 @@
   "match": "exact",
   "card_artist": "Rage Against The Machine",
   "card_title": "Killing In The Name"
+ },
+ "https://www.youtube.com/watch?v=hdlpck7cqyI": {
+  "channel": "Mr. Tabs (real)",
+  "title": "Guns N' Roses - Out Ta Get Me - Guitar Tab | 1/2 Step Down | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Out Ta Get Me"
  },
  "https://www.youtube.com/watch?v=1Ex_YUpXAcs": {
   "channel": "Mr. Tabs (real)",
@@ -3744,12 +3947,26 @@
   "card_artist": "Kansas",
   "card_title": "Dust In The Wind"
  },
+ "https://www.youtube.com/watch?v=YlhZW75Etno": {
+  "channel": "Mr. Tabs (real)",
+  "title": "Guns N' Roses - Double Talkin' Jive (Live in Tokyo 1992) - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Double Talkin' Jive"
+ },
  "https://www.youtube.com/watch?v=jPI7hb1jFl8": {
   "channel": "Mr. Tabs (real)",
   "title": "Red Hot Chili Peppers - Black Summer - Guitar Tab | Lesson | Cover | Tutorial",
   "match": "exact",
   "card_artist": "Red Hot Chili Peppers",
   "card_title": "Black Summer"
+ },
+ "https://www.youtube.com/watch?v=W0IzVPZ2dL4": {
+  "channel": "Mr. Tabs (real)",
+  "title": "Guns N’ Roses - Rocket Queen - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Rocket Queen"
  },
  "https://www.youtube.com/watch?v=lecjK_2uvOw": {
   "channel": "Mr. Tabs (real)",
@@ -3765,6 +3982,13 @@
   "card_artist": "Nirvana",
   "card_title": "About A Girl"
  },
+ "https://www.youtube.com/watch?v=XE0QoQW0RGk": {
+  "channel": "Mr. Tabs (real)",
+  "title": "Guns N’ Roses - Hard Skool - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Hard Skool"
+ },
  "https://www.youtube.com/watch?v=3_IXb_bSPhs": {
   "channel": "Mr. Tabs (real)",
   "title": "Bon Jovi - Wanted Dead or Alive - Guitar Tab | Lesson | Cover | Tutorial",
@@ -3779,12 +4003,26 @@
   "card_artist": "Foo Fighters",
   "card_title": "Everlong"
  },
+ "https://www.youtube.com/watch?v=Tjm4nzsYxLY": {
+  "channel": "Mr. Tabs (real)",
+  "title": "Guns N’ Roses - Coma - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Coma"
+ },
  "https://www.youtube.com/watch?v=Y3WzbPyovbE": {
   "channel": "Mr. Tabs (real)",
   "title": "Metallica - Nothing Else Matters - Guitar Tab | Lesson | Cover | Tutorial",
   "match": "exact",
   "card_artist": "Metallica",
   "card_title": "Nothing Else Matters"
+ },
+ "https://www.youtube.com/watch?v=odLKbomK6zk": {
+  "channel": "Mr. Tabs (real)",
+  "title": "Guns N’ Roses - Don't Damn Me - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Don't Damn Me"
  },
  "https://www.youtube.com/watch?v=A2ST1PNaEwg": {
   "channel": "Mr. Tabs (real)",
@@ -3800,12 +4038,33 @@
   "card_artist": "Foo Fighters",
   "card_title": "The Pretender"
  },
+ "https://www.youtube.com/watch?v=Z9ltIPJme4E": {
+  "channel": "Mr. Tabs (real)",
+  "title": "Guns N’ Roses - Estranged - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Estranged"
+ },
+ "https://www.youtube.com/watch?v=0ZaiApp4h-8": {
+  "channel": "Mr. Tabs (real)",
+  "title": "Guns N’ Roses - It's So Easy - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "It's So Easy"
+ },
  "https://www.youtube.com/watch?v=NIAkEJp8i_Y": {
   "channel": "Mr. Tabs (real)",
   "title": "Metallica - Enter Sandman - Guitar Tab | Lesson | Cover | Tutorial",
   "match": "exact",
   "card_artist": "Metallica",
   "card_title": "Enter Sandman"
+ },
+ "https://www.youtube.com/watch?v=f3F16uD_0Ss": {
+  "channel": "Mr. Tabs (real)",
+  "title": "Guns N’ Roses - Slash - The Godfather (Live in Tokyo 1992) - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "The Godfather"
  },
  "https://www.youtube.com/watch?v=DKa6YoeYcKE": {
   "channel": "Mr. Tabs (real)",
@@ -3814,12 +4073,33 @@
   "card_artist": "Nirvana",
   "card_title": "Heart Shaped Box"
  },
+ "https://www.youtube.com/watch?v=7v9kXL1mX-0": {
+  "channel": "Mr. Tabs (real)",
+  "title": "Guns N’ Roses - Locomotive (Complicity) - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Locomotive"
+ },
+ "https://www.youtube.com/watch?v=13EKv7tic54": {
+  "channel": "Mr. Tabs (real)",
+  "title": "Guns N’ Roses - Mr. Brownstone - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Mr. Brownstone"
+ },
  "https://www.youtube.com/watch?v=n1WomoCiYqg": {
   "channel": "Mr. Tabs (real)",
   "title": "Queen - Bohemian Rhapsody - Guitar Tab | Lesson | Cover | Tutorial",
   "match": "exact",
   "card_artist": "Queen",
   "card_title": "Bohemian Rhapsody"
+ },
+ "https://www.youtube.com/watch?v=hhYUHaCxF-k": {
+  "channel": "Mr. Tabs (real)",
+  "title": "Guns N’ Roses - Civil War - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Civil War"
  },
  "https://www.youtube.com/watch?v=Kca9BeCno9I": {
   "channel": "Mr. Tabs (real)",
@@ -3828,6 +4108,20 @@
   "card_artist": "Red Hot Chili Peppers",
   "card_title": "Under The Bridge"
  },
+ "https://www.youtube.com/watch?v=yRV9XmdRI-0": {
+  "channel": "Mr. Tabs (real)",
+  "title": "Guns N’ Roses - You Could Be Mine - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "You Could Be Mine"
+ },
+ "https://www.youtube.com/watch?v=2hWM-Kywuvw": {
+  "channel": "Mr. Tabs (real)",
+  "title": "Guns N' Roses - Patience - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Patience"
+ },
  "https://www.youtube.com/watch?v=to_IKcCqCNA": {
   "channel": "Mr. Tabs (real)",
   "title": "Chuck Berry - Johnny B. Goode - Guitar Tab | Lesson | Cover | Tutorial",
@@ -3835,12 +4129,33 @@
   "card_artist": "Chuck Berry",
   "card_title": "Johnny B. Goode"
  },
+ "https://www.youtube.com/watch?v=xUQV6x0Hm2o": {
+  "channel": "Mr. Tabs (real)",
+  "title": "Guns N' Roses - Nightrain - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Nightrain"
+ },
  "https://www.youtube.com/watch?v=eaLPAkNgpJE": {
   "channel": "Mr. Tabs (real)",
   "title": "Guns N' Roses - Don’t Cry - Guitar Tab | Lesson | Cover | Tutorial",
   "match": "exact",
   "card_artist": "Guns N' Roses",
   "card_title": "Don't Cry"
+ },
+ "https://www.youtube.com/watch?v=fRIQEDrzSHI": {
+  "channel": "Mr. Tabs (real)",
+  "title": "Guns N' Roses - November Rain - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "November Rain"
+ },
+ "https://www.youtube.com/watch?v=z_mC7TCJzbI": {
+  "channel": "Mr. Tabs (real)",
+  "title": "Guns N' Roses - Knockin' on Heaven's Door - Guitar Tab | Lesson | Cover | Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Knockin' On Heaven's Door"
  },
  "https://www.youtube.com/watch?v=oYwi9osyiOM": {
   "channel": "GuitarZero2Hero Express",
@@ -6719,6 +7034,13 @@
   "card_artist": "Green Day",
   "card_title": "American Idiot"
  },
+ "https://www.youtube.com/watch?v=OwkRs1QLaw8": {
+  "channel": "Lex Guitar Tabs",
+  "title": "Knockin' On Heaven's Door -  Guns N' Roses | Tabs | Guitar Lesson | Cover | Solo | Slash + Izzy",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Knockin' On Heaven's Door"
+ },
  "https://www.youtube.com/watch?v=d4xrDH4XVLY": {
   "channel": "Lex Guitar Tabs",
   "title": "Live Forever - Oasis | Tabs + Chords | Guitar Lesson | Cover | Tutorial | Solo | All Guitar Parts",
@@ -6746,6 +7068,13 @@
   "match": "exact",
   "card_artist": "Oasis",
   "card_title": "Half The World Away"
+ },
+ "https://www.youtube.com/watch?v=s8P0VdhrMlQ": {
+  "channel": "Lex Guitar Tabs",
+  "title": "Welcome To The Jungle - Guns N' Roses | Tabs | Guitar Lesson | Cover | Slash + Izzy | Nova Go Sonic",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Welcome To The Jungle"
  },
  "https://www.youtube.com/watch?v=42GX06WDX5w": {
   "channel": "Lex Guitar Tabs",
@@ -6788,6 +7117,13 @@
   "match": "exact",
   "card_artist": "Oasis",
   "card_title": "Supersonic"
+ },
+ "https://www.youtube.com/watch?v=2DzTOAy5AtI": {
+  "channel": "Lex Guitar Tabs",
+  "title": "Since I Don't Have You - Guns N' Roses | Tabs | Guitar Lesson | Cover | Tutorial | Solo",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Since I Don't Have You"
  },
  "https://www.youtube.com/watch?v=C7tGPM1BSrE": {
   "channel": "Lex Guitar Tabs",
@@ -10303,6 +10639,13 @@
   "card_artist": "Rage Against The Machine",
   "card_title": "Killing In The Name"
  },
+ "https://www.youtube.com/watch?v=5nqJfRJinXQ": {
+  "channel": "De Gaspari Guitar",
+  "title": "Knockin on Heaven's Door | Guitar Cover Tab | Guitar Solo Lesson | BT with Vocals 🎸 GUNS N' ROSES",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Knockin' On Heaven's Door"
+ },
  "https://www.youtube.com/watch?v=LgFa3nJ3yVk": {
   "channel": "De Gaspari Guitar",
   "title": "More Than a Feeling | Guitar Cover Tab | Guitar Solo Lesson | Backing Track with Vocals 🎸 BOSTON",
@@ -10316,6 +10659,13 @@
   "match": "exact",
   "card_artist": "Metallica",
   "card_title": "The Unforgiven"
+ },
+ "https://www.youtube.com/watch?v=YadNP7SBQ-A": {
+  "channel": "De Gaspari Guitar",
+  "title": "🔸November Rain - Guns n' Roses (guitar cover)",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "November Rain"
  },
  "https://www.youtube.com/watch?v=eFfqDPGA3VM": {
   "channel": "De Gaspari Guitar",
@@ -10358,6 +10708,13 @@
   "match": "exact",
   "card_artist": "Chuck Berry",
   "card_title": "Johnny B. Goode"
+ },
+ "https://www.youtube.com/watch?v=h9rVresyQz0": {
+  "channel": "De Gaspari Guitar",
+  "title": "November Rain | Guitar Cover Tab | Guitar Solo Lesson | Backing Track with Vocals 🎸 GUNS N' ROSES",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "November Rain"
  },
  "https://www.youtube.com/watch?v=Tle2dLC9rDM": {
   "channel": "De Gaspari Guitar",
@@ -10477,6 +10834,13 @@
   "match": "exact",
   "card_artist": "Guns N' Roses",
   "card_title": "Don't Cry"
+ },
+ "https://www.youtube.com/watch?v=8WNqB_7RkI0": {
+  "channel": "De Gaspari Guitar",
+  "title": "Welcome to the Jungle Baby | Instrumental Crazy Version | Guns N' Roses",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Welcome To The Jungle"
  },
  "https://www.youtube.com/watch?v=Aos_CpcKMkY": {
   "channel": "De Gaspari Guitar",
@@ -11262,6 +11626,13 @@
   "card_artist": "Nirvana",
   "card_title": "Smells Like Teen Spirit"
  },
+ "https://www.youtube.com/watch?v=OtDLpbtWins": {
+  "channel": "Kevin Balke",
+  "title": "Guns N' Roses - Civil War Solo Cover",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Civil War"
+ },
  "https://www.youtube.com/watch?v=A2t42Dbm7ss": {
   "channel": "Kevin Balke",
   "title": "Metallica - Enter Sandman (SLOW Guitar Tutorial + Tabs)",
@@ -11514,6 +11885,13 @@
   "card_artist": "Nirvana",
   "card_title": "Sappy"
  },
+ "https://www.youtube.com/watch?v=3NnHSg3V4kY": {
+  "channel": "Let's Play All",
+  "title": "How to Play \"Welcome To The Jungle\" by Guns N' Roses  | Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Welcome To The Jungle"
+ },
  "https://www.youtube.com/watch?v=AHqtIIlvjxQ": {
   "channel": "Let's Play All",
   "title": "How to Play \"Rock 'n' Roll Star\" by Oasis | Guitar Lesson",
@@ -11591,6 +11969,13 @@
   "card_artist": "Nirvana",
   "card_title": "Serve the Servants"
  },
+ "https://www.youtube.com/watch?v=b8CESD3Iwqk": {
+  "channel": "Let's Play All",
+  "title": "How to Play \"Patience\" by Chris Cornell (Guns N 'Roses) | Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Patience"
+ },
  "https://www.youtube.com/watch?v=WT304l0hkUU": {
   "channel": "Let's Play All",
   "title": "How to Play \"Lounge Act\" by Nirvana | Guitar Lesson",
@@ -11632,6 +12017,13 @@
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Negative Creep"
+ },
+ "https://www.youtube.com/watch?v=zVidNG-57to": {
+  "channel": "Let's Play All",
+  "title": "How to Play \"Nightrain\" by Guns N' Roses | Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Nightrain"
  },
  "https://www.youtube.com/watch?v=nJivJROsS_E": {
   "channel": "Let's Play All",
@@ -14083,6 +14475,13 @@
   "card_artist": "Arctic Monkeys",
   "card_title": "505"
  },
+ "https://www.youtube.com/watch?v=DJfRz3XPyLM": {
+  "channel": "Play Along Guitar",
+  "title": "Welcome to the Jungle – Guns N’ Roses | Full Guitar Play Along with TAB",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Welcome To The Jungle"
+ },
  "https://www.youtube.com/watch?v=chKhXUnHZ1o": {
   "channel": "Play Along Guitar",
   "title": "Wonderwall Full Guitar Play Along Tab | Oasis | Original Audio",
@@ -14096,6 +14495,13 @@
   "match": "exact",
   "card_artist": "AC/DC",
   "card_title": "Back in Black"
+ },
+ "https://www.youtube.com/watch?v=1aQBAAvB8lI": {
+  "channel": "Play Along Guitar",
+  "title": "🎸 You Could Be Mine – Guns N' Roses | Guitar Play-Along with TAB + Original Audio 🎧 E Flat",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "You Could Be Mine"
  },
  "https://www.youtube.com/watch?v=_u33MT33QgA": {
   "channel": "Play Along Guitar",
@@ -14251,6 +14657,13 @@
   "card_artist": "Nirvana",
   "card_title": "All Apologies"
  },
+ "https://www.youtube.com/watch?v=PwEJZdgrMnY": {
+  "channel": "SAW",
+  "title": "Slow Tempo ‼️ November Rain - Guns N' Roses | EASY Guitar Lessons TAB - Guitar Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "November Rain"
+ },
  "https://www.youtube.com/watch?v=jwIWen291u4": {
   "channel": "SAW",
   "title": "( Backing Track ) Love Me Tender - Elvis Presley | EASY Guitar Lessons TAB - Guitar Tutorial",
@@ -14278,6 +14691,27 @@
   "match": "exact",
   "card_artist": "Linkin Park",
   "card_title": "Numb"
+ },
+ "https://www.youtube.com/watch?v=odm_nnC1eUU": {
+  "channel": "SAW",
+  "title": "( Backing Track ) November Rain - Guns N' Roses | EASY Guitar Lessons TAB - Guitar Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "November Rain"
+ },
+ "https://www.youtube.com/watch?v=WIOiGvuSHBc": {
+  "channel": "SAW",
+  "title": "(Melody) November Rain - Guns N' Roses | EASY Guitar Lessons TAB - Guitar Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "November Rain"
+ },
+ "https://www.youtube.com/watch?v=9DDAmP3u_w0": {
+  "channel": "SAW",
+  "title": "November Rain - Guns N' Roses | EASY Guitar Lessons TAB - Guitar Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "November Rain"
  },
  "https://www.youtube.com/watch?v=ajShy6JKgao": {
   "channel": "SAW",
@@ -14789,6 +15223,13 @@
   "match": "exact",
   "card_artist": "Phil Collins",
   "card_title": "Another Day In Paradise"
+ },
+ "https://www.youtube.com/watch?v=U5EPXWwpk38": {
+  "channel": "SAW",
+  "title": "( Slow Tempo ) Patience - Guns N Roses | TAB + Chords | SUPER EASY Fingerstyle",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Patience"
  },
  "https://www.youtube.com/watch?v=ICiZuc8JxAs": {
   "channel": "SAW",
@@ -15329,6 +15770,27 @@
   "card_artist": "Fleetwood Mac",
   "card_title": "Dreams"
  },
+ "https://www.youtube.com/watch?v=oBPTKUjxyXQ": {
+  "channel": "SAW",
+  "title": "Lead Guitar - Patience - Guns N Roses | TAB + Chords | SUPER EASY Fingerstyle",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Patience"
+ },
+ "https://www.youtube.com/watch?v=SMmenaPnbm0": {
+  "channel": "SAW",
+  "title": "Backing Track - Patience - Guns N Roses | TAB + Chords | SUPER EASY Fingerstyle",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Patience"
+ },
+ "https://www.youtube.com/watch?v=WGdxdaUKyAQ": {
+  "channel": "SAW",
+  "title": "Patience - Guns N Roses | TAB + Chords | SUPER EASY Fingerstyle",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Patience"
+ },
  "https://www.youtube.com/watch?v=u41-5X7mtfg": {
   "channel": "SAW",
   "title": "( Lead Guitar ) Vincent  Starry, Starry Night - Don McLean | EASY Fingerstyle Guitar Lessons TAB",
@@ -15588,6 +16050,13 @@
   "card_artist": "Ben E. King",
   "card_title": "Stand By Me"
  },
+ "https://www.youtube.com/watch?v=ZcvPf3Q5J8o": {
+  "channel": "SAW",
+  "title": "Backing Track - Patience - Guns N Roses | TAB + Chords | SUPER EASY Fingerstyle",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Patience"
+ },
  "https://www.youtube.com/watch?v=BQyPZxKvJGo": {
   "channel": "SAW",
   "title": "Backing Track - Take Me Home, Country Roads - John Denver | EASY Guitar Lessons TAB",
@@ -15644,6 +16113,13 @@
   "card_artist": "Bee Gees",
   "card_title": "How Deep Is Your Love"
  },
+ "https://www.youtube.com/watch?v=OTBNdqHtkbk": {
+  "channel": "SAW",
+  "title": "Patience - Guns N Roses | TAB + Chords | SUPER EASY Fingerstyle",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Patience"
+ },
  "https://www.youtube.com/watch?v=7EJdqWTUE5I": {
   "channel": "SAW",
   "title": "Lead Guitar - Your Song - Elton John | Step By Step Lesson Guitar TAB For Beginner",
@@ -15699,6 +16175,13 @@
   "match": "exact",
   "card_artist": "Metallica",
   "card_title": "Nothing Else Matters"
+ },
+ "https://www.youtube.com/watch?v=BVlffmSBtfw": {
+  "channel": "SAW",
+  "title": "November Rain - Guns N' Roses | EASY Guitar Lessons TAB - Guitar Tutorial",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "November Rain"
  },
  "https://www.youtube.com/watch?v=FQe1zaZ6Q7U": {
   "channel": "SAW",
@@ -15784,6 +16267,13 @@
   "card_artist": "Phil Collins",
   "card_title": "Another Day In Paradise"
  },
+ "https://www.youtube.com/watch?v=jqvqnciA5Pc": {
+  "channel": "Super Easy Bass",
+  "title": "November Rain - Guns N' Roses | BEGINNERS BASS | Scrolling Tabs",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "November Rain"
+ },
  "https://www.youtube.com/watch?v=woEG9CD9wRE": {
   "channel": "Super Easy Bass",
   "title": "Nothing Else Matters - Metallica | BEGINNERS BASS | Scrolling Tabs",
@@ -15797,6 +16287,13 @@
   "match": "exact",
   "card_artist": "Queen",
   "card_title": "Crazy Little Thing Called Love"
+ },
+ "https://www.youtube.com/watch?v=ir2WGfXpjW4": {
+  "channel": "Super Easy Bass",
+  "title": "Knockin' On Heaven's Door - Guns N' Roses | BEGINNERS BASS | Scrolling Tabs",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Knockin' On Heaven's Door"
  },
  "https://www.youtube.com/watch?v=q5L8vSx3LSM": {
   "channel": "Super Easy Bass",
@@ -16785,6 +17282,13 @@
   "card_artist": "R.E.M.",
   "card_title": "Losing My Religion"
  },
+ "https://www.youtube.com/watch?v=K5OjzPE2P5g": {
+  "channel": "Yoni Schlesinger",
+  "title": "November Rain (Guns N' Roses)-  Acoustic Cover (+Tutorial & Tabs)",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "November Rain"
+ },
  "https://www.youtube.com/watch?v=x4PtZ40mZwM": {
   "channel": "Yoni Schlesinger",
   "title": "Don't Cry (Guns N' Roses)- Acoustic Cover (+ Tutorial & Tabs)",
@@ -16890,6 +17394,13 @@
   "card_artist": "Chris Isaak",
   "card_title": "Wicked Game"
  },
+ "https://www.youtube.com/watch?v=NozauJ3l5Wc": {
+  "channel": "Yoni Schlesinger",
+  "title": "November Rain (Guns N' Roses)- Fingerstyle Guitar- Live at Kley Zemer (+Tabs)",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "November Rain"
+ },
  "https://www.youtube.com/watch?v=ciV2DEE3O2E": {
   "channel": "Yoni Schlesinger",
   "title": "Under The Bridge (Red Hot Chili Peppers)- Acoustic Cover by Yoni (+Tutorial & Tabs)",
@@ -16953,6 +17464,13 @@
   "card_artist": "George Michael",
   "card_title": "Careless Whisper"
  },
+ "https://www.youtube.com/watch?v=4abptbsyVfA": {
+  "channel": "Yoni Schlesinger",
+  "title": "Estranged (Guns N' Roses) -Acoustic Pickstyle Guitar",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Estranged"
+ },
  "https://www.youtube.com/watch?v=F8wOVeP9yRw": {
   "channel": "Yoni Schlesinger",
   "title": "Bohemian Rhapsody (Queen)- Electric Fingerstyle Guitar (+Tabs & Tutorial)",
@@ -17008,6 +17526,13 @@
   "match": "exact",
   "card_artist": "Eric Clapton",
   "card_title": "Tears In Heaven"
+ },
+ "https://www.youtube.com/watch?v=IXEEOrmpsmE": {
+  "channel": "Yoni Schlesinger",
+  "title": "November Rain (Guns N' Roses)- Solo Fingerstyle Guitar (+Tabs)",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "November Rain"
  },
  "https://www.youtube.com/watch?v=_pUCf4XvVeE": {
   "channel": "Yoni Schlesinger",
@@ -17100,6 +17625,13 @@
   "card_artist": "George Michael",
   "card_title": "Careless Whisper"
  },
+ "https://www.youtube.com/watch?v=3M65hRpTcSw": {
+  "channel": "Benson Brothers",
+  "title": "November Rain Acoustic Guitar Solo + Tabs | Guns N' Roses Cover",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "November Rain"
+ },
  "https://www.youtube.com/watch?v=Aofg4PVvUew": {
   "channel": "Benson Brothers",
   "title": "Bon Jovi – Wanted Dead or Alive (Acoustic Fingerstyle Intro + Tabs)",
@@ -17162,6 +17694,13 @@
   "match": "exact",
   "card_artist": "Lady Gaga",
   "card_title": "Always Remember Us This Way"
+ },
+ "https://www.youtube.com/watch?v=2ChtMS5uGGQ": {
+  "channel": "Benson Brothers",
+  "title": "Civil War – Guns N' Roses | Acoustic Guitar Cover (Fingerstyle)",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Civil War"
  },
  "https://www.youtube.com/watch?v=tB6qvtu6loQ": {
   "channel": "Benson Brothers",
@@ -17835,6 +18374,13 @@
   "card_artist": "Metallica",
   "card_title": "Enter Sandman"
  },
+ "https://www.youtube.com/watch?v=J9dbAsGGxc0": {
+  "channel": "christianvib",
+  "title": "November Rain GUNS N ROSES - COMPLETE Guitar Tab | Cover Guitarra Christianvib",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "November Rain"
+ },
  "https://www.youtube.com/watch?v=zgdJnh5R0Aw": {
   "channel": "christianvib",
   "title": "Heart-Shaped Box Nirvana COMPLETE Guitar Tab | Cover Guitarra Christianvib",
@@ -17905,6 +18451,13 @@
   "card_artist": "Green Day",
   "card_title": "21 Guns"
  },
+ "https://www.youtube.com/watch?v=OvS3UlBXkiI": {
+  "channel": "christianvib",
+  "title": "November Rain Solo - Guns 'N Roses - Acoustic Guitar Tutorial TABS | Cover Christianvib",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "November Rain"
+ },
  "https://www.youtube.com/watch?v=644cAyoKiNM": {
   "channel": "christianvib",
   "title": "Careless Whisper - George Michael Guitar Tutorial TABS | Cover Guitarra Christianvib",
@@ -17953,6 +18506,13 @@
   "match": "exact",
   "card_artist": "Linkin Park",
   "card_title": "Numb"
+ },
+ "https://www.youtube.com/watch?v=s9Dy7uWwMdk": {
+  "channel": "christianvib",
+  "title": "November Rain GUNS N ROSES Piano Tutorial | Notas Musicales Christianvib",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "November Rain"
  },
  "https://www.youtube.com/watch?v=PdS8kOAwFhc": {
   "channel": "christianvib",
@@ -18115,6 +18675,13 @@
   "card_artist": "Coldplay",
   "card_title": "Viva La Vida"
  },
+ "https://www.youtube.com/watch?v=iElAJpwVPJ8": {
+  "channel": "christianvib",
+  "title": "Cómo tocar \"November Rain\" de Guns N' Roses en Guitarra (HD) PARTE 1 - Christianvib",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "November Rain"
+ },
  "https://www.youtube.com/watch?v=Zxp8490DCvs": {
   "channel": "christianvib",
   "title": "Cómo tocar \"Otherside\" de Red Hot Chilli Peppers en guitarra Acústica (HD) Tutorial - Christianvib",
@@ -18149,6 +18716,13 @@
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Lithium"
+ },
+ "https://www.youtube.com/watch?v=txX9s8RO7Nw": {
+  "channel": "christianvib",
+  "title": "How to play the \"Knockin' On Heaven's Door\" guitar SOLO by Guns N' Roses (HD) - Christianvib",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Knockin' On Heaven's Door"
  },
  "https://www.youtube.com/watch?v=4rgPgg_qisU": {
   "channel": "christianvib",
@@ -18317,6 +18891,13 @@
   "match": "exact",
   "card_artist": "Guns N' Roses",
   "card_title": "Don't Cry"
+ },
+ "https://www.youtube.com/watch?v=W7pmOoRki_4": {
+  "channel": "christianvib",
+  "title": "Cómo tocar \"Patience\" de Guns N' Roses en Guitarra Acústica (HD) Tutorial - Christianvib",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Patience"
  },
  "https://www.youtube.com/watch?v=NDVgDhxDRHk": {
   "channel": "christianvib",
@@ -18563,6 +19144,13 @@
   "card_artist": "Rage Against The Machine",
   "card_title": "Killing In The Name"
  },
+ "https://www.youtube.com/watch?v=oZIW5F9A_Oc": {
+  "channel": "Soumyajit Bhattacharya",
+  "title": "Guns N' Roses - Patience Guitar Instrumental Lesson With Guitar Tab",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Patience"
+ },
  "https://www.youtube.com/watch?v=IKrltBoDbJU": {
   "channel": "Soumyajit Bhattacharya",
   "title": "3 Doors Down - Here Without You Guitar Instrumental Lesson With Guitar Tab | Cover | Tutorial",
@@ -18640,6 +19228,20 @@
   "card_artist": "Guns N' Roses",
   "card_title": "Sweet Child O' Mine"
  },
+ "https://www.youtube.com/watch?v=f2AiX6Io9zY": {
+  "channel": "Soumyajit Bhattacharya",
+  "title": "Guns N' Roses - November Rain Outro Guitar Solo Lesson With Guitar Tab",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "November Rain"
+ },
+ "https://www.youtube.com/watch?v=haVvPrCbb_A": {
+  "channel": "Soumyajit Bhattacharya",
+  "title": "Guns N' Roses - November Rain Guitar Solo Lesson With Guitar Tab",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "November Rain"
+ },
  "https://www.youtube.com/watch?v=2RNvSpa5Pvk": {
   "channel": "Soumyajit Bhattacharya",
   "title": "Queen - Bohemian Rhapsody Guitar Solo Lesson With Guitar Tab",
@@ -18660,6 +19262,13 @@
   "match": "exact",
   "card_artist": "Guns N' Roses",
   "card_title": "Don't Cry"
+ },
+ "https://www.youtube.com/watch?v=cgRTeMHUuT8": {
+  "channel": "Soumyajit Bhattacharya",
+  "title": "Guns N' Roses - Knockin' On Heaven's Door Guitar Solo Lesson With Guitar Tab | 1st Solo + 2nd Solo",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Knockin' On Heaven's Door"
  },
  "https://www.youtube.com/watch?v=bZWOntI26g8": {
   "channel": "Felipe Quintero Músic",
@@ -18688,6 +19297,13 @@
   "match": "exact",
   "card_artist": "Bobby Helms",
   "card_title": "Jingle Bell Rock"
+ },
+ "https://www.youtube.com/watch?v=KbWARdW_mUM": {
+  "channel": "Felipe Quintero Músic",
+  "title": "Guns N' Roses   Patience   Guitar Pro 7",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Patience"
  },
  "https://www.youtube.com/watch?v=l8POfib0_mg": {
   "channel": "Felipe Quintero Músic",
@@ -19088,12 +19704,26 @@
   "card_artist": "Green Day",
   "card_title": "American Idiot"
  },
+ "https://www.youtube.com/watch?v=moGMqsgjnGw": {
+  "channel": "Yuuki Tsujimura",
+  "title": "Guns N' Roses - You Could Be Mine [GUITAR SOLO COVER] [INSTRUMENTAL COVER] by Yuuki-T",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "You Could Be Mine"
+ },
  "https://www.youtube.com/watch?v=jR7Whl4ddSQ": {
   "channel": "Yuuki Tsujimura",
   "title": "Guns N' Roses - Don't Cry [GUITAR SOLO COVER] [INSTRUMENTAL COVER] by Yuuki-T",
   "match": "exact",
   "card_artist": "Guns N' Roses",
   "card_title": "Don't Cry"
+ },
+ "https://www.youtube.com/watch?v=JMXdfdDzH54": {
+  "channel": "Yuuki Tsujimura",
+  "title": "Guns N' Roses - Nightrain [GUITAR SOLO COVER] [INSTRUMENTAL COVER] by Yuuki-T",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Nightrain"
  },
  "https://www.youtube.com/watch?v=dFtD_j66r-o": {
   "channel": "Yuuki Tsujimura",
@@ -19346,6 +19976,13 @@
   "match": "exact",
   "card_artist": "Coldplay",
   "card_title": "Viva La Vida"
+ },
+ "https://www.youtube.com/watch?v=M3eQDeyjLS0": {
+  "channel": "Rock Factory",
+  "title": "GUNS N ROSES - Knockin on heaven´s door [FULL BAND COVER]",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Knockin' On Heaven's Door"
  },
  "https://www.youtube.com/watch?v=0m53AGZOpnI": {
   "channel": "Rock Factory",
@@ -20145,12 +20782,26 @@
   "card_artist": "Guns N' Roses",
   "card_title": "Sweet Child O' Mine"
  },
+ "https://www.youtube.com/watch?v=zt2Ce9taIaw": {
+  "channel": "Juliana Wilson",
+  "title": "GUNS N' ROSES - November Rain (ALL SOLOS) Xvive u2 | Juliana Wilson",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "November Rain"
+ },
  "https://www.youtube.com/watch?v=sFyQpW4nRXY": {
   "channel": "Juliana Wilson",
   "title": "QUEEN - Bohemian Rhapsody (Solo) | Juliana Wilson",
   "match": "exact",
   "card_artist": "Queen",
   "card_title": "Bohemian Rhapsody"
+ },
+ "https://www.youtube.com/watch?v=ja7lP3hDfVg": {
+  "channel": "Juliana Wilson",
+  "title": "GUNS N' ROSES - November Rain Outro | Juliana Wilson",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "November Rain"
  },
  "https://www.youtube.com/watch?v=dQwLUl3JQi0": {
   "channel": "Juliana Wilson",
@@ -20172,6 +20823,13 @@
   "match": "exact",
   "card_artist": "AC/DC",
   "card_title": "Back in Black"
+ },
+ "https://www.youtube.com/watch?v=jkpYG4zRnFE": {
+  "channel": "Juliana Wilson",
+  "title": "Guns N' Roses - November Rain solo | Juliana Wilson",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "November Rain"
  },
  "https://www.youtube.com/watch?v=uHsG18scxsA": {
   "channel": "ike",
@@ -22259,6 +22917,13 @@
   "card_artist": "Guns N' Roses",
   "card_title": "Don't Cry"
  },
+ "https://www.youtube.com/watch?v=BjbZB7dE0kM": {
+  "channel": "Will Ripley Guitar",
+  "title": "Easy Guns N Roses Songs On Guitar | Paradise City Chords Acoustic",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Paradise City"
+ },
  "https://www.youtube.com/watch?v=RX3QknvODRE": {
   "channel": "Will Ripley Guitar",
   "title": "Easy Power Chord Songs On Guitar | Green Day \"21 Guns\"",
@@ -22342,6 +23007,13 @@
   "match": "exact",
   "card_artist": "Julia Michaels",
   "card_title": "Issues"
+ },
+ "https://www.youtube.com/watch?v=qszPCCzOtzg": {
+  "channel": "Music2 Soul",
+  "title": "Patience by Guns N Roses - Easy Guitar Chords and Lyrics - Note: The song pitch is altered *",
+  "match": "exact",
+  "card_artist": "Guns N' Roses",
+  "card_title": "Patience"
  },
  "https://www.youtube.com/watch?v=xg0YqGCZfHA": {
   "channel": "Music2 Soul",

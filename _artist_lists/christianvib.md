@@ -72,7 +72,7 @@
 | 66 | Rauw Alejandro | 1 | — |
 | 67 | AC/DC | 1 | ✅ 1 |
 | 68 | Metallica | 1 | ✅ 1 |
-| 69 | November Rain GUNS N ROSES | 1 | — |
+| 69 | November Rain GUNS N ROSES | 1 | ✅ 1 |
 | 70 | YES | 1 | — |
 | 71 | TELEPATIA | 1 | — |
 | 72 | READ | 1 | — |
@@ -121,7 +121,7 @@
 | 115 | Bad Guy | 1 | — |
 | 116 | Guardians of Galaxy | 1 | — |
 | 117 | hole | 1 | — |
-| 118 | Guns 'N Roses | 1 | — |
+| 118 | Guns 'N Roses | 1 | ✅ 1 |
 | 119 | Careless Whisper | 1 | ✅ 1 |
 | 120 | Avengers Endgame | 1 | — |
 | 121 | Imagine | 1 | — |

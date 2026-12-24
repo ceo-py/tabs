@@ -18,7 +18,7 @@
 | 12 | Whitesnake | 2 | — |
 | 13 | Gary Moore | 2 | — |
 | 14 | Ozzy Osbourne | 2 | — |
-| 15 | Guns N' Roses | 2 | ✅ 1 |
+| 15 | Guns N' Roses | 2 | ✅ 2 |
 | 16 | Alice in Chains | 2 | — |
 | 17 | Stevie Ray Vaughan | 2 | — |
 | 18 | White Stripes | 2 | — |
@@ -29,7 +29,7 @@
 | 23 | Red Hot Chili Peppers | 2 | ✅ 2 |
 | 24 | Led Zeppelin | 2 | — |
 | 25 | Powerwolf with scrolling | 1 | — |
-| 26 | Welcome Jungle – Guns | 1 | — |
+| 26 | Welcome Jungle – Guns | 1 | ✅ 1 |
 | 27 | dio | 1 | — |
 | 28 | Rammstein | 1 | — |
 | 29 | Black Label Society – | 1 | — |

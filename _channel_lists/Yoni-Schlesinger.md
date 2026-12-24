@@ -74,7 +74,7 @@
 | 66 | [Rocket Man (Elton John)- Acoustic Cover (+Tutorial & Tabs)](https://www.youtube.com/watch?v=az6PhbB5NyU) | TAB COVER | — |
 | 67 | [Wind Of Change (Scorpions)- Acoustic Cover (+Tutorial & Tabs)](https://www.youtube.com/watch?v=dz6m9f5cBMg) | TAB METAL COVER | — |
 | 68 | [Mr. Sandman (with “The Band”)- Chet Atkins (Pat Ballard) Fingerstyle Cover](https://www.youtube.com/watch?v=6Iq59PIYvZw) | COVER | — |
-| 69 | [November Rain (Guns N' Roses)- Acoustic Cover (+Tutorial & Tabs)](https://www.youtube.com/watch?v=K5OjzPE2P5g) | TAB COVER | — |
+| 69 | [November Rain (Guns N' Roses)- Acoustic Cover (+Tutorial & Tabs)](https://www.youtube.com/watch?v=K5OjzPE2P5g) | TAB COVER | ✅ Guns N' Roses — November Rain |
 | 70 | [Movin' Out (Anthony's Song) -Billy Joel - Acoustic Cover (+Tutorial )](https://www.youtube.com/watch?v=-3faGlKVQoU) | COVER | — |
 | 71 | [Halfway Home - Tommy Emmanuel Fingerstyle Cover (With Alternative PIcking)](https://www.youtube.com/watch?v=1MKgKxgCUUE) | COVER | — |
 | 72 | [Don't Cry (Guns N' Roses)- Acoustic Cover (+ Tutorial & Tabs)](https://www.youtube.com/watch?v=x4PtZ40mZwM) | TAB COVER | ✅ Guns N' Roses — Don't Cry |
@@ -135,7 +135,7 @@
 | 127 | [Tutorial! Wicked Game (+Tabs)](https://www.youtube.com/watch?v=Bsl3ZzBAkiQ) | TAB COVER | — |
 | 128 | [Wicked Game (Chris Isaak)- Street Cover by Yoni (+Tabs at description)](https://www.youtube.com/watch?v=frxy1zssJKY) | TAB COVER | ✅ Chris Isaak — Wicked Game |
 | 129 | [Touch Me (The Doors) - Acoustic Cover by Yoni (+Tutorial)](https://www.youtube.com/watch?v=yjmwQqjcOSY) | CLASSIC COVER | — |
-| 130 | [November Rain (Guns N' Roses)- Fingerstyle Guitar- Live at Kley Zemer (+Tabs)](https://www.youtube.com/watch?v=NozauJ3l5Wc) | TAB | — |
+| 130 | [November Rain (Guns N' Roses)- Fingerstyle Guitar- Live at Kley Zemer (+Tabs)](https://www.youtube.com/watch?v=NozauJ3l5Wc) | TAB | ✅ Guns N' Roses — November Rain |
 | 131 | [California Dreamin’ (The Mamas And The Papas)- Acoustic Cover ft. Amir Darzi (+Tabs)](https://www.youtube.com/watch?v=_FpUcLzsuBU) | TAB COVER | — |
 | 132 | [Rocket Man (Elton John)- Acoustic Cover ft. Amir Darzi (+Tutorial)](https://www.youtube.com/watch?v=k3LrddYhMss) | COVER | — |
 | 133 | [Shiny Happy People (R.E.M)- Acoustic Cover by Yoni (+Tutorial)](https://www.youtube.com/watch?v=2aDgn3_ovqM) | COVER | — |
@@ -169,7 +169,7 @@
 | 161 | [Here Comes The Sun (The Beatles)- Acoustic Cover by Yoni (+Tabs & Tutorial )](https://www.youtube.com/watch?v=zXiXdq1Fx1g) | TAB COVER | — |
 | 162 | [A Felicidade (Antônio Carlos Jobim)- Yoni's Cover (Hebrew translation)](https://www.youtube.com/watch?v=0RVBJaflaPU) | COVER | — |
 | 163 | [California Dreamin' (The Mamas And The Papas)- Acoustic Cover (+Tabs)](https://www.youtube.com/watch?v=mAd-Xkz71IA) | TAB COVER | — |
-| 164 | [Estranged (Guns N' Roses) -Acoustic Pickstyle Guitar](https://www.youtube.com/watch?v=4abptbsyVfA) |  | — |
+| 164 | [Estranged (Guns N' Roses) -Acoustic Pickstyle Guitar](https://www.youtube.com/watch?v=4abptbsyVfA) |  | ✅ Guns N' Roses — Estranged |
 | 165 | [הייתי אומרת לו- מתי כספי (I Would Have Told Him- Matti Caspi)- Fingerstyle Guitar](https://www.youtube.com/watch?v=hbCLSFaN0SY) | METAL | — |
 | 166 | [Bohemian Rhapsody (Queen)- Electric Fingerstyle Guitar (+Tabs & Tutorial)](https://www.youtube.com/watch?v=F8wOVeP9yRw) | TAB CLASSIC COVER | ✅ Queen — Bohemian Rhapsody |
 | 167 | [Come Undone (Duran Duran) - Acoustic Fingerstyle Guitar](https://www.youtube.com/watch?v=L8YlZlYIXmY) |  | — |
@@ -228,7 +228,7 @@
 | 220 | [Baby One More Time ( Britney Spears)- Solo Fingerstyle Guitar (+Tutorial &Tabs)](https://www.youtube.com/watch?v=A1HjkSuDRNU) | TAB COVER | — |
 | 221 | [עטור מצחך (קאבר קאנטרי)- יוני שלזינגר](https://www.youtube.com/watch?v=T6Y5dwyQHWI) |  | — |
 | 222 | [Life On Mars? (David Bowie)- Piano+ Vocals Cover](https://www.youtube.com/watch?v=MATDZ1micj4) | COVER | — |
-| 223 | [November Rain (Guns N' Roses)- Solo Fingerstyle Guitar (+Tabs)](https://www.youtube.com/watch?v=IXEEOrmpsmE) | TAB | — |
+| 223 | [November Rain (Guns N' Roses)- Solo Fingerstyle Guitar (+Tabs)](https://www.youtube.com/watch?v=IXEEOrmpsmE) | TAB | ✅ Guns N' Roses — November Rain |
 | 224 | [Don't know Why (Nora Jones)- Cover by Sasha & Yoni (+Tutorial)](https://www.youtube.com/watch?v=Bnre2IusdJs) | COVER | — |
 | 225 | [Bohemian Rhapsody (Queen)- Fingerstyle Guitar (+Tabs & Tutorial)](https://www.youtube.com/watch?v=_pUCf4XvVeE) | TAB CLASSIC COVER | ✅ Queen — Bohemian Rhapsody |
 | 226 | [Sir Duke (Stevie Wonder)- Solo Fingerstyle Guitar](https://www.youtube.com/watch?v=x5GoRTUN-Jk) |  | — |

@@ -814,7 +814,7 @@
 | 808 | Sheena Easton Morning Train | 1 | — |
 | 809 | Huey Lewis and News | 1 | — |
 | 810 | Sade Smooth Operator | 1 | — |
-| 811 | Guns N Roses My | 1 | — |
+| 811 | Guns N Roses My | 1 | ✅ 1 |
 | 812 | Rupert Holmes Escape Pina | 1 | — |
 | 813 | Steve Miller Jungle Love | 1 | — |
 | 814 | Michael Martin Murphey Wildfire | 1 | — |
@@ -1277,7 +1277,7 @@
 | 1271 | Kenny Wayne Shepherd Blue | 1 | — |
 | 1272 | Rolling Stones Beast Of | 1 | — |
 | 1273 | Cream Badge | 1 | — |
-| 1274 | Guns N Roses Welcome | 1 | — |
+| 1274 | Guns N Roses Welcome | 1 | ✅ 1 |
 | 1275 | Franz Ferdinand Take Me | 1 | ✅ 1 |
 | 1276 | Who I Can't Explain | 1 | — |
 | 1277 | Steppenwolf Born Be Wild | 1 | — |
@@ -1288,7 +1288,7 @@
 | 1282 | Derek and Dominos | 1 | — |
 | 1283 | U2 New Year's Day | 1 | — |
 | 1284 | Cream White Room | 1 | — |
-| 1285 | Guns n Roses Mr | 1 | — |
+| 1285 | Guns n Roses Mr | 1 | ✅ 1 |
 | 1286 | Iron Butterfly Inagaddadavida | 1 | — |
 | 1287 | Guns n Roses Sweet | 1 | — |
 | 1288 | PUSA | 1 | — |

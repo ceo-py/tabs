@@ -1,0 +1,29 @@
+{
+ "title": "SINCE I DON'T HAVE YOU",
+ "subtitle": "Guns N' Roses  ·  Tabs + Chords  ·  Lex Guitar Tabs",
+ "source": "Lex Guitar Tabs",
+ "tag": "Tabs + Chords",
+ "out": "out_gz/Guns-N-Roses-Since-I-Don-t-Have-You.png",
+ "panels": [
+  {
+   "label": "TAB  ·  RIFF WITH BENDS",
+   "t": 16,
+   "bbox": [0, 526, 1280, 194],
+   "png": "frames/b28d_2DzTOAy5AtI/p_riff.png"
+  },
+  {
+   "label": "TAB  ·  CHORDS",
+   "t": 40,
+   "bbox": [0, 506, 1280, 214],
+   "png": "frames/b28d_2DzTOAy5AtI/p_chords.png"
+  },
+  {
+   "label": "TAB  ·  CHORDS 2",
+   "t": 46,
+   "bbox": [0, 506, 1280, 214],
+   "png": "frames/b28d_2DzTOAy5AtI/p_chords2.png"
+  }
+ ],
+ "note": "Chords: G Em7 C Am Cm   Strumming: not shown in the video   On screen: a TAB staff with the tuning column on the far left, chord names above it, plus bend, vibrato, hammer-on, pull-off and slide marks",
+ "diagram": "LETTERS"
+}

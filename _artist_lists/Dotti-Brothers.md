@@ -25,7 +25,7 @@
 | 19 | LIMP BIZKIT | 7 | — |
 | 20 | MARILYN MANSON | 7 | — |
 | 21 | OZZY OSBOURNE | 6 | — |
-| 22 | GUNS N' ROSES | 6 | ✅ 2 |
+| 22 | GUNS N' ROSES | 6 | ✅ 6 |
 | 23 | PINK FLOYD | 6 | — |
 | 24 | SCORPIONS | 5 | — |
 | 25 | QUEENS OF STONE AGE | 5 | — |
@@ -33,7 +33,7 @@
 | 27 | RAIMUNDOS | 5 | — |
 | 28 | ALICE IN CHAINS | 4 | — |
 | 29 | AVENGED SEVENFOLD | 4 | — |
-| 30 | Guns N' Roses | 4 | ✅ 1 |
+| 30 | Guns N' Roses | 4 | ✅ 4 |
 | 31 | VELVET REVOLVER | 4 | — |
 | 32 | MÖTLEY CRÜE | 4 | — |
 | 33 | SLAYER | 4 | — |

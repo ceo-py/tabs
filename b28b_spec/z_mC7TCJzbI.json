@@ -1,0 +1,23 @@
+{
+ "title": "KNOCKIN' ON HEAVEN'S DOOR",
+ "subtitle": "Guns N' Roses  ·  Tabs  ·  Mr. Tabs (real)",
+ "source": "Mr. Tabs (real)",
+ "tag": "Tabs",
+ "out": "out_gz/Guns-N-Roses-Knockin-On-Heaven-s-Door.png",
+ "panels": [
+  {"label": "TAB  ·  OPENING  ·  TEMPO 64", "t": 0,
+   "bbox": [0, 770, 1920, 310], "png": "frames/b28b_z_mC7TCJzbI/p_open.png"},
+  {"label": "TAB  ·  MAIN RIFF", "t": 20,
+   "bbox": [0, 770, 1920, 310], "png": "frames/b28b_z_mC7TCJzbI/p_riff.png"},
+  {"label": "TAB  ·  RHYTHM FIGURE", "t": 60,
+   "bbox": [0, 770, 1920, 310], "png": "frames/b28b_z_mC7TCJzbI/p_rhy.png"},
+  {"label": "TAB  ·  FULL BENDS & VIBRATO", "t": 120,
+   "bbox": [0, 770, 1920, 310], "png": "frames/b28b_z_mC7TCJzbI/p_bend.png"},
+  {"label": "TAB  ·  LEAD BEND FIGURE", "t": 200,
+   "bbox": [0, 770, 1920, 310], "png": "frames/b28b_z_mC7TCJzbI/p_lead.png"},
+  {"label": "TAB  ·  W/CLEAN CHORUS", "t": 280,
+   "bbox": [0, 770, 1920, 310], "png": "frames/b28b_z_mC7TCJzbI/p_chorus.png"}
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   tempo = 64   On screen: a TAB staff in 4/4 with fret numbers, hammer-on (H) marks, let ring, full bends and vibrato squiggles - no chord names anywhere in the video",
+ "diagram": "DIAGRAM"
+}

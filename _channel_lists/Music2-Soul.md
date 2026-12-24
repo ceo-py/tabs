@@ -185,7 +185,7 @@
 | 177 | [A World Of Our Own by The Seekers - Easy Guitar Chords and Lyrics ~ Capo on 3rd fret ~](https://www.youtube.com/watch?v=qdb5t2peca4) |  | — |
 | 178 | [Issues by Julia Michaels - Easy Guitar Chords and Lyrics ~ Capo on 1st fret ~](https://www.youtube.com/watch?v=PV2zLTPDfeo) |  | ✅ Julia Michaels — Issues |
 | 179 | [Never Ending Song Of Love by The New Seekers - EASY Guitar Chords and Lyrics](https://www.youtube.com/watch?v=tlcyoU7qqWw) |  | — |
-| 180 | [Patience by Guns N Roses - Easy Guitar Chords and Lyrics - Note: The song pitch is altered *](https://www.youtube.com/watch?v=qszPCCzOtzg) | METAL | — |
+| 180 | [Patience by Guns N Roses - Easy Guitar Chords and Lyrics - Note: The song pitch is altered *](https://www.youtube.com/watch?v=qszPCCzOtzg) | METAL | ✅ Guns N' Roses — Patience |
 | 181 | [Killing Me Softly by Roberta Flack - Easy Guitar Chords and Lyrics](https://www.youtube.com/watch?v=L4Ps1AZJito) |  | — |
 | 182 | [I Will by The Beatles - Easy Guitar Chords & Lyrics SLOW Cover version](https://www.youtube.com/watch?v=BsBxsMvG0yY) | COVER | — |
 | 183 | [Fix You by Coldplay - Easy Guitar Chords and Lyrics](https://www.youtube.com/watch?v=8FqJOTPvpMQ) | ALT | — |

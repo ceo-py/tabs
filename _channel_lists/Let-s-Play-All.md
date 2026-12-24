@@ -202,7 +202,7 @@
 | 194 | [How to Play "Snail" by Smashing Pumpkins \| Guitar Lesson](https://www.youtube.com/watch?v=CorPCqv3iog) | ALT COVER | — |
 | 195 | [How to Play Audioslave "Shadow On The Sun" \| Guitar Lesson](https://www.youtube.com/watch?v=1hCBQ7IRbp4) | COVER | — |
 | 196 | [Alice In Chains Tones for £99 \| Funny Little Boxes "Dirt" Distortion Pedal Demo](https://www.youtube.com/watch?v=CT4RlfOnZF4) | GRUNGE ALT | — |
-| 197 | [How to Play "Welcome To The Jungle" by Guns N' Roses \| Guitar Lesson](https://www.youtube.com/watch?v=3NnHSg3V4kY) | COVER | — |
+| 197 | [How to Play "Welcome To The Jungle" by Guns N' Roses \| Guitar Lesson](https://www.youtube.com/watch?v=3NnHSg3V4kY) | COVER | ✅ Guns N' Roses — Welcome To The Jungle |
 | 198 | [How to Play "Never Fade" by Alice In Chains \| Guitar Lesson](https://www.youtube.com/watch?v=FlXTUrxTWSc) | GRUNGE ALT COVER | — |
 | 199 | [How to Play "Zero" by Smashing Pumpkins \| Guitar Lesson](https://www.youtube.com/watch?v=ueu46q8v_hw) | ALT COVER | — |
 | 200 | [How to Play "Spectre" by Radiohead \| Easy Guitar Lesson](https://www.youtube.com/watch?v=TqxkLLXROHw) | ALT COVER | — |
@@ -474,7 +474,7 @@
 | 466 | [Shoegaze Riffs with Huge Distortion and Reverb! \| Walrus Audio Melee Pedal Demo](https://www.youtube.com/watch?v=gvsth7UimNw) |  | — |
 | 467 | [How to Play "Soma" by Smashing Pumpkins \| Complete Guitar Lesson](https://www.youtube.com/watch?v=rRtOtp4TIgE) | ALT COVER | — |
 | 468 | [Recreating Pearl Jam Live Tones! \| Crazy Tube Circuits Unobtanium Pedal Demo](https://www.youtube.com/watch?v=0K7bO5-LjD8) | GRUNGE ALT | — |
-| 469 | [How to Play "Patience" by Chris Cornell (Guns N 'Roses) \| Guitar Lesson](https://www.youtube.com/watch?v=b8CESD3Iwqk) | COVER | — |
+| 469 | [How to Play "Patience" by Chris Cornell (Guns N 'Roses) \| Guitar Lesson](https://www.youtube.com/watch?v=b8CESD3Iwqk) | COVER | ✅ Guns N' Roses — Patience |
 | 470 | [How to Play "Freak" by Silverchair \| Guitar Lesson](https://www.youtube.com/watch?v=KdRFXXKlW-4) | ALT COVER | — |
 | 471 | [Nirvana Riffs - Classic Grunge Pedals Reimagined \| Drunk Beaver Pedals Demo](https://www.youtube.com/watch?v=5aHWZKJFT08) | GRUNGE ALT | — |
 | 472 | [10 Neil Young Riffs \| Catalinbread Formula 51 (Pedal Demo)](https://www.youtube.com/watch?v=Rq1mfu_89xE) |  | — |
@@ -550,7 +550,7 @@
 | 542 | [Retro Computer Game Riffs and More! \| Sonicake "WaveCrush" Pedal Demo](https://www.youtube.com/watch?v=YkfPsLBmz4U) | CLASSIC | — |
 | 543 | [How to Play "The Rain Song" by Led Zeppelin \| Guitar Lesson](https://www.youtube.com/watch?v=PQNIu_B_D6E) | METAL COVER | — |
 | 544 | [Soundgarden "Room A Thousand Years Wide" Guitar Lesson \| Donner DLP-142S Guitar Demo](https://www.youtube.com/watch?v=U0aPNtHD5B0) | GRUNGE ALT COVER | — |
-| 545 | [How to Play "Nightrain" by Guns N' Roses \| Guitar Lesson](https://www.youtube.com/watch?v=zVidNG-57to) | COVER | — |
+| 545 | [How to Play "Nightrain" by Guns N' Roses \| Guitar Lesson](https://www.youtube.com/watch?v=zVidNG-57to) | COVER | ✅ Guns N' Roses — Nightrain |
 | 546 | [How to Play "Dark Necessities" by Red Hot Chili Peppers \| Guitar Lesson](https://www.youtube.com/watch?v=p8t5cEFRJEM) | ALT COVER | — |
 | 547 | [How to Play "Dumb" by Nirvana \| Easy Guitar Lesson](https://www.youtube.com/watch?v=nJivJROsS_E) | GRUNGE ALT COVER | ✅ Nirvana — Dumb |
 | 548 | [10 Orange Amp-Style Riffs \| Tubesteader "The Sunkeeper" Tube Preamp (Pedal Demo)](https://www.youtube.com/watch?v=s5VpBODtFpU) |  | — |

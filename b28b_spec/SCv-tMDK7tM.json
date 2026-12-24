@@ -1,0 +1,23 @@
+{
+ "title": "ANYTHING GOES",
+ "subtitle": "Guns N' Roses  ·  Tabs + Chords  ·  Mr. Tabs (real)",
+ "source": "Mr. Tabs (real)",
+ "tag": "Tabs + Chords",
+ "out": "out_gz/Guns-N-Roses-Anything-Goes.png",
+ "panels": [
+  {"label": "TAB  ·  CHORDS  ·  G#5 A5 G5 F#5 F5", "t": 20,
+   "bbox": [0, 706, 1920, 374], "png": "frames/b28b_SCv-tMDK7tM/p_c1.png"},
+  {"label": "TAB  ·  CHORDS  ·  F5 F#5 G5 D A5", "t": 50,
+   "bbox": [0, 706, 1920, 374], "png": "frames/b28b_SCv-tMDK7tM/p_c2.png"},
+  {"label": "TAB  ·  CHORDS  ·  G5 D A5", "t": 80,
+   "bbox": [0, 706, 1920, 374], "png": "frames/b28b_SCv-tMDK7tM/p_c3.png"},
+  {"label": "TAB  ·  CHORDS  ·  G5 D A5 G5", "t": 140,
+   "bbox": [0, 706, 1920, 374], "png": "frames/b28b_SCv-tMDK7tM/p_c4.png"},
+  {"label": "TAB  ·  CHORDS  ·  G5 D (A5)", "t": 170,
+   "bbox": [0, 706, 1920, 374], "png": "frames/b28b_SCv-tMDK7tM/p_c5.png"},
+  {"label": "TAB  ·  CHORDS  ·  G5 D5 A5", "t": 200,
+   "bbox": [0, 706, 1920, 374], "png": "frames/b28b_SCv-tMDK7tM/p_c6.png"}
+ ],
+ "note": "Chords: G#5 A5 G5 F#5 F5 D D5   Strumming: not shown in the video   On screen: chord names above the TAB staff (G#5, A5, G5, F#5, F5, D, D5) with P.M. palm-mute marks, vibrato squiggles and full bends",
+ "diagram": "LETTERS"
+}

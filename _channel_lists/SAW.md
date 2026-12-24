@@ -56,7 +56,7 @@
 | 48 | [Penny Lane - The Beatles \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=tE57QVu50JU) | TAB COVER | — |
 | 49 | [Slow Tempo ‼️ Lovin' You - Minnie Riperton \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=RnxzhcXRylI) | TAB COVER | — |
 | 50 | [Slow Tempo ‼️ All Apologies - Nirvana \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=b4ZSX0a_ouo) | TAB GRUNGE ALT COVER | ✅ Nirvana — All Apologies |
-| 51 | [Slow Tempo ‼️ November Rain - Guns N' Roses \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=PwEJZdgrMnY) | TAB COVER | — |
+| 51 | [Slow Tempo ‼️ November Rain - Guns N' Roses \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=PwEJZdgrMnY) | TAB COVER | ✅ Guns N' Roses — November Rain |
 | 52 | [Slow Tempo ‼️ Hopelessly Devoted to You - Olivia Newton-John \| EASY Guitar Lessons TAB - Tutorial](https://www.youtube.com/watch?v=ZS_aaaL0LBM) | TAB COVER | — |
 | 53 | [Slow Tempo ‼️ Fade To Black - Metallica \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=KqKGXYZzLpA) | TAB METAL COVER | — |
 | 54 | [Slow Tempo ‼️ I'll Have To Say I Love You In A Song - Jim Croce \| EASY Guitar Lessons - Tutorial](https://www.youtube.com/watch?v=nfADp8WUPpg) | COVER | — |
@@ -90,9 +90,9 @@
 | 82 | [Slow Tempo ‼️ Believe - Cher \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=19EWbMkJdt8) | TAB COVER | — |
 | 83 | [Slow Tempo ‼️ Evergreen ("from A Star Is Born”) ~ Barbra Streisand ~ Super Easy Fingerstyle Guitar](https://www.youtube.com/watch?v=U9Otr5ElfOQ) |  | — |
 | 84 | [Slow Tempo ‼️Sailing - Rod Stewart \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=VjfSehBB3r8) | TAB COVER | — |
-| 85 | [( Backing Track ) November Rain - Guns N' Roses \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=odm_nnC1eUU) | TAB COVER | — |
-| 86 | [(Melody) November Rain - Guns N' Roses \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=WIOiGvuSHBc) | TAB COVER | — |
-| 87 | [November Rain - Guns N' Roses \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=9DDAmP3u_w0) | TAB COVER | — |
+| 85 | [( Backing Track ) November Rain - Guns N' Roses \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=odm_nnC1eUU) | TAB COVER | ✅ Guns N' Roses — November Rain |
+| 86 | [(Melody) November Rain - Guns N' Roses \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=WIOiGvuSHBc) | TAB COVER | ✅ Guns N' Roses — November Rain |
+| 87 | [November Rain - Guns N' Roses \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=9DDAmP3u_w0) | TAB COVER | ✅ Guns N' Roses — November Rain |
 | 88 | [( Backing Track ) Still Got The Blues - Gary Moore \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=v0aGvv6fZsI) | TAB CLASSIC COVER | — |
 | 89 | [(Melody) Still Got The Blues - Gary Moore \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=uLEVr7-aLss) | TAB CLASSIC COVER | — |
 | 90 | [Still Got The Blues - Gary Moore \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=_SfT8Gm0VLQ) | TAB CLASSIC COVER | — |
@@ -581,7 +581,7 @@
 | 573 | [( Slow Tempo ) Another Day In Paradise - Phil Collins - Super Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=hmwdPnVcZgA) | TAB | ✅ Phil Collins — Another Day In Paradise |
 | 574 | [( Slow Tempo ) Perfect - Ed Sheeran - Easy Fingerstyle Guitar Tutorial TAB](https://www.youtube.com/watch?v=Qdt_PxzPiBo) | TAB POP COVER | — |
 | 575 | [( Slow Tempo ) Love Is Gone - SLANDER \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=zTc0drWwzpQ) | TAB COVER | — |
-| 576 | [( Slow Tempo ) Patience - Guns N Roses \| TAB + Chords \| SUPER EASY Fingerstyle](https://www.youtube.com/watch?v=U5EPXWwpk38) | TAB METAL | — |
+| 576 | [( Slow Tempo ) Patience - Guns N Roses \| TAB + Chords \| SUPER EASY Fingerstyle](https://www.youtube.com/watch?v=U5EPXWwpk38) | TAB METAL | ✅ Guns N' Roses — Patience |
 | 577 | [( Slow Tempo ) In My Life - The Beatles \| Fingerstyle Guitar Tutorial TAB](https://www.youtube.com/watch?v=6LFjSK8l-_U) | TAB COVER | — |
 | 578 | [( Slow Tempo ) Say You Won't Let Go - James Arthur \| Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=PeiouA8Y5Uk) | TAB | — |
 | 579 | [( Slow Tempo ) Daydream Believer ~ The Monkees ~ Easy Fingerstyle Guitar TAB](https://www.youtube.com/watch?v=P1mf9UnzN9I) | TAB | — |
@@ -1450,9 +1450,9 @@
 | 1442 | [( Lead Guitar ) Hello - Lionel Richie \| EASY Guitar Lessons TAB](https://www.youtube.com/watch?v=GGpF4HOgeVY) | TAB COVER | — |
 | 1443 | [(Guitar Backing track) Hello - Lionel Richie \| EASY Guitar Lessons TAB](https://www.youtube.com/watch?v=jUdiCahGZQY) | TAB COVER | — |
 | 1444 | [Hello - Lionel Richie \| EASY Guitar Lessons TAB](https://www.youtube.com/watch?v=_OSUl26oJo8) | TAB COVER | — |
-| 1445 | [Lead Guitar - Patience - Guns N Roses \| TAB + Chords \| SUPER EASY Fingerstyle](https://www.youtube.com/watch?v=oBPTKUjxyXQ) | TAB METAL | — |
-| 1446 | [Backing Track - Patience - Guns N Roses \| TAB + Chords \| SUPER EASY Fingerstyle](https://www.youtube.com/watch?v=SMmenaPnbm0) | TAB METAL | — |
-| 1447 | [Patience - Guns N Roses \| TAB + Chords \| SUPER EASY Fingerstyle](https://www.youtube.com/watch?v=WGdxdaUKyAQ) | TAB METAL | — |
+| 1445 | [Lead Guitar - Patience - Guns N Roses \| TAB + Chords \| SUPER EASY Fingerstyle](https://www.youtube.com/watch?v=oBPTKUjxyXQ) | TAB METAL | ✅ Guns N' Roses — Patience |
+| 1446 | [Backing Track - Patience - Guns N Roses \| TAB + Chords \| SUPER EASY Fingerstyle](https://www.youtube.com/watch?v=SMmenaPnbm0) | TAB METAL | ✅ Guns N' Roses — Patience |
+| 1447 | [Patience - Guns N Roses \| TAB + Chords \| SUPER EASY Fingerstyle](https://www.youtube.com/watch?v=WGdxdaUKyAQ) | TAB METAL | ✅ Guns N' Roses — Patience |
 | 1448 | [( Guitar Backing Track ) Adagio in G Minor (Albinoni) \| EASY Fingerstyle Guitar Lessons TAB](https://www.youtube.com/watch?v=QOU1m9uxuAw) | TAB COVER | — |
 | 1449 | [Adagio in G Minor (Albinoni) \| EASY Fingerstyle Guitar Lessons TAB](https://www.youtube.com/watch?v=mMyrtjMuENQ) | TAB COVER | — |
 | 1450 | [( Lead Guitar ) Vincent Starry, Starry Night - Don McLean \| EASY Fingerstyle Guitar Lessons TAB](https://www.youtube.com/watch?v=u41-5X7mtfg) | TAB COVER | ✅ Don McLean — Vincent (Starry Starry Night) |
@@ -1705,7 +1705,7 @@
 | 1697 | [Backing Track - Oh My Love - John Lennon - Jammin Acoustic Guitar](https://www.youtube.com/watch?v=ayvAXGql4LI) |  | — |
 | 1698 | [Oh My Love - John Lennon - Super Easy Fingerstyle Guitar Tutorial TAB](https://www.youtube.com/watch?v=_venhLmNOt0) | TAB COVER | — |
 | 1699 | [Backing Track - The Scientist - Coldplay \| SUPER EASY Fingerstyle Guitar Lesson](https://www.youtube.com/watch?v=yPq3uX0PUP4) | ALT COVER | — |
-| 1700 | [Backing Track - Patience - Guns N Roses \| TAB + Chords \| SUPER EASY Fingerstyle](https://www.youtube.com/watch?v=ZcvPf3Q5J8o) | TAB METAL | — |
+| 1700 | [Backing Track - Patience - Guns N Roses \| TAB + Chords \| SUPER EASY Fingerstyle](https://www.youtube.com/watch?v=ZcvPf3Q5J8o) | TAB METAL | ✅ Guns N' Roses — Patience |
 | 1701 | [Backing Track - I'll Be There For You - Bon Jovi \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=RNvjkMD82J4) | TAB METAL CLASSIC COVER | — |
 | 1702 | [Backing Track - Abba - Mamma Mia - Super Easy Fingerstyle Guitar Tutorial TAB](https://www.youtube.com/watch?v=XSYk1ryDb0M) | TAB COVER | — |
 | 1703 | [Lesson Lead Guitar - Abba - Mamma Mia - Super Easy Fingerstyle Guitar Tutorial TAB](https://www.youtube.com/watch?v=wGRfMmYOwU0) | TAB COVER | — |
@@ -1773,7 +1773,7 @@
 | 1765 | [Lead Guitar - Let It Be - The Beatles \| Step By Step Lesson Guitar TAB For Beginner](https://www.youtube.com/watch?v=nqpJp23aa7w) | TAB COVER | — |
 | 1766 | [Let It Be - The Beatles \| TAB + Chords \| SUPER EASY Fingerstyle](https://www.youtube.com/watch?v=G2Z7PY_-Th0) | TAB | — |
 | 1767 | [Guitar Backing track - Still Got The Blues / Gary Moore \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=gapkviXibws) | TAB CLASSIC COVER | — |
-| 1768 | [Patience - Guns N Roses \| TAB + Chords \| SUPER EASY Fingerstyle](https://www.youtube.com/watch?v=OTBNdqHtkbk) | TAB METAL | — |
+| 1768 | [Patience - Guns N Roses \| TAB + Chords \| SUPER EASY Fingerstyle](https://www.youtube.com/watch?v=OTBNdqHtkbk) | TAB METAL | ✅ Guns N' Roses — Patience |
 | 1769 | [When The Smoke Is Going Down - Scorpions \| TAB + Chords \| SUPER EASY Fingerstyle (Plus Chord Wheel)](https://www.youtube.com/watch?v=w8hhBLsPwUk) | TAB METAL | — |
 | 1770 | [Guitar Backing track - Angel - Sarah McLachlan \| TAB + Chords \| SUPER EASY Fingerstyle Guitar](https://www.youtube.com/watch?v=kjpl36OPJ-U) | TAB | — |
 | 1771 | [Alone - Heart \| TAB + Chords \| SUPER EASY Fingerstyle for All Levels](https://www.youtube.com/watch?v=5lQu5pyFpwM) | TAB CLASSIC | — |
@@ -1811,7 +1811,7 @@
 | 1803 | [I Want To Break Free - Queen \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=xmAkWpQCxmU) | TAB CLASSIC COVER | — |
 | 1804 | [Annie's Song - John Denver \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=YcjJYehH5U8) | TAB COVER | — |
 | 1805 | [Woman - John Lennon \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=2il-GrFjm9c) | TAB COVER | — |
-| 1806 | [November Rain - Guns N' Roses \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=BVlffmSBtfw) | TAB COVER | — |
+| 1806 | [November Rain - Guns N' Roses \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=BVlffmSBtfw) | TAB COVER | ✅ Guns N' Roses — November Rain |
 | 1807 | [Don't You Remember - Adele \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=1KpF9FOpTNo) | TAB POP COVER | — |
 | 1808 | [Listen To Your Heart - Roxette \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=nV9O5iDFcsc) | TAB CLASSIC COVER | — |
 | 1809 | [Piano Man - Billy Joel \| EASY Guitar Lessons TAB - Guitar Tutorial](https://www.youtube.com/watch?v=FQe1zaZ6Q7U) | TAB COVER | ✅ Billy Joel — Piano Man |

@@ -18,7 +18,7 @@
 | 12 | Scorpions | 4 | — |
 | 13 | Iron Maiden | 4 | — |
 | 14 | Kiss | 4 | ✅ 1 |
-| 15 | Guns N' Roses | 4 | — |
+| 15 | Guns N' Roses | 4 | ✅ 3 |
 | 16 | Red Hot Chili Peppers | 4 | ✅ 1 |
 | 17 | Green Day | 3 | ✅ 2 |
 | 18 | Radiohead | 3 | ✅ 1 |

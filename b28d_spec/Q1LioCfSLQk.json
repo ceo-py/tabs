@@ -1,0 +1,29 @@
+{
+ "title": "WELCOME TO THE JUNGLE",
+ "subtitle": "Guns N' Roses  ·  Tabs + Chords  ·  Mr. Tabs (real)",
+ "source": "Mr. Tabs (real)",
+ "tag": "Tabs + Chords",
+ "out": "out_gz/Guns-N-Roses-Welcome-To-The-Jungle.png",
+ "panels": [
+  {
+   "label": "TAB  ·  POWER CHORDS",
+   "t": 60,
+   "bbox": [0, 640, 1920, 440],
+   "png": "frames/b28d_Q1LioCfSLQk/p_riff.png"
+  },
+  {
+   "label": "TAB  ·  CHORD PASSAGE",
+   "t": 150,
+   "bbox": [0, 640, 1920, 440],
+   "png": "frames/b28d_Q1LioCfSLQk/p_mid.png"
+  },
+  {
+   "label": "TAB  ·  CHORD PASSAGE 2",
+   "t": 240,
+   "bbox": [0, 640, 1920, 440],
+   "png": "frames/b28d_Q1LioCfSLQk/p_end.png"
+  }
+ ],
+ "note": "Chords: D5 E5 D5C#5B5 C5 G5 D/A F5 N.C. (E5) C D   Strumming: not shown in the video   On screen: a TAB staff with power-chord names above it and palm-mute marks",
+ "diagram": "LETTERS"
+}

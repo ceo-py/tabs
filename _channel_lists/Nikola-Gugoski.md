@@ -486,7 +486,7 @@
 | 478 | [Pink Floyd - Another Brick In The Wall solo (Guitar lesson with TAB)](https://www.youtube.com/watch?v=_Fn2KZ-8vJA) | TAB CLASSIC COVER | — |
 | 479 | [The Beatles - While My Guitar Gently Weeps solos (Guitar lesson with TAB)](https://www.youtube.com/watch?v=4Aebj8zw0hE) | TAB COVER | — |
 | 480 | [RHCP - Brandy (Guitar lesson with TAB)](https://www.youtube.com/watch?v=l5I7RNKar2I) | TAB ALT COVER | — |
-| 481 | [Guns N' Roses - November Rain solos (Guitar lesson with TAB)](https://www.youtube.com/watch?v=JEO6s0CPztA) | TAB COVER | — |
+| 481 | [Guns N' Roses - November Rain solos (Guitar lesson with TAB)](https://www.youtube.com/watch?v=JEO6s0CPztA) | TAB COVER | ✅ Guns N' Roses — November Rain |
 | 482 | [Quick Beginner Guitar Tapping Lesson \| First 5 Levels of Guitar Tapping](https://www.youtube.com/watch?v=0LkBvfJdG0M) | COVER | — |
 | 483 | [Ichika Nito - Smoke on the water riff (Guitar lesson with TAB)](https://www.youtube.com/watch?v=dAaoVT_LcY4) | TAB COVER | — |
 | 484 | [Nikola Gugoski \| #AbasiNeuralContest 2020](https://www.youtube.com/watch?v=PcKIvGAs2hM) |  | — |

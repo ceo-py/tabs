@@ -20,7 +20,7 @@
 | 12 | [Alan Walker - Faded - Electric Guitar Cover](https://www.youtube.com/watch?v=-Rhpx2yRMWY) | COVER | — |
 | 13 | [Jon Bon Jovi – Blaze of Glory – Epic Guitar Solo](https://www.youtube.com/watch?v=6b16tXWAO_U) | METAL CLASSIC | — |
 | 14 | [The Lonely Shepherd [Kill Bill OST] - Tabs Tutorial - Fingerstyle Guitar Cover](https://www.youtube.com/watch?v=YZekcx5Vd_k) | TAB COVER | — |
-| 15 | [November Rain Acoustic Guitar Solo + Tabs \| Guns N' Roses Cover](https://www.youtube.com/watch?v=3M65hRpTcSw) | TAB COVER | — |
+| 15 | [November Rain Acoustic Guitar Solo + Tabs \| Guns N' Roses Cover](https://www.youtube.com/watch?v=3M65hRpTcSw) | TAB COVER | ✅ Guns N' Roses — November Rain |
 | 16 | [Comfortably Numb Solo Cover – Pink Floyd (Electric Guitar)](https://www.youtube.com/watch?v=SQdPTUxh77o) | CLASSIC COVER | — |
 | 17 | [Empty Rooms - Gary Moore](https://www.youtube.com/watch?v=lm-FBg-Rpes) | CLASSIC | — |
 | 18 | [Fast & Furious OST - Bandoleros - Don Omar - Fingerstyle Guitar Cover](https://www.youtube.com/watch?v=64xWbSCCNC0) | COVER | — |
@@ -61,7 +61,7 @@
 | 53 | [Nightwish - Sleeping Sun \| Electric Guitar Cover (Emotional & Melodic)](https://www.youtube.com/watch?v=zvePrK33Fn4) | COVER | — |
 | 54 | [Gary Moore - Still Got the Blues (Acoustic Cover with Tabs)](https://www.youtube.com/watch?v=Bh6R1s92e0g) | TAB CLASSIC COVER | — |
 | 55 | [Scorpions - Holiday \| Acoustic Guitar Cover + TABS (Fingerstyle)](https://www.youtube.com/watch?v=ns0dM1aIPoA) | TAB METAL COVER | — |
-| 56 | [Civil War – Guns N' Roses \| Acoustic Guitar Cover (Fingerstyle)](https://www.youtube.com/watch?v=2ChtMS5uGGQ) | COVER | — |
+| 56 | [Civil War – Guns N' Roses \| Acoustic Guitar Cover (Fingerstyle)](https://www.youtube.com/watch?v=2ChtMS5uGGQ) | COVER | ✅ Guns N' Roses — Civil War |
 | 57 | [Don Omar - Bandoleros [Fast & Furious OST] Tabs Tutorial - Fingerstyle Guitar Cover](https://www.youtube.com/watch?v=iDFgglNd6Zg) | TAB COVER | — |
 | 58 | [The Lonely Shepherd - Fingerstyle Guitar Cover + TAB \| James Last / Zamfir](https://www.youtube.com/watch?v=XpRb7Womyx4) | TAB COVER | — |
 | 59 | [The Sound of Silence – Fingerstyle Guitar Cover (Disturbed Version)](https://www.youtube.com/watch?v=zRWWCwmPpGc) | METAL COVER | — |

@@ -1,0 +1,29 @@
+{
+ "title": "OUT TA GET ME",
+ "subtitle": "Guns N' Roses  ·  Tabs  ·  Mr. Tabs (real)",
+ "source": "Mr. Tabs (real)",
+ "tag": "Tabs",
+ "out": "out_gz/Guns-N-Roses-Out-Ta-Get-Me.png",
+ "panels": [
+  {
+   "label": "TAB  ·  TEMPO 140",
+   "t": 5,
+   "bbox": [0, 736, 1920, 344],
+   "png": "frames/b28c_hdlpck7cqyI/p_og0.png"
+  },
+  {
+   "label": "TAB  ·  P.S. / P.M.",
+   "t": 30,
+   "bbox": [0, 692, 1920, 388],
+   "png": "frames/b28c_hdlpck7cqyI/p_og1.png"
+  },
+  {
+   "label": "TAB  ·  HIGH FRET TAB",
+   "t": 160,
+   "bbox": [0, 692, 1920, 388],
+   "png": "frames/b28c_hdlpck7cqyI/p_og2.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   Tempo = 140   On screen: a TAB staff marked P.S. and P.M., with full and half palm mute notes",
+ "diagram": "DIAGRAM"
+}

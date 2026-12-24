@@ -436,13 +436,13 @@
 | 428 | [ヤバイTシャツ屋さん - ハッピーウェディング前ソング [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=JrjpAUnLvlA) | COVER | — |
 | 429 | [Deep Purple - Highway Star [GUITAR SOLO COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=liYJS-rXHNI) | CLASSIC COVER | — |
 | 430 | [Silverstein - Massachusetts [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=Y3CivlA9BQ8) | COVER | — |
-| 431 | [Guns N' Roses - You Could Be Mine [GUITAR SOLO COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=moGMqsgjnGw) | COVER | — |
+| 431 | [Guns N' Roses - You Could Be Mine [GUITAR SOLO COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=moGMqsgjnGw) | COVER | ✅ Guns N' Roses — You Could Be Mine |
 | 432 | [ONE OK ROCK - The Beginning [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=R2edsVL1RjA) | COVER | — |
 | 433 | [Guns N' Roses - Don't Cry [GUITAR SOLO COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=jR7Whl4ddSQ) | COVER | ✅ Guns N' Roses — Don't Cry |
 | 434 | [Andrew W.K. - She is Beautiful [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=-HkABEOf_bU) | COVER | — |
 | 435 | [Black Sabbath - Paranoid [GUITAR SOLO COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=NwPNXbDt7sw) | METAL COVER | — |
 | 436 | [My Chemical Romance - I'm Not Okay (I Promise) [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=WPg0wbkbFPY) | COVER | — |
-| 437 | [Guns N' Roses - Nightrain [GUITAR SOLO COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=JMXdfdDzH54) | COVER | — |
+| 437 | [Guns N' Roses - Nightrain [GUITAR SOLO COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=JMXdfdDzH54) | COVER | ✅ Guns N' Roses — Nightrain |
 | 438 | [GLAY - Yuuwaku 誘惑 [GUITAR COVER] [INSTRUMENTAL COVER] with SOLO by Yuuki-T](https://www.youtube.com/watch?v=WuibSMXQYH4) | COVER | — |
 | 439 | [ELLEGARDEN - Fire Cracker [GUITAR COVER] [INSTRUMENTAL COVER] by Yuuki-T](https://www.youtube.com/watch?v=iky4SN2W-sw) | COVER | — |
 | 440 | [Sum 41 - No Brains [GUITAR COVER] [INSTRUMENTAL COVER] with SOLO by Yuuki-T](https://www.youtube.com/watch?v=PlZA5OytvW4) | ALT COVER | — |

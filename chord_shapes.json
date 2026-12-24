@@ -2154,6 +2154,31 @@
   "bass": null,
   "auto": true
  },
+ "C/A": {
+  "frets": [
+   -1,
+   3,
+   2,
+   0,
+   1,
+   0
+  ],
+  "base": "C",
+  "bass": "A"
+ },
+ "Fadd9": {
+  "frets": [
+   1,
+   0,
+   3,
+   0,
+   1,
+   1
+  ],
+  "base": "Fadd9",
+  "bass": null,
+  "auto": true
+ },
  "Gmaj7sus2": {
   "frets": [
    1,
@@ -3126,19 +3151,6 @@
   ],
   "base": "Fsus2",
   "bass": "G"
- },
- "Fadd9": {
-  "frets": [
-   1,
-   0,
-   3,
-   0,
-   1,
-   1
-  ],
-  "base": "Fadd9",
-  "bass": null,
-  "auto": true
  },
  "Bdim": {
   "frets": [

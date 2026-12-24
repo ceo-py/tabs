@@ -1,0 +1,29 @@
+{
+ "title": "PARADISE CITY",
+ "subtitle": "Guns N' Roses  ·  Tabs + Chords  ·  Mr. Tabs (real)",
+ "source": "Mr. Tabs (real)",
+ "tag": "Tabs + Chords",
+ "out": "out_gz/Guns-N-Roses-Paradise-City.png",
+ "panels": [
+  {
+   "label": "TAB  ·  CHORD NAMES",
+   "t": 5,
+   "bbox": [0, 716, 1920, 364],
+   "png": "frames/b28c__8-VduMuFXw/p_pc1.png"
+  },
+  {
+   "label": "TAB  ·  PALM MUTE",
+   "t": 180,
+   "bbox": [0, 716, 1920, 364],
+   "png": "frames/b28c__8-VduMuFXw/p_pc2.png"
+  },
+  {
+   "label": "TAB  ·  CHORD NAMES",
+   "t": 210,
+   "bbox": [0, 716, 1920, 364],
+   "png": "frames/b28c__8-VduMuFXw/p_pc3.png"
+  }
+ ],
+ "note": "Chords: G C Fadd9 F5 G5 C5 D5   Strumming: not shown in the video   On screen: chord names above the TAB staff and palm mute waves",
+ "diagram": "LETTERS"
+}

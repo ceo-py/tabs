@@ -5,7 +5,7 @@
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
 | 1 | Pink Floyd | 4 | — |
-| 2 | Guns N' Roses | 2 | — |
+| 2 | Guns N' Roses | 2 | ✅ 2 |
 | 3 | Beatles | 2 | — |
 | 4 | Lit | 2 | ✅ 2 |
 | 5 | Eric Clapton | 2 | — |

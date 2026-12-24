@@ -329,7 +329,7 @@
 | 321 | [Tom Misch - South of the River (Guitar Only)(guitar cover with tabs & chords)](https://www.youtube.com/watch?v=Niad6aA95NU) | TAB COVER | — |
 | 322 | [ano - 絶絶絶絶対聖域 ZeZeZeZettai Seiiki feat. Lilas Ikuta (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=bTBu9ZGeUUU) | TAB COVER | — |
 | 323 | [Demon Slayer season 4 OP - 夢幻 Mugen (Guitar Only)(guitar cover with tabs & chords)](https://www.youtube.com/watch?v=yb3hTKJVNRc) | TAB METAL COVER | — |
-| 324 | [Guns N' Roses - November Rain (Guitar Only)(guitar cover with tabs & chords)](https://www.youtube.com/watch?v=ki3z3i4MUVI) | TAB COVER | — |
+| 324 | [Guns N' Roses - November Rain (Guitar Only)(guitar cover with tabs & chords)](https://www.youtube.com/watch?v=ki3z3i4MUVI) | TAB COVER | ✅ Guns N' Roses — November Rain |
 | 325 | [Demon Slayer season 4 OP - 夢幻 Mugen (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=H58ARZr1ab4) | TAB METAL COVER | — |
 | 326 | [Naruto Theme - The Raising Fighting Spirit (Guitar Only)(guitar cover with tabs & chords)](https://www.youtube.com/watch?v=ILt_jcpbfgg) | TAB COVER | — |
 | 327 | [Queen - We Are The Champions (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=7qzbSCXjaC4) | TAB CLASSIC COVER | — |
@@ -526,7 +526,7 @@
 | 518 | [City Pop Guitar Cover Medley (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=I7CjF3Rsqew) | TAB COVER | — |
 | 519 | [Weezer - Buddy Holly (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=e6fQLJ76u-Y) | TAB ALT COVER | — |
 | 520 | [Miki Matsubara - Stay With Me (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=kE7jr6OVNtw) | TAB COVER | — |
-| 521 | [Guns N' Roses - November Rain (guitar solo cover with tabs & chords)](https://www.youtube.com/watch?v=327BpCykNC8) | TAB COVER | — |
+| 521 | [Guns N' Roses - November Rain (guitar solo cover with tabs & chords)](https://www.youtube.com/watch?v=327BpCykNC8) | TAB COVER | ✅ Guns N' Roses — November Rain |
 | 522 | [Weezer - Say It Ain't So (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=TZCAAk4Oozw) | TAB ALT COVER | — |
 | 523 | [Guns N' Roses - Sweet Child O' Mine (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=M9KZ4URoYXI) | TAB COVER | ✅ Guns N' Roses — Sweet Child O' Mine |
 | 524 | [Stevie Ray Vaughan - Scuttle Buttin' (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=a9n1fyWv5rw) | TAB CLASSIC COVER | — |

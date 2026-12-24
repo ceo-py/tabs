@@ -35,10 +35,10 @@
 | 27 | [【BON JOVI】[ Livin' on a Prayer ] cover by Dotti Brothers\| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=1XbOkCkO4zc) | TAB METAL CLASSIC COVER | — |
 | 28 | [【KISS】[ Detroit Rock City ] cover by Dotti Brothers\| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=yn91SNZZuzY) | TAB METAL COVER | — |
 | 29 | [【GUNS N' ROSES】[ Don't Cry ] cover Dotti Brothers \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=tFXfLY2_OfU) | TAB COVER | ✅ Guns N' Roses — Don't Cry |
-| 30 | [【GUNS N' ROSES】[ Welcome To The Jungle ] cover by Dotti Brothers \| GUITAR LESSON](https://www.youtube.com/watch?v=Iwoxc-rgrMk) | COVER | — |
-| 31 | [【GUNS N' ROSES】[ You Could Be Mine ] cover by Dotti Brothers \| GUITAR LESSON](https://www.youtube.com/watch?v=8k6cpyKwC2w) | COVER | — |
-| 32 | [【GUNS N' ROSES】[ November Rain ] cover by Dotti Brothers \| GUITAR LESSON](https://www.youtube.com/watch?v=VdMY84Ls1rU) | COVER | — |
-| 33 | [【GUNS N' ROSES】[ Nightrain ] cover Dotti Brothers \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=3rEy_im3aQA) | TAB COVER | — |
+| 30 | [【GUNS N' ROSES】[ Welcome To The Jungle ] cover by Dotti Brothers \| GUITAR LESSON](https://www.youtube.com/watch?v=Iwoxc-rgrMk) | COVER | ✅ Guns N' Roses — Welcome To The Jungle |
+| 31 | [【GUNS N' ROSES】[ You Could Be Mine ] cover by Dotti Brothers \| GUITAR LESSON](https://www.youtube.com/watch?v=8k6cpyKwC2w) | COVER | ✅ Guns N' Roses — You Could Be Mine |
+| 32 | [【GUNS N' ROSES】[ November Rain ] cover by Dotti Brothers \| GUITAR LESSON](https://www.youtube.com/watch?v=VdMY84Ls1rU) | COVER | ✅ Guns N' Roses — November Rain |
+| 33 | [【GUNS N' ROSES】[ Nightrain ] cover Dotti Brothers \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=3rEy_im3aQA) | TAB COVER | ✅ Guns N' Roses — Nightrain |
 | 34 | [【LINKIN PARK】[ Casualty ] cover by Dotti Brothers \| GUITAR TAB](https://www.youtube.com/watch?v=H3zNkt0HK6M) | TAB ALT COVER | — |
 | 35 | [【AC/DC】[ Highway To Hell ] cover by Dotti Brothers \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=SLG2qDodGc0) | TAB CLASSIC COVER | — |
 | 36 | [【LINKIN PARK】[ Numb ] cover by Dotti Brothers \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=_fi9AswLA24) | TAB ALT COVER | ✅ Linkin Park — Numb |
@@ -170,7 +170,7 @@
 | 162 | [Iron Maiden - The Wicker Man \| LIVE STREAM #cortes](https://www.youtube.com/watch?v=5qzTIaXtKac) | METAL | — |
 | 163 | [Iron Maiden - Wasted Years \| LIVE STREAM #cortes](https://www.youtube.com/watch?v=JM3HasTwjLc) | METAL | — |
 | 164 | [【SLIPKNOT】[ SIC ] cover by Masuka \| LESSON \| GUITAR TAB #remake](https://www.youtube.com/watch?v=ZwFep0gTLHM) | TAB METAL COVER | — |
-| 165 | [It's So Easy - Guns N' Roses \| Bass Cover (+ Tab) \| Dotti Brothers #basscover #bassplayer #bassist](https://www.youtube.com/watch?v=eK9-i-uD4SI) | TAB BASS COVER | — |
+| 165 | [It's So Easy - Guns N' Roses \| Bass Cover (+ Tab) \| Dotti Brothers #basscover #bassplayer #bassist](https://www.youtube.com/watch?v=eK9-i-uD4SI) | TAB BASS COVER | ✅ Guns N' Roses — It's So Easy |
 | 166 | [Slipknot - Custer \| GUITAR LESSON](https://www.youtube.com/watch?v=vSrWgemymEU) | METAL COVER | — |
 | 167 | [【OZZY OSBOURNE】[ Crazy Train ] cover by Cesar \| LESSON \| BASS TAB #basscover #basstabs #bass](https://www.youtube.com/watch?v=00oBreeyzlQ) | TAB METAL BASS COVER | — |
 | 168 | [【SLIPKNOT】[ People = Shit ] cover by Masuka \| LESSON \| GUITAR TAB #remake](https://www.youtube.com/watch?v=ZRFlxvIQjw8) | TAB METAL COVER | — |
@@ -286,8 +286,8 @@
 | 278 | [【KINGS OF LEON】[ Sex On Fire ] cover Dotti Brothers \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=YXAfQIo_E3o) | TAB COVER | — |
 | 279 | [Iron Maiden - Aces High【 GUITAR SOLO LESSON 】](https://www.youtube.com/watch?v=BCRggFb4oAY) | METAL COVER | — |
 | 280 | [【MUSE】[ Knights Of Cydonia ] cover by Dotti Brothers \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=SlyweGl0h98) | TAB ALT BASS COVER | — |
-| 281 | [【GUNS N' ROSES】[ Knockin' On Heaven's Door ] cover Dotti Brothers \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=9XlCYcQ_GRk) | TAB COVER | — |
-| 282 | [Guns N' Roses - It's So Easy【BASS RIFFS \| TABS】](https://www.youtube.com/watch?v=ki06dXk8sts) | TAB BASS | — |
+| 281 | [【GUNS N' ROSES】[ Knockin' On Heaven's Door ] cover Dotti Brothers \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=9XlCYcQ_GRk) | TAB COVER | ✅ Guns N' Roses — Knockin' On Heaven's Door |
+| 282 | [Guns N' Roses - It's So Easy【BASS RIFFS \| TABS】](https://www.youtube.com/watch?v=ki06dXk8sts) | TAB BASS | ✅ Guns N' Roses — It's So Easy |
 | 283 | [【METALLICA】[ Battery ] cover by Dotti Brothers \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=XKK3GcfxrbI) | TAB METAL BASS COVER | — |
 | 284 | [【RED HOT CHILI PEPPERS】[ Californication ] cover Dotti Brothers \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=dj71bXmvgcM) | TAB ALT COVER | ✅ Red Hot Chili Peppers — Californication |
 | 285 | [Iron Maiden - The Number Of The Beast【 GUITAR SOLO LESSON 】](https://www.youtube.com/watch?v=lsbzvCrF75Y) | METAL COVER | — |
@@ -305,7 +305,7 @@
 | 297 | [Iron Maiden - Wasting Love【 GUITAR SOLO LESSON 】](https://www.youtube.com/watch?v=DLTNYSraK0o) | METAL COVER | — |
 | 298 | [【MARILYN MANSON】[ The Beautiful People ] cover by Dotti Brothers \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=kR2wMvcG0wQ) | TAB METAL BASS COVER | — |
 | 299 | [【PERIPHERY】[ Marigold ] cover Dotti Brothers \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=dXZm7PhPTWQ) | TAB COVER | — |
-| 300 | [Guns N' Roses - Welcome To The Jungle【BASS RIFFS \| TABS】](https://www.youtube.com/watch?v=yfxpsarcVaI) | TAB BASS | — |
+| 300 | [Guns N' Roses - Welcome To The Jungle【BASS RIFFS \| TABS】](https://www.youtube.com/watch?v=yfxpsarcVaI) | TAB BASS | ✅ Guns N' Roses — Welcome To The Jungle |
 | 301 | [【SILVERCHAIR】[ Freak ] cover by Dotti Brothers \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=fDcXuKcaZgs) | TAB ALT BASS COVER | — |
 | 302 | [【METALLICA】[ Lux Æterna ] cover Dotti Brothers \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=au8y_SN77N8) | TAB METAL COVER | — |
 | 303 | [Alice In Chains - Man In The Box【 GUITAR SOLO LESSON 】](https://www.youtube.com/watch?v=f_48wHfoKo8) | GRUNGE ALT COVER | — |
@@ -417,7 +417,7 @@
 | 409 | [【IRON MAIDEN】[ Wasted Years ] cover by Dotti Brothers \| GUITAR/BASS LESSON](https://www.youtube.com/watch?v=MH_ffSi1_9s) | METAL BASS COVER | — |
 | 410 | [【SYSTEM OF A DOWN】[ Chop Suey ] cover by Dotti Brothers \| GUITAR/BASS LESSON](https://www.youtube.com/watch?v=rhjNDINkY7w) | METAL BASS COVER | — |
 | 411 | [【LINKIN PARK】[ One Step Closer ] cover by Dotti Brothers \| GUITAR/BASS LESSON](https://www.youtube.com/watch?v=-rq-l097Jp4) | ALT BASS COVER | ✅ Linkin Park — One Step Closer |
-| 412 | [【GUNS N' ROSES】[ November Rain ] cover by Dotti Brothers \| GUITAR/BASS LESSON](https://www.youtube.com/watch?v=WcIAa7fp6bQ) | BASS COVER | — |
+| 412 | [【GUNS N' ROSES】[ November Rain ] cover by Dotti Brothers \| GUITAR/BASS LESSON](https://www.youtube.com/watch?v=WcIAa7fp6bQ) | BASS COVER | ✅ Guns N' Roses — November Rain |
 | 413 | [【GHOST】[ Hunter's Moon ] cover by Dotti Brothers \| GUITAR/BASS LESSON](https://www.youtube.com/watch?v=EUVIIW-zRGo) | METAL BASS COVER | — |
 | 414 | [【THE POLICE】[ Every Breath You Take ] cover by Dotti Brothers \| GUITAR/BASS LESSON](https://www.youtube.com/watch?v=B7IS8QW3vaE) | BASS COVER | ✅ The Police — Every Breath You Take |
 | 415 | [【KANSAS】[ Carry On My Wayward Son ] cover by Dotti Brothers \| GUITAR/BASS LESSON](https://www.youtube.com/watch?v=4E2MDvhSEoA) | CLASSIC BASS COVER | — |
@@ -448,7 +448,7 @@
 | 440 | [【OZZY OSBOURNE】[ Bark at the Moon ] cover by Cesar \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=78ciWh9gFic) | TAB METAL BASS COVER | — |
 | 441 | [【ERIC CLAPTON】[ Layla ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=BwZsrtom0Eg) | TAB COVER | — |
 | 442 | [【AC/DC】[ Thunderstruck ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=KJLrJryP6io) | TAB CLASSIC COVER | — |
-| 443 | [【GUNS N' ROSES】[ Welcome To The Jungle ] cover by Cesar \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=TQ4LIol5mtQ) | TAB BASS COVER | — |
+| 443 | [【GUNS N' ROSES】[ Welcome To The Jungle ] cover by Cesar \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=TQ4LIol5mtQ) | TAB BASS COVER | ✅ Guns N' Roses — Welcome To The Jungle |
 | 444 | [【THE WHITE STRIPES】[ Seven Nation Army ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=37DoRnRBvoQ) | TAB ALT COVER | — |
 | 445 | [【SCORPIONS】[ Big City Nights ] cover by Cesar \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=qXRlRWnoI7o) | TAB METAL BASS COVER | — |
 | 446 | [【FOO FIGHTERS】[ Best Of You ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=0agHIDQeim0) | TAB ALT COVER | ✅ Foo Fighters — Best Of You |
@@ -577,7 +577,7 @@
 | 569 | [【MINISTRY】[ Just One Fix ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=9uTP5QUbU_k) | TAB COVER | — |
 | 570 | [【AC/DC】[ If You Want Blood (You've Got It) ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=A4iiRAeI6lY) | TAB CLASSIC COVER | — |
 | 571 | [【AC/DC】[ Girls Got Rhythm ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=Gk50fPWwHBw) | TAB CLASSIC COVER | — |
-| 572 | [【GUNS N' ROSES】[ It's So Easy ] cover by Cesar \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=sIF1Lt0nNz8) | TAB BASS COVER | — |
+| 572 | [【GUNS N' ROSES】[ It's So Easy ] cover by Cesar \| LESSON \| BASS TAB](https://www.youtube.com/watch?v=sIF1Lt0nNz8) | TAB BASS COVER | ✅ Guns N' Roses — It's So Easy |
 | 573 | [【SLIPKNOT】[ Custer ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=FE9Nrq1sH50) | TAB METAL COVER | — |
 | 574 | [【SLIPKNOT】[ Spit It Out ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=YoZxw5tCMgY) | TAB METAL COVER | — |
 | 575 | [【SLIPKNOT】[ People = Shit ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=J0FafbzEw8E) | TAB METAL COVER | — |

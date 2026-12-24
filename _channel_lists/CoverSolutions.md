@@ -666,7 +666,7 @@
 | 658 | [Fanfarrabias - Stay Alive (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=uYmpSC3l2jE) | TAB BASS COVER | — |
 | 659 | [Stone Temple Pilots - Lady Picture Show (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=zAGKhe986RA) | TAB GRUNGE ALT BASS COVER | — |
 | 660 | [Stone Temple Pilots - Lady Picture Show (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=qwjuFaHyrp8) | TAB GRUNGE ALT BASS COVER | — |
-| 661 | [Guns N' Roses - Rocket Queen (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=Lt-JfhRXqis) | TAB CLASSIC BASS COVER | — |
+| 661 | [Guns N' Roses - Rocket Queen (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=Lt-JfhRXqis) | TAB CLASSIC BASS COVER | ✅ Guns N' Roses — Rocket Queen |
 | 662 | [Sade - The Sweetest Taboo (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=mC8T_iqTD1E) | TAB BASS COVER | — |
 | 663 | [Sade - The Sweetest Taboo (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=sBeAYFpdIRA) | TAB BASS COVER | — |
 | 664 | [The Who - Won't Get Fooled Again (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=H4VDe7TB4KY) | TAB BASS COVER | — |
@@ -786,7 +786,7 @@
 | 778 | [Incubus - Dig (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=teiRDK6aoyE) | TAB ALT BASS COVER | — |
 | 779 | [Chrome Sparks - Marijuana (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=QEKor_HRIs4) | TAB BASS COVER | — |
 | 780 | [Chrome Sparks - Marijuana (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=Z89cZ96Ffms) | TAB BASS COVER | — |
-| 781 | [Guns N' Roses - Welcome To The Jungle (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=UC1O1EWfmn4) | TAB BASS COVER | — |
+| 781 | [Guns N' Roses - Welcome To The Jungle (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=UC1O1EWfmn4) | TAB BASS COVER | ✅ Guns N' Roses — Welcome To The Jungle |
 | 782 | [Scorpions - Wind Of Change (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=XvtVVCDZjbU) | TAB METAL BASS COVER | — |
 | 783 | [Scorpions - Wind Of Change (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=S8IQIubTDcY) | TAB METAL BASS COVER | — |
 | 784 | [Foo Fighters - Times Like These (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=dK6v06Ia_V4) | TAB ALT BASS COVER | ✅ Foo Fighters — Times Like These |
@@ -1310,7 +1310,7 @@
 | 1302 | [Metallica - Orion (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=uwnGUnhAuIk) | TAB METAL BASS COVER | — |
 | 1303 | [Bon Jovi - These Days (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=mbJ7_HRhq2A) | TAB METAL CLASSIC BASS COVER | — |
 | 1304 | [Metallica - Orion (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=xm6p8g83BvM) | TAB METAL BASS COVER | — |
-| 1305 | [Guns N' Roses - Nightrain (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=gRsX1zjTKIs) | TAB BASS COVER | — |
+| 1305 | [Guns N' Roses - Nightrain (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=gRsX1zjTKIs) | TAB BASS COVER | ✅ Guns N' Roses — Nightrain |
 | 1306 | [Lesson #12: Major Scale, All Positions (Bass Exercise) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=mmsCakvpABw) | TAB BASS COVER | — |
 | 1307 | [Bon Jovi - These Days (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=3qDY0Y1_9Vs) | TAB METAL CLASSIC BASS COVER | — |
 | 1308 | [Alestorm - Death Before The Mast (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=TUklFRMGlEc) | TAB BASS COVER | — |

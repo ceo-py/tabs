@@ -7,7 +7,7 @@
 | 1 | QUEEN | 9 | ✅ 1 |
 | 2 | PINK FLOYD | 6 | ✅ 1 |
 | 3 | BEATLES | 5 | — |
-| 4 | GUNS N' ROSES | 5 | ✅ 3 |
+| 4 | GUNS N' ROSES | 5 | ✅ 5 |
 | 5 | METALLICA | 4 | ✅ 3 |
 | 6 | DEEP PURPLE | 3 | — |
 | 7 | DIRE STRAITS | 3 | — |

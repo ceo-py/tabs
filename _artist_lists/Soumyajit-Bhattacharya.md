@@ -5,7 +5,7 @@
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
 | 1 | Metallica | 8 | ✅ 2 |
-| 2 | Guns N' Roses | 7 | ✅ 3 |
+| 2 | Guns N' Roses | 7 | ✅ 7 |
 | 3 | Dream Theater | 3 | — |
 | 4 | Scorpions | 3 | — |
 | 5 | Steve Vai | 3 | — |

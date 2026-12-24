@@ -1,0 +1,68 @@
+[
+ {
+  "song": "Paradise City",
+  "id": "_8-VduMuFXw",
+  "title": "Guns N’ Roses - Paradise City - Guitar Tab (Remake) | Lesson | Cover | Tutorial",
+  "channel": "Mr. Tabs (real)",
+  "views": 2191232,
+  "flags": "TAB COVER",
+  "out": "out_gz/Guns-N-Roses-Paradise-City.png",
+  "ns": "c",
+  "spec": "b28c_spec/_8-VduMuFXw.json"
+ },
+ {
+  "song": "The Godfather",
+  "id": "f3F16uD_0Ss",
+  "title": "Guns N’ Roses - Slash - The Godfather (Live in Tokyo 1992) - Guitar Tab | Lesson | Cover | Tutorial",
+  "channel": "Mr. Tabs (real)",
+  "views": 1697599,
+  "flags": "TAB COVER",
+  "out": "out_gz/Guns-N-Roses-The-Godfather.png",
+  "ns": "c",
+  "spec": "b28c_spec/f3F16uD_0Ss.json"
+ },
+ {
+  "song": "Rocket Queen",
+  "id": "W0IzVPZ2dL4",
+  "title": "Guns N’ Roses - Rocket Queen - Guitar Tab | Lesson | Cover | Tutorial",
+  "channel": "Mr. Tabs (real)",
+  "views": 1000938,
+  "flags": "TAB CLASSIC COVER",
+  "out": "out_gz/Guns-N-Roses-Rocket-Queen.png",
+  "ns": "c",
+  "spec": "b28c_spec/W0IzVPZ2dL4.json"
+ },
+ {
+  "song": "Hard Skool",
+  "id": "XE0QoQW0RGk",
+  "title": "Guns N’ Roses - Hard Skool - Guitar Tab | Lesson | Cover | Tutorial",
+  "channel": "Mr. Tabs (real)",
+  "views": 389592,
+  "flags": "TAB COVER",
+  "out": "out_gz/Guns-N-Roses-Hard-Skool.png",
+  "ns": "c",
+  "spec": "b28c_spec/XE0QoQW0RGk.json"
+ },
+ {
+  "song": "Out Ta Get Me",
+  "id": "hdlpck7cqyI",
+  "title": "Guns N' Roses - Out Ta Get Me - Guitar Tab | 1/2 Step Down | Lesson | Cover | Tutorial",
+  "channel": "Mr. Tabs (real)",
+  "views": 313057,
+  "flags": "TAB COVER",
+  "out": "out_gz/Guns-N-Roses-Out-Ta-Get-Me.png",
+  "ns": "c",
+  "spec": "b28c_spec/hdlpck7cqyI.json"
+ },
+ {
+  "song": "Think About You",
+  "id": "PJKHLVa-EKM",
+  "title": "Guns N' Roses - Think About You - Guitar Tab | Lesson | Cover | Tutorial",
+  "channel": "Mr. Tabs (real)",
+  "views": 155124,
+  "flags": "TAB COVER",
+  "out": "out_gz/Guns-N-Roses-Think-About-You.png",
+  "ns": "c",
+  "spec": "b28c_spec/PJKHLVa-EKM.json"
+ }
+]

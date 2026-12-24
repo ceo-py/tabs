@@ -1726,6 +1726,32 @@
   "Ebm7",
   "A7"
  ],
+ "out_gz/Guns-N-Roses-Anything-Goes.png": [
+  "G#5",
+  "A5",
+  "G5",
+  "F#5",
+  "F5",
+  "D",
+  "D5"
+ ],
+ "out_gz/Guns-N-Roses-Appetite-For-Destruction.png": [
+  "A5",
+  "G5",
+  "E5",
+  "Bb5",
+  "D",
+  "A7",
+  "D/A",
+  "C/A",
+  "G",
+  "F",
+  "D5",
+  "B5",
+  "C#5",
+  "F5",
+  "C5"
+ ],
  "out_gz/Guns-N-Roses-Dont-Cry.png": [
   "Am",
   "Dm",
@@ -1734,6 +1760,59 @@
   "G/B",
   "F",
   "E"
+ ],
+ "out_gz/Guns-N-Roses-November-Rain.png": [
+  "F",
+  "Am",
+  "Dm",
+  "C",
+  "G",
+  "E5",
+  "F5",
+  "D5",
+  "C5",
+  "G5"
+ ],
+ "out_gz/Guns-N-Roses-Paradise-City.png": [
+  "G",
+  "C",
+  "Fadd9",
+  "F5",
+  "G5",
+  "C5",
+  "D5"
+ ],
+ "out_gz/Guns-N-Roses-Since-I-Don-t-Have-You.png": [
+  "G",
+  "Em7",
+  "C",
+  "Am",
+  "Cm"
+ ],
+ "out_gz/Guns-N-Roses-Think-About-You.png": [
+  "E5",
+  "B5",
+  "D5",
+  "A5",
+  "G5"
+ ],
+ "out_gz/Guns-N-Roses-Welcome-To-The-Jungle.png": [
+  "D5",
+  "E5",
+  "C5",
+  "G5",
+  "D/A",
+  "F5"
+ ],
+ "out_gz/Guns-N-Roses-You-re-Crazy.png": [
+  "A5",
+  "E5",
+  "D5",
+  "C5",
+  "B5",
+  "G5",
+  "F#5",
+  "D#5"
  ],
  "out_gz/Harry-Styles-Adore-You.png": [
   "Am7",

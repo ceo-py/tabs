@@ -5,7 +5,7 @@
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
 | 1 | Metallica | 21 | ✅ 3 |
-| 2 | Guns N' Roses | 15 | ✅ 2 |
+| 2 | Guns N' Roses | 15 | ✅ 14 |
 | 3 | Ozzy Osbourne | 14 | — |
 | 4 | AC/DC | 12 | ✅ 1 |
 | 5 | Led Zeppelin | 11 | — |
@@ -20,8 +20,8 @@
 | 14 | Iron Maiden | 5 | — |
 | 15 | Pink Floyd | 5 | ✅ 1 |
 | 16 | Lynyrd Skynyrd | 4 | — |
-| 17 | Queen | 4 | ✅ 1 |
-| 18 | Slash | 4 | — |
+| 17 | Queen | 4 | ✅ 2 |
+| 18 | Slash | 4 | ✅ 1 |
 | 19 | Backing Track No | 4 | — |
 | 20 | Eric Clapton | 4 | ✅ 2 |
 | 21 | Dokken | 3 | — |
@@ -104,7 +104,7 @@
 | 98 | Images | 1 | — |
 | 99 | Eagles | 1 | ✅ 1 |
 | 100 | No Rain | 1 | — |
-| 101 | Paradise City | 1 | — |
+| 101 | Paradise City | 1 | ✅ 1 |
 | 102 | Update from Mr. | 1 | — |
 | 103 | Gary Moore | 1 | — |
 | 104 | Weezer | 1 | — |
@@ -121,21 +121,21 @@
 | 115 | Jingle Bell Rock | 1 | — |
 | 116 | Hurts So Good | 1 | — |
 | 117 | Neal Hefti & his Orchestra & Chorus | 1 | — |
-| 118 | Hard Skool | 1 | — |
+| 118 | Hard Skool | 1 | ✅ 1 |
 | 119 | Are You Gonna Go My Way | 1 | — |
 | 120 | Black Betty | 1 | — |
-| 121 | Coma | 1 | — |
+| 121 | Coma | 1 | ✅ 1 |
 | 122 | ZZ Top | 1 | — |
 | 123 | Purple Rain | 1 | — |
-| 124 | Don't Damn Me | 1 | — |
-| 125 | Estranged | 1 | — |
-| 126 | It's So Easy | 1 | — |
+| 124 | Don't Damn Me | 1 | ✅ 1 |
+| 125 | Estranged | 1 | ✅ 1 |
+| 126 | It's So Easy | 1 | ✅ 1 |
 | 127 | Middle | 1 | — |
-| 128 | Locomotive Complicity | 1 | — |
-| 129 | Mr. Brownstone | 1 | — |
+| 128 | Locomotive Complicity | 1 | ✅ 1 |
+| 129 | Mr. Brownstone | 1 | ✅ 1 |
 | 130 | Ghost | 1 | — |
-| 131 | Civil War | 1 | — |
-| 132 | You Could Be Mine | 1 | — |
+| 131 | Civil War | 1 | ✅ 1 |
+| 132 | You Could Be Mine | 1 | ✅ 1 |
 | 133 | Johnny B. Goode | 1 | ✅ 1 |
 | 134 | Your Love | 1 | — |
 | 135 | 5 Great Power Songs | 1 | — |
