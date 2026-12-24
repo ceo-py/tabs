@@ -83,6 +83,11 @@ gz_playlist_items.txt
 gz_shorts.txt
 ROCK-CARDS-CONTACT-SHEET.png
 
+# local build cache: which source PNG each site/cards/*.webp was built from.
+# The webp files themselves are tracked; this is only the "can I skip the
+# encode?" lookup, and a fresh clone simply rebuilds everything once.
+site_build_state.json
+
 # scratch evidence from the independent card audits
 audit_b20/
 audit_b20b/
@@ -115,4 +120,8 @@ _b26_*.txt
 # scratch of batch 25 (the Linkin Park top 25)
 audit_b27/
 _b27_*.txt
+
+# scratch of batch 26 (the Guns N' Roses top 25)
+audit_b28/
+_b28_*.txt
 

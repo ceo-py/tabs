@@ -1,10 +1,10 @@
 # TABS 90 — състояние на проекта
 
-**24 декември 2026.** Жив сайт: **https://tabs.ceo-py.eu/**. Каталогът е **517 песни**
-(492 → 517 с партида 25: **25 нови Linkin Park урока** — топ 25 по брой гледания).
-Партида 25 е построена, комитната и pushната; деплойът на VPS-а се прави с
+**25 декември 2026.** Жив сайт: **https://tabs.ceo-py.eu/**. Каталогът е **542 песни**
+(517 → 542 с партида 26: **25 нови Guns N' Roses урока** — топ 25 по брой гледания).
+Партида 26 е построена, комитната и pushната; деплойът на VPS-а се прави с
 `tabs-deploy.sh` (авто-деплой на всеки 5 мин по cron).
-Виж **раздел 15** (партида 25), **раздел 14** (партида 24) и **раздел 13** (партида 23).
+Виж **раздел 16** (партида 26), **раздел 15** (партида 25) и **раздел 14** (партида 24).
 Документът се обновява след всеки деплой — виж раздел 1 за текущите числа.
 
 ---
@@ -1123,3 +1123,174 @@ probe/build/compose. Общите помощни файлове **не са пи
   Изборът е ръчен по гледания, а не по канал.
 * 🟡 `Bleed It Out` е 1280×720 (няма 1080p при този видео) — панелите му са
   уголемени, за да остане TAB-ът четлив.
+
+---
+
+## 16. Ускоряване на pipeline-а — `tabstrip.py` + `PLAYBOOK-FAST.md`
+
+**25 декември 2026.** Вълна 25 (партида 25) показа къде са минали времето и
+кредитите: не във видеото, а в окото на агента и в скриптовете, които всеки
+агент пишеше сам за себе си.
+
+### Какво е измерено
+
+| | както беше | сега |
+|---|---|---|
+| геометрия на видеото | 4 bespoke скрипта на агент (`b27a_scan`, `b27c_scan`, `b27d_measure`, `b27b_strips`) | 1 общ детектор |
+| изображения, които агентът отваря | full-frame grid (3.70 MP) + кадри 1920×1080 (2.04 MP) | 1 sheet (~0.9 MP) + crop 1400×176 (0.25 MP) |
+| timestamp | `fps=` индекс — **изместен до 3.75 s** | `select=` source PTS — точен (mad 0.00) |
+| файлове на диск | 75 476 / 17 GB за една вълна | 0 (детекторът чете в numpy) |
+| `site_build.py` | ~465 s webp при всяка вълна | само картите, които са променени |
+
+### `tabstrip.py` — общ детектор за TAB-лента
+
+```powershell
+py -3.14 tabstrip.py <VIDEO_ID>      # -> frames/det_<ID>/
+```
+
+Намира шестте пунктирани линии на лентата, мери геометрията, избира
+секундите, в които лентата е на екрана и без bleed от видеото, и пише
+`panels.json` + `sheet.png` (едно изображение) + `panels/p*.png` (готовите
+панели, отрязани с `-ss`, както ги реже builder-ът).
+
+**Проверено срещу ръчно измерените b27 spec-ове: 20/25 съвпадат.** Всичките
+18 видеа на Dotti Brothers — точно (dy ≤ 10 px, dh ≤ 8 px), плюс 720p
+`Bleed It Out` (dy 2, dh 6). Останалите 5 са **други layout-и** и детекторът ги
+**отказва** (`NO STRIP FOUND`), вместо да реже нещото друго: GuitarZero2Hero
+(бял лист), Nik Nocturnal ×2 (стандартна нотация), Marcus Andersen
+(Guitar-Pro score). Това е исканото поведение — по-добре е да няма детектор,
+отколкото детектор, който реже грешното.
+
+Защитата: лентата има равномерно разстояние 24–42 px между линиите;
+Guitar-Pro score-ът има 22 px и така също се отхвърля.
+
+### Ключовата находка — `fps=` изкривява timestamp-а
+
+`fps=1/N` преномерира изходните кадри, така че индексът **не е** секундата
+във видеото. Измерено на `7a8CDkHeBss`: индекс 1 на `fps=1/20` е в действителност
+t=20.5, индекс 2 — t=43.75. `select='not(mod(n,K))'` пази source PTS-а, но
+ffmpeg по подразбиране **дублира** отпадналите кадри, за да запълни
+времевата линия — нужен е `-fps_mode passthrough`. Тогава кадър *k* е
+пикселно идентичен с кадъра на `t = k*K/fps` (проверено: mad 0.00).
+
+Това е причината, заради която всеки агент пишеше собствен „scan2“ скрипт и
+преизмерваше кадрите с `-ss`.
+
+### Нови файлове
+
+* `tabstrip.py` — общ детектор (не се копира в namespace-а, всички го ползват)
+* `PLAYBOOK-FAST.md` — инструкцията за агентите: как да минават през детектора
+  и как да харчатят по-малко изображения
+* `AGENTS.md` §2 — сочи към `PLAYBOOK-FAST.md`, добавя правилото „детектор,
+  не око“ и забраната да се взема `t` от `fps=` индекс
+
+### Промени по кода
+
+* `site_build.py` → `build_assets_cached()`: прескача webp кодирането, когато
+  изходният PNG не е променян от последния build.
+
+### Не е проверено
+
+* 🟡 Детекторът е само за **Dotti Brothers**-layout-а. За GZ2H (392 от 517
+  карти) има вече автоматизация — `b13_survey.py` / `b16_prep.py`.
+  За `Nik Nocturnal` и `Marcus Andersen` трябва да се напише свой детектор.
+* 🟡 Не е измерена реалната консумация на кредити (в репото няма usage данни).
+
+---
+
+## 16. Партида 26 — Guns N' Roses (топ 25 по брой гледания)
+
+**25 декември 2026.** 25 нови урока. Каталогът 517 → **542 песни**.
+
+### Изборът
+
+* **111** Guns N' Roses видеа с TAB в корпуса; `view_count` свален за **111/111**.
+* Топ 25 е избран **ръчно** (`_b28_manifest.py` → `_b28_manifest.json`) — 25 песен,
+  0 повторени, 0 бас видеа.
+* Отпанали: 2 вече публикувани песни (Don't Cry, Sweet Child O' Mine), чисто бас
+  видеата („Bass Only“, „BEGINNERS BASS“, „BASS RIFFS“), „Guitar Riffs“ /
+  „Backing Track“ / „Chord Progression“ видеата (не са отделна песен) и един
+  урок на друг артист (Nazareth — Hair Of The Dog).
+* ⚠️ Първият скан хвана само 97 видеа: част от заглавиата пишат **Guns N’ Roses**
+  с крив апостроф (U+2019). След поправката на regex-а — 111.
+
+| # | Песен | Гледания | Канал | YouTube id |
+|---|---|---|---|---|
+| 1 | November Rain | 7 437 572 | Mr. Tabs (real) | `fRIQEDrzSHI` |
+| 2 | Knockin' On Heaven's Door | 3 802 891 | Mr. Tabs (real) | `z_mC7TCJzbI` |
+| 3 | Paradise City | 2 191 232 | Mr. Tabs (real) | `_8-VduMuFXw` |
+| 4 | Welcome To The Jungle | 1 948 101 | Mr. Tabs (real) | `Q1LioCfSLQk` |
+| 5 | Nightrain | 1 900 701 | Mr. Tabs (real) | `xUQV6x0Hm2o` |
+| 6 | Estranged | 1 823 104 | Mr. Tabs (real) | `Z9ltIPJme4E` |
+| 7 | The Godfather | 1 697 599 | Mr. Tabs (real) | `f3F16uD_0Ss` |
+| 8 | Patience | 1 517 425 | Mr. Tabs (real) | `2hWM-Kywuvw` |
+| 9 | You Could Be Mine | 1 389 884 | Mr. Tabs (real) | `yRV9XmdRI-0` |
+| 10 | Civil War | 1 244 076 | Mr. Tabs (real) | `hhYUHaCxF-k` |
+| 11 | Rocket Queen | 1 000 938 | Mr. Tabs (real) | `W0IzVPZ2dL4` |
+| 12 | Mr. Brownstone | 669 002 | Mr. Tabs (real) | `13EKv7tic54` |
+| 13 | It's So Easy | 624 328 | Mr. Tabs (real) | `0ZaiApp4h-8` |
+| 14 | Double Talkin' Jive | 593 994 | Mr. Tabs (real) | `YlhZW75Etno` |
+| 15 | Hard Skool | 389 592 | Mr. Tabs (real) | `XE0QoQW0RGk` |
+| 16 | Don't Damn Me | 352 459 | Mr. Tabs (real) | `odLKbomK6zk` |
+| 17 | Locomotive | 337 311 | Mr. Tabs (real) | `7v9kXL1mX-0` |
+| 18 | Coma | 329 270 | Mr. Tabs (real) | `Tjm4nzsYxLY` |
+| 19 | Out Ta Get Me | 313 057 | Mr. Tabs (real) | `hdlpck7cqyI` |
+| 20 | Appetite For Destruction | 312 556 | Mr. Tabs (real) | `QeY32U_A12M` |
+| 21 | My Michelle | 301 240 | Mr. Tabs (real) | `LMFxcaGizyk` |
+| 22 | Anything Goes | 181 820 | Mr. Tabs (real) | `SCv-tMDK7tM` |
+| 23 | Think About You | 155 124 | Mr. Tabs (real) | `PJKHLVa-EKM` |
+| 24 | You're Crazy | 127 495 | Mr. Tabs (real) | `54k9t69ZJv0` |
+| 25 | Since I Don't Have You | 110 223 | Lex Guitar Tabs | `2DzTOAy5AtI` |
+
+### Как е построена вълната
+
+Строена е от **4 агента** в отделни namespace-и (`b28a`–`b28d`), всеки със собствен
+probe/build/compose. Общите помощни файлове **не са пипани**.
+
+| agent | namespace | уроци | канали |
+|---|---|---|---|
+| Радо | `b28a` | November Rain, Nightrain, You Could Be Mine, It's So Easy, Locomotive, My Michelle | Mr. Tabs (real) |
+| Коки | `b28b` | Knockin' On Heaven's Door, Estranged, Civil War, Double Talkin' Jive, Coma, Anything Goes | Mr. Tabs (real) |
+| Миро | `b28c` | Paradise City, The Godfather, Rocket Queen, Hard Skool, Out Ta Get Me, Think About You | Mr. Tabs (real) |
+| Зеленко | `b28d` | Welcome To The Jungle, Patience, Mr. Brownstone, Don't Damn Me, Appetite For Destruction, You're Crazy, Since I Don't Have You | Mr. Tabs (real), Lex Guitar Tabs |
+
+**24 от 25-те видео са от един канал** (Mr. Tabs (real)), затова те са разпределени
+между трите агенти с голяма партия, а Lex Guitar Tabs отива при четвъртия. Никой
+канал не е измерен преди тази вълна — layout-ът се мери **по всяко видео**.
+
+### Изтегляне
+
+25/25 видео в `dl/`. Падналите (`HTTP 403`) → повторени с алтернативни player
+клиенти (`_b28_retry.py`).
+
+### Класификация
+
+`chords_diagram_p28.json`: **8 LETTERS**, **17 DIAGRAM**.
+
+### Проверки
+
+* `_b28_check_all.py` → **25 spec-а**, 0 проблема.
+* `_b28_tcheck.py` → всеки панел изрязан наново от видеото с неговия `t` + `bbox`
+  е **бит в бит** идентичен с PNG-а на агента.
+* `_b28_verify.py` → **542 входа, 0 дублирани пътища, 0 липсващи файла, 0 дублирани
+  id-та, 27 Guns N' Roses карти, 0 дублирани песни**.
+* `_b22_legendcheck.py` → **0 NONE карти с акорди, 0 LETTERS карти без акорди,
+  0 некласифицирани карти, 0 акорда без гриф**.
+* `site_build` → **542 cards + 542 thumbs webp**.
+* Всичките 25 карти са отворени и прочетени с око.
+
+### Промени в pipeline-а
+
+1. **`import_cards.py`** → `range(1,26)` → `range(1,27)` (batch26).
+2. **`site_build.py`** — без промени: и двата канала (Mr. Tabs (real), Lex Guitar
+   Tabs) вече имат запис в `CHANNEL_URLS`.
+3. **`_b28_views.py`** — regex-ът вече хваща и кривия апостроф в „Guns N’ Roses“.
+4. **`_b28_verify.py`** — копия на b27; името на артиста е с кавичка, затова е на
+   двойни кавички в кода.
+
+### Списъкът с написаните табове е обновен
+
+* `_mark_have.py` → `_have_map.json`, `_channel_lists/`, `_artist_lists/`,
+  `_artists_per_channel.md/.csv` — Guns N' Roses видеата се маркират с
+  „✅ Guns N' Roses — <песен>“ в колоната **Карта**.
+* `list_remaining.py` → `REMAINING-LESSONS.md`.

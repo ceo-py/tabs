@@ -5,6 +5,12 @@ patterns). Every card is built **only from video frames**. Read `STATE.md` for
 the project state and the history of the waves, `PLAYBOOK.md` for the card
 extraction workflow, `B2*-BRIEF.md` for the per-wave briefs.
 
+**Read `PLAYBOOK-FAST.md` before you start a wave.** It is the cheap path:
+a shared detector measures the video for you and hands you ONE image to look
+at, instead of one script + one full-res frame per video. Writing your own
+measurement script per video is what made the earlier waves slow and
+token-heavy.
+
 ## 1. Parallel work — always fill every agent slot
 
 Independent sub-tasks run **in parallel in child agents**, never one after
@@ -61,6 +67,32 @@ report and every stop instruction is unambiguous:
 * The card subtitle and footer channel must be **exactly** the channel string
   from the assignment file, and that channel needs an entry in
   `CHANNEL_URLS` in `site_build.py`.
+
+### The detector, not the eyeball
+
+If a shared detector covers the channel's layout, **use it and do not write
+your own measurement script**:
+
+```powershell
+py -3.14 tabstrip.py <VIDEO_ID>     # TAB-strip channels (Dotti Brothers & co)
+```
+
+It returns the panel geometry and a single contact sheet. If it prints
+`NO STRIP FOUND`, the layout is not one it knows — measure that video by hand
+and say so in your report, so the next wave can get a detector for it.
+
+**Never take a timestamp from a `fps=` filter's frame index** — it renumbers
+its output, so the index is not the second in the video (measured: index 1 of
+`fps=1/20` is really t=20.5). Use `select='not(mod(n,K))'` with
+`-fps_mode passthrough`, which keeps the source PTS.
+
+### Spend your tokens where they matter
+
+* Open the **panel crop** (1400×176), never the 1920×1080 source frame — the
+  crop carries the same text in 8× fewer pixels.
+* Open **one** contact sheet per video, not one frame per candidate second.
+* Machine checks (`_bNN_check_all.py`, `_bNN_tcheck.py`) are free — run them
+  before you open an image, so you only look at what they could not verify.
 
 ## 3. The pipeline — keep this order
 

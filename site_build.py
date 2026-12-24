@@ -31,6 +31,16 @@ DATA = os.path.join(SITE, 'data')
 THUMB_W = 560
 FULL_MAX_W = 1600
 
+# which source PNG each webp was built from (content hash) - lets a rebuild
+# skip the ~465 s of encoding for the cards nobody touched
+STATE_FILE = os.path.join(ROOT, 'site_build_state.json')
+STATE = {}
+if os.path.exists(STATE_FILE):
+    try:
+        STATE = json.load(open(STATE_FILE, encoding='utf-8'))
+    except Exception:
+        STATE = {}
+
 
 def slug(path):
     return os.path.splitext(os.path.basename(path))[0]
@@ -102,6 +112,32 @@ def build_assets(src, name):
     return (tw, target_h), f.size, stamp(card_path), stamp(thumb_path)
 
 
+def build_assets_cached(src, name):
+    """Same as build_assets, but skips the webp encode when the source PNG has
+    not changed since the last build.
+
+    Re-encoding all 517 cards costs ~465 s of webp method 6 every wave; only
+    the cards a wave actually touched need to be rebuilt.  The comparison is
+    on the CONTENT hash of the source PNG, not on mtimes - a git checkout can
+    leave the webp looking newer than the PNG it was built from.
+    """
+    card_path = os.path.join(CARDS, name + '.webp')
+    thumb_path = os.path.join(THUMBS, name + '.webp')
+    if not (os.path.exists(card_path) and os.path.exists(thumb_path)):
+        return build_assets(src, name)
+    src_hash = hashlib.sha1(open(src, 'rb').read()).hexdigest()
+    if STATE.get(name) == src_hash:
+        from PIL import Image as _I
+        with _I.open(card_path) as f:
+            fsz = f.size
+        with _I.open(thumb_path) as f:
+            tsz = f.size
+        return tsz, fsz, stamp(card_path), stamp(thumb_path)
+    out = build_assets(src, name)
+    STATE[name] = src_hash
+    return out
+
+
 def main():
     for d in (SITE, CARDS, THUMBS, DATA):
         os.makedirs(d, exist_ok=True)
@@ -156,7 +192,7 @@ def main():
             print('  name collision: %s -> %s' % (base, name))
         used.add(name)
         try:
-            tsz, fsz, card_v, thumb_v = build_assets(src, name)
+            tsz, fsz, card_v, thumb_v = build_assets_cached(src, name)
         except Exception as exc:
             # a card file that is unreadable (e.g. still being written) must not
             # break the whole build — skip it and try again on the next run
@@ -250,6 +286,9 @@ def main():
     tot = sum(os.path.getsize(os.path.join(CARDS, f)) for f in os.listdir(CARDS))
     print('\n%d songs (%d rock)  |  site/cards = %.1f MB%s'
           % (len(songs), rocks, tot / 1048576, '  |  %d missing' % missing if missing else ''))
+
+    with open(STATE_FILE, 'w', encoding='utf-8') as f:
+        json.dump(STATE, f, indent=1)
 
 
 if __name__ == '__main__':
