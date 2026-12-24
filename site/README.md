@@ -11,7 +11,7 @@ artefact — copy it anywhere that serves static files.
 site/
   index.html        markup
   style.css         90s MTV look (neon, chrome logo, CRT overlay, checkerboard)
-  app.js            rendering, search, filters, lightbox, YouTube player
+  app.js            rendering, search, letter browser, lightbox, YouTube player
   data/songs.json   generated manifest (do not hand-edit)
   cards/*.webp      full lesson cards
   thumbs/*.webp     4:5 previews
@@ -109,5 +109,5 @@ before the deploy step.
 
 - `site/style.css` — all colours/spacing live here. The palette is at the top
   of the file (`--pink`, `--cyan`, `--yellow`, `--green`, `--violet`).
-- `site/app.js` — search, filters and the lightbox.
+- `site/app.js` — search, the A-Z browser and the lightbox.
 - `site/index.html` — text and structure.

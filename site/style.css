@@ -128,7 +128,7 @@ img{max-width:100%;display:block}
 
 /* controls --------------------------------------------------------- */
 /* Only the search bar sticks to the top while scrolling through the grid.
-   The chips scroll away with the page. */
+   The letter bar scrolls away with the page. */
 .searchbar{
   position:sticky; top:0; z-index:40;
   padding:.7rem var(--pad);
@@ -148,16 +148,34 @@ img{max-width:100%;display:block}
 .search input:focus{border-color:var(--pink); box-shadow:0 0 22px rgba(255,47,176,.35) inset}
 
 .controls{padding:.7rem var(--pad) .2rem}
-.chips{display:flex; gap:.45rem; justify-content:center; flex-wrap:wrap; max-width:760px; margin:0 auto}
-.chip{
-  font-family:var(--display); font-size:.66rem; letter-spacing:.1em;
-  padding:.42rem .75rem; cursor:pointer;
-  background:transparent; color:rgba(244,244,248,.72);
-  border:2px solid rgba(244,244,248,.3); border-radius:999px;
+
+/* letter browser ---------------------------------------------------- */
+.alpha{display:flex; flex-direction:column; align-items:center; gap:.5rem}
+.alpha__bar{display:flex; gap:.28rem; justify-content:center; flex-wrap:wrap; max-width:1180px; margin:0 auto}
+.alpha__btn{
+  font-family:var(--display); font-size:.72rem; letter-spacing:.05em;
+  min-width:2.05rem; padding:.32rem .28rem .26rem; cursor:pointer;
+  background:transparent; color:rgba(244,244,248,.78);
+  border:2px solid rgba(244,244,248,.28); border-radius:var(--radius);
+  display:flex; flex-direction:column; align-items:center; gap:.04rem;
   transition:.16s;
 }
-.chip:hover{border-color:var(--cyan); color:var(--cyan)}
-.chip.is-on{background:var(--pink); border-color:var(--pink); color:#12000c; box-shadow:0 0 18px rgba(255,47,176,.6)}
+.alpha__btn:hover:not(:disabled){border-color:var(--cyan); color:var(--cyan)}
+.alpha__btn.is-on{background:var(--pink); border-color:var(--pink); color:#12000c; box-shadow:0 0 18px rgba(255,47,176,.6)}
+.alpha__btn.is-empty{opacity:.2; cursor:default}
+.alpha__btn--all{min-width:3.1rem}
+.alpha__n{font-family:var(--mono); font-size:.48rem; font-style:normal; letter-spacing:0; opacity:.7}
+.alpha__modes{display:flex; align-items:center; gap:.35rem; flex-wrap:wrap; justify-content:center}
+.alpha__hint{font-family:var(--mono); font-size:.55rem; letter-spacing:.16em; color:rgba(244,244,248,.45)}
+.alpha__mode{
+  font-family:var(--display); font-size:.58rem; letter-spacing:.12em;
+  padding:.3rem .6rem; cursor:pointer;
+  background:transparent; color:rgba(244,244,248,.6);
+  border:2px solid rgba(244,244,248,.22); border-radius:999px;
+  transition:.16s;
+}
+.alpha__mode:hover{border-color:var(--cyan); color:var(--cyan)}
+.alpha__mode.is-on{border-color:var(--cyan); color:var(--cyan); box-shadow:0 0 14px rgba(0,229,255,.35)}
 
 main{padding:var(--pad) var(--pad) 0}
 .count{font-size:.7rem; letter-spacing:.16em; color:rgba(244,244,248,.55); margin:.2rem 0 1rem; text-align:center}
@@ -167,6 +185,16 @@ main{padding:var(--pad) var(--pad) 0}
   display:grid; gap:clamp(12px,2.4vw,20px);
   grid-template-columns:repeat(auto-fill,minmax(150px,1fr));
 }
+/* a picked letter turns the grid into a stack of artist groups */
+.grid.is-groups{display:block}
+.grp{margin:0 0 1.7rem}
+.grp__t{
+  display:flex; align-items:baseline; gap:.6rem; flex-wrap:wrap;
+  font-family:var(--display); font-size:.95rem; letter-spacing:.06em;
+  color:var(--cyan); margin:0 0 .75rem; padding-bottom:.35rem;
+  border-bottom:2px solid rgba(0,229,255,.22);
+}
+.grp__n{font-family:var(--mono); font-size:.6rem; letter-spacing:.12em; color:rgba(244,244,248,.55)}
 @media(min-width:520px){ .grid{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))} }
 @media(min-width:900px){ .grid{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))} }
 
