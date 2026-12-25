@@ -1,0 +1,29 @@
+{
+ "title": "DON'T FORGET ME",
+ "subtitle": "Red Hot Chili Peppers  ·  Tabs  ·  Nikola Gugoski",
+ "source": "Nikola Gugoski",
+ "tag": "Tabs",
+ "out": "out_gz/Red-Hot-Chili-Peppers-Don-t-Forget-Me.png",
+ "panels": [
+  {
+   "label": "TAB  ·  TAB OVERLAY 1",
+   "t": 20,
+   "bbox": [20, 470, 960, 240],
+   "png": "frames/b29d_T6V1z7_a1W0/p_t20.png"
+  },
+  {
+   "label": "TAB  ·  TAB OVERLAY 2",
+   "t": 62,
+   "bbox": [20, 470, 900, 240],
+   "png": "frames/b29d_T6V1z7_a1W0/p_t62.png"
+  },
+  {
+   "label": "TAB  ·  TAB OVERLAY 3",
+   "t": 100,
+   "bbox": [20, 470, 1140, 240],
+   "png": "frames/b29d_T6V1z7_a1W0/p_t100.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a 6-line TAB overlay (e B G D A E) that scrolls under the picture - the video never shows chord names, fret diagrams or a strumming pattern",
+ "diagram": "DIAGRAM"
+}

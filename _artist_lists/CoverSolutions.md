@@ -4,7 +4,7 @@
 
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
-| 1 | Red Hot Chili Peppers | 61 | ✅ 15 |
+| 1 | Red Hot Chili Peppers | 61 | ✅ 24 |
 | 2 | Radiohead | 28 | ✅ 2 |
 | 3 | Metallica | 23 | ✅ 2 |
 | 4 | Stone Temple Pilots | 21 | — |

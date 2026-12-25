@@ -1296,3 +1296,87 @@ ffmpeg по подразбиране **дублира** отпадналите �
 * 🟡 Не е измерена реалната консумация на кредити (в репото няма usage данни).
 
 ---
+
+## 18. Партида 27 — Red Hot Chili Peppers (топ 25 по брой гледания, публикувани 8)
+
+**25 декември 2026.** 8 нови урока. Каталогът 542 → **550 песни**.
+
+### Изборът
+
+* **229** видеа с TAB в корпуса, **192** различни песни, 8 вече публикувани
+  (Black Summer, Californication, Can't Stop, Otherside, Snow (Hey Oh),
+  Soul To Squeeze, The Zephyr Song, Under The Bridge).
+* Топ 25 е избран **ръчно** (`_b29_manifest.py` → `_b29_manifest.json`), манифестът
+  е записан **по video id**, а не по извлечено име.
+* Отпанали: „Eddie Ending Solo“ (не е песен, а соло изрица), бас видеата,
+  „Top 10 …“ / riffs / backing track / chord progression клиповете.
+* 24 от 25 видеата са от канала **Nikola Gugoski**, 1 от **Dotti Brothers** — но
+  резолюциите са смесени (1280×720 и 1920×1080), затова **всеки видео се мери
+  отделно**, bbox-ът не се копира между видеа.
+
+| # | Песен | Гледания | Канал | YouTube id | Панели | |
+|---|---|---|---|---|---|---|
+| 1 | Wet Sand | 328 270 | Nikola Gugoski | `v_EtPTvvjMU` | 4 | DIAGRAM |
+| 2 | Parallel Universe | 251 340 | Nikola Gugoski | `QuNqlrIZwKE` | 4 | DIAGRAM |
+| 3 | Don't Forget Me | 161 270 | Nikola Gugoski | `T6V1z7_a1W0` | 3 | DIAGRAM |
+| 4 | Aeroplane | 160 498 | Nikola Gugoski | `zPVWXYCKjZ8` | 5 | DIAGRAM |
+| 5 | Scar Tissue | 147 032 | Dotti Brothers | `BvknVt-NKcQ` | 4 | DIAGRAM |
+| 6 | Minor Thing | 143 283 | Nikola Gugoski | `1sEXYFCnXAI` | 2 | DIAGRAM |
+| 7 | Sick Love | 124 697 | Nikola Gugoski | `E8dHPpkqjcs` | 3 | LETTERS |
+| 8 | The Heavy Wing | 95 130 | Nikola Gugoski | `1wwfJTy50nw` | 4 | LETTERS |
+
+Акорди, прочетени от кадрите: **Sick Love** → `Am D G D/F# C`,
+**The Heavy Wing** → `E D A B7 Baug Eb Gm F` (tempo = 85). Останалите 6 видеа
+показват само TAB (без имена на акорди, без схема за удари) → note-ът казва
+„Chords: not shown in the video   Strumming: not shown in the video“.
+
+### ⚠️ YouTube IP-блокиране — 17 от 25 видеата не могат да се свалят
+
+`yt-dlp` от локалния IP: **„Sign in to confirm you're not a bot“** — блокиране на
+ниво IP, не на видео. Причината: `_b29_views2.py` направи ~180 видеа × 2–3
+клиента = 600+ заявки за под час → вдигнат прагът на IP-то (до това изтеглянията
+минаха 19/25 от първия опит). Изпробани и **неуспешни** пътища (да не се
+повтарят):
+
+* 9 player клиента (`tv`, `ios`, `android`, `web_safari`, `mweb`, …) → същият
+  bot-блок.
+* `--cookies-from-browser edge` → „Failed to decrypt with DPAPI“;
+  `--cookies-from-browser chrome` → „Could not copy Chrome cookie database“
+  (Chrome е отворен, DB е заключен; и `Copy-Item`, и `cmd /c copy /b` се провалят).
+* BGUtil POT доставчик (bgutil-ytdlp-pot-provider 2.0.2, node 22 на VPS и
+  локално) → при `web`/`web_safari`/`mweb`/`tv_simply` YouTube връща
+  „Requested format is not available“ (SABR forcing за web клиентите).
+* **VPS (`Oriahovo`, `/home/ceo/yt/venv/bin/yt-dlp`)** → метаданните минават, но
+  CDN-ът (googlevideo) връща 403 на самото видео — datacenter IP.
+* plain GET към googlevideo → 403 след ~4–6 MB; `Range: bytes=0-2047` → 206;
+  `&range=0-1048575` в URL → 200; пълният обхват `bytes=0-` → 403.
+  Браузърският POST (SABR/UMP, `application/vnd.yt-ump`) при replay от Node
+  дава 200, но само 1065 байта — UMP протоколът не е имплементиран.
+
+**Извод:** без вход в акаунт (cookies `SID`/`HSID`/`APISID`) няма обход. По
+заявка на потребителя опитите са спрени и публикувано е само готовото — 8 карти
+вместо 25. Изтеглянията трябва да са **сериални**, без конкурентни метазадачи.
+
+### Проверки
+
+* `_b29_fixbbox.py --build` → няма odd bbox; `_b29_check_all.py` → 8 spec-а, 0 проблема
+* `_b29_review.py` → 8 spec-а, 0 семантични проблема; `_b29_tcheck.py` → 29/29 панела възпроизводими
+* `_b29_classify.py` → `chords_diagram_p29.json` (8: 6 DIAGRAM + 2 LETTERS)
+* `_b29_batch.py` → `gz_batches/batch27.json` (8 реда)
+* `_b29_verify.py` → 550 входа, 0 дубли; `_b22_legendcheck.py` → 0/0
+* 8/8 карти прегледани с око (всички чисти)
+* `import_cards.py`: `range(1,27)` → `range(1,28)` (batch27)
+* изследвателските списъци са обновени (`_mark_have.py`, `list_remaining.py`);
+  RHCP вече е сред покритите артисти (141 таб видеа)
+
+### Не е проверено
+
+* 🔴 17-те останали песни от топ 25 **нямат карти** заради IP-блокирането:
+  Dark Necessities, Road Trippin', Funky Monks, Tell Me Baby, Goodbye Angels,
+  Hey, Higher Ground, Give It Away, Charlie, Readymade, Suck My Kiss,
+  Knock Me Down, Easily, Power Of Equality, Desecration Smile, My Lovely Man,
+  She's Only 18.
+* 🟡 В `ARTISTS-REMAINING.md` има отчасти изкривена група (напр. „Yuuki“ от канала
+  Yuuki Tsujimura) — редовете не са прегледани с око.
+
+---

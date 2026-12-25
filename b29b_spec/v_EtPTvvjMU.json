@@ -1,0 +1,39 @@
+{
+ "title": "WET SAND",
+ "subtitle": "Red Hot Chili Peppers  ·  Tabs  ·  Nikola Gugoski",
+ "source": "Nikola Gugoski",
+ "tag": "Tabs",
+ "out": "out_gz/Red-Hot-Chili-Peppers-Wet-Sand.png",
+ "panels": [
+  {
+   "label": "TAB  ·  INTRO & VERSE",
+   "t": 10,
+   "bbox": [0, 440, 1280, 250],
+   "png": "frames/b29b_v_EtPTvvjMU/p_verse.png",
+   "zoom": 2
+  },
+  {
+   "label": "TAB  ·  PRE-CHORUS",
+   "t": 85,
+   "bbox": [0, 440, 1280, 250],
+   "png": "frames/b29b_v_EtPTvvjMU/p_prechorus.png",
+   "zoom": 2
+  },
+  {
+   "label": "TAB  ·  CHORUS",
+   "t": 125,
+   "bbox": [0, 440, 1280, 250],
+   "png": "frames/b29b_v_EtPTvvjMU/p_chorus.png",
+   "zoom": 2
+  },
+  {
+   "label": "TAB  ·  BRIDGE",
+   "t": 160,
+   "bbox": [0, 440, 1280, 250],
+   "png": "frames/b29b_v_EtPTvvjMU/p_bridge.png",
+   "zoom": 2
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a six-line TAB staff (e B G D A E) with fret numbers and bend / hammer-on marks, no chord names",
+ "diagram": "DIAGRAM"
+}

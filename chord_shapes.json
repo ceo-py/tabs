@@ -3277,6 +3277,19 @@
   "bass": null,
   "auto": true
  },
+ "Baug": {
+  "frets": [
+   3,
+   2,
+   1,
+   0,
+   0,
+   3
+  ],
+  "base": "Baug",
+  "bass": null,
+  "auto": true
+ },
  "Gb5/Db": {
   "frets": [
    -1,

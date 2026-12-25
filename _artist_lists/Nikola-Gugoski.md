@@ -5,7 +5,7 @@
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
 | 1 | RHCP | 101 | — |
-| 2 | Red Hot Chili Peppers | 60 | ✅ 9 |
+| 2 | Red Hot Chili Peppers | 60 | ✅ 15 |
 | 3 | Radiohead | 34 | ✅ 3 |
 | 4 | Beatles | 21 | — |
 | 5 | John Frusciante | 18 | — |

@@ -20,7 +20,7 @@
 | 14 | Iron Maiden | 12 | — |
 | 15 | BLACK SABBATH | 11 | — |
 | 16 | MUSE | 11 | — |
-| 17 | RED HOT CHILI PEPPERS | 10 | ✅ 5 |
+| 17 | RED HOT CHILI PEPPERS | 10 | ✅ 6 |
 | 18 | RAMMSTEIN | 7 | — |
 | 19 | LIMP BIZKIT | 7 | — |
 | 20 | MARILYN MANSON | 7 | — |

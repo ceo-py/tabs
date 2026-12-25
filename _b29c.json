@@ -1,0 +1,62 @@
+[
+ {
+  "song": "Road Trippin'",
+  "id": "13puwpse0IQ",
+  "title": "RHCP - Road Trippin' (lesson w/ Play Along Tab)",
+  "channel": "Nikola Gugoski",
+  "views": 292914,
+  "out": "out_gz/Red-Hot-Chili-Peppers-Road-Trippin.png",
+  "ns": "c",
+  "spec": "b29c_spec/13puwpse0IQ.json"
+ },
+ {
+  "song": "Goodbye Angels",
+  "id": "KzpI5qPrgyA",
+  "title": "RHCP - Goodbye Angels (lesson w/ tabs)",
+  "channel": "Nikola Gugoski",
+  "views": 249817,
+  "out": "out_gz/Red-Hot-Chili-Peppers-Goodbye-Angels.png",
+  "ns": "c",
+  "spec": "b29c_spec/KzpI5qPrgyA.json"
+ },
+ {
+  "song": "Charlie",
+  "id": "02pLGo3zULc",
+  "title": "RHCP - Charlie (lesson w/ tabs)",
+  "channel": "Nikola Gugoski",
+  "views": 180779,
+  "out": "out_gz/Red-Hot-Chili-Peppers-Charlie.png",
+  "ns": "c",
+  "spec": "b29c_spec/02pLGo3zULc.json"
+ },
+ {
+  "song": "Minor Thing",
+  "id": "1sEXYFCnXAI",
+  "title": "RHCP - Minor thing (lesson w/tabs)",
+  "channel": "Nikola Gugoski",
+  "views": 143283,
+  "out": "out_gz/Red-Hot-Chili-Peppers-Minor-Thing.png",
+  "ns": "c",
+  "spec": "b29c_spec/1sEXYFCnXAI.json"
+ },
+ {
+  "song": "Easily",
+  "id": "C9Gsyk_j6XM",
+  "title": "RHCP - Easily (lesson w/ tab)",
+  "channel": "Nikola Gugoski",
+  "views": 132094,
+  "out": "out_gz/Red-Hot-Chili-Peppers-Easily.png",
+  "ns": "c",
+  "spec": "b29c_spec/C9Gsyk_j6XM.json"
+ },
+ {
+  "song": "My Lovely Man",
+  "id": "n6MnL7rFCFw",
+  "title": "RHCP - My lovely man (lesson w/ tab)",
+  "channel": "Nikola Gugoski",
+  "views": 96172,
+  "out": "out_gz/Red-Hot-Chili-Peppers-My-Lovely-Man.png",
+  "ns": "c",
+  "spec": "b29c_spec/n6MnL7rFCFw.json"
+ }
+]

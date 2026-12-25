@@ -1643,7 +1643,7 @@
 | 1635 | [Cage The Elephant Ain't No Rest For The Wicked Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=xTchGSFXtOA) | COVER | — |
 | 1636 | [Lynyrd Skynyrd's ICONIC Riff written on THIS GUITAR!](https://www.youtube.com/watch?v=51psN5gDwLQ) | CLASSIC | — |
 | 1637 | [All Right Now Free Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=BhVxB152G5s) | COVER | — |
-| 1638 | [Red Hot Chili Peppers Wet Sand Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=4y2sC1SZGpI) | ALT COVER | — |
+| 1638 | [Red Hot Chili Peppers Wet Sand Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=4y2sC1SZGpI) | ALT COVER | ✅ Red Hot Chili Peppers — Wet Sand |
 | 1639 | [Beginner Fingerpicking Lesson: Start Fingerstyle Guitar Today!](https://www.youtube.com/watch?v=uvjeG1gdYk4) | COVER | — |
 | 1640 | [Deep Purple Highway Star Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=rWppEFDNfk4) | CLASSIC COVER | — |
 | 1641 | [Jonas Brothers What A Man Gotta Do Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=-FmxXV9MnzE) | COVER | — |
@@ -2442,7 +2442,7 @@
 | 2434 | [Pearl Jam "Last Kiss" Beginner Acoustic Guitar Lesson - How to Play Guitar](https://www.youtube.com/watch?v=BdmowI5XisE) | GRUNGE METAL ALT COVER | ✅ Pearl Jam — Last Kiss |
 | 2435 | [Mixing Licks With Chords Guitar Lesson](https://www.youtube.com/watch?v=lPBt-kpMVaM) | COVER | — |
 | 2436 | [Stratocaster VS Jazzmaster Which Guitar Do You Like More ? Marty Schwartz Shows his Guitars](https://www.youtube.com/watch?v=p8WA0pPzBjE) |  | — |
-| 2437 | [The Red Hot Chili Peppers "Scar Tissue" Guitar Lesson](https://www.youtube.com/watch?v=ShS361RdApM) | ALT COVER | — |
+| 2437 | [The Red Hot Chili Peppers "Scar Tissue" Guitar Lesson](https://www.youtube.com/watch?v=ShS361RdApM) | ALT COVER | ✅ Red Hot Chili Peppers — Scar Tissue |
 | 2438 | [Top 5 Largest Concerts](https://www.youtube.com/watch?v=A6bw5ykJEg4) |  | — |
 | 2439 | [Nirvana - Lake of Fire - Acoustic Guitar Lesson - Meat Puppets - Nirvana Unplugged](https://www.youtube.com/watch?v=_w1mAfYk_Us) | GRUNGE ALT COVER | ✅ Nirvana — Lake Of Fire |
 | 2440 | [Comfortably Numb Second Solo Guitar Lesson (Pt1) David Gilmour](https://www.youtube.com/watch?v=NCP-y7IE9zI) | COVER | — |
@@ -2664,7 +2664,7 @@
 | 2656 | [H.O.L.Y. by Florida Georgia Line Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=83r149TmARI) | COVER | — |
 | 2657 | [E Minor Pentatonic Extension For Beginners - Beginner Blues Soloing - Lead Guitar](https://www.youtube.com/watch?v=o4oXAACBqKI) |  | — |
 | 2658 | [Guitar Effects - Delay Pedals - Line6 DL4 Delay Modeler - Marty's Gear Thursday](https://www.youtube.com/watch?v=E9A5mIjWEB0) |  | — |
-| 2659 | [Red Hot Chili Peppers Sick Love Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=hMPP_2S8Uks) | ALT COVER | — |
+| 2659 | [Red Hot Chili Peppers Sick Love Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=hMPP_2S8Uks) | ALT COVER | ✅ Red Hot Chili Peppers — Sick Love |
 | 2660 | [Hotel California The Eagles Easy Acoustic Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=JIDdI-AtK-Q) | CLASSIC COVER | ✅ The Eagles — Hotel California |
 | 2661 | [ZZ Top Just Got Paid Guitar Lesson + Tutorial](https://www.youtube.com/watch?v=tX2kFqmhhBc) | CLASSIC COVER | — |
 | 2662 | [Guitar Effects Pedals - Fuzz - Big Muff - Marty's Thursday Gear Reviews](https://www.youtube.com/watch?v=YPdRympMf2Q) |  | — |

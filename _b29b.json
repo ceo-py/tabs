@@ -1,0 +1,62 @@
+[
+ {
+  "song": "Wet Sand",
+  "id": "v_EtPTvvjMU",
+  "title": "RHCP - Wet Sand (lesson w/ tabs)",
+  "channel": "Nikola Gugoski",
+  "views": 328270,
+  "out": "out_gz/Red-Hot-Chili-Peppers-Wet-Sand.png",
+  "ns": "b",
+  "spec": "b29b_spec/v_EtPTvvjMU.json"
+ },
+ {
+  "song": "Parallel Universe",
+  "id": "QuNqlrIZwKE",
+  "title": "RHCP - Parallel Universe + live solo (lesson w/ tabs)",
+  "channel": "Nikola Gugoski",
+  "views": 251340,
+  "out": "out_gz/Red-Hot-Chili-Peppers-Parallel-Universe.png",
+  "ns": "b",
+  "spec": "b29b_spec/QuNqlrIZwKE.json"
+ },
+ {
+  "song": "Give It Away",
+  "id": "Cfu3QWUIAS8",
+  "title": "Red Hot Chili Peppers - Give It Away (Guitar lesson with TAB)",
+  "channel": "Nikola Gugoski",
+  "views": 191102,
+  "out": "out_gz/Red-Hot-Chili-Peppers-Give-It-Away.png",
+  "ns": "b",
+  "spec": "b29b_spec/Cfu3QWUIAS8.json"
+ },
+ {
+  "song": "Scar Tissue",
+  "id": "BvknVt-NKcQ",
+  "title": "【RED HOT CHILI PEPPERS】[ Scar Tissue ] cover by Masuka | LESSON | GUITAR TAB",
+  "channel": "Dotti Brothers",
+  "views": 147032,
+  "out": "out_gz/Red-Hot-Chili-Peppers-Scar-Tissue.png",
+  "ns": "b",
+  "spec": "b29b_spec/BvknVt-NKcQ.json"
+ },
+ {
+  "song": "Knock Me Down",
+  "id": "bcVjhJ2IOLc",
+  "title": "RHCP - Knock me down (lesson w/ tabs)",
+  "channel": "Nikola Gugoski",
+  "views": 133662,
+  "out": "out_gz/Red-Hot-Chili-Peppers-Knock-Me-Down.png",
+  "ns": "b",
+  "spec": "b29b_spec/bcVjhJ2IOLc.json"
+ },
+ {
+  "song": "Desecration Smile",
+  "id": "OsmqflQr3Nc",
+  "title": "RHCP - Desecration Smile (Guitar lesson with TAB)",
+  "channel": "Nikola Gugoski",
+  "views": 98649,
+  "out": "out_gz/Red-Hot-Chili-Peppers-Desecration-Smile.png",
+  "ns": "b",
+  "spec": "b29b_spec/OsmqflQr3Nc.json"
+ }
+]

@@ -228,7 +228,7 @@
 | 220 | [Jet - Are You Gonna Be My Girl (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=vrQlRHiAgAA) | TAB COVER | — |
 | 221 | [ROSÉ & Bruno Mars - APT. (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=zcgCEMOt6rk) | TAB POP COVER | — |
 | 222 | [Mr. Big - Daddy, Brother, Lover, Little Boy (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=KVjEWTQeGzE) | TAB COVER | — |
-| 223 | [Red Hot Chili Peppers - Scar Tissue (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=NL-Inf0CvNw) | TAB ALT COVER | — |
+| 223 | [Red Hot Chili Peppers - Scar Tissue (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=NL-Inf0CvNw) | TAB ALT COVER | ✅ Red Hot Chili Peppers — Scar Tissue |
 | 224 | [Vulfpeck - Dean Town (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=PlE3JpkAPWw) | TAB COVER | — |
 | 225 | [Doobie Brothers - Listen To The Music (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=GuJ3TApFsP0) | TAB COVER | — |
 | 226 | [Guthrie Govan - Wonderful Slippery Thing (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=NQ-MGwVPGNw) | TAB COVER | — |
@@ -550,7 +550,7 @@
 | 542 | [Red Hot Chili Peppers - Snow (hey Oh) (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=cmJhKmyOSos) | TAB ALT COVER | ✅ Red Hot Chili Peppers — Snow (Hey Oh) |
 | 543 | [RHCP - Wet Sand (Live at Fuji Rock Festival) (guitar solo cover with tab)](https://www.youtube.com/watch?v=YRI-KcqPIUo) | TAB ALT COVER | — |
 | 544 | [RHCP - Parallel Universe (guitar cover with tab)](https://www.youtube.com/watch?v=r154RTX2lnE) | TAB ALT COVER | — |
-| 545 | [Red Hot Chili Peppers - Parallel Universe (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=6_ga6S5fWJ8) | TAB ALT COVER | — |
+| 545 | [Red Hot Chili Peppers - Parallel Universe (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=6_ga6S5fWJ8) | TAB ALT COVER | ✅ Red Hot Chili Peppers — Parallel Universe |
 | 546 | [JVKE - golden hour (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=oFzh1VrbFII) | TAB COVER | — |
 | 547 | [NewJeans - OMG (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=T0Zd-fHgzq4) | TAB COVER | — |
 | 548 | [The Weeknd - Out Of Time (guitar cover with tabs & chords)](https://www.youtube.com/watch?v=pqA75bVUABs) | TAB COVER | — |

@@ -313,7 +313,7 @@
 | 32 | Black Sabbath | 8 | — |
 | 33 | Beck | 8 | — |
 | 34 | Misfits | 7 | — |
-| 35 | Red Hot Chili Peppers | 7 | ✅ 2 |
+| 35 | Red Hot Chili Peppers | 7 | ✅ 4 |
 | 36 | Pantera | 7 | — |
 | 37 | Free | 6 | — |
 | 38 | Silverchair | 6 | — |
@@ -3099,7 +3099,7 @@
 
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
-| 1 | Red Hot Chili Peppers | 61 | ✅ 15 |
+| 1 | Red Hot Chili Peppers | 61 | ✅ 24 |
 | 2 | Radiohead | 28 | ✅ 2 |
 | 3 | Metallica | 23 | ✅ 2 |
 | 4 | Stone Temple Pilots | 21 | — |
@@ -5707,7 +5707,7 @@
 | 2 | ash | 21 | — |
 | 3 | RUSH | 20 | — |
 | 4 | Michael Jackson | 18 | — |
-| 5 | Red Hot Chili Peppers | 17 | ✅ 8 |
+| 5 | Red Hot Chili Peppers | 17 | ✅ 10 |
 | 6 | John Mayer | 15 | ✅ 4 |
 | 7 | Bruno Mars | 12 | ✅ 2 |
 | 8 | Oasis | 11 | ✅ 11 |
@@ -6033,7 +6033,7 @@
 | 13 | Green Day | 14 | ✅ 13 |
 | 14 | Megadeth | 12 | — |
 | 15 | Muse | 12 | — |
-| 16 | Red Hot Chili Peppers | 11 | ✅ 5 |
+| 16 | Red Hot Chili Peppers | 11 | ✅ 6 |
 | 17 | Guns N' Roses | 10 | ✅ 10 |
 | 18 | Limp Bizkit | 8 | — |
 | 19 | Rammstein | 8 | — |
@@ -6909,7 +6909,7 @@
 | # | Артист | Видеа с tab | Имаме |
 |---|---|---|---|
 | 1 | RHCP | 101 | — |
-| 2 | Red Hot Chili Peppers | 61 | ✅ 9 |
+| 2 | Red Hot Chili Peppers | 61 | ✅ 15 |
 | 3 | Radiohead | 35 | ✅ 3 |
 | 4 | Beatles | 21 | — |
 | 5 | John Frusciante | 18 | — |
@@ -9514,7 +9514,7 @@
 | 13 | Iron Maiden | 4 | — |
 | 14 | KISS | 4 | ✅ 1 |
 | 15 | Guns N' Roses | 4 | ✅ 3 |
-| 16 | Red Hot Chili Peppers | 4 | ✅ 1 |
+| 16 | Red Hot Chili Peppers | 4 | ✅ 2 |
 | 17 | Green Day | 3 | ✅ 2 |
 | 18 | Radiohead | 3 | ✅ 1 |
 | 19 | Rage Against Machine | 3 | — |
@@ -11324,7 +11324,7 @@
 | 25 | Opeth | 1 | — |
 | 26 | Stranglers | 1 | — |
 | 27 | Paul Gilbert | 1 | — |
-| 28 | Red Hot Chili Peppers | 1 | — |
+| 28 | Red Hot Chili Peppers | 1 | ✅ 1 |
 | 29 | Eric Clapton | 1 | — |
 | 30 | Queens Of Stone Age | 1 | — |
 | 31 | Muse | 1 | — |

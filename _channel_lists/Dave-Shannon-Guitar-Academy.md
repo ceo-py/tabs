@@ -90,7 +90,7 @@
 | 82 | [Let Her Go Rockschool Grade 2 Acoustic Guitar](https://www.youtube.com/watch?v=9IFHXAXEYKk) |  | — |
 | 83 | [The Stranglers - Golden Brown Solo Guitar Tab and Real Backing Track](https://www.youtube.com/watch?v=aNZuTalpIwk) | TAB | — |
 | 84 | [Paul Gilbert - Down To Mexico Riff Guitar Tab and Real Backing Track](https://www.youtube.com/watch?v=djA-ZY5-AL0) | TAB | — |
-| 85 | [Red Hot Chili Peppers - Wet Sand Intro Guitar Tab](https://www.youtube.com/watch?v=EEvrUdWEklI) | TAB ALT | — |
+| 85 | [Red Hot Chili Peppers - Wet Sand Intro Guitar Tab](https://www.youtube.com/watch?v=EEvrUdWEklI) | TAB ALT | ✅ Red Hot Chili Peppers — Wet Sand |
 | 86 | [Eric Clapton - Layla Acoustic Live Solo Guitar Tab and Real Backing Track](https://www.youtube.com/watch?v=Et89Vw28ZTI) | TAB | — |
 | 87 | [Other Side Of The World Rockschool Grade 2 Acoustic Guitar](https://www.youtube.com/watch?v=Rl-mdah-fyU) |  | — |
 | 88 | [Queens Of The Stone Age - No One Knows Solo Guitar Tab and Real Backing Track](https://www.youtube.com/watch?v=iFWg1UyfRtc) | TAB METAL CLASSIC | — |

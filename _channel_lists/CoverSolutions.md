@@ -204,8 +204,8 @@
 | 196 | [Chancho En Piedra - El Impostor (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=cRaL3PSLP8U) | TAB BASS COVER | — |
 | 197 | [Clean Bandit - Symphony (feat. Zara Larsson) (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=NBgPpZOfwbE) | TAB BASS COVER | ✅ Clean Bandit Zara Larsson — Symphony |
 | 198 | [Clean Bandit - Symphony (feat. Zara Larsson) (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=qOZXlHJzihQ) | TAB BASS COVER | ✅ Clean Bandit Zara Larsson — Symphony |
-| 199 | [Red Hot Chili Peppers - Parallel Universe (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=SIv39qUOqrw) | TAB ALT BASS COVER | — |
-| 200 | [Red Hot Chili Peppers - Parallel Universe (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=hY7QzBHCams) | TAB ALT BASS COVER | — |
+| 199 | [Red Hot Chili Peppers - Parallel Universe (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=SIv39qUOqrw) | TAB ALT BASS COVER | ✅ Red Hot Chili Peppers — Parallel Universe |
+| 200 | [Red Hot Chili Peppers - Parallel Universe (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=hY7QzBHCams) | TAB ALT BASS COVER | ✅ Red Hot Chili Peppers — Parallel Universe |
 | 201 | [Parliament - Give Up The Funk (Tear The Roof Off The Sucker) (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=beKgpNiYno8) | TAB BASS COVER | — |
 | 202 | [Parliament - Give Up The Funk (Tear The Roof Off The Sucker) (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=lheDTmXvESs) | TAB BASS COVER | — |
 | 203 | [Molchat Doma - Sudno (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=MtSj4Pv1QLc) | TAB BASS COVER | — |
@@ -625,9 +625,9 @@
 | 617 | [Ziggy Marley - Drive (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=CJNKA_CvlHQ) | TAB BASS COVER | — |
 | 618 | [Ziggy Marley - Drive (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=3YpN31vpLpE) | TAB BASS COVER | — |
 | 619 | [Papa Roach - Born With Nothing, Die With Everything (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=A3LyP6xiYRc) | TAB BASS COVER | — |
-| 620 | [Red Hot Chili Peppers - Scar Tissue (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=fOD0zh4xlZA) | TAB ALT BASS COVER | — |
+| 620 | [Red Hot Chili Peppers - Scar Tissue (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=fOD0zh4xlZA) | TAB ALT BASS COVER | ✅ Red Hot Chili Peppers — Scar Tissue |
 | 621 | [Papa Roach - Born With Nothing, Die With Everything (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=TA4lElRdrfY) | TAB BASS COVER | — |
-| 622 | [Red Hot Chili Peppers - Scar Tissue (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=zLwghllWwRY) | TAB ALT BASS COVER | — |
+| 622 | [Red Hot Chili Peppers - Scar Tissue (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=zLwghllWwRY) | TAB ALT BASS COVER | ✅ Red Hot Chili Peppers — Scar Tissue |
 | 623 | [The dB's - Amplifier (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=gQ3HWxPe6Js) | TAB BASS COVER | — |
 | 624 | [The dB's - Amplifier (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=0IyomcSk-KQ) | TAB BASS COVER | — |
 | 625 | [The Doors - Light My Fire (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=0azUKWsq7pA) | TAB CLASSIC BASS COVER | — |
@@ -970,8 +970,8 @@
 | 962 | [Martin O'Donnell (Halo Soundtrack) - Under Cover Of Night (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=BHUa2mOO_KY) | TAB BASS COVER | — |
 | 963 | [Teena Marie - Lovergirl (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=-hce2eMk83E) | TAB BASS COVER | — |
 | 964 | [Teena Marie - Lovergirl (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=SmX91zzxGqQ) | TAB BASS COVER | — |
-| 965 | [Red Hot Chili Peppers - Wet Sand (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=09vxAReQnP4) | TAB ALT BASS COVER | — |
-| 966 | [Red Hot Chili Peppers - Wet Sand (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=wZtfnpwKlWo) | TAB ALT BASS COVER | — |
+| 965 | [Red Hot Chili Peppers - Wet Sand (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=09vxAReQnP4) | TAB ALT BASS COVER | ✅ Red Hot Chili Peppers — Wet Sand |
+| 966 | [Red Hot Chili Peppers - Wet Sand (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=wZtfnpwKlWo) | TAB ALT BASS COVER | ✅ Red Hot Chili Peppers — Wet Sand |
 | 967 | [Stone Temple Pilots - Interstate Love Song (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=T73XvR4hNdM) | TAB GRUNGE ALT BASS COVER | — |
 | 968 | [Stone Temple Pilots - Interstate Love Song (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=MnE0OwWeDLU) | TAB GRUNGE ALT BASS COVER | — |
 | 969 | [The Legend Of Dragoon - Battle Theme 1 (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=5--F65oEHLY) | TAB BASS COVER | — |
@@ -1157,8 +1157,8 @@
 | 1149 | [U2 - Sunday Bloody Sunday (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=QDka2OB06LE) | TAB BASS COVER | — |
 | 1150 | [Alter Bridge - Cry Of Achilles (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=vKVbf9tjPLQ) | TAB BASS COVER | — |
 | 1151 | [Alter Bridge - Cry Of Achilles (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=ugSBiSf8qEw) | TAB BASS COVER | — |
-| 1152 | [Red Hot Chili Peppers - Sick Love (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=8TiKHd_LlgQ) | TAB ALT BASS COVER | — |
-| 1153 | [Red Hot Chili Peppers - Sick Love (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=6FN1DiMWu04) | TAB ALT BASS COVER | — |
+| 1152 | [Red Hot Chili Peppers - Sick Love (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=8TiKHd_LlgQ) | TAB ALT BASS COVER | ✅ Red Hot Chili Peppers — Sick Love |
+| 1153 | [Red Hot Chili Peppers - Sick Love (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=6FN1DiMWu04) | TAB ALT BASS COVER | ✅ Red Hot Chili Peppers — Sick Love |
 | 1154 | [J. Ralph - Kansas City Shuffle (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=66kWjBaHCw0) | TAB CLASSIC BASS COVER | — |
 | 1155 | [J. Ralph - Kansas City Shuffle (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=Xld1p919XQY) | TAB CLASSIC BASS COVER | — |
 | 1156 | [Pickwick - Hacienda Motel (Bass Only) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=CXSfSqtXVng) | TAB BASS COVER | — |
@@ -1460,7 +1460,7 @@
 | 1452 | [Nada Surf - Paper Boats (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=AG8pteXE3pA) | TAB BASS COVER | — |
 | 1453 | [Black Moth Super Rainbow - Sun Lips (Bass Cover) (Play Along Tabs In Video)](https://www.youtube.com/watch?v=7EzKXuC6zAs) | TAB BASS COVER | — |
 | 1454 | [Queen - Crazy Little Thing Called Love (Bass Cover) (Play Along - Tabs In Video)](https://www.youtube.com/watch?v=dRCPWguvt5w) | TAB CLASSIC BASS COVER | ✅ Queen — Crazy Little Thing Called Love |
-| 1455 | [Red Hot Chili Peppers - Aeroplane (Bass Cover) (Play Along - Tabs In Video)](https://www.youtube.com/watch?v=Var1bUrMaHs) | TAB ALT BASS COVER | — |
+| 1455 | [Red Hot Chili Peppers - Aeroplane (Bass Cover) (Play Along - Tabs In Video)](https://www.youtube.com/watch?v=Var1bUrMaHs) | TAB ALT BASS COVER | ✅ Red Hot Chili Peppers — Aeroplane |
 | 1456 | [Pink Floyd - Money (Bass Cover) (Play Along - Tabs In Video)](https://www.youtube.com/watch?v=T2KiJGJq_pk) | TAB CLASSIC BASS COVER | — |
 | 1457 | [Red Hot Chili Peppers - Death Of A Martian (Bass Cover) (Play Along - Tabs In Video)](https://www.youtube.com/watch?v=MsJ5ayqy4ys) | TAB ALT BASS COVER | — |
 | 1458 | [The Strokes - Machu Picchu (Bass Cover) (Play Along - Tabs In Video)](https://www.youtube.com/watch?v=pq4tKy53-0U) | TAB ALT BASS COVER | — |

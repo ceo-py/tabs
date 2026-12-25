@@ -1,0 +1,72 @@
+[
+ {
+  "song": "Dark Necessities",
+  "id": "COGJNhNusjs",
+  "title": "RHCP - Dark Necessities (lesson w/tabs)",
+  "channel": "Nikola Gugoski",
+  "views": 504431,
+  "out": "out_gz/Red-Hot-Chili-Peppers-Dark-Necessities.png",
+  "ns": "a",
+  "spec": "b29a_spec/COGJNhNusjs.json"
+ },
+ {
+  "song": "Tell Me Baby",
+  "id": "Dt800EUYcHI",
+  "title": "RHCP - Tell me baby (lesson w/ tabs)",
+  "channel": "Nikola Gugoski",
+  "views": 253448,
+  "out": "out_gz/Red-Hot-Chili-Peppers-Tell-Me-Baby.png",
+  "ns": "a",
+  "spec": "b29a_spec/Dt800EUYcHI.json"
+ },
+ {
+  "song": "Higher Ground",
+  "id": "SxUXyHkDPxQ",
+  "title": "RHCP - Higher ground (Guitar lesson with TAB)",
+  "channel": "Nikola Gugoski",
+  "views": 222176,
+  "out": "out_gz/Red-Hot-Chili-Peppers-Higher-Ground.png",
+  "ns": "a",
+  "spec": "b29a_spec/SxUXyHkDPxQ.json"
+ },
+ {
+  "song": "Aeroplane",
+  "id": "zPVWXYCKjZ8",
+  "title": "RHCP - Aeroplane (lesson w/ tab)",
+  "channel": "Nikola Gugoski",
+  "views": 160498,
+  "out": "out_gz/Red-Hot-Chili-Peppers-Aeroplane.png",
+  "ns": "a",
+  "spec": "b29a_spec/zPVWXYCKjZ8.json"
+ },
+ {
+  "song": "Suck My Kiss",
+  "id": "gyQ0O6x229I",
+  "title": "RHCP - Suck my kiss (lesson w/ tabs)",
+  "channel": "Nikola Gugoski",
+  "views": 134166,
+  "out": "out_gz/Red-Hot-Chili-Peppers-Suck-My-Kiss.png",
+  "ns": "a",
+  "spec": "b29a_spec/gyQ0O6x229I.json"
+ },
+ {
+  "song": "Power Of Equality",
+  "id": "al_XBqF6axI",
+  "title": "RHCP - Power of Equality (lesson w/ tabs)",
+  "channel": "Nikola Gugoski",
+  "views": 100687,
+  "out": "out_gz/Red-Hot-Chili-Peppers-Power-Of-Equality.png",
+  "ns": "a",
+  "spec": "b29a_spec/al_XBqF6axI.json"
+ },
+ {
+  "song": "She's Only 18",
+  "id": "AEtG0bhYLVg",
+  "title": "RHCP - She's only 18 (lesson w/ tabs)",
+  "channel": "Nikola Gugoski",
+  "views": 93961,
+  "out": "out_gz/Red-Hot-Chili-Peppers-She-s-Only-18.png",
+  "ns": "a",
+  "spec": "b29a_spec/AEtG0bhYLVg.json"
+ }
+]

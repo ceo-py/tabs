@@ -1,0 +1,62 @@
+[
+ {
+  "song": "Funky Monks",
+  "id": "oDEQes_Ffss",
+  "title": "RHCP - Funky monks (lesson w/ tabs)",
+  "channel": "Nikola Gugoski",
+  "views": 272774,
+  "out": "out_gz/Red-Hot-Chili-Peppers-Funky-Monks.png",
+  "ns": "d",
+  "spec": "b29d_spec/oDEQes_Ffss.json"
+ },
+ {
+  "song": "Hey",
+  "id": "C5NI0fNaNjA",
+  "title": "RHCP - Hey (lesson w/ tabs)",
+  "channel": "Nikola Gugoski",
+  "views": 231332,
+  "out": "out_gz/Red-Hot-Chili-Peppers-Hey.png",
+  "ns": "d",
+  "spec": "b29d_spec/C5NI0fNaNjA.json"
+ },
+ {
+  "song": "Don't Forget Me",
+  "id": "T6V1z7_a1W0",
+  "title": "RHCP - Don't forget me (lesson w/ tabs)",
+  "channel": "Nikola Gugoski",
+  "views": 161270,
+  "out": "out_gz/Red-Hot-Chili-Peppers-Don-t-Forget-Me.png",
+  "ns": "d",
+  "spec": "b29d_spec/T6V1z7_a1W0.json"
+ },
+ {
+  "song": "Readymade",
+  "id": "IaQr2XPDwG0",
+  "title": "RHCP - Readymade (lesson w/ tabs)",
+  "channel": "Nikola Gugoski",
+  "views": 135307,
+  "out": "out_gz/Red-Hot-Chili-Peppers-Readymade.png",
+  "ns": "d",
+  "spec": "b29d_spec/IaQr2XPDwG0.json"
+ },
+ {
+  "song": "Sick Love",
+  "id": "E8dHPpkqjcs",
+  "title": "Red Hot Chili Peppers - Sick Love (Guitar lesson with TAB)",
+  "channel": "Nikola Gugoski",
+  "views": 124697,
+  "out": "out_gz/Red-Hot-Chili-Peppers-Sick-Love.png",
+  "ns": "d",
+  "spec": "b29d_spec/E8dHPpkqjcs.json"
+ },
+ {
+  "song": "The Heavy Wing",
+  "id": "1wwfJTy50nw",
+  "title": "Red Hot Chili Peppers - The Heavy Wing (Guitar lesson with TAB)",
+  "channel": "Nikola Gugoski",
+  "views": 95130,
+  "out": "out_gz/Red-Hot-Chili-Peppers-The-Heavy-Wing.png",
+  "ns": "d",
+  "spec": "b29d_spec/1wwfJTy50nw.json"
+ }
+]

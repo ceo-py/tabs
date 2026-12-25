@@ -19,7 +19,7 @@
 | 13 | Iron Maiden | 4 | — |
 | 14 | Kiss | 4 | ✅ 1 |
 | 15 | Guns N' Roses | 4 | ✅ 3 |
-| 16 | Red Hot Chili Peppers | 4 | ✅ 1 |
+| 16 | Red Hot Chili Peppers | 4 | ✅ 2 |
 | 17 | Green Day | 3 | ✅ 2 |
 | 18 | Radiohead | 3 | ✅ 1 |
 | 19 | Rage Against Machine | 3 | — |

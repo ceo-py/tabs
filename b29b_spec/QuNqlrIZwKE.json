@@ -1,0 +1,35 @@
+{
+ "title": "PARALLEL UNIVERSE",
+ "subtitle": "Red Hot Chili Peppers  ·  Tabs  ·  Nikola Gugoski",
+ "source": "Nikola Gugoski",
+ "tag": "Tabs",
+ "out": "out_gz/Red-Hot-Chili-Peppers-Parallel-Universe.png",
+ "panels": [
+  {
+   "label": "TAB  ·  INTRO & VERSE",
+   "t": 20,
+   "bbox": [0, 696, 1920, 360],
+   "png": "frames/b29b_QuNqlrIZwKE/p_verse.png"
+  },
+  {
+   "label": "TAB  ·  CHORUS",
+   "t": 70,
+   "bbox": [0, 696, 1920, 360],
+   "png": "frames/b29b_QuNqlrIZwKE/p_chorus.png"
+  },
+  {
+   "label": "TAB  ·  BRIDGE",
+   "t": 92,
+   "bbox": [0, 696, 1920, 360],
+   "png": "frames/b29b_QuNqlrIZwKE/p_bridge.png"
+  },
+  {
+   "label": "TAB  ·  SOLO (LIVE AT SLANE CASTLE)",
+   "t": 140,
+   "bbox": [0, 696, 1920, 360],
+   "png": "frames/b29b_QuNqlrIZwKE/p_solo.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a six-line TAB staff with fret numbers and bend marks; the video titles the sections Intro & verse, Chorus, Bridge and Solo (live at Slane Castle)",
+ "diagram": "DIAGRAM"
+}

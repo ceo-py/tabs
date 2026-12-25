@@ -19,7 +19,7 @@
 | 11 | [Hard to Believe This Solo Came Out of the Grunge Era](https://www.youtube.com/watch?v=Nye5NTtwirA) | GRUNGE | — |
 | 12 | [The Strokes - Going To Babble On (Guitar lesson with TAB)](https://www.youtube.com/watch?v=UXT28H9PBlA) | TAB ALT COVER | — |
 | 13 | [Soundgarden - Fell On Black Days (Guitar lesson with TAB)](https://www.youtube.com/watch?v=5kyvG-6MkPc) | TAB GRUNGE ALT COVER | — |
-| 14 | [Red Hot Chili Peppers - Aeroplane (Guitar lesson with TAB)](https://www.youtube.com/watch?v=W1_YoyMPUnU) | TAB ALT COVER | — |
+| 14 | [Red Hot Chili Peppers - Aeroplane (Guitar lesson with TAB)](https://www.youtube.com/watch?v=W1_YoyMPUnU) | TAB ALT COVER | ✅ Red Hot Chili Peppers — Aeroplane |
 | 15 | [Try Not to Headbang To This 'At the Drive-In' Riff](https://www.youtube.com/watch?v=zXvVt70TCsk) |  | — |
 | 16 | [Deftones - Mascara (Guitar lesson with TAB)](https://www.youtube.com/watch?v=JN7FYv1SNZE) | TAB METAL COVER | — |
 | 17 | [Elliott Smith - Ballad Of Big Nothing (Guitar lesson with TAB)](https://www.youtube.com/watch?v=Wx-zUpXcC1Q) | TAB COVER | — |
@@ -40,7 +40,7 @@
 | 32 | [Didn't Know I Needed Acoustic Periphery](https://www.youtube.com/watch?v=hTR-RYiWhNE) |  | — |
 | 33 | [Blur - Charmless Man (Guitar lesson with TAB)](https://www.youtube.com/watch?v=psyghJ6vevU) | TAB ALT COVER | — |
 | 34 | [The Strokes - Ode To The Mets (Guitar lesson with TAB)](https://www.youtube.com/watch?v=7LNUbFq1oEw) | TAB ALT COVER | — |
-| 35 | [Red Hot Chili Peppers - Minor Thing (Guitar lesson with TAB)](https://www.youtube.com/watch?v=_yA6Znv1r7Q) | TAB ALT COVER | — |
+| 35 | [Red Hot Chili Peppers - Minor Thing (Guitar lesson with TAB)](https://www.youtube.com/watch?v=_yA6Znv1r7Q) | TAB ALT COVER | ✅ Red Hot Chili Peppers — Minor Thing |
 | 36 | [The Police - Roxanne (Guitar lesson with TAB)](https://www.youtube.com/watch?v=Ya7fc67rY9w) | TAB COVER | — |
 | 37 | [Tom Morello Wrote a Guitar Solo Without Using Any Notes](https://www.youtube.com/watch?v=5yUEpVxY7SM) |  | — |
 | 38 | [Guitar Tone Tutorial #7 - Give it Away](https://www.youtube.com/watch?v=1TApYM31beA) | COVER | — |
@@ -182,7 +182,7 @@
 | 174 | [Foo Fighters - The Pretender (Guitar lesson with TAB)](https://www.youtube.com/watch?v=LM7NsH8Ikxw) | TAB ALT COVER | ✅ Foo Fighters — The Pretender |
 | 175 | [Incubus - Drive (Guitar lesson with TAB)](https://www.youtube.com/watch?v=VgjIkYwL4yg) | TAB ALT COVER | ✅ Incubus — Drive |
 | 176 | [Jonny Greenwood Still Writes Amazing Riffs After 30 Year Career](https://www.youtube.com/watch?v=2VB6Tc5HbdQ) |  | — |
-| 177 | [Red Hot Chili Peppers - Sick Love (Guitar lesson with TAB)](https://www.youtube.com/watch?v=E8dHPpkqjcs) | TAB ALT COVER | — |
+| 177 | [Red Hot Chili Peppers - Sick Love (Guitar lesson with TAB)](https://www.youtube.com/watch?v=E8dHPpkqjcs) | TAB ALT COVER | ✅ Red Hot Chili Peppers — Sick Love |
 | 178 | [Radiohead - There, There (Guitar lesson with TAB)](https://www.youtube.com/watch?v=jhPyGJGvt6E) | TAB ALT COVER | — |
 | 179 | [Alice in Chains - Man In The Box (Guitar lesson with TAB)](https://www.youtube.com/watch?v=FWDn6t_u8Pg) | TAB GRUNGE ALT COVER | — |
 | 180 | [You can play these Mastodon riffs FOREVER and not get bored](https://www.youtube.com/watch?v=Ji6qHC9dWzc) |  | — |
@@ -283,7 +283,7 @@
 | 275 | [The guitars on 'Never Meant' by American Football sound AMAZING](https://www.youtube.com/watch?v=bGyBqU9MAGM) |  | — |
 | 276 | [Radiohead - Weird Fishes/Arpeggi (Guitar lesson with TAB)](https://www.youtube.com/watch?v=JoI3Rxgat2U) | TAB ALT COVER | — |
 | 277 | [How does Johnny Greenwood come up with stuff like this?!](https://www.youtube.com/watch?v=FBVeoYMyH8s) |  | — |
-| 278 | [Red Hot Chili Peppers - Wet Sand (Guitar lesson with TAB)](https://www.youtube.com/watch?v=coWBdlnJZTk) | TAB ALT COVER | — |
+| 278 | [Red Hot Chili Peppers - Wet Sand (Guitar lesson with TAB)](https://www.youtube.com/watch?v=coWBdlnJZTk) | TAB ALT COVER | ✅ Red Hot Chili Peppers — Wet Sand |
 | 279 | [Nirvana - Heart-Shaped Box (Guitar lesson with TAB)](https://www.youtube.com/watch?v=-i5jlTnbVRE) | TAB GRUNGE CLASSIC ALT COVER | ✅ Nirvana — Heart Shaped Box |
 | 280 | [Venice Queen Intro Live at Slane Castle (with TAB)](https://www.youtube.com/watch?v=_-8G8lTffLU) | TAB CLASSIC | — |
 | 281 | [Radiohead - Creep (Guitar lesson with TAB)](https://www.youtube.com/watch?v=sdv_zBXZjvQ) | TAB ALT COVER | — |
@@ -304,7 +304,7 @@
 | 296 | [Alice in Chains - Would? (Guitar lesson with TAB)](https://www.youtube.com/watch?v=OJkoCJaatro) | TAB GRUNGE ALT COVER | — |
 | 297 | [This Frusciante Riff Is COMPLETELY Inspired By Led Zeppelin](https://www.youtube.com/watch?v=oUF4Xet2UwU) | METAL | — |
 | 298 | [Queens Of The Stone Age - Go With The Flow (Guitar lesson with TAB)](https://www.youtube.com/watch?v=ZZZYwCkF8MA) | TAB METAL CLASSIC COVER | — |
-| 299 | [Red Hot Chili Peppers - Scar Tissue (Guitar lesson with TAB)](https://www.youtube.com/watch?v=zC5WCoe2m2o) | TAB ALT COVER | — |
+| 299 | [Red Hot Chili Peppers - Scar Tissue (Guitar lesson with TAB)](https://www.youtube.com/watch?v=zC5WCoe2m2o) | TAB ALT COVER | ✅ Red Hot Chili Peppers — Scar Tissue |
 | 300 | [This System Of A Down Riff Sounds Better on Acoustic](https://www.youtube.com/watch?v=lw5FNNQ5me8) | METAL | — |
 | 301 | [The Killers - Mr. Brightside (Guitar lesson with TAB)](https://www.youtube.com/watch?v=z5BqgWYaJ3M) | TAB ALT COVER | — |
 | 302 | [Why Has Frusciante Never Played This Live?](https://www.youtube.com/watch?v=tx7GXt8H6FI) |  | — |
@@ -391,7 +391,7 @@
 | 383 | [Nirvana - Lithium (Guitar Lesson with TAB)](https://www.youtube.com/watch?v=6dSAN2vbnig) | TAB GRUNGE ALT COVER | ✅ Nirvana — Lithium |
 | 384 | [Red Hot Chili Peppers - Whatchu Thinkin' (Guitar Lesson with TAB)](https://www.youtube.com/watch?v=JCpOt2sSIpA) | TAB ALT COVER | — |
 | 385 | [The Beatles - Don't Let Me Down (Guitar Lesson with TAB)](https://www.youtube.com/watch?v=vRlW7mdBYMo) | TAB COVER | — |
-| 386 | [Red Hot Chili Peppers - The Heavy Wing (Guitar lesson with TAB)](https://www.youtube.com/watch?v=1wwfJTy50nw) | TAB ALT COVER | — |
+| 386 | [Red Hot Chili Peppers - The Heavy Wing (Guitar lesson with TAB)](https://www.youtube.com/watch?v=1wwfJTy50nw) | TAB ALT COVER | ✅ Red Hot Chili Peppers — The Heavy Wing |
 | 387 | [Red Hot Chili Peppers - Here Ever After (Guitar Lesson with TAB)](https://www.youtube.com/watch?v=kNJYS8qgVoQ) | TAB ALT COVER | — |
 | 388 | [Red Hot Chili Peppers - These Are The Ways (Guitar lesson with TAB)](https://www.youtube.com/watch?v=fChQprl_5AI) | TAB ALT COVER | — |
 | 389 | [8 Instantly Recognizable Guitar Solos (with TAB)](https://www.youtube.com/watch?v=OQ5YVE78fiU) | TAB | — |

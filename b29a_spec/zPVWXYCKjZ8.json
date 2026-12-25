@@ -1,0 +1,41 @@
+{
+ "title": "AEROPLANE",
+ "subtitle": "Red Hot Chili Peppers  ·  Tabs  ·  Nikola Gugoski",
+ "source": "Nikola Gugoski",
+ "tag": "Tabs",
+ "out": "out_gz/Red-Hot-Chili-Peppers-Aeroplane.png",
+ "panels": [
+  {
+   "label": "TAB  ·  MAIN RIFF",
+   "t": 8,
+   "bbox": [0, 408, 1280, 236],
+   "png": "frames/b29a_zPVWXYCKjZ8/p_main.png"
+  },
+  {
+   "label": "CHORUS",
+   "t": 45,
+   "bbox": [0, 408, 1280, 236],
+   "png": "frames/b29a_zPVWXYCKjZ8/p_chorus.png"
+  },
+  {
+   "label": "VARIATION 1",
+   "t": 54,
+   "bbox": [0, 408, 1280, 236],
+   "png": "frames/b29a_zPVWXYCKjZ8/p_var1.png"
+  },
+  {
+   "label": "VARIATION 2",
+   "t": 75,
+   "bbox": [0, 408, 1280, 236],
+   "png": "frames/b29a_zPVWXYCKjZ8/p_var2.png"
+  },
+  {
+   "label": "SOLO",
+   "t": 125,
+   "bbox": [0, 408, 1280, 236],
+   "png": "frames/b29a_zPVWXYCKjZ8/p_solo.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a 6-string TAB staff (E B G D A e) with fret numbers only - the video never shows chord names, fret diagrams or a strumming pattern",
+ "diagram": "DIAGRAM"
+}

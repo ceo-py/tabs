@@ -32,7 +32,7 @@
 | 26 | Opeth | 1 | — |
 | 27 | Stranglers | 1 | — |
 | 28 | Paul Gilbert | 1 | — |
-| 29 | Red Hot Chili Peppers | 1 | — |
+| 29 | Red Hot Chili Peppers | 1 | ✅ 1 |
 | 30 | Eric Clapton | 1 | — |
 | 31 | Queens Of Stone Age | 1 | — |
 | 32 | Muse | 1 | — |

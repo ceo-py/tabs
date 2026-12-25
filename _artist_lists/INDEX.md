@@ -5,18 +5,18 @@
 | # | Канал | Tab видеа | Артисти | Имаме | Файл |
 |---|---|---|---|---|---|
 | 1 | DadRock TABS | 3183 | 285 | 76 | [DadRock-TABS.md](DadRock-TABS.md) |
-| 2 | CWZ Guitar | 2096 | 1359 | 92 | [CWZ-Guitar.md](CWZ-Guitar.md) |
+| 2 | CWZ Guitar | 2096 | 1359 | 94 | [CWZ-Guitar.md](CWZ-Guitar.md) |
 | 3 | Schmuck's Punk Tabs | 1489 | 769 | 9 | [Schmuck-s-Punk-Tabs.md](Schmuck-s-Punk-Tabs.md) |
 | 4 | SAW | 1469 | 708 | 179 | [SAW.md](SAW.md) |
-| 5 | CoverSolutions | 1431 | 481 | 90 | [CoverSolutions.md](CoverSolutions.md) |
+| 5 | CoverSolutions | 1431 | 481 | 99 | [CoverSolutions.md](CoverSolutions.md) |
 | 6 | Mike Atsushi | 1145 | 981 | 57 | [Mike-Atsushi.md](Mike-Atsushi.md) |
 | 7 | Easy Guitar Tabs Tutorial  | 1120 | 839 | 38 | [Easy-Guitar-Tabs-Tutorial.md](Easy-Guitar-Tabs-Tutorial.md) |
 | 8 | Fiddling with my Whistle | 1047 | 330 | 72 | [Fiddling-with-my-Whistle.md](Fiddling-with-my-Whistle.md) |
-| 9 | guitar cover with tabs & chords | 682 | 318 | 69 | [guitar-cover-with-tabs-chords.md](guitar-cover-with-tabs-chords.md) |
-| 10 | Dotti Brothers | 680 | 170 | 122 | [Dotti-Brothers.md](Dotti-Brothers.md) |
+| 9 | guitar cover with tabs & chords | 682 | 318 | 71 | [guitar-cover-with-tabs-chords.md](guitar-cover-with-tabs-chords.md) |
+| 10 | Dotti Brothers | 680 | 170 | 123 | [Dotti-Brothers.md](Dotti-Brothers.md) |
 | 11 | Thomas Friedt Music | 645 | 324 | 36 | [Thomas-Friedt-Music.md](Thomas-Friedt-Music.md) |
 | 12 | GuitarZero2Hero Express | 611 | 418 | 392 | [GuitarZero2Hero-Express.md](GuitarZero2Hero-Express.md) |
-| 13 | Nikola Gugoski | 514 | 124 | 35 | [Nikola-Gugoski.md](Nikola-Gugoski.md) |
+| 13 | Nikola Gugoski | 514 | 124 | 41 | [Nikola-Gugoski.md](Nikola-Gugoski.md) |
 | 14 | Steven Perrone | 470 | 99 | 31 | [Steven-Perrone.md](Steven-Perrone.md) |
 | 15 | Coverine | 442 | 227 | 35 | [Coverine.md](Coverine.md) |
 | 16 | Godderdy Tabs | 439 | 238 | 32 | [Godderdy-Tabs.md](Godderdy-Tabs.md) |
@@ -32,7 +32,7 @@
 | 26 | Rock Factory | 252 | 38 | 36 | [Rock-Factory.md](Rock-Factory.md) |
 | 27 | Guitar Tab Lab | 245 | 103 | 8 | [Guitar-Tab-Lab.md](Guitar-Tab-Lab.md) |
 | 28 | Romain CNC | 233 | 162 | 9 | [Romain-CNC.md](Romain-CNC.md) |
-| 29 | Lex Guitar Tabs | 198 | 95 | 32 | [Lex-Guitar-Tabs.md](Lex-Guitar-Tabs.md) |
+| 29 | Lex Guitar Tabs | 198 | 95 | 33 | [Lex-Guitar-Tabs.md](Lex-Guitar-Tabs.md) |
 | 30 | christianvib | 184 | 165 | 28 | [christianvib.md](christianvib.md) |
 | 31 | Sightline Guitar | 184 | 56 | 9 | [Sightline-Guitar.md](Sightline-Guitar.md) |
 | 32 | Shadow Mantra Steve | 174 | 42 | 0 | [Shadow-Mantra-Steve.md](Shadow-Mantra-Steve.md) |
@@ -59,7 +59,7 @@
 | 53 | Max Niessl | 74 | 21 | 0 | [Max-Niessl.md](Max-Niessl.md) |
 | 54 | East Village Guitar Method | 73 | 67 | 7 | [East-Village-Guitar-Method.md](East-Village-Guitar-Method.md) |
 | 55 | Soumyajit Bhattacharya | 72 | 48 | 20 | [Soumyajit-Bhattacharya.md](Soumyajit-Bhattacharya.md) |
-| 56 | Dave Shannon Guitar Academy | 67 | 42 | 7 | [Dave-Shannon-Guitar-Academy.md](Dave-Shannon-Guitar-Academy.md) |
+| 56 | Dave Shannon Guitar Academy | 67 | 42 | 8 | [Dave-Shannon-Guitar-Academy.md](Dave-Shannon-Guitar-Academy.md) |
 | 57 | Felipe Quintero Músic | 58 | 48 | 2 | [Felipe-Quintero-M-sic.md](Felipe-Quintero-M-sic.md) |
 | 58 | Turbo Tequila Guitars  | 54 | 44 | 0 | [Turbo-Tequila-Guitars.md](Turbo-Tequila-Guitars.md) |
 | 59 | MLC - MidLifeCrisis | Guitars & Stuff | 52 | 35 | 6 | [MLC---MidLifeCrisis-Guitars-Stuff.md](MLC---MidLifeCrisis-Guitars-Stuff.md) |

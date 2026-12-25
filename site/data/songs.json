@@ -11101,6 +11101,22 @@
    "chords": []
   },
   {
+   "id": "zPVWXYCKjZ8",
+   "title": "Aeroplane",
+   "artist": "Red Hot Chili Peppers",
+   "tag": "Tabs",
+   "rock": true,
+   "channel": "Nikola Gugoski",
+   "url": "https://www.youtube.com/watch?v=zPVWXYCKjZ8",
+   "card": "cards/Red-Hot-Chili-Peppers-Aeroplane.webp?v=61fb3304",
+   "thumb": "thumbs/Red-Hot-Chili-Peppers-Aeroplane.webp?v=22296464",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1440,
+   "h": 2328,
+   "chords": []
+  },
+  {
    "id": "G8wYxJrXAIk",
    "title": "Black Summer",
    "artist": "Red Hot Chili Peppers",
@@ -11171,6 +11187,38 @@
    ]
   },
   {
+   "id": "T6V1z7_a1W0",
+   "title": "Don't Forget Me",
+   "artist": "Red Hot Chili Peppers",
+   "tag": "Tabs",
+   "rock": true,
+   "channel": "Nikola Gugoski",
+   "url": "https://www.youtube.com/watch?v=T6V1z7_a1W0",
+   "card": "cards/Red-Hot-Chili-Peppers-Don-t-Forget-Me.webp?v=35ad8c33",
+   "thumb": "thumbs/Red-Hot-Chili-Peppers-Don-t-Forget-Me.webp?v=78e4e0eb",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1400,
+   "h": 1584,
+   "chords": []
+  },
+  {
+   "id": "1sEXYFCnXAI",
+   "title": "Minor Thing",
+   "artist": "Red Hot Chili Peppers",
+   "tag": "Tabs + Chords",
+   "rock": true,
+   "channel": "Nikola Gugoski",
+   "url": "https://www.youtube.com/watch?v=1sEXYFCnXAI",
+   "card": "cards/Red-Hot-Chili-Peppers-Minor-Thing.webp?v=75c46179",
+   "thumb": "thumbs/Red-Hot-Chili-Peppers-Minor-Thing.webp?v=23bb4ada",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1440,
+   "h": 1274,
+   "chords": []
+  },
+  {
    "id": "3XqUjgvomJc",
    "title": "Otherside",
    "artist": "Red Hot Chili Peppers",
@@ -11189,6 +11237,60 @@
     "F",
     "C",
     "G"
+   ]
+  },
+  {
+   "id": "QuNqlrIZwKE",
+   "title": "Parallel Universe",
+   "artist": "Red Hot Chili Peppers",
+   "tag": "Tabs",
+   "rock": true,
+   "channel": "Nikola Gugoski",
+   "url": "https://www.youtube.com/watch?v=QuNqlrIZwKE",
+   "card": "cards/Red-Hot-Chili-Peppers-Parallel-Universe.webp?v=f78fd305",
+   "thumb": "thumbs/Red-Hot-Chili-Peppers-Parallel-Universe.webp?v=3dd1e71a",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 1881,
+   "chords": []
+  },
+  {
+   "id": "BvknVt-NKcQ",
+   "title": "Scar Tissue",
+   "artist": "Red Hot Chili Peppers",
+   "tag": "Tabs",
+   "rock": true,
+   "channel": "Dotti Brothers",
+   "url": "https://www.youtube.com/watch?v=BvknVt-NKcQ",
+   "card": "cards/Red-Hot-Chili-Peppers-Scar-Tissue.webp?v=c5135db8",
+   "thumb": "thumbs/Red-Hot-Chili-Peppers-Scar-Tissue.webp?v=ec35f95e",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 1573,
+   "chords": []
+  },
+  {
+   "id": "E8dHPpkqjcs",
+   "title": "Sick Love",
+   "artist": "Red Hot Chili Peppers",
+   "tag": "Tabs + Chords",
+   "rock": true,
+   "channel": "Nikola Gugoski",
+   "url": "https://www.youtube.com/watch?v=E8dHPpkqjcs",
+   "card": "cards/Red-Hot-Chili-Peppers-Sick-Love.webp?v=2f14a938",
+   "thumb": "thumbs/Red-Hot-Chili-Peppers-Sick-Love.webp?v=321fa16f",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 1640,
+   "chords": [
+    "Am",
+    "D",
+    "G",
+    "D/F#",
+    "C"
    ]
   },
   {
@@ -11234,6 +11336,31 @@
     "Dm",
     "Bb",
     "Am"
+   ]
+  },
+  {
+   "id": "1wwfJTy50nw",
+   "title": "The Heavy Wing",
+   "artist": "Red Hot Chili Peppers",
+   "tag": "Tabs + Chords",
+   "rock": true,
+   "channel": "Nikola Gugoski",
+   "url": "https://www.youtube.com/watch?v=1wwfJTy50nw",
+   "card": "cards/Red-Hot-Chili-Peppers-The-Heavy-Wing.webp?v=b0835321",
+   "thumb": "thumbs/Red-Hot-Chili-Peppers-The-Heavy-Wing.webp?v=fb375a97",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 2140,
+   "chords": [
+    "E",
+    "D",
+    "A",
+    "B7",
+    "Baug",
+    "Eb",
+    "Gm",
+    "F"
    ]
   },
   {
@@ -11287,6 +11414,22 @@
     "G6",
     "Fmaj7"
    ]
+  },
+  {
+   "id": "v_EtPTvvjMU",
+   "title": "Wet Sand",
+   "artist": "Red Hot Chili Peppers",
+   "tag": "Tabs",
+   "rock": true,
+   "channel": "Nikola Gugoski",
+   "url": "https://www.youtube.com/watch?v=v_EtPTvvjMU",
+   "card": "cards/Red-Hot-Chili-Peppers-Wet-Sand.webp?v=13eda538",
+   "thumb": "thumbs/Red-Hot-Chili-Peppers-Wet-Sand.webp?v=bcef1626",
+   "thumbW": 560,
+   "thumbH": 700,
+   "w": 1600,
+   "h": 1730,
+   "chords": []
   },
   {
    "id": "UPzmTGOI6zQ",

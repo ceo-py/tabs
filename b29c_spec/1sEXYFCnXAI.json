@@ -1,0 +1,25 @@
+{
+ "title": "MINOR THING",
+ "subtitle": "Red Hot Chili Peppers  ·  Tabs + Chords  ·  Nikola Gugoski",
+ "source": "Nikola Gugoski",
+ "tag": "Tabs + Chords",
+ "out": "out_gz/Red-Hot-Chili-Peppers-Minor-Thing.png",
+ "panels": [
+  {
+   "label": "TAB  ·  INTRO & VERSE",
+   "t": 8,
+   "bbox": [0, 444, 1280, 276],
+   "png": "frames/b29c_1sEXYFCnXAI/p_intro.png",
+   "zoom": 1
+  },
+  {
+   "label": "TAB  ·  OUTRO (RHYTHM)",
+   "t": 145,
+   "bbox": [0, 444, 1280, 276],
+   "png": "frames/b29c_1sEXYFCnXAI/p_outro.png",
+   "zoom": 1
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a six-line TAB staff only (fret numbers, bends and slides), no chord names",
+ "diagram": "DIAGRAM"
+}

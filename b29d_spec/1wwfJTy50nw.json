@@ -1,0 +1,35 @@
+{
+ "title": "THE HEAVY WING",
+ "subtitle": "Red Hot Chili Peppers  ·  Tabs + Chords  ·  Nikola Gugoski",
+ "source": "Nikola Gugoski",
+ "tag": "Tabs + Chords",
+ "out": "out_gz/Red-Hot-Chili-Peppers-The-Heavy-Wing.png",
+ "panels": [
+  {
+   "label": "VERSE",
+   "t": 50,
+   "bbox": [0, 636, 1920, 444],
+   "png": "frames/b29d_1wwfJTy50nw/p_verse.png"
+  },
+  {
+   "label": "VERSE  (CONT.)",
+   "t": 65,
+   "bbox": [0, 636, 1920, 444],
+   "png": "frames/b29d_1wwfJTy50nw/p_verse2.png"
+  },
+  {
+   "label": "BRIDGE",
+   "t": 100,
+   "bbox": [0, 636, 1920, 444],
+   "png": "frames/b29d_1wwfJTy50nw/p_bridge.png"
+  },
+  {
+   "label": "CHORUS",
+   "t": 130,
+   "bbox": [0, 636, 1920, 444],
+   "png": "frames/b29d_1wwfJTy50nw/p_chorus.png"
+  }
+ ],
+ "note": "Chords: E D A B7 Baug Eb Gm F   Strumming: not shown in the video   tempo = 85   On screen: a TAB staff with chord names above it, bar numbers, palm-mute, bend and slide marks, plus a circle-of-fifths chord wheel in the corner",
+ "diagram": "LETTERS"
+}

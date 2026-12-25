@@ -8,7 +8,7 @@
 | 2 | rush | 19 | — |
 | 3 | Michael Jackson | 18 | — |
 | 4 | ash | 18 | — |
-| 5 | Red Hot Chili Peppers | 17 | ✅ 8 |
+| 5 | Red Hot Chili Peppers | 17 | ✅ 10 |
 | 6 | John Mayer | 15 | ✅ 4 |
 | 7 | Bruno Mars | 12 | ✅ 2 |
 | 8 | Oasis | 11 | ✅ 11 |

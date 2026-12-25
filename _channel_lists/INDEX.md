@@ -6,24 +6,24 @@
 |---|---|---|---|---|---|
 | 1 | Fender | 3263 | 2 | 3 | [Fender.md](Fender.md) |
 | 2 | DadRock TABS | 3203 | 3183 | 76 | [DadRock-TABS.md](DadRock-TABS.md) |
-| 3 | Marty Music | 2823 | 0 | 219 | [Marty-Music.md](Marty-Music.md) |
-| 4 | CWZ Guitar | 2276 | 2096 | 97 | [CWZ-Guitar.md](CWZ-Guitar.md) |
+| 3 | Marty Music | 2823 | 0 | 222 | [Marty-Music.md](Marty-Music.md) |
+| 4 | CWZ Guitar | 2276 | 2096 | 99 | [CWZ-Guitar.md](CWZ-Guitar.md) |
 | 5 | christianvib | 1891 | 184 | 121 | [christianvib.md](christianvib.md) |
 | 6 | SAW | 1820 | 1469 | 223 | [SAW.md](SAW.md) |
 | 7 | Schmuck's Punk Tabs | 1540 | 1489 | 9 | [Schmuck-s-Punk-Tabs.md](Schmuck-s-Punk-Tabs.md) |
 | 8 | SugarpillProductions | 1524 | 5 | 30 | [SugarpillProductions.md](SugarpillProductions.md) |
-| 9 | CoverSolutions | 1459 | 1431 | 90 | [CoverSolutions.md](CoverSolutions.md) |
+| 9 | CoverSolutions | 1459 | 1431 | 99 | [CoverSolutions.md](CoverSolutions.md) |
 | 10 | Nik Nocturnal | 1422 | 94 | 10 | [Nik-Nocturnal.md](Nik-Nocturnal.md) |
 | 11 | Mike Atsushi | 1259 | 1145 | 58 | [Mike-Atsushi.md](Mike-Atsushi.md) |
 | 12 | Easy Guitar Tabs Tutorial  | 1126 | 1120 | 39 | [Easy-Guitar-Tabs-Tutorial.md](Easy-Guitar-Tabs-Tutorial.md) |
-| 13 | Let's Play All | 1101 | 9 | 74 | [Let-s-Play-All.md](Let-s-Play-All.md) |
+| 13 | Let's Play All | 1101 | 9 | 76 | [Let-s-Play-All.md](Let-s-Play-All.md) |
 | 14 | JustinGuitar | 1099 | 7 | 11 | [JustinGuitar.md](JustinGuitar.md) |
 | 15 | Fiddling with my Whistle | 1098 | 1047 | 72 | [Fiddling-with-my-Whistle.md](Fiddling-with-my-Whistle.md) |
 | 16 | GuitarZero2Hero | 990 | 315 | 392 | [GuitarZero2Hero.md](GuitarZero2Hero.md) |
 | 17 | Rock Factory | 913 | 252 | 87 | [Rock-Factory.md](Rock-Factory.md) |
-| 18 | Dotti Brothers | 875 | 680 | 145 | [Dotti-Brothers.md](Dotti-Brothers.md) |
-| 19 | Nikola Gugoski | 824 | 514 | 36 | [Nikola-Gugoski.md](Nikola-Gugoski.md) |
-| 20 | guitar cover with tabs & chords | 693 | 682 | 69 | [guitar-cover-with-tabs-chords.md](guitar-cover-with-tabs-chords.md) |
+| 18 | Dotti Brothers | 875 | 680 | 146 | [Dotti-Brothers.md](Dotti-Brothers.md) |
+| 19 | Nikola Gugoski | 824 | 514 | 42 | [Nikola-Gugoski.md](Nikola-Gugoski.md) |
+| 20 | guitar cover with tabs & chords | 693 | 682 | 71 | [guitar-cover-with-tabs-chords.md](guitar-cover-with-tabs-chords.md) |
 | 21 | Thomas Friedt Music | 689 | 645 | 36 | [Thomas-Friedt-Music.md](Thomas-Friedt-Music.md) |
 | 22 | GuitarZero2Hero Express | 661 | 611 | 395 | [GuitarZero2Hero-Express.md](GuitarZero2Hero-Express.md) |
 | 23 | Anyone Can Play Guitar | 589 | 0 | 4 | [Anyone-Can-Play-Guitar.md](Anyone-Can-Play-Guitar.md) |
@@ -64,7 +64,7 @@
 | 58 | Juliana Wilson | 228 | 2 | 9 | [Juliana-Wilson.md](Juliana-Wilson.md) |
 | 59 | Rockin Tabs | 227 | 161 | 25 | [Rockin-Tabs.md](Rockin-Tabs.md) |
 | 60 | Corey Heuvel | 227 | 0 | 18 | [Corey-Heuvel.md](Corey-Heuvel.md) |
-| 61 | Lex Guitar Tabs | 198 | 198 | 32 | [Lex-Guitar-Tabs.md](Lex-Guitar-Tabs.md) |
+| 61 | Lex Guitar Tabs | 198 | 198 | 33 | [Lex-Guitar-Tabs.md](Lex-Guitar-Tabs.md) |
 | 62 | De Gaspari Guitar | 191 | 122 | 45 | [De-Gaspari-Guitar.md](De-Gaspari-Guitar.md) |
 | 63 | Marcus Andersen | 172 | 148 | 3 | [Marcus-Andersen.md](Marcus-Andersen.md) |
 | 64 | Ernesto Schnack | 169 | 0 | 4 | [Ernesto-Schnack.md](Ernesto-Schnack.md) |
@@ -73,7 +73,7 @@
 | 67 | Play Along Guitar | 149 | 128 | 24 | [Play-Along-Guitar.md](Play-Along-Guitar.md) |
 | 68 | Guitropolis | 149 | 75 | 24 | [Guitropolis.md](Guitropolis.md) |
 | 69 | Will Ripley Guitar | 131 | 13 | 3 | [Will-Ripley-Guitar.md](Will-Ripley-Guitar.md) |
-| 70 | Dave Shannon Guitar Academy | 122 | 67 | 8 | [Dave-Shannon-Guitar-Academy.md](Dave-Shannon-Guitar-Academy.md) |
+| 70 | Dave Shannon Guitar Academy | 122 | 67 | 9 | [Dave-Shannon-Guitar-Academy.md](Dave-Shannon-Guitar-Academy.md) |
 | 71 | The Mad Professor of Rock | 122 | 46 | 11 | [The-Mad-Professor-of-Rock.md](The-Mad-Professor-of-Rock.md) |
 | 72 | İBRAHİM BİRDAL | 117 | 88 | 0 | [BRAH-M-B-RDAL.md](BRAH-M-B-RDAL.md) |
 | 73 | Dino Šipić | 112 | 87 | 0 | [Dino-ipi.md](Dino-ipi.md) |

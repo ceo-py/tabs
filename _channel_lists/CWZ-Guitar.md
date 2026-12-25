@@ -667,7 +667,7 @@
 | 659 | [The Cure Boys Don't Cry Guitar Lesson / Guitar Tabs / Guitar Tutorial / Guitar Chords / Guitar Cover](https://www.youtube.com/watch?v=PMhA0K078r0) | TAB COVER | — |
 | 660 | [Deftones Like Linus Guitar Lesson / Guitar Tabs / Guitar Tutorial / Guitar Chords / Guitar Cover](https://www.youtube.com/watch?v=wADIngINy9Q) | TAB METAL COVER | — |
 | 661 | [alt-J (∆) Left Hand Free Guitar Lesson / Guitar Tabs / Guitar Chords / alt j Cover Outer Banks Theme](https://www.youtube.com/watch?v=g4e3kuKnjX4) | TAB COVER | — |
-| 662 | [RHCP Sick Love Guitar Tabs / Guitar Lesson / Tutorial / Guitar Chords / Cover Red Hot Chili Peppers](https://www.youtube.com/watch?v=tf-_BgZKk-g) | TAB ALT COVER | — |
+| 662 | [RHCP Sick Love Guitar Tabs / Guitar Lesson / Tutorial / Guitar Chords / Cover Red Hot Chili Peppers](https://www.youtube.com/watch?v=tf-_BgZKk-g) | TAB ALT COVER | ✅ Red Hot Chili Peppers — Sick Love |
 | 663 | [Team Sleep Blvd Nights Guitar Lesson / Guitar Tabs / Guitar Tutorial / Guitar Chords / Guitar Cover](https://www.youtube.com/watch?v=i4vefCxbypE) | TAB COVER | — |
 | 664 | [B52s Rock Lobster Guitar Lesson / Guitar Tabs / Tutorial / Guitar Chords / Cover aka Iraq Lobster](https://www.youtube.com/watch?v=uEfid3fWULs) | TAB COVER | — |
 | 665 | [Limp Bizkit Sour Guitar Lesson / Guitar Tabs / Guitar Tutorial / Guitar Chords / Guitar Cover](https://www.youtube.com/watch?v=2TJoEREQI1w) | TAB METAL COVER | — |
@@ -1899,7 +1899,7 @@
 | 1891 | [Cat Scratch Fever Tab & Guitar Chords with Guitar Lesson + Solo by Ted Nugent](https://www.youtube.com/watch?v=8_ZnKcvbJU0) | TAB COVER | — |
 | 1892 | [Everclear Santa Monica Guitar Lesson with Chords and TAB Tutorial](https://www.youtube.com/watch?v=78psTk9dvAw) | TAB COVER | — |
 | 1893 | [Offspring Self Esteem Guitar Lesson with Chords and TAB Tutorial](https://www.youtube.com/watch?v=xfIN1TTekb0) | TAB PUNK COVER | — |
-| 1894 | [RHCP Scar Tissue Guitar Lesson Tab & Chords by Red Hot Chili Peppers](https://www.youtube.com/watch?v=uDDol-xKIPQ) | TAB ALT COVER | — |
+| 1894 | [RHCP Scar Tissue Guitar Lesson Tab & Chords by Red Hot Chili Peppers](https://www.youtube.com/watch?v=uDDol-xKIPQ) | TAB ALT COVER | ✅ Red Hot Chili Peppers — Scar Tissue |
 | 1895 | [Queen We Will Rock You Guitar Lesson with Chords and Tab](https://www.youtube.com/watch?v=9XKbLwxvCsE) | TAB CLASSIC COVER | — |
 | 1896 | [Beck Where It's At Guitar Lesson Chords & Tab Tutorial](https://www.youtube.com/watch?v=rCHbWkzjdgY) | TAB ALT COVER | — |
 | 1897 | [Los Lobos La Bamba Guitar Lesson with Chords and TAB Tutorial also Ritchie Valens](https://www.youtube.com/watch?v=SoaPdLMW0-U) | TAB COVER | — |

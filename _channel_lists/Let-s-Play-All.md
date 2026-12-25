@@ -421,7 +421,7 @@
 | 413 | [How to Play "Pretty Penny" by Stone Temple Pilots \| Acoustic Guitar Lesson](https://www.youtube.com/watch?v=bjBDoUGnBnU) | GRUNGE ALT COVER | — |
 | 414 | [80s Movie and TV Theme Tunes! \| BOSS Synthesizer SY-200 Demo](https://www.youtube.com/watch?v=nRLSj2KoOxE) |  | — |
 | 415 | [How to Play "The Needle And The Damage Done" by Neil Young \| Acoustic Guitar Lesson](https://www.youtube.com/watch?v=DV7tLKkXg1Q) | COVER | — |
-| 416 | [How to Play "Scar Tissue" Slane Castle Version by Red Hot Chili Peppers \| Guitar Lesson](https://www.youtube.com/watch?v=KEm2myEGCaA) | ALT COVER | — |
+| 416 | [How to Play "Scar Tissue" Slane Castle Version by Red Hot Chili Peppers \| Guitar Lesson](https://www.youtube.com/watch?v=KEm2myEGCaA) | ALT COVER | ✅ Red Hot Chili Peppers — Scar Tissue |
 | 417 | [John Frusciante Slane Castle / Stadium Arcadium Tones! \| JFX Empyrean Pedal Demo](https://www.youtube.com/watch?v=h_L3KK-iFV4) |  | — |
 | 418 | [How to Play "Loud Love" by Soundgarden \| Guitar Lesson](https://www.youtube.com/watch?v=zLkwEP60JLE) | GRUNGE ALT COVER | — |
 | 419 | [How to Play "Rescued" by Foo Fighters \| Guitar Lesson](https://www.youtube.com/watch?v=MTVCpUxP_uI) | ALT COVER | — |
@@ -438,7 +438,7 @@
 | 430 | [Flanger and Reverb Riffs! \| Catalinbread STS-88 Pedal Demo](https://www.youtube.com/watch?v=ZMgCsZmBUb4) |  | — |
 | 431 | [10 Stone Gossard Riffs \| J Rockett Audio Archer Select](https://www.youtube.com/watch?v=UIZ1qtWdP5k) |  | — |
 | 432 | [Nirvana - Endless, Nameless \| Guitar Lesson](https://www.youtube.com/watch?v=4gDxZ1Bieno) | GRUNGE ALT COVER | — |
-| 433 | [How to Play "The Heavy Wing" by Red Hot Chili Peppers \| Guitar Lesson](https://www.youtube.com/watch?v=5V3MZ6-kVCQ) | ALT COVER | — |
+| 433 | [How to Play "The Heavy Wing" by Red Hot Chili Peppers \| Guitar Lesson](https://www.youtube.com/watch?v=5V3MZ6-kVCQ) | ALT COVER | ✅ Red Hot Chili Peppers — The Heavy Wing |
 | 434 | [How to Play "I Choose Me" by 3rd Secret \| Guitar Lesson](https://www.youtube.com/watch?v=fv5PO4KJrrM) | COVER | — |
 | 435 | [5 Big Muff and 5 Rat Riffs \| Crazy Tube Circuits Motherload Pedal Demo](https://www.youtube.com/watch?v=GBrZ-3hVJ58) |  | — |
 | 436 | [How to Play "Paranoid Android" by Radiohead \| Thom Yorke Acoustic Guitar Lesson](https://www.youtube.com/watch?v=tPv9us3wnTQ) | ALT COVER | — |

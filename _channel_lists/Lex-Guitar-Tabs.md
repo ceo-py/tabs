@@ -149,7 +149,7 @@
 | 141 | [Bigmouth Strikes Again - The Smiths \| Tabs \| Guitar Lesson \| Cover \| Tutorial \| All Guitar Parts](https://www.youtube.com/watch?v=l7YEt45_kO4) | TAB ALT COVER | — |
 | 142 | [Since I Don't Have You - Guns N' Roses \| Tabs \| Guitar Lesson \| Cover \| Tutorial \| Solo](https://www.youtube.com/watch?v=2DzTOAy5AtI) | TAB COVER | ✅ Guns N' Roses — Since I Don't Have You |
 | 143 | [Ramble On - Led Zeppelin \| Tabs \| Guitar Lesson \| Cover \| Tutorial \| Solo \| All Guitar Parts](https://www.youtube.com/watch?v=Q3GC6diJXZA) | TAB METAL COVER | — |
-| 144 | [Wet Sand - Red Hot Chili Peppers \| Tabs \| Guitar Lesson \| Cover \| Tutorial \| Solo \| All Guitar Parts](https://www.youtube.com/watch?v=Ds5XQO7tnR0) | TAB ALT COVER | — |
+| 144 | [Wet Sand - Red Hot Chili Peppers \| Tabs \| Guitar Lesson \| Cover \| Tutorial \| Solo \| All Guitar Parts](https://www.youtube.com/watch?v=Ds5XQO7tnR0) | TAB ALT COVER | ✅ Red Hot Chili Peppers — Wet Sand |
 | 145 | [A Tout Le Monde - Megadeth \| Tabs \| Guitar Lesson \| Cover \| Tutorial \| Solo \| All Guitar Parts](https://www.youtube.com/watch?v=oIBm4II-Vio) | TAB METAL COVER | — |
 | 146 | [Unholy Confessions - Avenged Sevenfold \| Tabs \| Guitar Lesson \| Cover \| Tutorial \| All Guitar Parts](https://www.youtube.com/watch?v=R_g9nUgnhoE) | TAB METAL COVER | — |
 | 147 | [Year Zero - Ghost \| Tabs \| Guitar Lesson \| Cover \| Tutorial \| Solo \| All Guitar Parts](https://www.youtube.com/watch?v=vUuk8wTLOw0) | TAB METAL COVER | — |

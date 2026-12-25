@@ -494,7 +494,7 @@
 | 486 | [【IRON MAIDEN】[ Iron Maiden ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=H5L0BQDJfQE) | TAB METAL COVER | — |
 | 487 | [【IRON MAIDEN】[ Wasting Love ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=_o7MpFIH0Aw) | TAB METAL COVER | — |
 | 488 | [PATREONS EXCLUSIVE -- Sweep Picking - Class 02 \| EXERCISES \| TIPS](https://www.youtube.com/watch?v=0LgGGOq5BX4) |  | — |
-| 489 | [【RED HOT CHILI PEPPERS】[ Scar Tissue ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=BvknVt-NKcQ) | TAB ALT COVER | — |
+| 489 | [【RED HOT CHILI PEPPERS】[ Scar Tissue ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=BvknVt-NKcQ) | TAB ALT COVER | ✅ Red Hot Chili Peppers — Scar Tissue |
 | 490 | [PATREONS EXCLUSIVE -- Sweep Picking - Class 01 \| EXERCISES \| TIPS](https://www.youtube.com/watch?v=Dj2AtzI4Lm4) |  | — |
 | 491 | [【DREAM THEATER】[ Overture 1928 ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=H0CIstOsBI0) | TAB METAL COVER | — |
 | 492 | [【SYSTEM OF A DOWN】[ Genocidal Humanoidz ] cover by Masuka \| LESSON \| GUITAR TAB](https://www.youtube.com/watch?v=AQOSBR_2318) | TAB METAL COVER | — |

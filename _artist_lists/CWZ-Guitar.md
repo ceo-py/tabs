@@ -35,7 +35,7 @@
 | 29 | Sum | 7 | — |
 | 30 | Misfits | 7 | — |
 | 31 | Kiss | 7 | — |
-| 32 | Red Hot Chili Peppers | 7 | ✅ 2 |
+| 32 | Red Hot Chili Peppers | 7 | ✅ 4 |
 | 33 | Pantera | 7 | — |
 | 34 | yes | 6 | — |
 | 35 | Free | 6 | — |

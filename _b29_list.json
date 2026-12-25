@@ -224,6 +224,186 @@
   "videos": 204
  },
  {
+  "artist": "Red Hot Chili Peppers",
+  "left": 163,
+  "songs": [
+   "'s Lover",
+   "'s Only Natural",
+   "'s only 18 w/",
+   "21st Century + live w/ Along",
+   "Aeroplane",
+   "Aeroplane w/",
+   "Afterlife",
+   "Apache Rose Peacock w/",
+   "Aquatic Mouth Dance",
+   "Around The World",
+   "Around the world w/",
+   "Behind The Sun",
+   "Bella",
+   "Bicycle w/",
+   "Blood sugar sex magik w/",
+   "Brandy",
+   "Breaking The Girl - E Standard Tuning",
+   "Breaking the girl w/",
+   "Californication Live Chorzow slow Along",
+   "Californication Live at Fuji Rock",
+   "Californication Live at Green Fest",
+   "Californication Live at Slane Castle slow + Along",
+   "Californication W/",
+   "Californication intro Live at Slane Castle slow + along",
+   "Californication intro live at Rock am Ring",
+   "Can't stop live solos slow Along",
+   "Carry Home",
+   "Castles made sand w/",
+   "Charlie w/",
+   "Could Die",
+   "Could Have Lied",
+   "Dani California",
+   "Dani California Live at Alcatraz",
+   "Dani California Only",
+   "Dani california slow +",
+   "Dark Necessities",
+   "Dark Necessities w/",
+   "Desecration Smile",
+   "Detroit w/",
+   "Did let know w/",
+   "Don't Forget Live at La Cigale slow + Along",
+   "Don't forget intro Live at La Cigale slow + Along",
+   "Don't forget outro Live at Reading Festival slow + Along",
+   "Don't forget w/",
+   "Don’t Forget Live",
+   "Dosed",
+   "Easily w/",
+   "Eddie * *",
+   "Eddie Ending",
+   "Encore w/",
+   "Especially Michigan w/",
+   "Fake As Fu@k",
+   "Feasting the flowers w/",
+   "Fortune Faded w/ Along",
+   "Friends",
+   "Funky Monks",
+   "Funky monks w/",
+   "Get top + live w/",
+   "Give Away",
+   "Good time boys w/",
+   "Goodbye Angels",
+   "Goodbye Angels w/",
+   "Hard concentrate",
+   "Havana Affair",
+   "Here Ever After",
+   "Hey w/",
+   "Higher ground",
+   "Hump de bump w/",
+   "If Have Ask",
+   "If have ask w/",
+   "Intro Live at Hyde Park slow Along",
+   "Intro Live at La Cigale",
+   "Intro Live at Slane Castle slow + Along",
+   "Knock Down",
+   "Knock down w/",
+   "Leverage Space",
+   "Look Around",
+   "Meet at the corner w/",
+   "Mellowship Slinky B Major w/",
+   "Midnight w/ Along",
+   "Million miles water w/",
+   "Minor Thing",
+   "Minor thing w/",
+   "Nerve Flip",
+   "New 2022 Teaser #2",
+   "Parallel Universe",
+   "Parallel Universe + live w/",
+   "Peace & Love",
+   "Pink as Floyd",
+   "Police Station",
+   "Poster Child",
+   "Power Equality w/",
+   "Pretty Little Ditty w/",
+   "Purple Stain w/",
+   "Quixoticelixer w/",
+   "RHCP Scar Tissue",
+   "Reach Out",
+   "Readymade Live Chorzow",
+   "Readymade w/",
+   "Right time w/ Along",
+   "Rivers Avalon",
+   "Road Trippin' w/ Along",
+   "Rolling Sly Stone",
+   "Roulette",
+   "Save the population w/",
+   "Savior",
+   "Scar Tissue",
+   "Scar Tissue solos Live at Alcatraz",
+   "Scar Tissue solos Live at Slane Castle slow + Along",
+   "Show soul",
+   "Sick Love",
+   "Sick love w/",
+   "Sikamikanico w/",
+   "Sir Psycho Sexy outro w/",
+   "Sir psycho sexy w/",
+   "Slow Cheetah",
+   "Slow Cheetah intro w/ - Hybrid picking exercise",
+   "So much w/",
+   "Soul squeeze + live",
+   "Stadium Arcadium w/",
+   "Strip mind w/",
+   "Subway Venus w/",
+   "Suck Kiss",
+   "Suck kiss w/",
+   "Tell Baby",
+   "Tell baby w/",
+   "The Drummer",
+   "The Greeting",
+   "The Heavy Wing",
+   "The Longest Wave w/",
+   "The Power Equality",
+   "The Righteous The Wicked w/",
+   "The Shape 'm Takin'",
+   "The Ways",
+   "The Zephyr w/",
+   "This Velvet Glove",
+   "This Velvet Glove w/",
+   "This the place",
+   "Throw Away Television outro Live at Slane Castle Along",
+   "Tippa Tongue",
+   "Torture w/",
+   "Turn again* w/",
+   "Universally Speaking",
+   "Universally Speaking w/ along",
+   "Venice Queen",
+   "Venice queen w/",
+   "Veronica",
+   "Wet Sand",
+   "Wet Sand Intro",
+   "Wet Sand Live at Fuji Rock",
+   "Wet Sand Live at Fuji Rock Festival",
+   "Wet Sand slow +",
+   "Wet Sand w/",
+   "Whatchu Thinkin'",
+   "White Braids & Pillow Chair",
+   "could die w/",
+   "could have lied w/",
+   "looks w/",
+   "lovely man w/",
+   "【 】 Around The World Dotti Brothers",
+   "【 】 Dani California Dotti Brothers",
+   "【 】 Scar Tissue Masuka",
+   "【 】 The Way Dotti Brothers"
+  ],
+  "channels": [
+   "CWZ Guitar",
+   "Dave Shannon Guitar Academy",
+   "Dotti Brothers",
+   "Kevin Balke",
+   "Lex Guitar Tabs",
+   "Nikola Gugoski",
+   "WobbleKnobGuitarTabs",
+   "guitar cover with tabs & chords"
+  ],
+  "videos": 163
+ },
+ {
   "artist": "The Beatles",
   "left": 147,
   "songs": [
@@ -398,7 +578,7 @@
   "videos": 147
  },
  {
-  "artist": "Metallica",
+  "artist": "METALLICA",
   "left": 138,
   "songs": [
    "\"Fuel\" JH Rhythm - Metal w/",
@@ -703,131 +883,6 @@
   "videos": 124
  },
  {
-  "artist": "RHCP",
-  "left": 113,
-  "songs": [
-   "'s only 18 w/",
-   "21st Century + live w/ Along",
-   "Aeroplane w/",
-   "Apache Rose Peacock w/",
-   "Around the world w/",
-   "Bicycle w/",
-   "Blood sugar sex magik w/",
-   "Brandy",
-   "Breaking the girl w/",
-   "Californication",
-   "Californication Live Chorzow slow Along",
-   "Californication Live at Fuji Rock",
-   "Californication Live at Green Fest",
-   "Californication Live at Slane Castle slow + Along",
-   "Californication W/",
-   "Californication intro Live at Slane Castle slow + along",
-   "Californication intro live at Rock am Ring",
-   "Can't Stop",
-   "Can't stop live solos slow Along",
-   "Castles made sand w/",
-   "Charlie w/",
-   "Dani California",
-   "Dani California Live at Alcatraz",
-   "Dani California Only",
-   "Dani california slow +",
-   "Dark Necessities w/",
-   "Desecration Smile",
-   "Detroit w/",
-   "Did let know w/",
-   "Don't Forget Live at La Cigale slow + Along",
-   "Don't forget intro Live at La Cigale slow + Along",
-   "Don't forget outro Live at Reading Festival slow + Along",
-   "Don't forget w/",
-   "Don’t Forget Live",
-   "Dosed",
-   "Easily w/",
-   "Encore w/",
-   "Especially Michigan w/",
-   "Feasting the flowers w/",
-   "Fortune Faded w/ Along",
-   "Funky monks w/",
-   "Get top + live w/",
-   "Give Away",
-   "Good time boys w/",
-   "Goodbye Angels w/",
-   "Hard concentrate",
-   "Havana Affair",
-   "Hey w/",
-   "Higher ground",
-   "Hump de bump w/",
-   "If have ask w/",
-   "Intro Live at Hyde Park slow Along",
-   "Intro Live at La Cigale",
-   "Intro Live at Slane Castle slow + Along",
-   "Knock down w/",
-   "Meet at the corner w/",
-   "Mellowship Slinky B Major w/",
-   "Midnight w/ Along",
-   "Million miles water w/",
-   "Minor thing w/",
-   "Otherside",
-   "Parallel Universe",
-   "Parallel Universe + live w/",
-   "Pink as Floyd",
-   "Power Equality w/",
-   "Pretty Little Ditty w/",
-   "Purple Stain w/",
-   "Quixoticelixer w/",
-   "Readymade Live Chorzow",
-   "Readymade w/",
-   "Right time w/ Along",
-   "Rivers Avalon",
-   "Road Trippin' w/ Along",
-   "Rolling Sly Stone",
-   "Save the population w/",
-   "Scar Tissue",
-   "Scar Tissue solos Live at Alcatraz",
-   "Scar Tissue solos Live at Slane Castle slow + Along",
-   "Show soul",
-   "Sick love w/",
-   "Sikamikanico w/",
-   "Sir Psycho Sexy outro w/",
-   "Sir psycho sexy w/",
-   "Slow Cheetah",
-   "Slow Cheetah intro w/ - Hybrid picking exercise",
-   "Snow hey oh",
-   "So much w/",
-   "Soul squeeze + live",
-   "Stadium Arcadium w/",
-   "Strip mind w/",
-   "Subway Venus w/",
-   "Suck kiss w/",
-   "Tell baby w/",
-   "The Greeting",
-   "The Longest Wave w/",
-   "The Righteous The Wicked w/",
-   "The Zephyr w/",
-   "This Velvet Glove w/",
-   "This the place",
-   "Throw Away Television outro Live at Slane Castle Along",
-   "Torture w/",
-   "Turn again* w/",
-   "Under the bridge",
-   "Universally Speaking w/ along",
-   "Venice queen w/",
-   "Wet Sand Live at Fuji Rock",
-   "Wet Sand Live at Fuji Rock Festival",
-   "Wet Sand slow +",
-   "Wet Sand w/",
-   "could die w/",
-   "could have lied w/",
-   "looks w/",
-   "lovely man w/"
-  ],
-  "channels": [
-   "Nikola Gugoski",
-   "WobbleKnobGuitarTabs",
-   "guitar cover with tabs & chords"
-  ],
-  "videos": 113
- },
- {
   "artist": "System of a Down",
   "left": 106,
   "songs": [
@@ -1081,7 +1136,7 @@
   "videos": 105
  },
  {
-  "artist": "Slipknot",
+  "artist": "SLIPKNOT",
   "left": 90,
   "songs": [
    "Before Forget",
@@ -1716,83 +1771,6 @@
   "videos": 64
  },
  {
-  "artist": "Red Hot Chili Peppers",
-  "left": 61,
-  "songs": [
-   "'s Lover",
-   "'s Only Natural",
-   "Aeroplane",
-   "Afterlife",
-   "Aquatic Mouth Dance",
-   "Around The World",
-   "Behind The Sun",
-   "Bella",
-   "Breaking The Girl - E Standard Tuning",
-   "Carry Home",
-   "Could Die",
-   "Could Have Lied",
-   "Dani California",
-   "Dark Necessities",
-   "Dosed",
-   "Eddie * *",
-   "Eddie Ending",
-   "Fake As Fu@k",
-   "Friends",
-   "Funky Monks",
-   "Give Away",
-   "Goodbye Angels",
-   "Here Ever After",
-   "Higher Ground",
-   "If Have Ask",
-   "Knock Down",
-   "Leverage Space",
-   "Look Around",
-   "Minor Thing",
-   "Nerve Flip",
-   "New 2022 Teaser #2",
-   "Parallel Universe",
-   "Peace & Love",
-   "Police Station",
-   "Poster Child",
-   "RHCP Scar Tissue",
-   "Reach Out",
-   "Roulette",
-   "Savior",
-   "Scar Tissue",
-   "Sick Love",
-   "Suck Kiss",
-   "Tell Baby",
-   "The Drummer",
-   "The Heavy Wing",
-   "The Power Equality",
-   "The Shape 'm Takin'",
-   "The Ways",
-   "This Velvet Glove",
-   "Tippa Tongue",
-   "Universally Speaking",
-   "Venice Queen",
-   "Veronica",
-   "Wet Sand",
-   "Wet Sand Intro",
-   "Whatchu Thinkin'",
-   "White Braids & Pillow Chair",
-   "【 】 Around The World Dotti Brothers",
-   "【 】 Dani California Dotti Brothers",
-   "【 】 Scar Tissue Masuka",
-   "【 】 The Way Dotti Brothers"
-  ],
-  "channels": [
-   "CWZ Guitar",
-   "Dave Shannon Guitar Academy",
-   "Dotti Brothers",
-   "Kevin Balke",
-   "Lex Guitar Tabs",
-   "Nikola Gugoski",
-   "guitar cover with tabs & chords"
-  ],
-  "videos": 61
- },
- {
   "artist": "Black Sabbath",
   "left": 59,
   "songs": [
@@ -2275,6 +2253,63 @@
   "videos": 45
  },
  {
+  "artist": "Korn",
+  "left": 42,
+  "songs": [
+   "'s !",
+   "Adidas 6 String aka .d. .d. .s",
+   "Adidas Standard Tuning Method 6 String / / /",
+   "Ball Tongue",
+   "Blind",
+   "Blind 6-String",
+   "Blind 7 String / / / /",
+   "Cameo Word Up & also covered",
+   "Can hear",
+   "Clown",
+   "Clown / / / 6 String",
+   "Clown Standard Tuning Method 6 string / / /",
+   "Coming Undone",
+   "Coming Undone / / / 6 String",
+   "Coming Undone Drop D Tuning Method / / / 6 String",
+   "D. .D. .S",
+   "Did time",
+   "Divine",
+   "Falling Away From",
+   "Falling Away From 7 String / / / /",
+   "Falling Away From Drop D Tuning Method 6 String / / /",
+   "Forgotten - Korn - ONE-TAKE REMAKE",
+   "Freak Leash",
+   "Freak Leash / / / 6 String",
+   "Freak Leash 7 String / / / /",
+   "Freak Leash Standard Tuning Method / / 6 String",
+   "Got The Life Standard Tuning Method 6 String / /",
+   "Here Stay",
+   "Here Stay 6 string",
+   "Kidnap The Sandy Claws /",
+   "Let's get this party started",
+   "Make Bad",
+   "Narcissistic Cannibal",
+   "Need",
+   "Right Now 6 String",
+   "Right Now 6 String Standard Tuning / / /",
+   "Seed 6 String Standard Tuning / / / /",
+   "Shoots Ladders",
+   "Shoots Ladders / / / 6 String",
+   "Shoots Ladders Standard Tuning Method 6 String / /",
+   "Twist",
+   "Y' Want Single"
+  ],
+  "channels": [
+   "CWZ Guitar",
+   "East Village Guitar Method",
+   "Marcus Andersen",
+   "Rockin Tabs",
+   "Shadow Mantra Steve",
+   "Steven Perrone"
+  ],
+  "videos": 42
+ },
+ {
   "artist": "Alice In Chains",
   "left": 41,
   "songs": [
@@ -2333,61 +2368,6 @@
    "Mr. Tabs (real)",
    "Nikola Gugoski",
    "Play Along Guitar",
-   "Steven Perrone"
-  ],
-  "videos": 41
- },
- {
-  "artist": "Korn",
-  "left": 41,
-  "songs": [
-   "'s !",
-   "Adidas 6 String aka .d. .d. .s",
-   "Adidas Standard Tuning Method 6 String / / /",
-   "Ball Tongue",
-   "Blind",
-   "Blind 6-String",
-   "Blind 7 String / / / /",
-   "Cameo Word Up & also covered",
-   "Can hear",
-   "Clown",
-   "Clown / / / 6 String",
-   "Clown Standard Tuning Method 6 string / / /",
-   "Coming Undone",
-   "Coming Undone / / / 6 String",
-   "Coming Undone Drop D Tuning Method / / / 6 String",
-   "D. .D. .S",
-   "Did time",
-   "Divine",
-   "Falling Away From",
-   "Falling Away From 7 String / / / /",
-   "Falling Away From Drop D Tuning Method 6 String / / /",
-   "Freak Leash",
-   "Freak Leash / / / 6 String",
-   "Freak Leash 7 String / / / /",
-   "Freak Leash Standard Tuning Method / / 6 String",
-   "Got The Life Standard Tuning Method 6 String / /",
-   "Here Stay",
-   "Here Stay 6 string",
-   "Kidnap The Sandy Claws /",
-   "Let's get this party started",
-   "Make Bad",
-   "Narcissistic Cannibal",
-   "Need",
-   "Right Now 6 String",
-   "Right Now 6 String Standard Tuning / / /",
-   "Seed 6 String Standard Tuning / / / /",
-   "Shoots Ladders",
-   "Shoots Ladders / / / 6 String",
-   "Shoots Ladders Standard Tuning Method 6 String / /",
-   "Twist",
-   "Y' Want Single"
-  ],
-  "channels": [
-   "CWZ Guitar",
-   "East Village Guitar Method",
-   "Rockin Tabs",
-   "Shadow Mantra Steve",
    "Steven Perrone"
   ],
   "videos": 41
@@ -2517,6 +2497,65 @@
   "videos": 40
  },
  {
+  "artist": "KISS",
+  "left": 40,
+  "songs": [
+   "Detroit Rock City",
+   "God Thunder",
+   "Let Go Rock 'N Roll",
+   "Lick Up",
+   "Love Gun",
+   "Love Loud",
+   "Prince",
+   "SOLOS w/",
+   "Shock / / / /",
+   "Sixpence None The Richer",
+   "Tears Falling & +",
+   "Was Made Lovin' - - Along",
+   "Was Made Loving",
+   "n tell",
+   "【 】 100.000 Years Masuka",
+   "【 】 Anything Baby Masuka",
+   "【 】 Black Diamond Masuka",
+   "【 】 C'Mon Love Masuka",
+   "【 】 Cold Gin Masuka",
+   "【 】 Detroit Rock City Dotti Brothers",
+   "【 】 Detroit Rock City Masuka",
+   "【 】 Deuce Masuka",
+   "【 】 Firehouse Masuka",
+   "【 】 Getaway Masuka",
+   "【 】 Hide Heart Masuka",
+   "【 】 Kissin' Time Masuka",
+   "【 】 Ladies Waiting Masuka",
+   "【 】 Let Know Masuka",
+   "【 】 Love Can Masuka",
+   "【 】 Love Gun Masuka",
+   "【 】 Love Theme From Kiss Masuka",
+   "【 】 Masuka",
+   "【 】 Nothing Lose Masuka",
+   "【 】 Rock Roll Nite Masuka",
+   "【 】 Room Service Masuka",
+   "【 】 Strutter Masuka",
+   "【 】 Two Timer Masuka",
+   "【 】 Was Made Lovin' Masuka",
+   "【 】 Watchin' Masuka",
+   "【 】 World Without Heroes Masuka"
+  ],
+  "channels": [
+   "CWZ Guitar",
+   "DadRock TABS",
+   "Dotti Brothers",
+   "Lex Guitar Tabs",
+   "Mike Atsushi",
+   "Mr. Tabs (real)",
+   "Play Along Guitar",
+   "Rock Factory",
+   "SAW",
+   "ike"
+  ],
+  "videos": 40
+ },
+ {
   "artist": "The Ramones",
   "left": 40,
   "songs": [
@@ -2574,62 +2613,6 @@
    "ike"
   ],
   "videos": 40
- },
- {
-  "artist": "KISS",
-  "left": 39,
-  "songs": [
-   "Detroit Rock City",
-   "God Thunder",
-   "Let Go Rock 'N Roll",
-   "Lick Up",
-   "Love Gun",
-   "Love Loud",
-   "Prince",
-   "SOLOS w/",
-   "Shock / / / /",
-   "Tears Falling & +",
-   "Was Made Lovin' - - Along",
-   "Was Made Loving",
-   "n tell",
-   "【 】 100.000 Years Masuka",
-   "【 】 Anything Baby Masuka",
-   "【 】 Black Diamond Masuka",
-   "【 】 C'Mon Love Masuka",
-   "【 】 Cold Gin Masuka",
-   "【 】 Detroit Rock City Dotti Brothers",
-   "【 】 Detroit Rock City Masuka",
-   "【 】 Deuce Masuka",
-   "【 】 Firehouse Masuka",
-   "【 】 Getaway Masuka",
-   "【 】 Hide Heart Masuka",
-   "【 】 Kissin' Time Masuka",
-   "【 】 Ladies Waiting Masuka",
-   "【 】 Let Know Masuka",
-   "【 】 Love Can Masuka",
-   "【 】 Love Gun Masuka",
-   "【 】 Love Theme From Kiss Masuka",
-   "【 】 Masuka",
-   "【 】 Nothing Lose Masuka",
-   "【 】 Rock Roll Nite Masuka",
-   "【 】 Room Service Masuka",
-   "【 】 Strutter Masuka",
-   "【 】 Two Timer Masuka",
-   "【 】 Was Made Lovin' Masuka",
-   "【 】 Watchin' Masuka",
-   "【 】 World Without Heroes Masuka"
-  ],
-  "channels": [
-   "CWZ Guitar",
-   "DadRock TABS",
-   "Dotti Brothers",
-   "Lex Guitar Tabs",
-   "Mike Atsushi",
-   "Mr. Tabs (real)",
-   "Play Along Guitar",
-   "Rock Factory"
-  ],
-  "videos": 39
  },
  {
   "artist": "Taylor Swift",
@@ -3146,6 +3129,54 @@
   "videos": 32
  },
  {
+  "artist": "AC/DC",
+  "left": 30,
+  "songs": [
+   "\"Hells Bells\" Rhythm - Rock w/",
+   "\"The Jack\" Rhythm - Rock/Blues w/",
+   "'s Long Way The Top",
+   "AC/DC Touch Too Much",
+   "Dirty Deeds Done Dirt Cheap",
+   "Do Do Money Honey",
+   "Hells Bells",
+   "Hells Bells W/",
+   "Highway Hell",
+   "Moneytalks",
+   "Night Prowler & plus",
+   "Rock N Roll Train",
+   "Shake Foundations",
+   "Shook Night Long",
+   "Shoot Thrill",
+   "Shot the Dark",
+   "T.N.T",
+   "Thunderstruck",
+   "Touch Too Much",
+   "Whole Lotta Rosie",
+   "【 】 Dirty Deeds Done Dirt Cheap Masuka",
+   "【 】 Girls Got Rhythm Masuka",
+   "【 】 Hells Bells Masuka",
+   "【 】 Highway Hell Dotti Brothers",
+   "【 】 Highway Hell Masuka",
+   "【 】 If Want Blood 've Got Masuka",
+   "【 】 Shook Night Long Masuka",
+   "【 】 Shot The Dark Masuka",
+   "【 】 T.N.T. Masuka",
+   "【 】 Thunderstruck Masuka"
+  ],
+  "channels": [
+   "CWZ Guitar",
+   "Dotti Brothers",
+   "Fred Guitar Tab  🎸",
+   "GuitarForce.Com",
+   "Kevin Balke",
+   "Lex Guitar Tabs",
+   "Mr. Tabs (real)",
+   "WobbleKnobGuitarTabs",
+   "guitar cover with tabs & chords"
+  ],
+  "videos": 30
+ },
+ {
   "artist": "Marilyn Manson",
   "left": 30,
   "songs": [
@@ -3274,51 +3305,6 @@
    "Schmuck's Punk Tabs"
   ],
   "videos": 29
- },
- {
-  "artist": "AC/DC",
-  "left": 28,
-  "songs": [
-   "\"Hells Bells\" Rhythm - Rock w/",
-   "\"The Jack\" Rhythm - Rock/Blues w/",
-   "'s Long Way The Top",
-   "Dirty Deeds Done Dirt Cheap",
-   "Do Do Money Honey",
-   "Hells Bells",
-   "Highway Hell",
-   "Moneytalks",
-   "Night Prowler & plus",
-   "Rock N Roll Train",
-   "Shake Foundations",
-   "Shook Night Long",
-   "Shoot Thrill",
-   "Shot the Dark",
-   "T.N.T",
-   "Thunderstruck",
-   "Touch Too Much",
-   "Whole Lotta Rosie",
-   "【 】 Dirty Deeds Done Dirt Cheap Masuka",
-   "【 】 Girls Got Rhythm Masuka",
-   "【 】 Hells Bells Masuka",
-   "【 】 Highway Hell Dotti Brothers",
-   "【 】 Highway Hell Masuka",
-   "【 】 If Want Blood 've Got Masuka",
-   "【 】 Shook Night Long Masuka",
-   "【 】 Shot The Dark Masuka",
-   "【 】 T.N.T. Masuka",
-   "【 】 Thunderstruck Masuka"
-  ],
-  "channels": [
-   "CWZ Guitar",
-   "Dotti Brothers",
-   "Fred Guitar Tab  🎸",
-   "GuitarForce.Com",
-   "Kevin Balke",
-   "Lex Guitar Tabs",
-   "Mr. Tabs (real)",
-   "guitar cover with tabs & chords"
-  ],
-  "videos": 28
  },
  {
   "artist": "Green Day",
@@ -3541,6 +3527,52 @@
   "videos": 27
  },
  {
+  "artist": "Ozzy Osbourne",
+  "left": 27,
+  "songs": [
+   "\"One Up The B Side\" Rhythm - Rock w/",
+   "Bark at the Moon",
+   "Crazy Train",
+   "Crazy Train Intro - Metal w/",
+   "Crazy Train Scrolling",
+   "Dee Randy Rhoads",
+   "Diary Madman INTRO - Metal w/",
+   "Don't Know",
+   "Don't Know - Metal Rhythm w/",
+   "Don't Know - Metal w/",
+   "Hellraiser",
+   "Killer Giants",
+   "Lightning Strikes",
+   "Mama 'm Coming Home",
+   "Miracle Man",
+   "More Tears - Zakk Wylde",
+   "Mr. Crowley",
+   "Ordinary Man feat. Elton John / Visual",
+   "Osbourne Crazy Train",
+   "Over the Mountain",
+   "Road Nowhere",
+   "Shot the Dark",
+   "Suicide Solution Live",
+   "Tomorrow - Metal w/",
+   "【 】 Crazy Train Dotti Brothers",
+   "【 】 Just Want Dotti Brothers",
+   "【 】 More Tears Dotti Brothers"
+  ],
+  "channels": [
+   "CWZ Guitar",
+   "DadRock TABS",
+   "Dotti Brothers",
+   "Godderdy Tabs",
+   "GuitarForce.Com",
+   "Mr. Tabs (real)",
+   "Play Along Guitar",
+   "Sightline Guitar",
+   "Soumyajit Bhattacharya",
+   "guitar cover with tabs & chords"
+  ],
+  "videos": 27
+ },
+ {
   "artist": "Megadeth",
   "left": 26,
   "songs": [
@@ -3586,50 +3618,6 @@
   "videos": 26
  },
  {
-  "artist": "Ozzy Osbourne",
-  "left": 26,
-  "songs": [
-   "\"One Up The B Side\" Rhythm - Rock w/",
-   "Bark at the Moon",
-   "Crazy Train",
-   "Crazy Train Intro - Metal w/",
-   "Crazy Train Scrolling",
-   "Dee Randy Rhoads",
-   "Diary Madman INTRO - Metal w/",
-   "Don't Know",
-   "Don't Know - Metal Rhythm w/",
-   "Don't Know - Metal w/",
-   "Hellraiser",
-   "Killer Giants",
-   "Lightning Strikes",
-   "Mama 'm Coming Home",
-   "Miracle Man",
-   "More Tears - Zakk Wylde",
-   "Mr. Crowley",
-   "Ordinary Man feat. Elton John / Visual",
-   "Over the Mountain",
-   "Road Nowhere",
-   "Shot the Dark",
-   "Suicide Solution Live",
-   "Tomorrow - Metal w/",
-   "【 】 Crazy Train Dotti Brothers",
-   "【 】 Just Want Dotti Brothers",
-   "【 】 More Tears Dotti Brothers"
-  ],
-  "channels": [
-   "DadRock TABS",
-   "Dotti Brothers",
-   "Godderdy Tabs",
-   "GuitarForce.Com",
-   "Mr. Tabs (real)",
-   "Play Along Guitar",
-   "Sightline Guitar",
-   "Soumyajit Bhattacharya",
-   "guitar cover with tabs & chords"
-  ],
-  "videos": 26
- },
- {
   "artist": "THOMAS FRIEDT",
   "left": 26,
   "songs": [
@@ -3664,6 +3652,54 @@
    "Thomas Friedt Music"
   ],
   "videos": 26
+ },
+ {
+  "artist": "Muse",
+  "left": 25,
+  "songs": [
+   "Cryogen - Muse - BRAND NEW 2026 ONE-TAKE",
+   "Hysteria",
+   "Hysteria Along Video",
+   "Hysteria Only Along Video",
+   "Hysteria W/",
+   "Knights Cydonia",
+   "Knights Cydonia - Muse - ONE-TAKE",
+   "Learn 'Plug Baby'",
+   "Madness",
+   "Plug Baby",
+   "Plug Baby Along Video",
+   "Psycho",
+   "Starlight",
+   "Stockholm Syndrome",
+   "Supermassive Black Hole",
+   "The Sickness & - Muse - NEW 2026 ONE-TAKE",
+   "The handler",
+   "Time Running Out",
+   "Time Running Out W/",
+   "Unravelling - Muse - BRAND NEW 2025 HIGH-PRODUCTION ONE-TAKE",
+   "【 】 Hysteria Masuka",
+   "【 】 Plug Baby Masuka",
+   "【 】 Psycho Masuka",
+   "【 】 The Dark Side Masuka",
+   "【 】 Thought Contagion Masuka"
+  ],
+  "channels": [
+   "Aileron",
+   "CWZ Guitar",
+   "CoverSolutions",
+   "Dotti Brothers",
+   "Fred Guitar Tab  🎸",
+   "Godderdy Tabs",
+   "Kevin Balke",
+   "Lex Guitar Tabs",
+   "Marcus Andersen",
+   "Nikola Gugoski",
+   "Play Along Guitar",
+   "SAW",
+   "WobbleKnobGuitarTabs",
+   "guitar cover with tabs & chords"
+  ],
+  "videos": 25
  },
  {
   "artist": "Smashing Pumpkins",
@@ -3859,7 +3895,7 @@
   "videos": 23
  },
  {
-  "artist": "Καλημέρα",
+  "artist": "Μοιάζεις κι εσύ σαν θάλασσα",
   "left": 23,
   "songs": [
    "Can't Defeat Airman",
@@ -3893,6 +3929,40 @@
    "guitar cover with tabs & chords"
   ],
   "videos": 23
+ },
+ {
+  "artist": "BTS",
+  "left": 22,
+  "songs": [
+   "Animals",
+   "Black Swan",
+   "Body Body",
+   "Boy Luv",
+   "Butter",
+   "Christmas Tree",
+   "Come Over",
+   "DDAENG",
+   "Don't Know 'bout '",
+   "Dynamite",
+   "Dynamite Only",
+   "Life Goes",
+   "Love Maze",
+   "Normal",
+   "Permission Dance",
+   "Run",
+   "Run BTS",
+   "Sweet Night",
+   "Swim",
+   "Take Two",
+   "Yet Come",
+   "Youth"
+  ],
+  "channels": [
+   "Easy Guitar Tabs Tutorial ",
+   "Mike Atsushi",
+   "guitar cover with tabs & chords"
+  ],
+  "videos": 22
  },
  {
   "artist": "Limp Bizkit",
@@ -4110,49 +4180,6 @@
   "videos": 21
  },
  {
-  "artist": "Muse",
-  "left": 21,
-  "songs": [
-   "Hysteria",
-   "Hysteria Along Video",
-   "Hysteria Only Along Video",
-   "Hysteria W/",
-   "Knights Cydonia",
-   "Learn 'Plug Baby'",
-   "Madness",
-   "Plug Baby",
-   "Plug Baby Along Video",
-   "Psycho",
-   "Starlight",
-   "Stockholm Syndrome",
-   "Supermassive Black Hole",
-   "The handler",
-   "Time Running Out",
-   "Time Running Out W/",
-   "【 】 Hysteria Masuka",
-   "【 】 Plug Baby Masuka",
-   "【 】 Psycho Masuka",
-   "【 】 The Dark Side Masuka",
-   "【 】 Thought Contagion Masuka"
-  ],
-  "channels": [
-   "Aileron",
-   "CWZ Guitar",
-   "CoverSolutions",
-   "Dotti Brothers",
-   "Fred Guitar Tab  🎸",
-   "Godderdy Tabs",
-   "Kevin Balke",
-   "Lex Guitar Tabs",
-   "Nikola Gugoski",
-   "Play Along Guitar",
-   "SAW",
-   "WobbleKnobGuitarTabs",
-   "guitar cover with tabs & chords"
-  ],
-  "videos": 21
- },
- {
   "artist": "Pixies",
   "left": 21,
   "songs": [
@@ -4269,38 +4296,6 @@
    "guitar cover with tabs & chords"
   ],
   "videos": 21
- },
- {
-  "artist": "BTS",
-  "left": 20,
-  "songs": [
-   "Animals",
-   "Black Swan",
-   "Body Body",
-   "Boy Luv",
-   "Butter",
-   "Come Over",
-   "DDAENG",
-   "Don't Know 'bout '",
-   "Dynamite",
-   "Dynamite Only",
-   "Life Goes",
-   "Love Maze",
-   "Normal",
-   "Permission Dance",
-   "Run",
-   "Run BTS",
-   "Swim",
-   "Take Two",
-   "Yet Come",
-   "Youth"
-  ],
-  "channels": [
-   "Easy Guitar Tabs Tutorial ",
-   "Mike Atsushi",
-   "guitar cover with tabs & chords"
-  ],
-  "videos": 20
  },
  {
   "artist": "Eric Clapton",
@@ -5451,6 +5446,37 @@
   "videos": 14
  },
  {
+  "artist": "Sum 41",
+  "left": 14,
+  "songs": [
+   "\"Motivation\" - !",
+   "'s Got - description!",
+   "41 Fat Lip",
+   "Fat Lip",
+   "Fat Lip - Scrolling Drop D",
+   "Handle This +",
+   "Hell +",
+   "Nothing Back +",
+   "Over Head Better Off Dead +",
+   "Pieces",
+   "Still Waiting",
+   "Still Waiting - Punk description!",
+   "Too Deep",
+   "Waiting Twist Fate +"
+  ],
+  "channels": [
+   "CWZ Guitar",
+   "Godderdy Tabs",
+   "GuitarZero2Hero Express",
+   "Kevin Balke",
+   "MLC - MidLifeCrisis | Guitars & Stuff",
+   "Play Along Guitar",
+   "Schmuck's Punk Tabs",
+   "guitar cover with tabs & chords"
+  ],
+  "videos": 14
+ },
+ {
   "artist": "THE ORAL CIGARETTES",
   "left": 14,
   "songs": [
@@ -5720,31 +5746,30 @@
   "videos": 13
  },
  {
-  "artist": "Sum 41",
+  "artist": "Rise Against",
   "left": 13,
   "songs": [
-   "\"Motivation\" - !",
-   "'s Got - description!",
-   "Fat Lip",
-   "Fat Lip - Scrolling Drop D",
-   "Handle This +",
-   "Hell +",
-   "Nothing Back +",
-   "Over Head Better Off Dead +",
-   "Pieces",
-   "Still Waiting",
-   "Still Waiting - Punk description!",
-   "Too Deep",
-   "Waiting Twist Fate +"
+   "Bullshit - description!",
+   "Extreme",
+   "Faint Resemblance - description!",
+   "Give +",
+   "Give - Punk description!",
+   "Great Awakening - description!",
+   "Join The Ranks - description!",
+   "Last Chance Blueprint +",
+   "Prayer The Refugee",
+   "Prayer The Refugee - description!",
+   "Private Eye Alkaline Trio +",
+   "Six Ways Til Sunday +",
+   "Sometimes Selling Out Giving Up - Punk description!"
   ],
   "channels": [
+   "Eu Toco Punk Assim",
    "Godderdy Tabs",
-   "GuitarZero2Hero Express",
-   "Kevin Balke",
-   "MLC - MidLifeCrisis | Guitars & Stuff",
-   "Play Along Guitar",
+   "Mr. Tabs (real)",
+   "Rockin Tabs",
    "Schmuck's Punk Tabs",
-   "guitar cover with tabs & chords"
+   "The Mad Professor of Rock"
   ],
   "videos": 13
  },
@@ -5797,6 +5822,34 @@
   ],
   "channels": [
    "Frostic Tabs"
+  ],
+  "videos": 12
+ },
+ {
+  "artist": "Bullet For My Valentine",
+  "left": 12,
+  "songs": [
+   "Betrayal",
+   "Hand Blood",
+   "Hearts Burst Into Fire +",
+   "Scream Aim Fire",
+   "Tears don´t fall +",
+   "Waking The Demon",
+   "– 4 Words Choke Upon POV",
+   "– Hearts Burst Into Fire POV 2026",
+   "– Scream Aim Fire POV 2026",
+   "– Social Apocalypse POV",
+   "– Tears Don't Fall POV /",
+   "– Waking the Demon POV 2026"
+  ],
+  "channels": [
+   "1cover 1shot",
+   "Godderdy Tabs",
+   "Lex Guitar Tabs",
+   "MLC - MidLifeCrisis | Guitars & Stuff",
+   "Nik Nocturnal",
+   "Rock Factory",
+   "Sightline Guitar"
   ],
   "videos": 12
  },
@@ -5895,28 +5948,25 @@
   "videos": 12
  },
  {
-  "artist": "Rise Against",
+  "artist": "SID",
   "left": 12,
   "songs": [
-   "Bullshit - description!",
-   "Faint Resemblance - description!",
-   "Give +",
-   "Give - Punk description!",
-   "Great Awakening - description!",
-   "Join The Ranks - description!",
-   "Last Chance Blueprint +",
-   "Prayer The Refugee",
-   "Prayer The Refugee - description!",
-   "Private Eye Alkaline Trio +",
-   "Six Ways Til Sunday +",
-   "Sometimes Selling Out Giving Up - Punk description!"
+   "Circus",
+   "Drama",
+   "Hikari",
+   "Monochrome Kiss",
+   "Mōsō Nikki 2",
+   "Nakidashita Onna Kyomukan",
+   "Nidome kanojo",
+   "Rakuen",
+   "Something Else",
+   "Tsumiki Kuzushi",
+   "Uso",
+   "capsule Band"
   ],
   "channels": [
-   "Eu Toco Punk Assim",
-   "Godderdy Tabs",
-   "Rockin Tabs",
-   "Schmuck's Punk Tabs",
-   "The Mad Professor of Rock"
+   "Frostic Tabs",
+   "ike"
   ],
   "videos": 12
  },
@@ -6041,32 +6091,6 @@
   "videos": 11
  },
  {
-  "artist": "Bullet For My Valentine",
-  "left": 11,
-  "songs": [
-   "Hand Blood",
-   "Hearts Burst Into Fire +",
-   "Scream Aim Fire",
-   "Tears don´t fall +",
-   "Waking The Demon",
-   "– 4 Words Choke Upon POV",
-   "– Hearts Burst Into Fire POV 2026",
-   "– Scream Aim Fire POV 2026",
-   "– Social Apocalypse POV",
-   "– Tears Don't Fall POV /",
-   "– Waking the Demon POV 2026"
-  ],
-  "channels": [
-   "Godderdy Tabs",
-   "Lex Guitar Tabs",
-   "MLC - MidLifeCrisis | Guitars & Stuff",
-   "Nik Nocturnal",
-   "Rock Factory",
-   "Sightline Guitar"
-  ],
-  "videos": 11
- },
- {
   "artist": "Chevelle",
   "left": 11,
   "songs": [
@@ -6146,6 +6170,28 @@
   "videos": 11
  },
  {
+  "artist": "ON!",
+  "left": 11,
+  "songs": [
+   "K- - , Thank !",
+   "K- - Cagayake! GIRLS",
+   "K- - Don’t Say Lazy",
+   "K- - Fuwa Fuwa Time",
+   "K- - GO!GO!MANIAC",
+   "K- - Listen!!",
+   "K- - U",
+   "K- - Yui practice",
+   "K- - 天使にふれたよ！Tenshi ni furetayo!",
+   "K- - 私の恋はホッチキス Love Stapler",
+   "The Methadones - - description!"
+  ],
+  "channels": [
+   "Schmuck's Punk Tabs",
+   "guitar cover with tabs & chords"
+  ],
+  "videos": 11
+ },
+ {
   "artist": "Sepultura",
   "left": 11,
   "songs": [
@@ -6171,27 +6217,6 @@
   "videos": 11
  },
  {
-  "artist": "SID",
-  "left": 11,
-  "songs": [
-   "Circus",
-   "Drama",
-   "Hikari",
-   "Monochrome Kiss",
-   "Mōsō Nikki 2",
-   "Nakidashita Onna Kyomukan",
-   "Nidome kanojo",
-   "Rakuen",
-   "Tsumiki Kuzushi",
-   "Uso",
-   "capsule Band"
-  ],
-  "channels": [
-   "Frostic Tabs"
-  ],
-  "videos": 11
- },
- {
   "artist": "Simon & Garfunkel",
   "left": 11,
   "songs": [
@@ -6210,6 +6235,28 @@
   "channels": [
    "SAW",
    "Thomas Friedt Music"
+  ],
+  "videos": 11
+ },
+ {
+  "artist": "SOEN",
+  "left": 11,
+  "songs": [
+   "ANTAGONIST // +",
+   "Every from Imperial Soen",
+   "KURAMAN // +",
+   "LASCIVIOUS // +",
+   "LOTUS // +",
+   "LUMERIAN // +",
+   "LUNACY // +",
+   "MONARCH // +",
+   "OPPONENT // +",
+   "RIVAL // +",
+   "VITRIOL // +"
+  ],
+  "channels": [
+   "Cover Song Thrift Shop",
+   "Max Niessl"
   ],
   "videos": 11
  },
@@ -6312,6 +6359,28 @@
   "videos": 10
  },
  {
+  "artist": "Joji",
+  "left": 10,
+  "songs": [
+   "/",
+   "Before The Day Over",
+   "BlahBlahBlah",
+   "Die",
+   "Hotel California",
+   "If Only Gets Better",
+   "Love Less",
+   "Past Won't Leave Bed",
+   "Pixelated Kisses",
+   "Sanctuary"
+  ],
+  "channels": [
+   "CWZ Guitar",
+   "Easy Guitar Tabs Tutorial ",
+   "Mike Atsushi"
+  ],
+  "videos": 10
+ },
+ {
   "artist": "MASTODON",
   "left": 10,
   "songs": [
@@ -6378,26 +6447,6 @@
    "Fred Guitar Tab  🎸",
    "Godderdy Tabs",
    "Mike Atsushi",
-   "guitar cover with tabs & chords"
-  ],
-  "videos": 10
- },
- {
-  "artist": "ON!",
-  "left": 10,
-  "songs": [
-   "K- - , Thank !",
-   "K- - Cagayake! GIRLS",
-   "K- - Don’t Say Lazy",
-   "K- - Fuwa Fuwa Time",
-   "K- - GO!GO!MANIAC",
-   "K- - Listen!!",
-   "K- - U",
-   "K- - Yui practice",
-   "K- - 天使にふれたよ！Tenshi ni furetayo!",
-   "K- - 私の恋はホッチキス Love Stapler"
-  ],
-  "channels": [
    "guitar cover with tabs & chords"
   ],
   "videos": 10
@@ -6579,26 +6628,6 @@
   "channels": [
    "CWZ Guitar",
    "Dino Šipić"
-  ],
-  "videos": 10
- },
- {
-  "artist": "SOEN",
-  "left": 10,
-  "songs": [
-   "ANTAGONIST // +",
-   "KURAMAN // +",
-   "LASCIVIOUS // +",
-   "LOTUS // +",
-   "LUMERIAN // +",
-   "LUNACY // +",
-   "MONARCH // +",
-   "OPPONENT // +",
-   "RIVAL // +",
-   "VITRIOL // +"
-  ],
-  "channels": [
-   "Max Niessl"
   ],
   "videos": 10
  },
@@ -6891,26 +6920,6 @@
   "videos": 9
  },
  {
-  "artist": "Joji",
-  "left": 9,
-  "songs": [
-   "Before The Day Over",
-   "BlahBlahBlah",
-   "Die",
-   "Hotel California",
-   "If Only Gets Better",
-   "Love Less",
-   "Past Won't Leave Bed",
-   "Pixelated Kisses",
-   "Sanctuary"
-  ],
-  "channels": [
-   "Easy Guitar Tabs Tutorial ",
-   "Mike Atsushi"
-  ],
-  "videos": 9
- },
- {
   "artist": "Joy Division",
   "left": 9,
   "songs": [
@@ -7008,6 +7017,27 @@
    "DadRock TABS",
    "GuitarForce.Com",
    "Mr. Tabs (real)"
+  ],
+  "videos": 9
+ },
+ {
+  "artist": "NIKI",
+  "left": 9,
+  "songs": [
+   "'ll Heart",
+   "'ll heart x !",
+   "Autumn",
+   "Backburner",
+   "Every Summertime",
+   "La La Lost",
+   "Take Chance",
+   "Tsunami",
+   "lowkey"
+  ],
+  "channels": [
+   "Easy Guitar Tabs Tutorial ",
+   "Mike Atsushi",
+   "guitar cover with tabs & chords"
   ],
   "videos": 9
  },
@@ -7331,26 +7361,6 @@
   "videos": 8
  },
  {
-  "artist": "NIKI",
-  "left": 8,
-  "songs": [
-   "'ll Heart",
-   "Autumn",
-   "Backburner",
-   "Every Summertime",
-   "La La Lost",
-   "Take Chance",
-   "Tsunami",
-   "lowkey"
-  ],
-  "channels": [
-   "Easy Guitar Tabs Tutorial ",
-   "Mike Atsushi",
-   "guitar cover with tabs & chords"
-  ],
-  "videos": 8
- },
- {
   "artist": "Nine Inch Nails",
   "left": 8,
   "songs": [
@@ -7564,6 +7574,23 @@
   "videos": 7
  },
  {
+  "artist": "Beck",
+  "left": 7,
+  "songs": [
+   "Devil's Haircut",
+   "Pay Mind",
+   "Pro",
+   "The New Pollution",
+   "Truckdrivin Neighbors Downstairs & aka Yellow Sweat",
+   "WOW",
+   "Where 's At"
+  ],
+  "channels": [
+   "CWZ Guitar"
+  ],
+  "videos": 7
+ },
+ {
   "artist": "Chase Atlantic",
   "left": 7,
   "songs": [
@@ -7577,6 +7604,26 @@
   ],
   "channels": [
    "Mike Atsushi"
+  ],
+  "videos": 7
+ },
+ {
+  "artist": "Easy",
+  "left": 7,
+  "songs": [
+   "JAZZ +",
+   "Jingle Bells - - Çok Kolay \"Gitar \"",
+   "Mary Had Little Lamb - - Gitar",
+   "One Finger One String 12 Bar Blues Bending Technique",
+   "Pirates the Caribbean - - Gitar - - Düzenleyen: Özkan Gülhan",
+   "Shawn Mendes, Camila Cabello - Señorita",
+   "The Last - - Gitar - Öğretici ve Eğitici"
+  ],
+  "channels": [
+   "CWZ Guitar",
+   "Guitar Tab Studio",
+   "Matt Ten",
+   "Sightline Guitar"
   ],
   "videos": 7
  },
@@ -7752,6 +7799,24 @@
   "videos": 7
  },
  {
+  "artist": "LiSA",
+  "left": 7,
+  "songs": [
+   "Demon Slayer OP 'Gurenge' LiSA",
+   "Demon Slayer Season 2 OP - Akeboshi",
+   "Gurenge",
+   "LALISA",
+   "Money",
+   "Rockstar",
+   "Sawadika"
+  ],
+  "channels": [
+   "Easy Guitar Tabs Tutorial ",
+   "Mike Atsushi"
+  ],
+  "videos": 7
+ },
+ {
   "artist": "Rex Orange County",
   "left": 7,
   "songs": [
@@ -7891,6 +7956,29 @@
   "videos": 7
  },
  {
+  "artist": "The Cult",
+  "left": 7,
+  "songs": [
+   "AFI - - Punk description!",
+   "Bad Fun",
+   "King Contrary Man - Alternative Rock w/",
+   "Medicine Train",
+   "Sells Sanctuary & +",
+   "Sells Sanctuary - Rock w/",
+   "Sweet Soul Sister - Alternative Rock w/"
+  ],
+  "channels": [
+   "CWZ Guitar",
+   "DadRock TABS",
+   "GuitarForce.Com",
+   "Lex Guitar Tabs",
+   "Mr. Tabs (real)",
+   "Romain CNC",
+   "Schmuck's Punk Tabs"
+  ],
+  "videos": 7
+ },
+ {
   "artist": "The Exploited",
   "left": 7,
   "songs": [
@@ -7991,22 +8079,6 @@
    "CWZ Guitar",
    "Lex Guitar Tabs",
    "Max Niessl"
-  ],
-  "videos": 6
- },
- {
-  "artist": "Beck",
-  "left": 6,
-  "songs": [
-   "Devil's Haircut",
-   "Pay Mind",
-   "The New Pollution",
-   "Truckdrivin Neighbors Downstairs & aka Yellow Sweat",
-   "WOW",
-   "Where 's At"
-  ],
-  "channels": [
-   "CWZ Guitar"
   ],
   "videos": 6
  },
@@ -8163,24 +8235,6 @@
    "CWZ Guitar",
    "Juha Aitakangas",
    "SAW"
-  ],
-  "videos": 6
- },
- {
-  "artist": "Easy",
-  "left": 6,
-  "songs": [
-   "JAZZ +",
-   "Jingle Bells - - Çok Kolay \"Gitar \"",
-   "Mary Had Little Lamb - - Gitar",
-   "Pirates the Caribbean - - Gitar - - Düzenleyen: Özkan Gülhan",
-   "Shawn Mendes, Camila Cabello - Señorita",
-   "The Last - - Gitar - Öğretici ve Eğitici"
-  ],
-  "channels": [
-   "Guitar Tab Studio",
-   "Matt Ten",
-   "Sightline Guitar"
   ],
   "videos": 6
  },
@@ -8365,19 +8419,20 @@
   "videos": 6
  },
  {
-  "artist": "LiSA",
+  "artist": "King Gnu",
   "left": 6,
   "songs": [
-   "Demon Slayer Season 2 OP - Akeboshi",
-   "Gurenge",
-   "LALISA",
-   "Money",
-   "Rockstar",
-   "Sawadika"
+   "GO GHOST",
+   "Ichizu",
+   "Maan Meri Jaan",
+   "SPECIALZ",
+   "SPECIALZ Only",
+   "飛行艇 Hikoutei"
   ],
   "channels": [
    "Easy Guitar Tabs Tutorial ",
-   "Mike Atsushi"
+   "Soumyajit Bhattacharya",
+   "guitar cover with tabs & chords"
   ],
   "videos": 6
  },
@@ -8590,6 +8645,26 @@
   "videos": 6
  },
  {
+  "artist": "Tame Impala",
+  "left": 6,
+  "songs": [
+   "Dracula",
+   "Half glass wine",
+   "Let Happen / / / / +",
+   "Loser",
+   "Pixies #73",
+   "Solitude Bliss"
+  ],
+  "channels": [
+   "CWZ Guitar",
+   "Easy Guitar Tabs Tutorial ",
+   "Mike Atsushi",
+   "Romain CNC",
+   "Sparky Guitar"
+  ],
+  "videos": 6
+ },
+ {
   "artist": "Tears For Fears",
   "left": 6,
   "songs": [
@@ -8679,27 +8754,6 @@
    "Kevin Balke",
    "Romain CNC",
    "ike"
-  ],
-  "videos": 6
- },
- {
-  "artist": "The Cult",
-  "left": 6,
-  "songs": [
-   "Bad Fun",
-   "King Contrary Man - Alternative Rock w/",
-   "Medicine Train",
-   "Sells Sanctuary & +",
-   "Sells Sanctuary - Rock w/",
-   "Sweet Soul Sister - Alternative Rock w/"
-  ],
-  "channels": [
-   "CWZ Guitar",
-   "DadRock TABS",
-   "GuitarForce.Com",
-   "Lex Guitar Tabs",
-   "Mr. Tabs (real)",
-   "Romain CNC"
   ],
   "videos": 6
  },
@@ -8812,6 +8866,24 @@
   "videos": 6
  },
  {
+  "artist": "Air Supply",
+  "left": 5,
+  "songs": [
+   "Every Woman The World",
+   "Jason Becker - - Only",
+   "Out Love",
+   "Slow Tempo ‼️ Out Love",
+   "Without"
+  ],
+  "channels": [
+   "Easy Guitar Tabs Tutorial ",
+   "Mike Atsushi",
+   "Mr. Tabs (real)",
+   "SAW"
+  ],
+  "videos": 5
+ },
+ {
   "artist": "Alan Walker",
   "left": 5,
   "songs": [
@@ -8844,6 +8916,25 @@
   "videos": 5
  },
  {
+  "artist": "All That Remains",
+  "left": 5,
+  "songs": [
+   "\"Two Weeks\" +",
+   "Can Love - -4-One",
+   "Slow Tempo ‼️ Can Love - -4-One",
+   "This Calling",
+   "World's Heroin +"
+  ],
+  "channels": [
+   "Godderdy Tabs",
+   "Max Niessl",
+   "Nik Nocturnal",
+   "SAW",
+   "Schmuck's Punk Tabs"
+  ],
+  "videos": 5
+ },
+ {
   "artist": "Audioslave",
   "left": 5,
   "songs": [
@@ -8858,6 +8949,23 @@
    "Law of the Riff",
    "Lex Guitar Tabs",
    "Rockin Tabs"
+  ],
+  "videos": 5
+ },
+ {
+  "artist": "B.J. Thomas",
+  "left": 5,
+  "songs": [
+   "52's Love Shack",
+   "Another Somebody Done Somebody Wrong ~ ~",
+   "Give Back Man - -52's",
+   "Raindrops Keep Falling Head ~ ~",
+   "Slow Tempo ‼️ Another Somebody Done Somebody Wrong ~ ~"
+  ],
+  "channels": [
+   "CWZ Guitar",
+   "Romain CNC",
+   "SAW"
   ],
   "videos": 5
  },
@@ -9291,22 +9399,6 @@
   "videos": 5
  },
  {
-  "artist": "King Gnu",
-  "left": 5,
-  "songs": [
-   "GO GHOST",
-   "Ichizu",
-   "SPECIALZ",
-   "SPECIALZ Only",
-   "飛行艇 Hikoutei"
-  ],
-  "channels": [
-   "Easy Guitar Tabs Tutorial ",
-   "guitar cover with tabs & chords"
-  ],
-  "videos": 5
- },
- {
   "artist": "Lagwagon",
   "left": 5,
   "songs": [
@@ -9529,6 +9621,22 @@
   "videos": 5
  },
  {
+  "artist": "SRV",
+  "left": 5,
+  "songs": [
+   "Cool Licks #1 - - \"Texas Flood\" Blues w/",
+   "Cool Licks #6 - - Blues w/",
+   "Look at Little Sister Live Austin",
+   "Mary Had Little Lamb - - Blues w/",
+   "Mary Had Little Lamb - Blues"
+  ],
+  "channels": [
+   "GuitarForce.Com",
+   "Nikola Gugoski"
+  ],
+  "videos": 5
+ },
+ {
   "artist": "Steve Miller Band",
   "left": 5,
   "songs": [
@@ -9540,24 +9648,6 @@
   ],
   "channels": [
    "DadRock TABS"
-  ],
-  "videos": 5
- },
- {
-  "artist": "Tame Impala",
-  "left": 5,
-  "songs": [
-   "Dracula",
-   "Half glass wine",
-   "Let Happen / / / / +",
-   "Loser",
-   "Solitude Bliss"
-  ],
-  "channels": [
-   "CWZ Guitar",
-   "Easy Guitar Tabs Tutorial ",
-   "Mike Atsushi",
-   "Romain CNC"
   ],
   "videos": 5
  },
@@ -9628,6 +9718,23 @@
   ],
   "channels": [
    "EZ Song Lessons"
+  ],
+  "videos": 5
+ },
+ {
+  "artist": "Up Dharma Down",
+  "left": 5,
+  "songs": [
+   "Married Life",
+   "Married Life + Guitarra Christianvib",
+   "OO",
+   "Tadhana",
+   "Unti unti"
+  ],
+  "channels": [
+   "Easy Guitar Tabs Tutorial ",
+   "Mike Atsushi",
+   "christianvib"
   ],
   "videos": 5
  },
@@ -9736,22 +9843,6 @@
   "channels": [
    "Easy Guitar Tabs Tutorial ",
    "Mike Atsushi"
-  ],
-  "videos": 4
- },
- {
-  "artist": "Air Supply",
-  "left": 4,
-  "songs": [
-   "Every Woman The World",
-   "Out Love",
-   "Slow Tempo ‼️ Out Love",
-   "Without"
-  ],
-  "channels": [
-   "Easy Guitar Tabs Tutorial ",
-   "Mike Atsushi",
-   "SAW"
   ],
   "videos": 4
  },
@@ -9932,6 +10023,7 @@
    "WHO'LL STOP THE RAIN"
   ],
   "channels": [
+   "CWZ Guitar",
    "East Village Guitar Method",
    "Guitar Tab Lab",
    "Thomas Friedt Music",
@@ -10009,25 +10101,6 @@
   ],
   "channels": [
    "Matt Ten"
-  ],
-  "videos": 4
- },
- {
-  "artist": "Cranberries",
-  "left": 4,
-  "songs": [
-   "Animal instinct +",
-   "Ode Family",
-   "Zombie & +",
-   "Zombie - Scrolling"
-  ],
-  "channels": [
-   "CWZ Guitar",
-   "Guitropolis",
-   "Kevin Balke",
-   "Lex Guitar Tabs",
-   "Rock Factory",
-   "SAW"
   ],
   "videos": 4
  },
@@ -10192,6 +10265,21 @@
   ],
   "channels": [
    "EZ Song Lessons"
+  ],
+  "videos": 4
+ },
+ {
+  "artist": "Feel It Still",
+  "left": 4,
+  "songs": [
+   "Portugal. The Man BAND / /Scores",
+   "Portugal. The Man Rhythm Ukulele / /Scores",
+   "Portugal. The Man Ukulele / /Scores",
+   "Robbie Williams"
+  ],
+  "channels": [
+   "EZ Song Lessons",
+   "SAW"
   ],
   "videos": 4
  },
@@ -10398,6 +10486,38 @@
   "videos": 4
  },
  {
+  "artist": "Love Is Gone",
+  "left": 4,
+  "songs": [
+   "John Lennon",
+   "SLANDER",
+   "Strapping Young Lad - ONE-TAKE",
+   "Strapping Young Lad - ONE-TAKE REMAKE"
+  ],
+  "channels": [
+   "Easy Guitar Tabs Tutorial ",
+   "Marcus Andersen",
+   "SAW",
+   "ike"
+  ],
+  "videos": 4
+ },
+ {
+  "artist": "Luna",
+  "left": 4,
+  "songs": [
+   "Bala",
+   "Feid, ATL Jacob",
+   "Peso Pluma, Junior H",
+   "daydream"
+  ],
+  "channels": [
+   "Easy Guitar Tabs Tutorial ",
+   "Mike Atsushi"
+  ],
+  "videos": 4
+ },
+ {
   "artist": "Mad Season",
   "left": 4,
   "songs": [
@@ -10503,20 +10623,6 @@
   "videos": 4
  },
  {
-  "artist": "Muse ON",
-  "left": 4,
-  "songs": [
-   "Cryogen - Muse - BRAND NEW 2026 ONE-TAKE",
-   "Knights Cydonia - Muse - ONE-TAKE",
-   "The Sickness & - Muse - NEW 2026 ONE-TAKE",
-   "Unravelling - Muse - BRAND NEW 2025 HIGH-PRODUCTION ONE-TAKE"
-  ],
-  "channels": [
-   "Marcus Andersen"
-  ],
-  "videos": 4
- },
- {
   "artist": "natori",
   "left": 4,
   "songs": [
@@ -10557,6 +10663,21 @@
   "channels": [
    "EZ Song Lessons",
    "Lex Guitar Tabs"
+  ],
+  "videos": 4
+ },
+ {
+  "artist": "Off With Their Heads",
+  "left": 4,
+  "songs": [
+   "Altar Boy +",
+   "Always Alone +",
+   "Cracker + - Fast Sunday #41",
+   "The Four +"
+  ],
+  "channels": [
+   "Eu Toco Punk Assim",
+   "Schmuck's Punk Tabs"
   ],
   "videos": 4
  },
@@ -10792,21 +10913,6 @@
   "videos": 4
  },
  {
-  "artist": "SRV",
-  "left": 4,
-  "songs": [
-   "Cool Licks #1 - - \"Texas Flood\" Blues w/",
-   "Look at Little Sister Live Austin",
-   "Mary Had Little Lamb - - Blues w/",
-   "Mary Had Little Lamb - Blues"
-  ],
-  "channels": [
-   "GuitarForce.Com",
-   "Nikola Gugoski"
-  ],
-  "videos": 4
- },
- {
   "artist": "The Adicts",
   "left": 4,
   "songs": [
@@ -10817,6 +10923,25 @@
   ],
   "channels": [
    "Schmuck's Punk Tabs"
+  ],
+  "videos": 4
+ },
+ {
+  "artist": "The Cranberries",
+  "left": 4,
+  "songs": [
+   "Animal instinct +",
+   "Ode Family",
+   "Zombie & +",
+   "Zombie - Scrolling"
+  ],
+  "channels": [
+   "CWZ Guitar",
+   "Guitropolis",
+   "Kevin Balke",
+   "Lex Guitar Tabs",
+   "Rock Factory",
+   "SAW"
   ],
   "videos": 4
  },
@@ -10967,6 +11092,22 @@
   "videos": 4
  },
  {
+  "artist": "X JAPAN",
+  "left": 4,
+  "songs": [
+   "Silent Jealousy",
+   "Static- - Bled Days",
+   "Static- – Push",
+   "紅 Kurenai HIDE part"
+  ],
+  "channels": [
+   "Kevin Balke",
+   "Steven Perrone",
+   "guitar cover with tabs & chords"
+  ],
+  "videos": 4
+ },
+ {
   "artist": "Молчат Дома Molchat Doma",
   "left": 4,
   "songs": [
@@ -11012,6 +11153,34 @@
   "videos": 3
  },
  {
+  "artist": "7 Years",
+  "left": 3,
+  "songs": [
+   "Lukas Graham",
+   "Orange",
+   "Orange Lie April"
+  ],
+  "channels": [
+   "Easy Guitar Tabs Tutorial ",
+   "Mike Atsushi",
+   "SAW"
+  ],
+  "videos": 3
+ },
+ {
+  "artist": "Adie",
+  "left": 3,
+  "songs": [
+   "Kursunada",
+   "Mahika",
+   "Paraluman"
+  ],
+  "channels": [
+   "Mike Atsushi"
+  ],
+  "videos": 3
+ },
+ {
   "artist": "Africa Toto",
   "left": 3,
   "songs": [
@@ -11049,20 +11218,6 @@
    "CWZ Guitar",
    "Dotti Brothers",
    "Steven Perrone"
-  ],
-  "videos": 3
- },
- {
-  "artist": "All",
-  "left": 3,
-  "songs": [
-   "Can Love - -4-One",
-   "Slow Tempo ‼️ Can Love - -4-One",
-   "World's Heroin +"
-  ],
-  "channels": [
-   "SAW",
-   "Schmuck's Punk Tabs"
   ],
   "videos": 3
  },
@@ -11141,19 +11296,6 @@
   ],
   "channels": [
    "Easy Guitar Tabs Tutorial "
-  ],
-  "videos": 3
- },
- {
-  "artist": "B.J. Thomas",
-  "left": 3,
-  "songs": [
-   "Another Somebody Done Somebody Wrong ~ ~",
-   "Raindrops Keep Falling Head ~ ~",
-   "Slow Tempo ‼️ Another Somebody Done Somebody Wrong ~ ~"
-  ],
-  "channels": [
-   "SAW"
   ],
   "videos": 3
  },
@@ -11622,6 +11764,22 @@
   "videos": 3
  },
  {
+  "artist": "Dio",
+  "left": 3,
+  "songs": [
+   "Holy Diver",
+   "Rainbow the Dark",
+   "Thor Love Thunder / Fingerpicking Style"
+  ],
+  "channels": [
+   "CWZ Guitar",
+   "Godderdy Tabs",
+   "Mr. Tabs (real)",
+   "Play Along Guitar"
+  ],
+  "videos": 3
+ },
+ {
   "artist": "Dominic Fike",
   "left": 3,
   "songs": [
@@ -11632,21 +11790,6 @@
   "channels": [
    "Easy Guitar Tabs Tutorial ",
    "Fred Guitar Tab  🎸"
-  ],
-  "videos": 3
- },
- {
-  "artist": "Doobie Brothers",
-  "left": 3,
-  "songs": [
-   "Listen The",
-   "Long Train Runnin'",
-   "White Sun"
-  ],
-  "channels": [
-   "DadRock TABS",
-   "Play Along Guitar",
-   "guitar cover with tabs & chords"
   ],
   "videos": 3
  },
@@ -11768,6 +11911,36 @@
   "videos": 3
  },
  {
+  "artist": "Eve",
+  "left": 3,
+  "songs": [
+   "Dickies - - description!",
+   "Kaikai Kitan",
+   "Kokoro Yohou Heart Forecast"
+  ],
+  "channels": [
+   "Easy Guitar Tabs Tutorial ",
+   "Mike Atsushi",
+   "Schmuck's Punk Tabs",
+   "guitar cover with tabs & chords"
+  ],
+  "videos": 3
+ },
+ {
+  "artist": "EXO",
+  "left": 3,
+  "songs": [
+   "First Snow",
+   "Love Shot",
+   "Muse #35"
+  ],
+  "channels": [
+   "Mike Atsushi",
+   "Sparky Guitar"
+  ],
+  "videos": 3
+ },
+ {
   "artist": "Fall Out Boy",
   "left": 3,
   "songs": [
@@ -11797,7 +11970,7 @@
   "videos": 3
  },
  {
-  "artist": "FAST",
+  "artist": "Fast Car",
   "left": 3,
   "songs": [
    "LICKS E Minor",
@@ -11810,15 +11983,17 @@
   "videos": 3
  },
  {
-  "artist": "Feel It Still",
+  "artist": "FEAR FACTORY",
   "left": 3,
   "songs": [
-   "Portugal. The Man BAND / /Scores",
-   "Portugal. The Man Rhythm Ukulele / /Scores",
-   "Portugal. The Man Ukulele / /Scores"
+   "At the Gates - Blinded",
+   "Linchpin",
+   "【 】 Edge Crusher Masuka"
   ],
   "channels": [
-   "EZ Song Lessons"
+   "Dotti Brothers",
+   "Law of the Riff",
+   "Steven Perrone"
   ],
   "videos": 3
  },
@@ -11836,6 +12011,21 @@
   "videos": 3
  },
  {
+  "artist": "Free",
+  "left": 3,
+  "songs": [
+   "FEAR - - Punk description!",
+   "Kpop Demon Hunters Rumi & Jinu",
+   "Right Now - - Along"
+  ],
+  "channels": [
+   "Easy Guitar Tabs Tutorial ",
+   "Play Along Guitar",
+   "Schmuck's Punk Tabs"
+  ],
+  "videos": 3
+ },
+ {
   "artist": "Freya Skye",
   "left": 3,
   "songs": [
@@ -11845,6 +12035,34 @@
   ],
   "channels": [
    "Easy Guitar Tabs Tutorial "
+  ],
+  "videos": 3
+ },
+ {
+  "artist": "Friday Night Funkin",
+  "left": 3,
+  "songs": [
+   "But Something's Off",
+   "Monochrome 'Lullaby Reboot' Friday Night Funkin'",
+   "Secret The Mimic - Doesn't Matter"
+  ],
+  "channels": [
+   "Easy Guitar Tabs Tutorial "
+  ],
+  "videos": 3
+ },
+ {
+  "artist": "Fur Elise",
+  "left": 3,
+  "songs": [
+   "+ Entrenador de velocidad",
+   "Beethoven",
+   "Walking Back Home"
+  ],
+  "channels": [
+   "Felipe Quintero Músic",
+   "Mike Atsushi",
+   "christianvib"
   ],
   "videos": 3
  },
@@ -11998,6 +12216,21 @@
   "videos": 3
  },
  {
+  "artist": "Iris Goo Goo Dolls",
+  "left": 3,
+  "songs": [
+   "Goo Goo Dolls",
+   "Iris Goo Goo Dolls - Acoustic +",
+   "The Goo Goo Dolls #289"
+  ],
+  "channels": [
+   "Easy Guitar Tabs Tutorial ",
+   "Sparky Guitar",
+   "Yoni Schlesinger"
+  ],
+  "videos": 3
+ },
+ {
   "artist": "IVE",
   "left": 3,
   "songs": [
@@ -12048,6 +12281,7 @@
    "Last Chance"
   ],
   "channels": [
+   "CWZ Guitar",
    "Matt Ten",
    "guitar cover with tabs & chords",
    "ike"
@@ -12277,33 +12511,6 @@
   "videos": 3
  },
  {
-  "artist": "Love?",
-  "left": 3,
-  "songs": [
-   "John Lennon",
-   "Strapping Young Lad - ONE-TAKE",
-   "Strapping Young Lad - ONE-TAKE REMAKE"
-  ],
-  "channels": [
-   "Marcus Andersen",
-   "ike"
-  ],
-  "videos": 3
- },
- {
-  "artist": "Luna",
-  "left": 3,
-  "songs": [
-   "Bala",
-   "Feid, ATL Jacob",
-   "Peso Pluma, Junior H"
-  ],
-  "channels": [
-   "Easy Guitar Tabs Tutorial "
-  ],
-  "videos": 3
- },
- {
   "artist": "Mac Demarco",
   "left": 3,
   "songs": [
@@ -12340,6 +12547,20 @@
   ],
   "channels": [
    "EZ Song Lessons"
+  ],
+  "videos": 3
+ },
+ {
+  "artist": "Me",
+  "left": 3,
+  "songs": [
+   "John Lennon - Stand",
+   "Taylor Swift feat. Brendon Urie Rhythm Ukulele / /Scores",
+   "Taylor Swift feat. Brendon Urie Ukulele / /Scores"
+  ],
+  "channels": [
+   "EZ Song Lessons",
+   "ike"
   ],
   "videos": 3
  },
@@ -12509,6 +12730,19 @@
   "videos": 3
  },
  {
+  "artist": "NF",
+  "left": 3,
+  "songs": [
+   "Fear",
+   "Home",
+   "Sorry"
+  ],
+  "channels": [
+   "Easy Guitar Tabs Tutorial "
+  ],
+  "videos": 3
+ },
+ {
   "artist": "Niall Horan 🎸",
   "left": 3,
   "songs": [
@@ -12603,19 +12837,6 @@
   "videos": 3
  },
  {
-  "artist": "Off With Their Heads",
-  "left": 3,
-  "songs": [
-   "Altar Boy +",
-   "Always Alone +",
-   "The Four +"
-  ],
-  "channels": [
-   "Schmuck's Punk Tabs"
-  ],
-  "videos": 3
- },
- {
   "artist": "Old Town Road",
   "left": 3,
   "songs": [
@@ -12666,6 +12887,20 @@
   ],
   "channels": [
    "Mike Atsushi"
+  ],
+  "videos": 3
+ },
+ {
+  "artist": "PINK",
+  "left": 3,
+  "songs": [
+   "MOVIE THEMES",
+   "Who knew +",
+   "Who knew GUITARLESS +"
+  ],
+  "channels": [
+   "Matt Ten",
+   "Rock Factory"
   ],
   "videos": 3
  },
@@ -12760,6 +12995,34 @@
   "channels": [
    "SAW",
    "Thomas Friedt Music"
+  ],
+  "videos": 3
+ },
+ {
+  "artist": "ROSÉ",
+  "left": 3,
+  "songs": [
+   "APT",
+   "number one girl",
+   "toxic till the end"
+  ],
+  "channels": [
+   "Mike Atsushi",
+   "guitar cover with tabs & chords"
+  ],
+  "videos": 3
+ },
+ {
+  "artist": "Rot In Pieces",
+  "left": 3,
+  "songs": [
+   "Alpha Wolf - ONE-TAKE",
+   "Condenado / TABLATURA guitarra PUNK",
+   "Presos / TABLATURA guitarra PUNK"
+  ],
+  "channels": [
+   "Marcus Andersen",
+   "XESTEROCK"
   ],
   "videos": 3
  },
@@ -13087,6 +13350,21 @@
   "videos": 3
  },
  {
+  "artist": "The Doobie Brothers",
+  "left": 3,
+  "songs": [
+   "Listen The",
+   "Long Train Runnin'",
+   "White Sun"
+  ],
+  "channels": [
+   "DadRock TABS",
+   "Play Along Guitar",
+   "guitar cover with tabs & chords"
+  ],
+  "videos": 3
+ },
+ {
   "artist": "The Gc5",
   "left": 3,
   "songs": [
@@ -13319,15 +13597,17 @@
   "videos": 3
  },
  {
-  "artist": "Up Dharma Down",
+  "artist": "U2",
   "left": 3,
   "songs": [
-   "OO",
-   "Tadhana",
-   "Unti unti"
+   "Patti Smith Dancing Barefoot & also",
+   "Pride the Name Love",
+   "Slow Tempo ‼️ Stuck Moment Can't Get Out"
   ],
   "channels": [
-   "Mike Atsushi"
+   "CWZ Guitar",
+   "Juha Aitakangas",
+   "SAW"
   ],
   "videos": 3
  },
@@ -13467,27 +13747,41 @@
   "videos": 2
  },
  {
-  "artist": "5 EASY Shred",
+  "artist": "5 Pentatonic Repeating",
   "left": 2,
   "songs": [
-   "LICKS BEGINNERS +",
-   "Licks Actually Burn 🔥 +"
+   "Licks Upgrade Solos +",
+   "Shine Crazy Diamond Parts 1 - - Pink Floyd #98"
   ],
   "channels": [
+   "Sparky Guitar",
    "Turbo Tequila Guitars "
   ],
   "videos": 2
  },
  {
-  "artist": "7!!",
+  "artist": "50 Rock",
   "left": 2,
   "songs": [
-   "Orange",
-   "Orange Lie April"
+   "Intros ONE TAKE",
+   "Licks Level Up Soloing /"
+  ],
+  "channels": [
+   "CoverSolutions",
+   "Matt Ten"
+  ],
+  "videos": 2
+ },
+ {
+  "artist": "99 Nights In The Forest",
+  "left": 2,
+  "songs": [
+   "Owl Theme",
+   "THE HAUNTED - - !"
   ],
   "channels": [
    "Easy Guitar Tabs Tutorial ",
-   "Mike Atsushi"
+   "Law of the Riff"
   ],
   "videos": 2
  },
@@ -13500,6 +13794,19 @@
   ],
   "channels": [
    "MLC - MidLifeCrisis | Guitars & Stuff"
+  ],
+  "videos": 2
+ },
+ {
+  "artist": "A Single Second",
+  "left": 2,
+  "songs": [
+   "AFI - - description!",
+   "V mpire Weekend - -Punk"
+  ],
+  "channels": [
+   "Godderdy Tabs",
+   "Schmuck's Punk Tabs"
   ],
   "videos": 2
  },
@@ -13525,31 +13832,6 @@
   "channels": [
    "CWZ Guitar",
    "DadRock TABS"
-  ],
-  "videos": 2
- },
- {
-  "artist": "ACDC",
-  "left": 2,
-  "songs": [
-   "AC/DC Touch Too Much",
-   "Hells Bells W/"
-  ],
-  "channels": [
-   "CWZ Guitar",
-   "WobbleKnobGuitarTabs"
-  ],
-  "videos": 2
- },
- {
-  "artist": "Adie",
-  "left": 2,
-  "songs": [
-   "Kursunada",
-   "Paraluman"
-  ],
-  "channels": [
-   "Mike Atsushi"
   ],
   "videos": 2
  },
@@ -13600,20 +13882,6 @@
   ],
   "channels": [
    "Mike Atsushi"
-  ],
-  "videos": 2
- },
- {
-  "artist": "All That Remains",
-  "left": 2,
-  "songs": [
-   "\"Two Weeks\" +",
-   "This Calling"
-  ],
-  "channels": [
-   "Godderdy Tabs",
-   "Max Niessl",
-   "Nik Nocturnal"
   ],
   "videos": 2
  },
@@ -13690,6 +13958,18 @@
   "channels": [
    "Easy Guitar Tabs Tutorial ",
    "Mike Atsushi"
+  ],
+  "videos": 2
+ },
+ {
+  "artist": "Amor Fugaz",
+  "left": 2,
+  "songs": [
+   "Emmanuel Cortes",
+   "Los Del Limit"
+  ],
+  "channels": [
+   "Easy Guitar Tabs Tutorial "
   ],
   "videos": 2
  },
@@ -13828,19 +14108,6 @@
   "channels": [
    "Godderdy Tabs",
    "Nik Nocturnal"
-  ],
-  "videos": 2
- },
- {
-  "artist": "B",
-  "left": 2,
-  "songs": [
-   "52's Love Shack",
-   "Give Back Man - -52's"
-  ],
-  "channels": [
-   "CWZ Guitar",
-   "Romain CNC"
   ],
   "videos": 2
  },
@@ -14017,6 +14284,19 @@
   "videos": 2
  },
  {
+  "artist": "Blue Oyster Cult",
+  "left": 2,
+  "songs": [
+   "Don't Fear the Reaper",
+   "Godzilla Blue Oyster Cult Arrangement at End"
+  ],
+  "channels": [
+   "CWZ Guitar",
+   "Mr. Tabs (real)"
+  ],
+  "videos": 2
+ },
+ {
   "artist": "Blue Öyster Cult",
   "left": 2,
   "songs": [
@@ -14108,18 +14388,6 @@
   "songs": [
    "Dreamers",
    "Still"
-  ],
-  "channels": [
-   "Easy Guitar Tabs Tutorial "
-  ],
-  "videos": 2
- },
- {
-  "artist": "BTS V",
-  "left": 2,
-  "songs": [
-   "Christmas Tree",
-   "Sweet Night"
   ],
   "channels": [
    "Easy Guitar Tabs Tutorial "
@@ -14617,6 +14885,20 @@
   "videos": 2
  },
  {
+  "artist": "Dave Brubeck",
+  "left": 2,
+  "songs": [
+   "Raindance ft. Tems",
+   "Take Five"
+  ],
+  "channels": [
+   "Easy Guitar Tabs Tutorial ",
+   "SAW",
+   "Thomas Friedt Music"
+  ],
+  "videos": 2
+ },
+ {
   "artist": "David Kushner",
   "left": 2,
   "songs": [
@@ -14726,20 +15008,6 @@
   "videos": 2
  },
  {
-  "artist": "Dio",
-  "left": 2,
-  "songs": [
-   "Holy Diver",
-   "Rainbow the Dark"
-  ],
-  "channels": [
-   "Godderdy Tabs",
-   "Mr. Tabs (real)",
-   "Play Along Guitar"
-  ],
-  "videos": 2
- },
- {
   "artist": "Disorder",
   "left": 2,
   "songs": [
@@ -14800,6 +15068,19 @@
   ],
   "channels": [
    "Schmuck's Punk Tabs"
+  ],
+  "videos": 2
+ },
+ {
+  "artist": "Down With The Sickness",
+  "left": 2,
+  "songs": [
+   "Disturbed",
+   "Lifer"
+  ],
+  "channels": [
+   "Nik Nocturnal",
+   "Shadow Mantra Steve"
   ],
   "videos": 2
  },
@@ -14930,20 +15211,6 @@
   "videos": 2
  },
  {
-  "artist": "Eve",
-  "left": 2,
-  "songs": [
-   "Kaikai Kitan",
-   "Kokoro Yohou Heart Forecast"
-  ],
-  "channels": [
-   "Easy Guitar Tabs Tutorial ",
-   "Mike Atsushi",
-   "guitar cover with tabs & chords"
-  ],
-  "videos": 2
- },
- {
   "artist": "Everly Brothers",
   "left": 2,
   "songs": [
@@ -14952,18 +15219,6 @@
   ],
   "channels": [
    "SAW"
-  ],
-  "videos": 2
- },
- {
-  "artist": "EXO",
-  "left": 2,
-  "songs": [
-   "First Snow",
-   "Love Shot"
-  ],
-  "channels": [
-   "Mike Atsushi"
   ],
   "videos": 2
  },
@@ -15000,19 +15255,6 @@
   ],
   "channels": [
    "christianvib"
-  ],
-  "videos": 2
- },
- {
-  "artist": "FEAR FACTORY",
-  "left": 2,
-  "songs": [
-   "Linchpin",
-   "【 】 Edge Crusher Masuka"
-  ],
-  "channels": [
-   "Dotti Brothers",
-   "Steven Perrone"
   ],
   "videos": 2
  },
@@ -15091,18 +15333,6 @@
   "videos": 2
  },
  {
-  "artist": "FNF",
-  "left": 2,
-  "songs": [
-   "Monochrome 'Lullaby Reboot' Friday Night Funkin'",
-   "Secret The Mimic - Doesn't Matter"
-  ],
-  "channels": [
-   "Easy Guitar Tabs Tutorial "
-  ],
-  "videos": 2
- },
- {
   "artist": "Foghat",
   "left": 2,
   "songs": [
@@ -15113,19 +15343,6 @@
    "CWZ Guitar",
    "DadRock TABS",
    "Godderdy Tabs"
-  ],
-  "videos": 2
- },
- {
-  "artist": "Free",
-  "left": 2,
-  "songs": [
-   "Kpop Demon Hunters Rumi & Jinu",
-   "Right Now - - Along"
-  ],
-  "channels": [
-   "Easy Guitar Tabs Tutorial ",
-   "Play Along Guitar"
   ],
   "videos": 2
  },
@@ -15179,19 +15396,6 @@
   "videos": 2
  },
  {
-  "artist": "Fur Elise",
-  "left": 2,
-  "songs": [
-   "+ Entrenador de velocidad",
-   "Beethoven"
-  ],
-  "channels": [
-   "Felipe Quintero Músic",
-   "christianvib"
-  ],
-  "videos": 2
- },
- {
   "artist": "G.B.H",
   "left": 2,
   "songs": [
@@ -15200,6 +15404,19 @@
   ],
   "channels": [
    "Schmuck's Punk Tabs"
+  ],
+  "videos": 2
+ },
+ {
+  "artist": "GALA",
+  "left": 2,
+  "songs": [
+   "FREED FROM DESIRE",
+   "Sal Priadi"
+  ],
+  "channels": [
+   "Easy Guitar Tabs Tutorial ",
+   "Thomas Friedt Music"
   ],
   "videos": 2
  },
@@ -15353,6 +15570,19 @@
   "videos": 2
  },
  {
+  "artist": "Grey Foggy Day",
+  "left": 2,
+  "songs": [
+   "/Mandolin",
+   "Tesseract - BRAND NEW 2023 ONE-TAKE"
+  ],
+  "channels": [
+   "Marcus Andersen",
+   "Mr. Tabs (real)"
+  ],
+  "videos": 2
+ },
+ {
   "artist": "Guano Apes",
   "left": 2,
   "songs": [
@@ -15390,6 +15620,19 @@
   "videos": 2
  },
  {
+  "artist": "hate that i",
+  "left": 2,
+  "songs": [
+   "Learn Love- -Sex-Pain ! Godsmack",
+   "made love"
+  ],
+  "channels": [
+   "Mike Atsushi",
+   "Steven Perrone"
+  ],
+  "videos": 2
+ },
+ {
   "artist": "Hazbin Hotel S2",
   "left": 2,
   "songs": [
@@ -15422,6 +15665,19 @@
   ],
   "channels": [
    "Thomas Friedt Music"
+  ],
+  "videos": 2
+ },
+ {
+  "artist": "Hey Jude",
+  "left": 2,
+  "songs": [
+   "Pixies #64",
+   "The Beatles"
+  ],
+  "channels": [
+   "Sparky Guitar",
+   "ike"
   ],
   "videos": 2
  },
@@ -15512,15 +15768,15 @@
   "videos": 2
  },
  {
-  "artist": "iris",
+  "artist": "Itchyworms",
   "left": 2,
   "songs": [
-   "Goo Goo Dolls",
-   "The Goo Goo Dolls #289"
+   "Beer",
+   "Di Na Muli"
   ],
   "channels": [
    "Easy Guitar Tabs Tutorial ",
-   "Sparky Guitar"
+   "Mike Atsushi"
   ],
   "videos": 2
  },
@@ -15843,7 +16099,7 @@
   "videos": 2
  },
  {
-  "artist": "KINGS OF LEON",
+  "artist": "Kings Of Leon 🎸",
   "left": 2,
   "songs": [
    "Molly's Chamber's W/",
@@ -15916,6 +16172,18 @@
   "videos": 2
  },
  {
+  "artist": "Lauv & LANY",
+  "left": 2,
+  "songs": [
+   "Better",
+   "Mean"
+  ],
+  "channels": [
+   "Mike Atsushi"
+  ],
+  "videos": 2
+ },
+ {
   "artist": "LeeHi",
   "left": 2,
   "songs": [
@@ -15925,19 +16193,6 @@
   "channels": [
    "Easy Guitar Tabs Tutorial ",
    "Mike Atsushi"
-  ],
-  "videos": 2
- },
- {
-  "artist": "Legend of Zelda",
-  "left": 2,
-  "songs": [
-   "NES Theme",
-   "Zelda's Lullaby"
-  ],
-  "channels": [
-   "CWZ Guitar",
-   "Kevin Balke"
   ],
   "videos": 2
  },
@@ -15987,6 +16242,19 @@
   ],
   "channels": [
    "SAW"
+  ],
+  "videos": 2
+ },
+ {
+  "artist": "Live",
+  "left": 2,
+  "songs": [
+   "Lightning Crashes - Scrolling",
+   "S&M Songbook"
+  ],
+  "channels": [
+   "Guitropolis",
+   "TAB 'EM ALL"
   ],
   "videos": 2
  },
@@ -16052,6 +16320,19 @@
   "videos": 2
  },
  {
+  "artist": "MAX NIESSL",
+  "left": 2,
+  "songs": [
+   "LIMBO // Playthrough +",
+   "Lights Down Low Acoustic"
+  ],
+  "channels": [
+   "GuitarZero2Hero Express",
+   "Max Niessl"
+  ],
+  "videos": 2
+ },
+ {
   "artist": "Mayhem",
   "left": 2,
   "songs": [
@@ -16078,19 +16359,7 @@
   "videos": 2
  },
  {
-  "artist": "ME",
-  "left": 2,
-  "songs": [
-   "Taylor Swift feat. Brendon Urie Rhythm Ukulele / /Scores",
-   "Taylor Swift feat. Brendon Urie Ukulele / /Scores"
-  ],
-  "channels": [
-   "EZ Song Lessons"
-  ],
-  "videos": 2
- },
- {
-  "artist": "Meghan Trainor",
+  "artist": "Meghan Trainor 🎸",
   "left": 2,
   "songs": [
    "'m Gonna Lose",
@@ -16103,7 +16372,7 @@
   "videos": 2
  },
  {
-  "artist": "Member Request",
+  "artist": "Member Request!",
   "left": 2,
   "songs": [
    "Old Future Fox Gang Don't Cry Hotline Miami 2 Soundtrack /",
@@ -16403,6 +16672,19 @@
   "videos": 2
  },
  {
+  "artist": "never easy stay",
+  "left": 2,
+  "songs": [
+   "/ / / /",
+   "Castlevania 2: Simon’s Quest Medley"
+  ],
+  "channels": [
+   "CWZ Guitar",
+   "Mr. Tabs (real)"
+  ],
+  "videos": 2
+ },
+ {
   "artist": "new jeans",
   "left": 2,
   "songs": [
@@ -16439,18 +16721,6 @@
   "videos": 2
  },
  {
-  "artist": "NF",
-  "left": 2,
-  "songs": [
-   "Fear",
-   "Home"
-  ],
-  "channels": [
-   "Easy Guitar Tabs Tutorial "
-  ],
-  "videos": 2
- },
- {
   "artist": "Nightwish",
   "left": 2,
   "songs": [
@@ -16476,7 +16746,7 @@
   "videos": 2
  },
  {
-  "artist": "No Doubt",
+  "artist": "No Doubt 🎸",
   "left": 2,
   "songs": [
    "Don't Speak",
@@ -16588,6 +16858,19 @@
   "videos": 2
  },
  {
+  "artist": "O.C. Dawgs ft. Future Thug",
+  "left": 2,
+  "songs": [
+   "Akala Ko Nung Una",
+   "Squad Five- - Bombs Over Broadway +"
+  ],
+  "channels": [
+   "Mike Atsushi",
+   "Schmuck's Punk Tabs"
+  ],
+  "videos": 2
+ },
+ {
   "artist": "Obsession",
   "left": 2,
   "songs": [
@@ -16597,18 +16880,6 @@
   "channels": [
    "Easy Guitar Tabs Tutorial ",
    "Marcus Andersen"
-  ],
-  "videos": 2
- },
- {
-  "artist": "Old Firm Casuals",
-  "left": 2,
-  "songs": [
-   "Dear Leader +",
-   "Perry Boys +"
-  ],
-  "channels": [
-   "Schmuck's Punk Tabs"
   ],
   "videos": 2
  },
@@ -16649,6 +16920,19 @@
   "videos": 2
  },
  {
+  "artist": "Out Of The Body",
+  "left": 2,
+  "songs": [
+   "Pestilence - - Metal w/",
+   "Punch Fighter Intros & Along from NES Mike Tyson's Punch-Out"
+  ],
+  "channels": [
+   "CWZ Guitar",
+   "GuitarForce.Com"
+  ],
+  "videos": 2
+ },
+ {
   "artist": "P.O.D",
   "left": 2,
   "songs": [
@@ -16658,6 +16942,19 @@
   "channels": [
    "Rockin Tabs",
    "Steven Perrone"
+  ],
+  "videos": 2
+ },
+ {
+  "artist": "Pag Ibig ay",
+  "left": 2,
+  "songs": [
+   "Ibig ay Kanibalismo ll Fitterkarma",
+   "Kanibalismo II"
+  ],
+  "channels": [
+   "Easy Guitar Tabs Tutorial ",
+   "Mike Atsushi"
   ],
   "videos": 2
  },
@@ -16675,7 +16972,7 @@
   "videos": 2
  },
  {
-  "artist": "Panic! At The Disco",
+  "artist": "Panic! At The Disco 🎸",
   "left": 2,
   "songs": [
    "House Memories",
@@ -16747,18 +17044,6 @@
   "channels": [
    "Mike Atsushi",
    "Sightline Guitar"
-  ],
-  "videos": 2
- },
- {
-  "artist": "PINK",
-  "left": 2,
-  "songs": [
-   "Who knew +",
-   "Who knew GUITARLESS +"
-  ],
-  "channels": [
-   "Rock Factory"
   ],
   "videos": 2
  },
@@ -16923,6 +17208,19 @@
   "videos": 2
  },
  {
+  "artist": "Rain Check Drown",
+  "left": 2,
+  "songs": [
+   "/ / / /",
+   "Rob Scallon Ukulele / /Score"
+  ],
+  "channels": [
+   "CWZ Guitar",
+   "EZ Song Lessons"
+  ],
+  "videos": 2
+ },
+ {
   "artist": "Randy Rhoads",
   "left": 2,
   "songs": [
@@ -16932,6 +17230,19 @@
   "channels": [
    "GuitarForce.Com",
    "İBRAHİM BİRDAL"
+  ],
+  "videos": 2
+ },
+ {
+  "artist": "raye, 070 shake",
+  "left": 2,
+  "songs": [
+   "Where Husband!",
+   "escapism"
+  ],
+  "channels": [
+   "Easy Guitar Tabs Tutorial ",
+   "Mike Atsushi"
   ],
   "videos": 2
  },
@@ -16983,18 +17294,6 @@
   "channels": [
    "CWZ Guitar",
    "Mike Atsushi"
-  ],
-  "videos": 2
- },
- {
-  "artist": "RIP",
-  "left": 2,
-  "songs": [
-   "Condenado / TABLATURA guitarra PUNK",
-   "Presos / TABLATURA guitarra PUNK"
-  ],
-  "channels": [
-   "XESTEROCK"
   ],
   "videos": 2
  },
@@ -17086,18 +17385,6 @@
   "videos": 2
  },
  {
-  "artist": "ROSÉ",
-  "left": 2,
-  "songs": [
-   "number one girl",
-   "toxic till the end"
-  ],
-  "channels": [
-   "Mike Atsushi"
-  ],
-  "videos": 2
- },
- {
   "artist": "Royal Blood",
   "left": 2,
   "songs": [
@@ -17169,6 +17456,19 @@
   ],
   "channels": [
    "Mike Atsushi"
+  ],
+  "videos": 2
+ },
+ {
+  "artist": "San Francisco",
+  "left": 2,
+  "songs": [
+   "Freddie King - -Ho-Zay - Blues w/",
+   "~ John Phillips"
+  ],
+  "channels": [
+   "GuitarForce.Com",
+   "SAW"
   ],
   "videos": 2
  },
@@ -17344,7 +17644,7 @@
   "videos": 2
  },
  {
-  "artist": "SIENNA SPIRO",
+  "artist": "Sienna Spiro",
   "left": 2,
   "songs": [
    "Die This Hill",
@@ -17390,6 +17690,19 @@
   ],
   "channels": [
    "Romain CNC"
+  ],
+  "videos": 2
+ },
+ {
+  "artist": "Six Month Skin",
+  "left": 2,
+  "songs": [
+   "Remains",
+   "Tanka Ray - - description!"
+  ],
+  "channels": [
+   "Nik Nocturnal",
+   "Schmuck's Punk Tabs"
   ],
   "videos": 2
  },
@@ -17479,7 +17792,7 @@
   "videos": 2
  },
  {
-  "artist": "SNOW PATROL",
+  "artist": "Snow Patrol 🎸",
   "left": 2,
   "songs": [
    "CHASING CARS",
@@ -17907,19 +18220,6 @@
   "videos": 2
  },
  {
-  "artist": "The Itchyworms",
-  "left": 2,
-  "songs": [
-   "Beer",
-   "Di Na Muli"
-  ],
-  "channels": [
-   "Easy Guitar Tabs Tutorial ",
-   "Mike Atsushi"
-  ],
-  "videos": 2
- },
- {
   "artist": "The Kid Laroi",
   "left": 2,
   "songs": [
@@ -17928,6 +18228,19 @@
   ],
   "channels": [
    "Easy Guitar Tabs Tutorial "
+  ],
+  "videos": 2
+ },
+ {
+  "artist": "The Legend of Zelda",
+  "left": 2,
+  "songs": [
+   "NES Theme",
+   "Zelda's Lullaby"
+  ],
+  "channels": [
+   "CWZ Guitar",
+   "Kevin Balke"
   ],
   "videos": 2
  },
@@ -17965,6 +18278,18 @@
   ],
   "channels": [
    "Max Niessl"
+  ],
+  "videos": 2
+ },
+ {
+  "artist": "The Old Firm Casuals",
+  "left": 2,
+  "songs": [
+   "Dear Leader +",
+   "Perry Boys +"
+  ],
+  "channels": [
+   "Schmuck's Punk Tabs"
   ],
   "videos": 2
  },
@@ -18084,6 +18409,20 @@
   "videos": 2
  },
  {
+  "artist": "The Way",
+  "left": 2,
+  "songs": [
+   "RHCP - The Way w/",
+   "Red Hot Chili Peppers"
+  ],
+  "channels": [
+   "Kevin Balke",
+   "Lex Guitar Tabs",
+   "Nikola Gugoski"
+  ],
+  "videos": 2
+ },
+ {
   "artist": "The Whitest Boy Alive",
   "left": 2,
   "songs": [
@@ -18145,6 +18484,19 @@
   "videos": 2
  },
  {
+  "artist": "This Band",
+  "left": 2,
+  "songs": [
+   "Could Make YouTube Partner",
+   "Hindi Na Nga"
+  ],
+  "channels": [
+   "Cameron Ford Music",
+   "Mike Atsushi"
+  ],
+  "videos": 2
+ },
+ {
   "artist": "This Charming Man",
   "left": 2,
   "songs": [
@@ -18153,6 +18505,19 @@
   ],
   "channels": [
    "Romain CNC",
+   "Sparky Guitar"
+  ],
+  "videos": 2
+ },
+ {
+  "artist": "Time Machine",
+  "left": 2,
+  "songs": [
+   "Maliatsis Theme Arrangement /Score",
+   "Pink Floyd #76"
+  ],
+  "channels": [
+   "EZ Song Lessons",
    "Sparky Guitar"
   ],
   "videos": 2
@@ -18306,15 +18671,15 @@
   "videos": 2
  },
  {
-  "artist": "U2",
+  "artist": "TYLA YAWEH,TOMMY LEE FT. POST MALONE",
   "left": 2,
   "songs": [
-   "Pride the Name Love",
-   "Slow Tempo ‼️ Stuck Moment Can't Get Out"
+   "Water",
+   "【 】 Tommy Lee Masuka"
   ],
   "channels": [
-   "Juha Aitakangas",
-   "SAW"
+   "Dotti Brothers",
+   "Mike Atsushi"
   ],
   "videos": 2
  },
@@ -18340,19 +18705,6 @@
   "channels": [
    "CoverSolutions",
    "Kevin Balke"
-  ],
-  "videos": 2
- },
- {
-  "artist": "Up",
-  "left": 2,
-  "songs": [
-   "Married Life",
-   "Married Life + Guitarra Christianvib"
-  ],
-  "channels": [
-   "Easy Guitar Tabs Tutorial ",
-   "christianvib"
   ],
   "videos": 2
  },
@@ -18530,31 +18882,6 @@
   "videos": 2
  },
  {
-  "artist": "X",
-  "left": 2,
-  "songs": [
-   "Static- - Bled Days",
-   "Static- – Push"
-  ],
-  "channels": [
-   "Kevin Balke",
-   "Steven Perrone"
-  ],
-  "videos": 2
- },
- {
-  "artist": "X JAPAN",
-  "left": 2,
-  "songs": [
-   "Silent Jealousy",
-   "紅 Kurenai HIDE part"
-  ],
-  "channels": [
-   "guitar cover with tabs & chords"
-  ],
-  "videos": 2
- },
- {
   "artist": "XXXTentacion",
   "left": 2,
   "songs": [
@@ -18568,6 +18895,20 @@
   "videos": 2
  },
  {
+  "artist": "Yes",
+  "left": 2,
+  "songs": [
+   "Owner Lonely Heart",
+   "lana del rey"
+  ],
+  "channels": [
+   "CWZ Guitar",
+   "Easy Guitar Tabs Tutorial ",
+   "Play Along Guitar"
+  ],
+  "videos": 2
+ },
+ {
   "artist": "You are my",
   "left": 2,
   "songs": [
@@ -18576,6 +18917,18 @@
   ],
   "channels": [
    "EZ Song Lessons"
+  ],
+  "videos": 2
+ },
+ {
+  "artist": "You Lose",
+  "left": 2,
+  "songs": [
+   "7 Seconds - - Punk description!",
+   "MxPx - Destroyed - description!"
+  ],
+  "channels": [
+   "Schmuck's Punk Tabs"
   ],
   "videos": 2
  },
@@ -18601,6 +18954,30 @@
   "channels": [
    "Easy Guitar Tabs Tutorial ",
    "Sightline Guitar"
+  ],
+  "videos": 2
+ },
+ {
+  "artist": "ZAYN & Sia",
+  "left": 2,
+  "songs": [
+   "Dusk Till Dawn",
+   "PILLOWTALK"
+  ],
+  "channels": [
+   "Mike Atsushi"
+  ],
+  "videos": 2
+ },
+ {
+  "artist": "🔥5 EASY SHRED",
+  "left": 2,
+  "songs": [
+   "LICKS BEGINNERS +",
+   "Licks Actually Burn 🔥 +"
+  ],
+  "channels": [
+   "Turbo Tequila Guitars "
   ],
   "videos": 2
  },
@@ -19045,7 +19422,7 @@
   "videos": 1
  },
  {
-  "artist": "1",
+  "artist": "1/2 Step Down",
   "left": 1,
   "songs": [
    "Mudvayne"
@@ -19365,17 +19742,6 @@
   "videos": 1
  },
  {
-  "artist": "5",
-  "left": 1,
-  "songs": [
-   "Shine Crazy Diamond Parts 1 - - Pink Floyd #98"
-  ],
-  "channels": [
-   "Sparky Guitar"
-  ],
-  "videos": 1
- },
- {
   "artist": "5 Amazing Clean",
   "left": 1,
   "songs": [
@@ -19453,43 +19819,10 @@
   "videos": 1
  },
  {
-  "artist": "5 Pentatonic Repeating",
-  "left": 1,
-  "songs": [
-   "Licks Upgrade Solos +"
-  ],
-  "channels": [
-   "Turbo Tequila Guitars "
-  ],
-  "videos": 1
- },
- {
   "artist": "5 Positions / 5 Licks in E minor",
   "left": 1,
   "songs": [
    "BLUES SCALE Rock Licks"
-  ],
-  "channels": [
-   "Matt Ten"
-  ],
-  "videos": 1
- },
- {
-  "artist": "50",
-  "left": 1,
-  "songs": [
-   "Intros ONE TAKE"
-  ],
-  "channels": [
-   "CoverSolutions"
-  ],
-  "videos": 1
- },
- {
-  "artist": "50 Rock",
-  "left": 1,
-  "songs": [
-   "Licks Level Up Soloing /"
   ],
   "channels": [
    "Matt Ten"
@@ -19570,17 +19903,6 @@
   ],
   "channels": [
    "Matt Ten"
-  ],
-  "videos": 1
- },
- {
-  "artist": "7 Years",
-  "left": 1,
-  "songs": [
-   "Lukas Graham"
-  ],
-  "channels": [
-   "SAW"
   ],
   "videos": 1
  },
@@ -19680,39 +20002,6 @@
   ],
   "channels": [
    "Nikola Gugoski"
-  ],
-  "videos": 1
- },
- {
-  "artist": "99",
-  "left": 1,
-  "songs": [
-   "THE HAUNTED - - !"
-  ],
-  "channels": [
-   "Law of the Riff"
-  ],
-  "videos": 1
- },
- {
-  "artist": "99 Nights In The Forest",
-  "left": 1,
-  "songs": [
-   "Owl Theme"
-  ],
-  "channels": [
-   "Easy Guitar Tabs Tutorial "
-  ],
-  "videos": 1
- },
- {
-  "artist": "A",
-  "left": 1,
-  "songs": [
-   "V mpire Weekend - -Punk"
-  ],
-  "channels": [
-   "Godderdy Tabs"
   ],
   "videos": 1
  },
@@ -19827,17 +20116,6 @@
   "videos": 1
  },
  {
-  "artist": "A Single Second",
-  "left": 1,
-  "songs": [
-   "AFI - - description!"
-  ],
-  "channels": [
-   "Schmuck's Punk Tabs"
-  ],
-  "videos": 1
- },
- {
   "artist": "A Thousand Cuts Bullet For My Valentine",
   "left": 1,
   "songs": [
@@ -19944,17 +20222,6 @@
   ],
   "channels": [
    "christianvib"
-  ],
-  "videos": 1
- },
- {
-  "artist": "AC",
-  "left": 1,
-  "songs": [
-   "shook night long"
-  ],
-  "channels": [
-   "Fred Guitar Tab  🎸"
   ],
   "videos": 1
  },
@@ -20076,17 +20343,6 @@
   ],
   "channels": [
    "SAW"
-  ],
-  "videos": 1
- },
- {
-  "artist": "Adie, Janine Berdin",
-  "left": 1,
-  "songs": [
-   "Mahika"
-  ],
-  "channels": [
-   "Mike Atsushi"
   ],
   "videos": 1
  },
@@ -20256,17 +20512,6 @@
   "videos": 1
  },
  {
-  "artist": "Air",
-  "left": 1,
-  "songs": [
-   "Jason Becker - - Only"
-  ],
-  "channels": [
-   "Mr. Tabs (real)"
-  ],
-  "videos": 1
- },
- {
   "artist": "Airplay 1980 #tabs",
   "left": 1,
   "songs": [
@@ -20421,17 +20666,6 @@
   "videos": 1
  },
  {
-  "artist": "Alanis Morissette",
-  "left": 1,
-  "songs": [
-   "Oughta Know"
-  ],
-  "channels": [
-   "guitar cover with tabs & chords"
-  ],
-  "videos": 1
- },
- {
   "artist": "Alanis Morissette Guitar Tab Tutorial",
   "left": 1,
   "songs": [
@@ -20439,6 +20673,17 @@
   ],
   "channels": [
    "Cameron Ford Music"
+  ],
+  "videos": 1
+ },
+ {
+  "artist": "Alanis Morissette 🎸",
+  "left": 1,
+  "songs": [
+   "Oughta Know"
+  ],
+  "channels": [
+   "guitar cover with tabs & chords"
   ],
   "videos": 1
  },
@@ -20915,28 +21160,6 @@
   "channels": [
    "Kevin Balke",
    "christianvib"
-  ],
-  "videos": 1
- },
- {
-  "artist": "Amor",
-  "left": 1,
-  "songs": [
-   "Emmanuel Cortes"
-  ],
-  "channels": [
-   "Easy Guitar Tabs Tutorial "
-  ],
-  "videos": 1
- },
- {
-  "artist": "Amor Fugaz",
-  "left": 1,
-  "songs": [
-   "Los Del Limit"
-  ],
-  "channels": [
-   "Easy Guitar Tabs Tutorial "
   ],
   "videos": 1
  },
@@ -21944,7 +22167,7 @@
   "videos": 1
  },
  {
-  "artist": "Avicii",
+  "artist": "Avicii 🎸",
   "left": 1,
   "songs": [
    "The Nights"
@@ -22572,17 +22795,6 @@
   "videos": 1
  },
  {
-  "artist": "Beck E",
-  "left": 1,
-  "songs": [
-   "Pro"
-  ],
-  "channels": [
-   "CWZ Guitar"
-  ],
-  "videos": 1
- },
- {
   "artist": "BECK OP",
   "left": 1,
   "songs": [
@@ -22899,17 +23111,6 @@
   ],
   "channels": [
    "Nik Nocturnal"
-  ],
-  "videos": 1
- },
- {
-  "artist": "BFMV",
-  "left": 1,
-  "songs": [
-   "Betrayal"
-  ],
-  "channels": [
-   "1cover 1shot"
   ],
   "videos": 1
  },
@@ -23431,17 +23632,6 @@
   "videos": 1
  },
  {
-  "artist": "Blue Oyster Cult",
-  "left": 1,
-  "songs": [
-   "Don't Fear the Reaper"
-  ],
-  "channels": [
-   "Mr. Tabs (real)"
-  ],
-  "videos": 1
- },
- {
   "artist": "Boa Duvet",
   "left": 1,
   "songs": [
@@ -23526,17 +23716,6 @@
   ],
   "channels": [
    "SAW"
-  ],
-  "videos": 1
- },
- {
-  "artist": "BOC",
-  "left": 1,
-  "songs": [
-   "Godzilla Blue Oyster Cult Arrangement at End"
-  ],
-  "channels": [
-   "CWZ Guitar"
   ],
   "videos": 1
  },
@@ -24786,17 +24965,6 @@
   "videos": 1
  },
  {
-  "artist": "CCR Creedence Clearwater Revival",
-  "left": 1,
-  "songs": [
-   "Fortunate Son"
-  ],
-  "channels": [
-   "CWZ Guitar"
-  ],
-  "videos": 1
- },
- {
   "artist": "Cean Jr",
   "left": 1,
   "songs": [
@@ -25105,7 +25273,7 @@
   "videos": 1
  },
  {
-  "artist": "Children Robert MIles",
+  "artist": "Children Robert Miles",
   "left": 1,
   "songs": [
    "Children Robert MIles - +"
@@ -26065,17 +26233,6 @@
   "videos": 1
  },
  {
-  "artist": "Cult Status",
-  "left": 1,
-  "songs": [
-   "AFI - - Punk description!"
-  ],
-  "channels": [
-   "Schmuck's Punk Tabs"
-  ],
-  "videos": 1
- },
- {
   "artist": "Cults",
   "left": 1,
   "songs": [
@@ -26545,29 +26702,6 @@
   ],
   "channels": [
    "Gareth Evans"
-  ],
-  "videos": 1
- },
- {
-  "artist": "Dave",
-  "left": 1,
-  "songs": [
-   "Raindance ft. Tems"
-  ],
-  "channels": [
-   "Easy Guitar Tabs Tutorial "
-  ],
-  "videos": 1
- },
- {
-  "artist": "Dave Brubeck",
-  "left": 1,
-  "songs": [
-   "Take Five"
-  ],
-  "channels": [
-   "SAW",
-   "Thomas Friedt Music"
   ],
   "videos": 1
  },
@@ -27343,24 +27477,14 @@
   "videos": 1
  },
  {
-  "artist": "Dig",
-  "left": 1,
-  "songs": [
-   "Mudvayne"
-  ],
-  "channels": [
-   "Steven Perrone"
-  ],
-  "videos": 1
- },
- {
   "artist": "Dig brbr DENG",
   "left": 1,
   "songs": [
    "Mudvayne"
   ],
   "channels": [
-   "Nik Nocturnal"
+   "Nik Nocturnal",
+   "Steven Perrone"
   ],
   "videos": 1
  },
@@ -27405,17 +27529,6 @@
   ],
   "channels": [
    "East Village Guitar Method"
-  ],
-  "videos": 1
- },
- {
-  "artist": "Dio Rainbow In The Dark",
-  "left": 1,
-  "songs": [
-   "Thor Love Thunder / Fingerpicking Style"
-  ],
-  "channels": [
-   "CWZ Guitar"
   ],
   "videos": 1
  },
@@ -27850,28 +27963,6 @@
   "videos": 1
  },
  {
-  "artist": "Down",
-  "left": 1,
-  "songs": [
-   "Lifer"
-  ],
-  "channels": [
-   "Shadow Mantra Steve"
-  ],
-  "videos": 1
- },
- {
-  "artist": "Down With The Sickness",
-  "left": 1,
-  "songs": [
-   "Disturbed"
-  ],
-  "channels": [
-   "Nik Nocturnal"
-  ],
-  "videos": 1
- },
- {
   "artist": "Downstait",
   "left": 1,
   "songs": [
@@ -28166,17 +28257,6 @@
   ],
   "channels": [
    "Schmuck's Punk Tabs"
-  ],
-  "videos": 1
- },
- {
-  "artist": "Easy Blues",
-  "left": 1,
-  "songs": [
-   "One Finger One String 12 Bar Blues Bending Technique"
-  ],
-  "channels": [
-   "CWZ Guitar"
   ],
   "videos": 1
  },
@@ -28943,17 +29023,6 @@
   "videos": 1
  },
  {
-  "artist": "Eve Of Destruction",
-  "left": 1,
-  "songs": [
-   "Dickies - - description!"
-  ],
-  "channels": [
-   "Schmuck's Punk Tabs"
-  ],
-  "videos": 1
- },
- {
   "artist": "Everclear",
   "left": 1,
   "songs": [
@@ -29049,17 +29118,6 @@
   ],
   "channels": [
    "Marcus Andersen"
-  ],
-  "videos": 1
- },
- {
-  "artist": "Exo Politics",
-  "left": 1,
-  "songs": [
-   "Muse #35"
-  ],
-  "channels": [
-   "Sparky Guitar"
   ],
   "videos": 1
  },
@@ -29328,18 +29386,6 @@
   "videos": 1
  },
  {
-  "artist": "fear",
-  "left": 1,
-  "songs": [
-   "At the Gates - Blinded"
-  ],
-  "channels": [
-   "Law of the Riff",
-   "Steven Perrone"
-  ],
-  "videos": 1
- },
- {
   "artist": "Fear and Confusion",
   "left": 1,
   "songs": [
@@ -29355,17 +29401,6 @@
   "left": 1,
   "songs": [
    "~ Taylor Swift"
-  ],
-  "channels": [
-   "SAW"
-  ],
-  "videos": 1
- },
- {
-  "artist": "Feel",
-  "left": 1,
-  "songs": [
-   "Robbie Williams"
   ],
   "channels": [
    "SAW"
@@ -30099,17 +30134,6 @@
   "videos": 1
  },
  {
-  "artist": "Free Beer",
-  "left": 1,
-  "songs": [
-   "FEAR - - Punk description!"
-  ],
-  "channels": [
-   "Schmuck's Punk Tabs"
-  ],
-  "videos": 1
- },
- {
   "artist": "Freedom Of Choice",
   "left": 1,
   "songs": [
@@ -30139,17 +30163,6 @@
   ],
   "channels": [
    "Sparky Guitar"
-  ],
-  "videos": 1
- },
- {
-  "artist": "Friday Night Funkin",
-  "left": 1,
-  "songs": [
-   "But Something's Off"
-  ],
-  "channels": [
-   "Easy Guitar Tabs Tutorial "
   ],
   "videos": 1
  },
@@ -30396,17 +30409,6 @@
   "videos": 1
  },
  {
-  "artist": "FUR",
-  "left": 1,
-  "songs": [
-   "Walking Back Home"
-  ],
-  "channels": [
-   "Mike Atsushi"
-  ],
-  "videos": 1
- },
- {
   "artist": "Furina",
   "left": 1,
   "songs": [
@@ -30480,28 +30482,6 @@
   ],
   "channels": [
    "CWZ Guitar"
-  ],
-  "videos": 1
- },
- {
-  "artist": "GALA",
-  "left": 1,
-  "songs": [
-   "FREED FROM DESIRE"
-  ],
-  "channels": [
-   "Thomas Friedt Music"
-  ],
-  "videos": 1
- },
- {
-  "artist": "Gala Bunga Matahari",
-  "left": 1,
-  "songs": [
-   "Sal Priadi"
-  ],
-  "channels": [
-   "Easy Guitar Tabs Tutorial "
   ],
   "videos": 1
  },
@@ -31348,17 +31328,6 @@
   "videos": 1
  },
  {
-  "artist": "Grey Foggy Day",
-  "left": 1,
-  "songs": [
-   "/Mandolin"
-  ],
-  "channels": [
-   "Mr. Tabs (real)"
-  ],
-  "videos": 1
- },
- {
   "artist": "GRIEG",
   "left": 1,
   "songs": [
@@ -31899,17 +31868,6 @@
   "videos": 1
  },
  {
-  "artist": "Hate",
-  "left": 1,
-  "songs": [
-   "Learn Love- -Sex-Pain ! Godsmack"
-  ],
-  "channels": [
-   "Steven Perrone"
-  ],
-  "videos": 1
- },
- {
   "artist": "Hate Figure feat. Ando San",
   "left": 1,
   "songs": [
@@ -31917,17 +31875,6 @@
   ],
   "channels": [
    "Marcus Andersen"
-  ],
-  "videos": 1
- },
- {
-  "artist": "hate that i",
-  "left": 1,
-  "songs": [
-   "made love"
-  ],
-  "channels": [
-   "Mike Atsushi"
   ],
   "videos": 1
  },
@@ -32295,17 +32242,6 @@
   "videos": 1
  },
  {
-  "artist": "Hey",
-  "left": 1,
-  "songs": [
-   "Pixies #64"
-  ],
-  "channels": [
-   "Sparky Guitar"
-  ],
-  "videos": 1
- },
- {
   "artist": "Hey Arnold! Jim Lang",
   "left": 1,
   "songs": [
@@ -32313,17 +32249,6 @@
   ],
   "channels": [
    "SoundsWood"
-  ],
-  "videos": 1
- },
- {
-  "artist": "Hey Jude",
-  "left": 1,
-  "songs": [
-   "The Beatles"
-  ],
-  "channels": [
-   "ike"
   ],
   "videos": 1
  },
@@ -33671,17 +33596,6 @@
   "videos": 1
  },
  {
-  "artist": "Iris Goo Goo Dolls",
-  "left": 1,
-  "songs": [
-   "Iris Goo Goo Dolls - Acoustic +"
-  ],
-  "channels": [
-   "Yoni Schlesinger"
-  ],
-  "videos": 1
- },
- {
   "artist": "Irk The Purists",
   "left": 1,
   "songs": [
@@ -34001,7 +33915,7 @@
   "videos": 1
  },
  {
-  "artist": "James Arthur",
+  "artist": "James Arthur 🎸",
   "left": 1,
   "songs": [
    "Car's Outside"
@@ -34023,7 +33937,7 @@
   "videos": 1
  },
  {
-  "artist": "james blunt",
+  "artist": "James Blunt 🎸",
   "left": 1,
   "songs": [
    "monsters"
@@ -34350,17 +34264,6 @@
   ],
   "channels": [
    "Felipe Quintero Músic"
-  ],
-  "videos": 1
- },
- {
-  "artist": "Jet + Solo",
-  "left": 1,
-  "songs": [
-   "Gonna Girl"
-  ],
-  "channels": [
-   "CWZ Guitar"
   ],
   "videos": 1
  },
@@ -34824,17 +34727,6 @@
   ],
   "channels": [
    "Mike Atsushi"
-  ],
-  "videos": 1
- },
- {
-  "artist": "Joji Ew",
-  "left": 1,
-  "songs": [
-   "/"
-  ],
-  "channels": [
-   "CWZ Guitar"
   ],
   "videos": 1
  },
@@ -35799,17 +35691,6 @@
   "videos": 1
  },
  {
-  "artist": "King",
-  "left": 1,
-  "songs": [
-   "Maan Meri Jaan"
-  ],
-  "channels": [
-   "Soumyajit Bhattacharya"
-  ],
-  "videos": 1
- },
- {
   "artist": "King Diamond",
   "left": 1,
   "songs": [
@@ -35861,18 +35742,6 @@
   ],
   "channels": [
    "Mike Atsushi"
-  ],
-  "videos": 1
- },
- {
-  "artist": "Kiss Me",
-  "left": 1,
-  "songs": [
-   "Sixpence None The Richer"
-  ],
-  "channels": [
-   "SAW",
-   "ike"
   ],
   "videos": 1
  },
@@ -35983,17 +35852,6 @@
   ],
   "channels": [
    "Easy Guitar Tabs Tutorial "
-  ],
-  "videos": 1
- },
- {
-  "artist": "Korn ON",
-  "left": 1,
-  "songs": [
-   "Forgotten - Korn - ONE-TAKE REMAKE"
-  ],
-  "channels": [
-   "Marcus Andersen"
   ],
   "videos": 1
  },
@@ -36445,28 +36303,6 @@
   ],
   "channels": [
    "Yoni Schlesinger"
-  ],
-  "videos": 1
- },
- {
-  "artist": "Lauv",
-  "left": 1,
-  "songs": [
-   "Better"
-  ],
-  "channels": [
-   "Mike Atsushi"
-  ],
-  "videos": 1
- },
- {
-  "artist": "Lauv & LANY",
-  "left": 1,
-  "songs": [
-   "Mean"
-  ],
-  "channels": [
-   "Mike Atsushi"
   ],
   "videos": 1
  },
@@ -37046,17 +36882,6 @@
   "videos": 1
  },
  {
-  "artist": "LiSA Easy Guitar Tabs Tutorial",
-  "left": 1,
-  "songs": [
-   "Demon Slayer OP 'Gurenge' LiSA"
-  ],
-  "channels": [
-   "Easy Guitar Tabs Tutorial "
-  ],
-  "videos": 1
- },
- {
   "artist": "Lisa Loeb Stay",
   "left": 1,
   "songs": [
@@ -37086,28 +36911,6 @@
   ],
   "channels": [
    "Thomas Friedt Music"
-  ],
-  "videos": 1
- },
- {
-  "artist": "Live",
-  "left": 1,
-  "songs": [
-   "Lightning Crashes - Scrolling"
-  ],
-  "channels": [
-   "Guitropolis"
-  ],
-  "videos": 1
- },
- {
-  "artist": "LIVE SH*T and",
-  "left": 1,
-  "songs": [
-   "S&M Songbook"
-  ],
-  "channels": [
-   "TAB 'EM ALL"
   ],
   "videos": 1
  },
@@ -37522,18 +37325,6 @@
   "videos": 1
  },
  {
-  "artist": "Love Is Gone",
-  "left": 1,
-  "songs": [
-   "SLANDER"
-  ],
-  "channels": [
-   "Easy Guitar Tabs Tutorial ",
-   "SAW"
-  ],
-  "videos": 1
- },
- {
   "artist": "LOVE STORY Where Do I Begin",
   "left": 1,
   "songs": [
@@ -37662,17 +37453,6 @@
   ],
   "channels": [
    "Easy Guitar Tabs Tutorial "
-  ],
-  "videos": 1
- },
- {
-  "artist": "Luna Li",
-  "left": 1,
-  "songs": [
-   "daydream"
-  ],
-  "channels": [
-   "Mike Atsushi"
   ],
   "videos": 1
  },
@@ -38360,28 +38140,6 @@
   "videos": 1
  },
  {
-  "artist": "MAX NIESSL",
-  "left": 1,
-  "songs": [
-   "LIMBO // Playthrough +"
-  ],
-  "channels": [
-   "Max Niessl"
-  ],
-  "videos": 1
- },
- {
-  "artist": "MAX 🎸",
-  "left": 1,
-  "songs": [
-   "Lights Down Low Acoustic"
-  ],
-  "channels": [
-   "GuitarZero2Hero Express"
-  ],
-  "videos": 1
- },
- {
   "artist": "MAXIMUM THE HORMONE",
   "left": 1,
   "songs": [
@@ -38455,17 +38213,6 @@
   ],
   "channels": [
    "Romain CNC"
-  ],
-  "videos": 1
- },
- {
-  "artist": "Me Guitar Tab",
-  "left": 1,
-  "songs": [
-   "John Lennon - Stand"
-  ],
-  "channels": [
-   "ike"
   ],
   "videos": 1
  },
@@ -40310,17 +40057,6 @@
   "videos": 1
  },
  {
-  "artist": "NES",
-  "left": 1,
-  "songs": [
-   "Castlevania 2: Simon’s Quest Medley"
-  ],
-  "channels": [
-   "Mr. Tabs (real)"
-  ],
-  "videos": 1
- },
- {
   "artist": "Never Above You Never Below You",
   "left": 1,
   "songs": [
@@ -40344,17 +40080,6 @@
  },
  {
   "artist": "Never Easy Drown",
-  "left": 1,
-  "songs": [
-   "/ / / /"
-  ],
-  "channels": [
-   "CWZ Guitar"
-  ],
-  "videos": 1
- },
- {
-  "artist": "never easy stay",
   "left": 1,
   "songs": [
    "/ / / /"
@@ -40542,17 +40267,6 @@
   "videos": 1
  },
  {
-  "artist": "NF, James Arthur",
-  "left": 1,
-  "songs": [
-   "Sorry"
-  ],
-  "channels": [
-   "Easy Guitar Tabs Tutorial "
-  ],
-  "videos": 1
- },
- {
   "artist": "Niccolò Paganini",
   "left": 1,
   "songs": [
@@ -40659,17 +40373,6 @@
   ],
   "channels": [
    "Schmuck's Punk Tabs"
-  ],
-  "videos": 1
- },
- {
-  "artist": "NIKI x LANY",
-  "left": 1,
-  "songs": [
-   "'ll heart x !"
-  ],
-  "channels": [
-   "Mike Atsushi"
   ],
   "videos": 1
  },
@@ -41114,28 +40817,6 @@
   "videos": 1
  },
  {
-  "artist": "O",
-  "left": 1,
-  "songs": [
-   "Squad Five- - Bombs Over Broadway +"
-  ],
-  "channels": [
-   "Schmuck's Punk Tabs"
-  ],
-  "videos": 1
- },
- {
-  "artist": "O.C. Dawgs ft. Future Thug",
-  "left": 1,
-  "songs": [
-   "Akala Ko Nung Una"
-  ],
-  "channels": [
-   "Mike Atsushi"
-  ],
-  "videos": 1
- },
- {
   "artist": "O3RO, Toastymarshmellow",
   "left": 1,
   "songs": [
@@ -41231,17 +40912,6 @@
   ],
   "channels": [
    "Gareth Evans"
-  ],
-  "videos": 1
- },
- {
-  "artist": "OFF!",
-  "left": 1,
-  "songs": [
-   "Cracker + - Fast Sunday #41"
-  ],
-  "channels": [
-   "Eu Toco Punk Assim"
   ],
   "videos": 1
  },
@@ -41396,17 +41066,6 @@
   ],
   "channels": [
    "Marcus Andersen"
-  ],
-  "videos": 1
- },
- {
-  "artist": "On The Clock",
-  "left": 1,
-  "songs": [
-   "The Methadones - - description!"
-  ],
-  "channels": [
-   "Schmuck's Punk Tabs"
   ],
   "videos": 1
  },
@@ -41675,28 +41334,6 @@
   "videos": 1
  },
  {
-  "artist": "Out",
-  "left": 1,
-  "songs": [
-   "Punch Fighter Intros & Along from NES Mike Tyson's Punch-Out"
-  ],
-  "channels": [
-   "CWZ Guitar"
-  ],
-  "videos": 1
- },
- {
-  "artist": "Out Of The Body",
-  "left": 1,
-  "songs": [
-   "Pestilence - - Metal w/"
-  ],
-  "channels": [
-   "GuitarForce.Com"
-  ],
-  "videos": 1
- },
- {
   "artist": "OutKast",
   "left": 1,
   "songs": [
@@ -41741,17 +41378,6 @@
   "videos": 1
  },
  {
-  "artist": "Ozzy",
-  "left": 1,
-  "songs": [
-   "Osbourne Crazy Train"
-  ],
-  "channels": [
-   "CWZ Guitar"
-  ],
-  "videos": 1
- },
- {
   "artist": "P!nk",
   "left": 1,
   "songs": [
@@ -41781,28 +41407,6 @@
   ],
   "channels": [
    "Guitar Tab Studio"
-  ],
-  "videos": 1
- },
- {
-  "artist": "Pag",
-  "left": 1,
-  "songs": [
-   "Ibig ay Kanibalismo ll Fitterkarma"
-  ],
-  "channels": [
-   "Easy Guitar Tabs Tutorial "
-  ],
-  "videos": 1
- },
- {
-  "artist": "Pag Ibig ay",
-  "left": 1,
-  "songs": [
-   "Kanibalismo II"
-  ],
-  "channels": [
-   "Mike Atsushi"
   ],
   "videos": 1
  },
@@ -42598,17 +42202,6 @@
   ],
   "channels": [
    "CWZ Guitar"
-  ],
-  "videos": 1
- },
- {
-  "artist": "PINK PANTHER",
-  "left": 1,
-  "songs": [
-   "MOVIE THEMES"
-  ],
-  "channels": [
-   "Matt Ten"
   ],
   "videos": 1
  },
@@ -43472,28 +43065,6 @@
   "videos": 1
  },
  {
-  "artist": "Rain",
-  "left": 1,
-  "songs": [
-   "Rob Scallon Ukulele / /Score"
-  ],
-  "channels": [
-   "EZ Song Lessons"
-  ],
-  "videos": 1
- },
- {
-  "artist": "Rain Check Drown",
-  "left": 1,
-  "songs": [
-   "/ / / /"
-  ],
-  "channels": [
-   "CWZ Guitar"
-  ],
-  "videos": 1
- },
- {
   "artist": "Rainy Days and Mondays",
   "left": 1,
   "songs": [
@@ -43550,7 +43121,7 @@
   "videos": 1
  },
  {
-  "artist": "Ray Charles",
+  "artist": "RAY CHARLES",
   "left": 1,
   "songs": [
    "Georgia Mind"
@@ -43602,28 +43173,6 @@
   ],
   "channels": [
    "Schmuck's Punk Tabs"
-  ],
-  "videos": 1
- },
- {
-  "artist": "RAYE",
-  "left": 1,
-  "songs": [
-   "Where Husband!"
-  ],
-  "channels": [
-   "Mike Atsushi"
-  ],
-  "videos": 1
- },
- {
-  "artist": "raye, 070 shake",
-  "left": 1,
-  "songs": [
-   "escapism"
-  ],
-  "channels": [
-   "Easy Guitar Tabs Tutorial "
   ],
   "videos": 1
  },
@@ -44058,17 +43607,6 @@
   "videos": 1
  },
  {
-  "artist": "Rise",
-  "left": 1,
-  "songs": [
-   "Extreme"
-  ],
-  "channels": [
-   "Mr. Tabs (real)"
-  ],
-  "videos": 1
- },
- {
   "artist": "Rob Deniel & Janine",
   "left": 1,
   "songs": [
@@ -44465,18 +44003,6 @@
   "videos": 1
  },
  {
-  "artist": "ROSÉ & Bruno Mars",
-  "left": 1,
-  "songs": [
-   "APT"
-  ],
-  "channels": [
-   "Mike Atsushi",
-   "guitar cover with tabs & chords"
-  ],
-  "videos": 1
- },
- {
   "artist": "Ross River",
   "left": 1,
   "songs": [
@@ -44484,17 +44010,6 @@
   ],
   "channels": [
    "Schmuck's Punk Tabs"
-  ],
-  "videos": 1
- },
- {
-  "artist": "Rot In Pieces",
-  "left": 1,
-  "songs": [
-   "Alpha Wolf - ONE-TAKE"
-  ],
-  "channels": [
-   "Marcus Andersen"
   ],
   "videos": 1
  },
@@ -44874,17 +44389,6 @@
   "videos": 1
  },
  {
-  "artist": "San",
-  "left": 1,
-  "songs": [
-   "Freddie King - -Ho-Zay - Blues w/"
-  ],
-  "channels": [
-   "GuitarForce.Com"
-  ],
-  "videos": 1
- },
- {
   "artist": "San Bernardino",
   "left": 1,
   "songs": [
@@ -44892,17 +44396,6 @@
   ],
   "channels": [
    "Schmuck's Punk Tabs"
-  ],
-  "videos": 1
- },
- {
-  "artist": "San Francisco",
-  "left": 1,
-  "songs": [
-   "~ John Phillips"
-  ],
-  "channels": [
-   "SAW"
   ],
   "videos": 1
  },
@@ -45723,17 +45216,6 @@
   "videos": 1
  },
  {
-  "artist": "Sid Vicious",
-  "left": 1,
-  "songs": [
-   "Something Else"
-  ],
-  "channels": [
-   "ike"
-  ],
-  "videos": 1
- },
- {
   "artist": "Sid Vicious Sex Pistols",
   "left": 1,
   "songs": [
@@ -45983,28 +45465,6 @@
   ],
   "channels": [
    "Sparky Guitar"
-  ],
-  "videos": 1
- },
- {
-  "artist": "Six",
-  "left": 1,
-  "songs": [
-   "Remains"
-  ],
-  "channels": [
-   "Nik Nocturnal"
-  ],
-  "videos": 1
- },
- {
-  "artist": "Six Month Skin",
-  "left": 1,
-  "songs": [
-   "Tanka Ray - - description!"
-  ],
-  "channels": [
-   "Schmuck's Punk Tabs"
   ],
   "videos": 1
  },
@@ -46868,17 +46328,6 @@
   "videos": 1
  },
  {
-  "artist": "Soen Tabs on Screen",
-  "left": 1,
-  "songs": [
-   "Every from Imperial Soen"
-  ],
-  "channels": [
-   "Cover Song Thrift Shop"
-  ],
-  "videos": 1
- },
- {
   "artist": "Sofia Carson",
   "left": 1,
   "songs": [
@@ -47491,17 +46940,6 @@
   ],
   "channels": [
    "Pierote"
-  ],
-  "videos": 1
- },
- {
-  "artist": "SRV \"Tin Pan Alley\"",
-  "left": 1,
-  "songs": [
-   "Cool Licks #6 - - Blues w/"
-  ],
-  "channels": [
-   "GuitarForce.Com"
   ],
   "videos": 1
  },
@@ -48404,17 +47842,6 @@
   "videos": 1
  },
  {
-  "artist": "Sum",
-  "left": 1,
-  "songs": [
-   "41 Fat Lip"
-  ],
-  "channels": [
-   "CWZ Guitar"
-  ],
-  "videos": 1
- },
- {
   "artist": "Summer of '69 in the style of Bryan Adams",
   "left": 1,
   "songs": [
@@ -48951,17 +48378,6 @@
   ],
   "channels": [
    "Soumyajit Bhattacharya"
-  ],
-  "videos": 1
- },
- {
-  "artist": "Tame",
-  "left": 1,
-  "songs": [
-   "Pixies #73"
-  ],
-  "channels": [
-   "Sparky Guitar"
   ],
   "videos": 1
  },
@@ -49652,17 +49068,6 @@
   "videos": 1
  },
  {
-  "artist": "The Cure & 311 aka Love Song",
-  "left": 1,
-  "songs": [
-   "Lovesong"
-  ],
-  "channels": [
-   "CWZ Guitar"
-  ],
-  "videos": 1
- },
- {
   "artist": "The Dangling Conversation",
   "left": 1,
   "songs": [
@@ -49979,17 +49384,6 @@
   ],
   "channels": [
    "CWZ Guitar"
-  ],
-  "videos": 1
- },
- {
-  "artist": "The Grey",
-  "left": 1,
-  "songs": [
-   "Tesseract - BRAND NEW 2023 ONE-TAKE"
-  ],
-  "channels": [
-   "Marcus Andersen"
   ],
   "videos": 1
  },
@@ -50990,18 +50384,6 @@
   "videos": 1
  },
  {
-  "artist": "The Way",
-  "left": 1,
-  "songs": [
-   "Red Hot Chili Peppers"
-  ],
-  "channels": [
-   "Kevin Balke",
-   "Lex Guitar Tabs"
-  ],
-  "videos": 1
- },
- {
   "artist": "The Way guitar cover with tabs & chords",
   "left": 1,
   "songs": [
@@ -51028,17 +50410,6 @@
   "left": 1,
   "songs": [
    "Red Hot Chili Peppers - The Way + Slane Castle Outro"
-  ],
-  "channels": [
-   "Nikola Gugoski"
-  ],
-  "videos": 1
- },
- {
-  "artist": "The Way lesson w/ tabs",
-  "left": 1,
-  "songs": [
-   "RHCP - The Way w/"
   ],
   "channels": [
    "Nikola Gugoski"
@@ -51257,28 +50628,6 @@
   "videos": 1
  },
  {
-  "artist": "This",
-  "left": 1,
-  "songs": [
-   "Could Make YouTube Partner"
-  ],
-  "channels": [
-   "Cameron Ford Music"
-  ],
-  "videos": 1
- },
- {
-  "artist": "This Band",
-  "left": 1,
-  "songs": [
-   "Hindi Na Nga"
-  ],
-  "channels": [
-   "Mike Atsushi"
-  ],
-  "videos": 1
- },
- {
   "artist": "This Cold Night",
   "left": 1,
   "songs": [
@@ -51473,28 +50822,6 @@
   ],
   "channels": [
    "CWZ Guitar"
-  ],
-  "videos": 1
- },
- {
-  "artist": "Time",
-  "left": 1,
-  "songs": [
-   "Pink Floyd #76"
-  ],
-  "channels": [
-   "Sparky Guitar"
-  ],
-  "videos": 1
- },
- {
-  "artist": "Time Machine",
-  "left": 1,
-  "songs": [
-   "Maliatsis Theme Arrangement /Score"
-  ],
-  "channels": [
-   "EZ Song Lessons"
   ],
   "videos": 1
  },
@@ -52324,28 +51651,6 @@
   "videos": 1
  },
  {
-  "artist": "Tyla",
-  "left": 1,
-  "songs": [
-   "Water"
-  ],
-  "channels": [
-   "Mike Atsushi"
-  ],
-  "videos": 1
- },
- {
-  "artist": "TYLA YAWEH,TOMMY LEE FT. POST MALONE",
-  "left": 1,
-  "songs": [
-   "【 】 Tommy Lee Masuka"
-  ],
-  "channels": [
-   "Dotti Brothers"
-  ],
-  "videos": 1
- },
- {
   "artist": "Tyler The Creator, Kali Uchis",
   "left": 1,
   "songs": [
@@ -52364,17 +51669,6 @@
   ],
   "channels": [
    "Schmuck's Punk Tabs"
-  ],
-  "videos": 1
- },
- {
-  "artist": "U2 / Daisy Jones & the Six",
-  "left": 1,
-  "songs": [
-   "Patti Smith Dancing Barefoot & also"
-  ],
-  "channels": [
-   "CWZ Guitar"
   ],
   "videos": 1
  },
@@ -53427,7 +52721,7 @@
   "videos": 1
  },
  {
-  "artist": "Wham",
+  "artist": "Wham!",
   "left": 1,
   "songs": [
    "Last Christmas"
@@ -54498,29 +53792,6 @@
   "videos": 1
  },
  {
-  "artist": "Yes",
-  "left": 1,
-  "songs": [
-   "Owner Lonely Heart"
-  ],
-  "channels": [
-   "CWZ Guitar",
-   "Play Along Guitar"
-  ],
-  "videos": 1
- },
- {
-  "artist": "yes to heaven",
-  "left": 1,
-  "songs": [
-   "lana del rey"
-  ],
-  "channels": [
-   "Easy Guitar Tabs Tutorial "
-  ],
-  "videos": 1
- },
- {
   "artist": "YG Marley",
   "left": 1,
   "songs": [
@@ -54686,17 +53957,6 @@
   "videos": 1
  },
  {
-  "artist": "You",
-  "left": 1,
-  "songs": [
-   "MxPx - Destroyed - description!"
-  ],
-  "channels": [
-   "Schmuck's Punk Tabs"
-  ],
-  "videos": 1
- },
- {
   "artist": "You Are My Sunshine",
   "left": 1,
   "songs": [
@@ -54737,17 +53997,6 @@
   ],
   "channels": [
    "Easy Guitar Tabs Tutorial "
-  ],
-  "videos": 1
- },
- {
-  "artist": "You Lose",
-  "left": 1,
-  "songs": [
-   "7 Seconds - - Punk description!"
-  ],
-  "channels": [
-   "Schmuck's Punk Tabs"
   ],
   "videos": 1
  },
@@ -55035,28 +54284,6 @@
   ],
   "channels": [
    "ThunderB Music"
-  ],
-  "videos": 1
- },
- {
-  "artist": "ZAYN",
-  "left": 1,
-  "songs": [
-   "PILLOWTALK"
-  ],
-  "channels": [
-   "Mike Atsushi"
-  ],
-  "videos": 1
- },
- {
-  "artist": "ZAYN & Sia",
-  "left": 1,
-  "songs": [
-   "Dusk Till Dawn"
-  ],
-  "channels": [
-   "Mike Atsushi"
   ],
   "videos": 1
  },

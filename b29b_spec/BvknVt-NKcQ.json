@@ -1,0 +1,35 @@
+{
+ "title": "SCAR TISSUE",
+ "subtitle": "Red Hot Chili Peppers  ·  Tabs  ·  Dotti Brothers",
+ "source": "Dotti Brothers",
+ "tag": "Tabs",
+ "out": "out_gz/Red-Hot-Chili-Peppers-Scar-Tissue.png",
+ "panels": [
+  {
+   "label": "TAB  ·  OPENING RIFF",
+   "t": 30,
+   "bbox": [0, 800, 1920, 276],
+   "png": "frames/b29b_BvknVt-NKcQ/p_open.png"
+  },
+  {
+   "label": "TAB  ·  VERSE PATTERN",
+   "t": 65,
+   "bbox": [0, 800, 1920, 276],
+   "png": "frames/b29b_BvknVt-NKcQ/p_verse.png"
+  },
+  {
+   "label": "TAB  ·  MAIN RIFF",
+   "t": 130,
+   "bbox": [0, 800, 1920, 276],
+   "png": "frames/b29b_BvknVt-NKcQ/p_riff.png"
+  },
+  {
+   "label": "TAB  ·  SLIDE FIGURE",
+   "t": 180,
+   "bbox": [0, 800, 1920, 276],
+   "png": "frames/b29b_BvknVt-NKcQ/p_slide.png"
+  }
+ ],
+ "note": "Chords: not shown in the video   Strumming: not shown in the video   On screen: a six-line TAB staff with fret numbers, slide marks and a *w/slide legend, no chord names",
+ "diagram": "DIAGRAM"
+}

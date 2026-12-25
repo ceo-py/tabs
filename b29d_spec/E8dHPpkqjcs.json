@@ -1,0 +1,29 @@
+{
+ "title": "SICK LOVE",
+ "subtitle": "Red Hot Chili Peppers  ·  Tabs + Chords  ·  Nikola Gugoski",
+ "source": "Nikola Gugoski",
+ "tag": "Tabs + Chords",
+ "out": "out_gz/Red-Hot-Chili-Peppers-Sick-Love.png",
+ "panels": [
+  {
+   "label": "PRE-CHORUS",
+   "t": 66,
+   "bbox": [0, 636, 1920, 444],
+   "png": "frames/b29d_E8dHPpkqjcs/p_pre.png"
+  },
+  {
+   "label": "CHORUS",
+   "t": 101,
+   "bbox": [0, 636, 1920, 444],
+   "png": "frames/b29d_E8dHPpkqjcs/p_chorus.png"
+  },
+  {
+   "label": "VERSE 2 (VARIATION)",
+   "t": 132,
+   "bbox": [0, 636, 1920, 444],
+   "png": "frames/b29d_E8dHPpkqjcs/p_verse2.png"
+  }
+ ],
+ "note": "Chords: Am D G D/F# C   Strumming: not shown in the video   On screen: a TAB staff with chord names above it, bar numbers, bend and slide marks and rhythm strokes under the staff",
+ "diagram": "LETTERS"
+}

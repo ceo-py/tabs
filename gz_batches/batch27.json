@@ -1,0 +1,82 @@
+[
+ {
+  "id": "zPVWXYCKjZ8",
+  "artist": "Red Hot Chili Peppers",
+  "song": "Aeroplane",
+  "tag": "Tabs",
+  "rock": true,
+  "out": "out_gz/Red-Hot-Chili-Peppers-Aeroplane.png",
+  "url": "https://www.youtube.com/watch?v=zPVWXYCKjZ8",
+  "source_channel": "Nikola Gugoski"
+ },
+ {
+  "id": "T6V1z7_a1W0",
+  "artist": "Red Hot Chili Peppers",
+  "song": "Don't Forget Me",
+  "tag": "Tabs",
+  "rock": true,
+  "out": "out_gz/Red-Hot-Chili-Peppers-Don-t-Forget-Me.png",
+  "url": "https://www.youtube.com/watch?v=T6V1z7_a1W0",
+  "source_channel": "Nikola Gugoski"
+ },
+ {
+  "id": "1sEXYFCnXAI",
+  "artist": "Red Hot Chili Peppers",
+  "song": "Minor Thing",
+  "tag": "Tabs + Chords",
+  "rock": true,
+  "out": "out_gz/Red-Hot-Chili-Peppers-Minor-Thing.png",
+  "url": "https://www.youtube.com/watch?v=1sEXYFCnXAI",
+  "source_channel": "Nikola Gugoski"
+ },
+ {
+  "id": "QuNqlrIZwKE",
+  "artist": "Red Hot Chili Peppers",
+  "song": "Parallel Universe",
+  "tag": "Tabs",
+  "rock": true,
+  "out": "out_gz/Red-Hot-Chili-Peppers-Parallel-Universe.png",
+  "url": "https://www.youtube.com/watch?v=QuNqlrIZwKE",
+  "source_channel": "Nikola Gugoski"
+ },
+ {
+  "id": "BvknVt-NKcQ",
+  "artist": "Red Hot Chili Peppers",
+  "song": "Scar Tissue",
+  "tag": "Tabs",
+  "rock": true,
+  "out": "out_gz/Red-Hot-Chili-Peppers-Scar-Tissue.png",
+  "url": "https://www.youtube.com/watch?v=BvknVt-NKcQ",
+  "source_channel": "Dotti Brothers"
+ },
+ {
+  "id": "E8dHPpkqjcs",
+  "artist": "Red Hot Chili Peppers",
+  "song": "Sick Love",
+  "tag": "Tabs + Chords",
+  "rock": true,
+  "out": "out_gz/Red-Hot-Chili-Peppers-Sick-Love.png",
+  "url": "https://www.youtube.com/watch?v=E8dHPpkqjcs",
+  "source_channel": "Nikola Gugoski"
+ },
+ {
+  "id": "1wwfJTy50nw",
+  "artist": "Red Hot Chili Peppers",
+  "song": "The Heavy Wing",
+  "tag": "Tabs + Chords",
+  "rock": true,
+  "out": "out_gz/Red-Hot-Chili-Peppers-The-Heavy-Wing.png",
+  "url": "https://www.youtube.com/watch?v=1wwfJTy50nw",
+  "source_channel": "Nikola Gugoski"
+ },
+ {
+  "id": "v_EtPTvvjMU",
+  "artist": "Red Hot Chili Peppers",
+  "song": "Wet Sand",
+  "tag": "Tabs",
+  "rock": true,
+  "out": "out_gz/Red-Hot-Chili-Peppers-Wet-Sand.png",
+  "url": "https://www.youtube.com/watch?v=v_EtPTvvjMU",
+  "source_channel": "Nikola Gugoski"
+ }
+]

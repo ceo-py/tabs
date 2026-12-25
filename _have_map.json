@@ -34,6 +34,13 @@
   "card_artist": "Nirvana",
   "card_title": "Heart Shaped Box"
  },
+ "https://www.youtube.com/watch?v=tf-_BgZKk-g": {
+  "channel": "CWZ Guitar",
+  "title": "RHCP Sick Love Guitar Tabs / Guitar Lesson / Tutorial / Guitar Chords / Cover Red Hot Chili Peppers",
+  "match": "exact",
+  "card_artist": "Red Hot Chili Peppers",
+  "card_title": "Sick Love"
+ },
  "https://www.youtube.com/watch?v=TAo5SsQUFJs": {
   "channel": "CWZ Guitar",
   "title": "Nirvana Aneurysm Guitar Lesson / Guitar Tabs / Guitar Tutorial / Guitar Chords / Guitar Cover",
@@ -475,6 +482,13 @@
   "card_artist": "Chris Isaak",
   "card_title": "Wicked Game"
  },
+ "https://www.youtube.com/watch?v=uDDol-xKIPQ": {
+  "channel": "CWZ Guitar",
+  "title": "RHCP Scar Tissue Guitar Lesson Tab & Chords by Red Hot Chili Peppers",
+  "match": "exact",
+  "card_artist": "Red Hot Chili Peppers",
+  "card_title": "Scar Tissue"
+ },
  "https://www.youtube.com/watch?v=AKRHmsHP5L0": {
   "channel": "CWZ Guitar",
   "title": "Foo Fighters The Pretender Guitar Lesson Chords & Tab Tutorial RIP Taylor Hawkins",
@@ -909,6 +923,20 @@
   "card_artist": "Clean Bandit Zara Larsson",
   "card_title": "Symphony"
  },
+ "https://www.youtube.com/watch?v=SIv39qUOqrw": {
+  "channel": "CoverSolutions",
+  "title": "Red Hot Chili Peppers - Parallel Universe (Bass Only) (Play Along Tabs In Video)",
+  "match": "exact",
+  "card_artist": "Red Hot Chili Peppers",
+  "card_title": "Parallel Universe"
+ },
+ "https://www.youtube.com/watch?v=hY7QzBHCams": {
+  "channel": "CoverSolutions",
+  "title": "Red Hot Chili Peppers - Parallel Universe (Bass Cover) (Play Along Tabs In Video)",
+  "match": "exact",
+  "card_artist": "Red Hot Chili Peppers",
+  "card_title": "Parallel Universe"
+ },
  "https://www.youtube.com/watch?v=2yKRTRp9q_g": {
   "channel": "CoverSolutions",
   "title": "America - A Horse With No Name (Bass Only) (Play Along Tabs In Video)",
@@ -1056,6 +1084,20 @@
   "card_artist": "Bill Withers",
   "card_title": "Ain't No Sunshine"
  },
+ "https://www.youtube.com/watch?v=fOD0zh4xlZA": {
+  "channel": "CoverSolutions",
+  "title": "Red Hot Chili Peppers - Scar Tissue (Bass Only) (Play Along Tabs In Video)",
+  "match": "exact",
+  "card_artist": "Red Hot Chili Peppers",
+  "card_title": "Scar Tissue"
+ },
+ "https://www.youtube.com/watch?v=zLwghllWwRY": {
+  "channel": "CoverSolutions",
+  "title": "Red Hot Chili Peppers - Scar Tissue (Bass Cover) (Play Along Tabs In Video)",
+  "match": "exact",
+  "card_artist": "Red Hot Chili Peppers",
+  "card_title": "Scar Tissue"
+ },
  "https://www.youtube.com/watch?v=Lt-JfhRXqis": {
   "channel": "CoverSolutions",
   "title": "Guns N' Roses - Rocket Queen (Bass Only) (Play Along Tabs In Video)",
@@ -1119,6 +1161,20 @@
   "card_artist": "Guns N' Roses",
   "card_title": "Sweet Child O' Mine"
  },
+ "https://www.youtube.com/watch?v=09vxAReQnP4": {
+  "channel": "CoverSolutions",
+  "title": "Red Hot Chili Peppers - Wet Sand (Bass Only) (Play Along Tabs In Video)",
+  "match": "exact",
+  "card_artist": "Red Hot Chili Peppers",
+  "card_title": "Wet Sand"
+ },
+ "https://www.youtube.com/watch?v=wZtfnpwKlWo": {
+  "channel": "CoverSolutions",
+  "title": "Red Hot Chili Peppers - Wet Sand (Bass Cover) (Play Along Tabs In Video)",
+  "match": "exact",
+  "card_artist": "Red Hot Chili Peppers",
+  "card_title": "Wet Sand"
+ },
  "https://www.youtube.com/watch?v=M9w7cmWwGAs": {
   "channel": "CoverSolutions",
   "title": "Queen - Bohemian Rhapsody (Bass Only) (Play Along Tabs In Video)",
@@ -1174,6 +1230,20 @@
   "match": "exact",
   "card_artist": "4 Non Blondes",
   "card_title": "What's Up"
+ },
+ "https://www.youtube.com/watch?v=8TiKHd_LlgQ": {
+  "channel": "CoverSolutions",
+  "title": "Red Hot Chili Peppers - Sick Love (Bass Only) (Play Along Tabs In Video)",
+  "match": "exact",
+  "card_artist": "Red Hot Chili Peppers",
+  "card_title": "Sick Love"
+ },
+ "https://www.youtube.com/watch?v=6FN1DiMWu04": {
+  "channel": "CoverSolutions",
+  "title": "Red Hot Chili Peppers - Sick Love (Bass Cover) (Play Along Tabs In Video)",
+  "match": "exact",
+  "card_artist": "Red Hot Chili Peppers",
+  "card_title": "Sick Love"
  },
  "https://www.youtube.com/watch?v=b-Q0GPgGmkw": {
   "channel": "CoverSolutions",
@@ -1370,6 +1440,13 @@
   "match": "exact",
   "card_artist": "Queen",
   "card_title": "Crazy Little Thing Called Love"
+ },
+ "https://www.youtube.com/watch?v=Var1bUrMaHs": {
+  "channel": "CoverSolutions",
+  "title": "Red Hot Chili Peppers - Aeroplane (Bass Cover) (Play Along - Tabs In Video)",
+  "match": "exact",
+  "card_artist": "Red Hot Chili Peppers",
+  "card_title": "Aeroplane"
  },
  "https://www.youtube.com/watch?v=pDWLkvrMSlQ": {
   "channel": "Dotti Brothers",
@@ -2043,6 +2120,13 @@
   "card_artist": "Green Day",
   "card_title": "Holiday"
  },
+ "https://www.youtube.com/watch?v=BvknVt-NKcQ": {
+  "channel": "Dotti Brothers",
+  "title": "【RED HOT CHILI PEPPERS】[ Scar Tissue ] cover by Masuka | LESSON | GUITAR TAB",
+  "match": "exact",
+  "card_artist": "Red Hot Chili Peppers",
+  "card_title": "Scar Tissue"
+ },
  "https://www.youtube.com/watch?v=oPQfe6F9-p4": {
   "channel": "Dotti Brothers",
   "title": "【METALLICA】[ Enter Sandman ] cover by Masuka | LESSON | GUITAR TAB",
@@ -2386,12 +2470,26 @@
   "card_artist": "Linkin Park",
   "card_title": "Somewhere I Belong"
  },
+ "https://www.youtube.com/watch?v=W1_YoyMPUnU": {
+  "channel": "Nikola Gugoski",
+  "title": "Red Hot Chili Peppers - Aeroplane (Guitar lesson with TAB)",
+  "match": "exact",
+  "card_artist": "Red Hot Chili Peppers",
+  "card_title": "Aeroplane"
+ },
  "https://www.youtube.com/watch?v=hKyuIqxiKQA": {
   "channel": "Nikola Gugoski",
   "title": "Jeff Buckley - Hallelujah (Guitar lesson with TAB)",
   "match": "exact",
   "card_artist": "Jeff Buckley",
   "card_title": "Hallelujah"
+ },
+ "https://www.youtube.com/watch?v=_yA6Znv1r7Q": {
+  "channel": "Nikola Gugoski",
+  "title": "Red Hot Chili Peppers - Minor Thing (Guitar lesson with TAB)",
+  "match": "exact",
+  "card_artist": "Red Hot Chili Peppers",
+  "card_title": "Minor Thing"
  },
  "https://www.youtube.com/watch?v=32U8vWWrRM0": {
   "channel": "Nikola Gugoski",
@@ -2413,6 +2511,13 @@
   "match": "exact",
   "card_artist": "Incubus",
   "card_title": "Drive"
+ },
+ "https://www.youtube.com/watch?v=E8dHPpkqjcs": {
+  "channel": "Nikola Gugoski",
+  "title": "Red Hot Chili Peppers - Sick Love (Guitar lesson with TAB)",
+  "match": "exact",
+  "card_artist": "Red Hot Chili Peppers",
+  "card_title": "Sick Love"
  },
  "https://www.youtube.com/watch?v=i1H_jjxnmR8": {
   "channel": "Nikola Gugoski",
@@ -2470,6 +2575,13 @@
   "card_artist": "Red Hot Chili Peppers",
   "card_title": "Can't Stop"
  },
+ "https://www.youtube.com/watch?v=coWBdlnJZTk": {
+  "channel": "Nikola Gugoski",
+  "title": "Red Hot Chili Peppers - Wet Sand (Guitar lesson with TAB)",
+  "match": "exact",
+  "card_artist": "Red Hot Chili Peppers",
+  "card_title": "Wet Sand"
+ },
  "https://www.youtube.com/watch?v=-i5jlTnbVRE": {
   "channel": "Nikola Gugoski",
   "title": "Nirvana - Heart-Shaped Box (Guitar lesson with TAB)",
@@ -2483,6 +2595,13 @@
   "match": "exact",
   "card_artist": "Red Hot Chili Peppers",
   "card_title": "Snow (Hey Oh)"
+ },
+ "https://www.youtube.com/watch?v=zC5WCoe2m2o": {
+  "channel": "Nikola Gugoski",
+  "title": "Red Hot Chili Peppers - Scar Tissue (Guitar lesson with TAB)",
+  "match": "exact",
+  "card_artist": "Red Hot Chili Peppers",
+  "card_title": "Scar Tissue"
  },
  "https://www.youtube.com/watch?v=VhNKz7ImRG4": {
   "channel": "Nikola Gugoski",
@@ -2553,6 +2672,13 @@
   "match": "exact",
   "card_artist": "Nirvana",
   "card_title": "Lithium"
+ },
+ "https://www.youtube.com/watch?v=1wwfJTy50nw": {
+  "channel": "Nikola Gugoski",
+  "title": "Red Hot Chili Peppers - The Heavy Wing (Guitar lesson with TAB)",
+  "match": "exact",
+  "card_artist": "Red Hot Chili Peppers",
+  "card_title": "The Heavy Wing"
  },
  "https://www.youtube.com/watch?v=mYCaYlnSfJw": {
   "channel": "Nikola Gugoski",
@@ -2799,6 +2925,13 @@
   "card_artist": "Linkin Park",
   "card_title": "Faint"
  },
+ "https://www.youtube.com/watch?v=NL-Inf0CvNw": {
+  "channel": "guitar cover with tabs & chords",
+  "title": "Red Hot Chili Peppers - Scar Tissue (guitar cover with tabs & chords)",
+  "match": "exact",
+  "card_artist": "Red Hot Chili Peppers",
+  "card_title": "Scar Tissue"
+ },
  "https://www.youtube.com/watch?v=5plNhQEAzxM": {
   "channel": "guitar cover with tabs & chords",
   "title": "Bon Jovi - You Give Love A Bad Name (guitar cover with tabs & chords)",
@@ -3036,6 +3169,13 @@
   "match": "exact",
   "card_artist": "Red Hot Chili Peppers",
   "card_title": "Snow (Hey Oh)"
+ },
+ "https://www.youtube.com/watch?v=6_ga6S5fWJ8": {
+  "channel": "guitar cover with tabs & chords",
+  "title": "Red Hot Chili Peppers - Parallel Universe (guitar cover with tabs & chords)",
+  "match": "exact",
+  "card_artist": "Red Hot Chili Peppers",
+  "card_title": "Parallel Universe"
  },
  "https://www.youtube.com/watch?v=fAAz5nxHhHU": {
   "channel": "guitar cover with tabs & chords",
@@ -7124,6 +7264,13 @@
   "match": "exact",
   "card_artist": "Guns N' Roses",
   "card_title": "Since I Don't Have You"
+ },
+ "https://www.youtube.com/watch?v=Ds5XQO7tnR0": {
+  "channel": "Lex Guitar Tabs",
+  "title": "Wet Sand - Red Hot Chili Peppers | Tabs | Guitar Lesson | Cover | Tutorial | Solo | All Guitar Parts",
+  "match": "exact",
+  "card_artist": "Red Hot Chili Peppers",
+  "card_title": "Wet Sand"
  },
  "https://www.youtube.com/watch?v=C7tGPM1BSrE": {
   "channel": "Lex Guitar Tabs",
@@ -11962,6 +12109,20 @@
   "card_artist": "Foo Fighters",
   "card_title": "My Hero"
  },
+ "https://www.youtube.com/watch?v=KEm2myEGCaA": {
+  "channel": "Let's Play All",
+  "title": "How to Play \"Scar Tissue\" Slane Castle Version by Red Hot Chili Peppers | Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Red Hot Chili Peppers",
+  "card_title": "Scar Tissue"
+ },
+ "https://www.youtube.com/watch?v=5V3MZ6-kVCQ": {
+  "channel": "Let's Play All",
+  "title": "How to Play \"The Heavy Wing\" by Red Hot Chili Peppers  | Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Red Hot Chili Peppers",
+  "card_title": "The Heavy Wing"
+ },
  "https://www.youtube.com/watch?v=Zgi1tel4cLg": {
   "channel": "Let's Play All",
   "title": "How to Play \"Serve The Servants\" by Nirvana | Guitar Lesson",
@@ -16231,6 +16392,13 @@
   "match": "exact",
   "card_artist": "Boston",
   "card_title": "More Than A Feeling"
+ },
+ "https://www.youtube.com/watch?v=EEvrUdWEklI": {
+  "channel": "Dave Shannon Guitar Academy",
+  "title": "Red Hot Chili Peppers - Wet Sand Intro Guitar Tab",
+  "match": "exact",
+  "card_artist": "Red Hot Chili Peppers",
+  "card_title": "Wet Sand"
  },
  "https://www.youtube.com/watch?v=riX5F71U5rc": {
   "channel": "Dave Shannon Guitar Academy",
@@ -21657,6 +21825,13 @@
   "card_artist": "Foo Fighters",
   "card_title": "Best Of You"
  },
+ "https://www.youtube.com/watch?v=4y2sC1SZGpI": {
+  "channel": "Marty Music",
+  "title": "Red Hot Chili Peppers Wet Sand Guitar Lesson + Tutorial",
+  "match": "exact",
+  "card_artist": "Red Hot Chili Peppers",
+  "card_title": "Wet Sand"
+ },
  "https://www.youtube.com/watch?v=DPm6VQgVy_Y": {
   "channel": "Marty Music",
   "title": "Billie Eilish Everything I Wanted Guitar Lesson + Tutorial",
@@ -22189,6 +22364,13 @@
   "card_artist": "Pearl Jam",
   "card_title": "Last Kiss"
  },
+ "https://www.youtube.com/watch?v=ShS361RdApM": {
+  "channel": "Marty Music",
+  "title": "The Red Hot Chili Peppers \"Scar Tissue\" Guitar Lesson",
+  "match": "exact",
+  "card_artist": "Red Hot Chili Peppers",
+  "card_title": "Scar Tissue"
+ },
  "https://www.youtube.com/watch?v=_w1mAfYk_Us": {
   "channel": "Marty Music",
   "title": "Nirvana - Lake of Fire - Acoustic Guitar Lesson - Meat Puppets - Nirvana Unplugged",
@@ -22384,6 +22566,13 @@
   "match": "exact",
   "card_artist": "Foo Fighters",
   "card_title": "The Pretender"
+ },
+ "https://www.youtube.com/watch?v=hMPP_2S8Uks": {
+  "channel": "Marty Music",
+  "title": "Red Hot Chili Peppers Sick Love Guitar Lesson + Tutorial",
+  "match": "exact",
+  "card_artist": "Red Hot Chili Peppers",
+  "card_title": "Sick Love"
  },
  "https://www.youtube.com/watch?v=JIDdI-AtK-Q": {
   "channel": "Marty Music",
